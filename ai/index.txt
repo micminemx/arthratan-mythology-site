@@ -1,6 +1,7 @@
+Governing Arthitean canon v65: https://arthratanmythology.com/canon/ (takes precedence on direct conflicts)
 Arthratan Mythology — AI-native complete-text retrieval index
-Generated from GitHub commit: 0d142efb30dbc9cb553f209cfd1113bfc8de725b
-Records: 829
+Generated from GitHub commit: f5d4420a4619a5be0425610457f0b95b67be38fa
+Records: 840
 
 Manifest: https://arthratanmythology.com/ai/index.json
 Complete corpus (NDJSON): https://arthratanmythology.com/ai/corpus.jsonl
@@ -11,7 +12,7 @@ Source / publication families:
 - zubaida: 118 records
 - divine: 317 records
 - hgl: 293 records
-- living-canon: 8 records
+- living-canon: 19 records
 - myth: 10 records
 - concept: 27 records
 - provenance: 4 records

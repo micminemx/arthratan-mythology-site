@@ -2,9 +2,9 @@
   "access": "Public read-only HTTP; JavaScript and API keys are not required.",
   "base_url": "https://arthratanmythology.com",
   "corpus": {
-    "bytes": 4597284,
+    "bytes": 4639362,
     "path": "/ai/corpus.jsonl",
-    "sha256": "dd28b2efeed78d9427f0b5f8f3ce8941247b32e0d2bc0310c3a7c3da41d11508"
+    "sha256": "fc3f21658918a4269bed53b22660d71654a9ac8e6b1965bb1a8b8365802627f7"
   },
   "counts": {
     "character": 43,
@@ -12,7 +12,7 @@
     "crossscaling": 9,
     "divine": 317,
     "hgl": 293,
-    "living-canon": 8,
+    "living-canon": 19,
     "myth": 10,
     "provenance": 4,
     "zubaida": 118
@@ -23,23 +23,23 @@
       "name": "Aliza",
       "path": "/ai/entities/aliza.json",
       "records": 22,
-      "sha256": "82fa53850c87d6add66e43e4647debf2012ca09fbfc8ad57d4613f0c2471ad22",
+      "sha256": "9d29f9e36250b44a28ea5590404e75647d35d23be6c4c2878f7847f208146696",
       "slug": "aliza"
     },
     {
-      "bytes": 590649,
+      "bytes": 591759,
       "name": "Annaris",
       "path": "/ai/entities/annaris-deyhamora.json",
       "records": 34,
-      "sha256": "448e86fc42def2e731b181b56262a75cb5ab213de08ad22860cd89bf34b5a9e2",
+      "sha256": "74a6f63e15df2594ab87d8821b1cd529eeeb8f69e73bb7cc59c600ed1d4950b4",
       "slug": "annaris-deyhamora"
     },
     {
-      "bytes": 1464957,
+      "bytes": 1469353,
       "name": "Asmouth Varvadeil",
       "path": "/ai/entities/asmouth-varvadeil.json",
-      "records": 88,
-      "sha256": "937611a3efab462e61290c91cb9d914fba6bd9dfbbbca079ac19eac631371ba1",
+      "records": 89,
+      "sha256": "3a728a0e011f3f1301e333f88d154be5dbfbfbc16e4b4dd1ece5c2ae814e157d",
       "slug": "asmouth-varvadeil"
     },
     {
@@ -47,15 +47,15 @@
       "name": "Commander Kaelthas",
       "path": "/ai/entities/commander-kaelthas.json",
       "records": 2,
-      "sha256": "c74c8c1523cf769719fb9c20cfdff08d24284279818323258ee0c204ee6e92e2",
+      "sha256": "51b820d1161d8ee97adffa1f9700effd0d1e362a1c4809a27b993511917cd229",
       "slug": "commander-kaelthas"
     },
     {
-      "bytes": 45358,
+      "bytes": 47190,
       "name": "Dalroemar",
       "path": "/ai/entities/dalroemar.json",
       "records": 8,
-      "sha256": "54e516f57c80a0a7cd8c6ae0cda040c1fef8abfb27b6eba146391f1473c0cf7d",
+      "sha256": "42fdabc767f2249eb1fb81e7c852125335ae67c97507812ee0ce27c7d0ca68fb",
       "slug": "dalroemar"
     },
     {
@@ -63,15 +63,15 @@
       "name": "Daren",
       "path": "/ai/entities/daren.json",
       "records": 5,
-      "sha256": "d52743293142b0c82899c1617fa902cdaefc71a7d7ab3f6513013970adb8272b",
+      "sha256": "ecf60aa277f3805dda209ecfd9cd830e92825ecfb072154d3548b5bf32979cc8",
       "slug": "daren"
     },
     {
-      "bytes": 780393,
+      "bytes": 785829,
       "name": "Dariyus Venakan",
       "path": "/ai/entities/dariyus-venakan.json",
-      "records": 38,
-      "sha256": "3bf71b91df94f0c05b600deb6876fea64e7ecbfecd5ba15700339a213302827d",
+      "records": 40,
+      "sha256": "e9eae4f3ef2fbbc519e042c326b93f9a33144d81844f1e7b8519b9e67da7a0c6",
       "slug": "dariyus-venakan"
     },
     {
@@ -79,55 +79,55 @@
       "name": "Deyhamora",
       "path": "/ai/entities/deyhamora.json",
       "records": 13,
-      "sha256": "14583ce95c91c7df6808c082ae685d3662a121b52183219acfd63b197bdab746",
+      "sha256": "422a1bc3c0108217ed520282a164ea5142d7884c2ba0500842930be124c14857",
       "slug": "deyhamora"
     },
     {
-      "bytes": 1410483,
+      "bytes": 1418909,
       "name": "Dyvane Redalious",
       "path": "/ai/entities/dyvane-redalious.json",
-      "records": 80,
-      "sha256": "c060d1efed312b08ac0b3a063689ba5feda9754fb7ddd017a62fb43cea0ef508",
+      "records": 82,
+      "sha256": "3fd2956de111fb8e7ed29d325fe97900b122aacafb23de6a93ec7e8722dd9a83",
       "slug": "dyvane-redalious"
     },
     {
-      "bytes": 178119,
+      "bytes": 178618,
       "name": "Grayus Venakan",
       "path": "/ai/entities/grayus-venakan.json",
       "records": 5,
-      "sha256": "73e8bdc13043eb71198bdd8eebac15c4fef34a6b5bfa3b1b2ea2593f6597ccaa",
+      "sha256": "9305f67015112da007d5136e395c0a512f456e6c68c448a9546350d6201e0e28",
       "slug": "grayus-venakan"
     },
     {
-      "bytes": 205059,
+      "bytes": 212732,
       "name": "Halatayo",
       "path": "/ai/entities/halatayo.json",
-      "records": 19,
-      "sha256": "3e5f823a455c91e8ffdd18b5ca4ccba074b294ab3ac2fdd10fee76e1a2b27181",
+      "records": 21,
+      "sha256": "bff557ae253d65974468e0fa8dadfa835c9712f9d58d45ee63385ab1035bba4a",
       "slug": "halatayo"
     },
     {
-      "bytes": 495252,
+      "bytes": 496614,
       "name": "High Commander Vaeloria",
       "path": "/ai/entities/vaeloria.json",
       "records": 29,
-      "sha256": "1aac7329bb1d1285419baacd7a1bba4c2a3c6ca792c0a7087545b4af7486a3c6",
+      "sha256": "d1151879ec1264a9b24510a6a7de08f1e7f53ab23d543ef9b70af0615a99b7b5",
       "slug": "vaeloria"
     },
     {
-      "bytes": 34556,
+      "bytes": 35658,
       "name": "High Lord Kaelen (Vanguard)",
       "path": "/ai/entities/high-lord-kaelen-vanguard.json",
       "records": 6,
-      "sha256": "d630393c881e069c2842bac1d024e91c961950e2bf02d3a75f535f10dc157d2c",
+      "sha256": "c92c5ec1b7672d0ceeea006ad14b12663ff5247a9132993d94de3e2e5902486f",
       "slug": "high-lord-kaelen-vanguard"
     },
     {
-      "bytes": 649453,
+      "bytes": 650563,
       "name": "Inzra",
       "path": "/ai/entities/inzra.json",
       "records": 39,
-      "sha256": "8a931e33ad2e2bddbb2797e6f9201a37bfbabb7f9a82313a5a29d5dbf1e6b95d",
+      "sha256": "3398b2501a3ea03a80a6478fb724bd8a2bd9f61519de1b4b16f8c0fd81845e4e",
       "slug": "inzra"
     },
     {
@@ -135,31 +135,31 @@
       "name": "Kaelar Omnivox",
       "path": "/ai/entities/kaelar-omnivox.json",
       "records": 8,
-      "sha256": "329d7ada14c622105215804d57e496132e872ceb264f6a5091f84a198adade42",
+      "sha256": "f8a9f34130e3677049485b0c45b2c14f9319d98e09d22f84951cb2b887d07d6a",
       "slug": "kaelar-omnivox"
     },
     {
-      "bytes": 633868,
+      "bytes": 635930,
       "name": "Kaelen Redalious",
       "path": "/ai/entities/kaelen-redalious.json",
       "records": 34,
-      "sha256": "55f502d202de310ed73a17b4036db009b6707cd06dd6b2f749d3f26d637fa9f6",
+      "sha256": "b4dcd0d6468595dd3054af4a74cd4c0318e802646cd53e4f1525204ad9cdf08f",
       "slug": "kaelen-redalious"
     },
     {
-      "bytes": 563046,
+      "bytes": 564408,
       "name": "Kartus Vaeloria",
       "path": "/ai/entities/kartus-vaeloria.json",
       "records": 48,
-      "sha256": "44ac40557fea300269c75ba9e623152e246a16ce7c8ef5a435cdee2235593991",
+      "sha256": "9241ea4c87d4ae6dca7bbeb3c2dfebe26e95d745157698ad0b32f8fe44d4ba78",
       "slug": "kartus-vaeloria"
     },
     {
-      "bytes": 52072,
+      "bytes": 52474,
       "name": "Lady Vaelia",
       "path": "/ai/entities/lady-vaelia.json",
       "records": 8,
-      "sha256": "5c72b5bfb95d9cbe2abb9ce172988f6ddd8d3bd8137074a08bd4feb8e9b32634",
+      "sha256": "e9695db188f9a983304f8fcd61b974e25edfabe345dc3b6d2bffac834da32fde",
       "slug": "lady-vaelia"
     },
     {
@@ -167,79 +167,79 @@
       "name": "Lay",
       "path": "/ai/entities/lay.json",
       "records": 67,
-      "sha256": "b50ac5acac23c8c649a87a558a979f6478d0f5bbdf8e2cd71319a3d2fbbf9b7b",
+      "sha256": "77dce312a4170e0d03e93458e5b13f075c081cd38f7dca191329fd66797b9ae2",
       "slug": "lay"
     },
     {
-      "bytes": 53863,
+      "bytes": 59275,
       "name": "Linaele Zolfer",
       "path": "/ai/entities/linaele-zolfer.json",
-      "records": 3,
-      "sha256": "ef60e96c37548b382ac9dc34b071d3abac5a100fa931f3f17919af7183994f3f",
+      "records": 5,
+      "sha256": "7dfa67fdf597ad50850ed0528cee2ba43aada0340870d8ab164501811a75af0b",
       "slug": "linaele-zolfer"
     },
     {
-      "bytes": 151815,
+      "bytes": 152917,
       "name": "Lord Kaelen",
       "path": "/ai/entities/lord-kaelen.json",
       "records": 16,
-      "sha256": "52f2106759144b69e8451f30d8a9fb71637349f8dbc8068f66c78b7f512724e5",
+      "sha256": "de35c368671c9cc6b610e3afda0f75d7c0c26db4167c5c9bf18dcad7769ee0a4",
       "slug": "lord-kaelen"
     },
     {
-      "bytes": 58984,
+      "bytes": 59876,
       "name": "Lyra Unmatara",
       "path": "/ai/entities/lyra-unmatara.json",
       "records": 6,
-      "sha256": "d46cd2a626e16694cd48b8f4fad4387b8be49e86c20df7dab610f73b3c347524",
+      "sha256": "88011918c136caee7efc4c46f25ef34663bfbce7f10978e1362f81b7b86eaa65",
       "slug": "lyra-unmatara"
     },
     {
-      "bytes": 45716,
+      "bytes": 46818,
       "name": "Ophidion the Omni-Watcher",
       "path": "/ai/entities/ophidion.json",
       "records": 8,
-      "sha256": "559cf6341d4a15381177e8dacb80d398fa0dcf1d553f4e7fc5e070de1b321ff1",
+      "sha256": "a3c0aa2b37d8f3e16ee674deac5a0ace09a60a10873c7997e98a0b3ac67e1da4",
       "slug": "ophidion"
     },
     {
-      "bytes": 1072576,
+      "bytes": 1076121,
       "name": "Orotus",
       "path": "/ai/entities/orotus.json",
       "records": 61,
-      "sha256": "36d796da631a18a81b59a078c7ca4a83af34bb635bf80f15adf59c065994cfd9",
+      "sha256": "4408e27f723f7acc1c29abcc198e334769e7975c6cdc2f94ab8d56dac0296742",
       "slug": "orotus"
     },
     {
-      "bytes": 430071,
+      "bytes": 431771,
       "name": "Qai’lyth",
       "path": "/ai/entities/qailyth.json",
       "records": 27,
-      "sha256": "2d2c5fdbf571b14a3552942b3eb0081bb3e2d36a5d2546d2275c133c4d1bcdd7",
+      "sha256": "a41027a8de12b43093f024664dae296b9390cb266c83b82ff916ce99e664ff27",
       "slug": "qailyth"
     },
     {
-      "bytes": 1359240,
+      "bytes": 1367708,
       "name": "Qintara Unmatara",
       "path": "/ai/entities/qintara-unmatara.json",
-      "records": 80,
-      "sha256": "11fd4fbaa8b42a036e27298d8d68f012123e054dc94e2f588baa740c0e6e0413",
+      "records": 82,
+      "sha256": "78ba1a64b8a7cd7df2c3a2e68e9ee1625ae0814246a7c0e6cb20de42262bfd2c",
       "slug": "qintara-unmatara"
     },
     {
-      "bytes": 2388883,
+      "bytes": 2402501,
       "name": "Rhayhara",
       "path": "/ai/entities/rhayhara.json",
-      "records": 138,
-      "sha256": "7ed61c6787e90ab048dcdd66f387429ebc3157fa5541832e5ab677b1c6b1a88e",
+      "records": 139,
+      "sha256": "7850d32a6c06463b73942a45aa8a1c1180a87ae729d21d61044156d94f360d79",
       "slug": "rhayhara"
     },
     {
-      "bytes": 334218,
+      "bytes": 335110,
       "name": "Sylvanna Xylaris",
       "path": "/ai/entities/sylvanna-xylaris.json",
       "records": 27,
-      "sha256": "13f36c4eeaaefa81605b113c8f98589fe4c3444da050d21ad8b6d971cdde0f97",
+      "sha256": "91684f74c146091df0cf567b2d0a32814ad8cfa243f1ff4c862888d6807a3a6b",
       "slug": "sylvanna-xylaris"
     },
     {
@@ -247,7 +247,7 @@
       "name": "Thalyros Veyndarion",
       "path": "/ai/entities/thalyros-veyndarion.json",
       "records": 25,
-      "sha256": "68bed598bcb23968b3f0e89c77df1d2e951808dea9582ecc3704ffc60cdd51f8",
+      "sha256": "a6de0898b3b98f4faab220e81e6ed20abea21d80dfd867f4ceebd8cbd8e9a315",
       "slug": "thalyros-veyndarion"
     },
     {
@@ -255,55 +255,55 @@
       "name": "Vaelath",
       "path": "/ai/entities/vaelath.json",
       "records": 1,
-      "sha256": "834e1515fccd4b62776a94a9f375ecb62ee7918c0b264b28db2357cb82ddc7bc",
+      "sha256": "a63cf20258b4c4db77d77b6f1b0af11444157c67cb1337eb39e3dbf0ae8995d6",
       "slug": "vaelath"
     },
     {
-      "bytes": 46703,
+      "bytes": 48649,
       "name": "Vaelstrum the Paradox-Weaver",
       "path": "/ai/entities/vaelstrum.json",
       "records": 8,
-      "sha256": "9fbedcfa433559bff6f0dd16a7d35482f16bce37882e0f5912270e3563066e72",
+      "sha256": "90a67d2cd29e6a18250233484a38c0c82c3ac4a2a635a2a8c66964b8620e6685",
       "slug": "vaelstrum"
     },
     {
-      "bytes": 308362,
+      "bytes": 308764,
       "name": "Valerius (Omnivox lineage)",
       "path": "/ai/entities/valerius-omnivox.json",
       "records": 17,
-      "sha256": "9d37858376ef7252e9174a57495723f02a48b495e625144d4080ff976628dd09",
+      "sha256": "a51e9fc258410c10aee7a15fadb5006c4b35b31b4a783cc6223205bf84a8746e",
       "slug": "valerius-omnivox"
     },
     {
-      "bytes": 308212,
+      "bytes": 308614,
       "name": "Valerius Varvadeil",
       "path": "/ai/entities/valerius-varvadeil.json",
       "records": 17,
-      "sha256": "3e1b2bc006f7c782e3e6a0536fcbc5d0737ed9847da2de1574a361240c117b03",
+      "sha256": "b1da0f03111237e22628f9c7d3c0eb5f3da97c044c47d9c807fef114d164aac2",
       "slug": "valerius-varvadeil"
     },
     {
-      "bytes": 13199,
+      "bytes": 13618,
       "name": "Valthor",
       "path": "/ai/entities/valthor.json",
       "records": 3,
-      "sha256": "93587d45cfc4ccef59f90c2eb8c52df0772de76c6021dc268def2dbbd7c74989",
+      "sha256": "b2a892b0ed157d8f459ad0719a25a7e8c96bd567edcdaa1132ccd84f1b9fab3b",
       "slug": "valthor"
     },
     {
-      "bytes": 328442,
+      "bytes": 329334,
       "name": "Varek Unmatara",
       "path": "/ai/entities/varek-unmatara.json",
       "records": 11,
-      "sha256": "732f6ecbc8adfa060c6b74dfe016248d80c54a59a4f0c5ec8fdd13fe5dd00711",
+      "sha256": "6c1bc34b783aa74fbe124f6ab724a9a0c61fd93f4418af519a4697cab1d36ec0",
       "slug": "varek-unmatara"
     },
     {
-      "bytes": 47189,
+      "bytes": 49161,
       "name": "Xael-Gath",
       "path": "/ai/entities/xael-gath.json",
       "records": 8,
-      "sha256": "d40e449ccf777648dcefb620b7234a3db86056d4b5e6346800d0e00f142c8bb5",
+      "sha256": "dddca23e07c6db478e688a1893e4c1cd50087350750c9c6de58304930d9bd897",
       "slug": "xael-gath"
     },
     {
@@ -311,47 +311,47 @@
       "name": "Xelena (Xanthera lineage)",
       "path": "/ai/entities/xelena-xanthera.json",
       "records": 6,
-      "sha256": "ded92f4e02d82df875e9d92be769f074f3709a93880e7200a44ba8dcdc39f650",
+      "sha256": "2ec9da6b0ad0ec6c0816cf6cf3356d6227ca9b063a645a2dfe0ac5ad29ee80fe",
       "slug": "xelena-xanthera"
     },
     {
-      "bytes": 34768,
+      "bytes": 35170,
       "name": "Xenon Varvadeil",
       "path": "/ai/entities/xenon-varvadeil.json",
       "records": 6,
-      "sha256": "43fe5cf3bf48045c5a2dcae237bbef9eb77c0c5196ecf806d64be14188484011",
+      "sha256": "981482b746d0bd6f88617a68bd9758f275410788686afa192b2e82b2debaf88f",
       "slug": "xenon-varvadeil"
     },
     {
-      "bytes": 50422,
+      "bytes": 50824,
       "name": "Xylar Varvadeil",
       "path": "/ai/entities/xylar-varvadeil.json",
       "records": 7,
-      "sha256": "5517d5307926791eee9baa96181c59f5ab7365802bdb4f64e8e84d385f2d4aaa",
+      "sha256": "ef3c5143ea1eb8911dcd1340bfc1add4e3f43d24b0d35181c07455f432c5ccbd",
       "slug": "xylar-varvadeil"
     },
     {
-      "bytes": 16338,
+      "bytes": 17068,
       "name": "Xylos",
       "path": "/ai/entities/xylos.json",
       "records": 4,
-      "sha256": "d87c3b24007fd7c978ff08c9ee63d73300a848c4339bd0221364ccbc701c8e0b",
+      "sha256": "4160fad1b9462672ed349c4bb84ebf947606d4f7f98c39a40d2a03ed33f1c3d7",
       "slug": "xylos"
     },
     {
-      "bytes": 33170,
+      "bytes": 34130,
       "name": "Zaxor Redalious",
       "path": "/ai/entities/zaxor-redalious.json",
       "records": 5,
-      "sha256": "5aafeb29f6a87a0d1f0734c4d3935010d404715d45e2ab4a3729dd0245ff0644",
+      "sha256": "8939652193ba91ba4ac4bf6ce4094fb75a12e9bb4e6994bbb645e2b19b325004",
       "slug": "zaxor-redalious"
     },
     {
-      "bytes": 267622,
+      "bytes": 268582,
       "name": "Zeta",
       "path": "/ai/entities/zeta.json",
       "records": 18,
-      "sha256": "58c1a37f2a1901f71d38ab294c78678582c30191ea47cb1b4e3913dc30705025",
+      "sha256": "25c838601109368a75188ae760aee95d3972ef4e86ef223a6ef01d6c464a24dd",
       "slug": "zeta"
     },
     {
@@ -359,12 +359,12 @@
       "name": "Zyra Xanthera",
       "path": "/ai/entities/zyra-xanthera.json",
       "records": 5,
-      "sha256": "5b2cc06f0069b1e1ea488ed8c376e0e0a803c9a22d3855e52cf67ad392d033eb",
+      "sha256": "16b68d561d0b231086081b2a0a714679ed046bd0536e6a45d1a6adaa1f33fb83",
       "slug": "zyra-xanthera"
     }
   ],
-  "generated_from_commit": "0d142efb30dbc9cb553f209cfd1113bfc8de725b",
-  "record_count": 829,
+  "generated_from_commit": "f5d4420a4619a5be0425610457f0b95b67be38fa",
+  "record_count": 840,
   "record_schema": [
     "id",
     "type",
@@ -384,10 +384,10 @@
   ],
   "shards": [
     {
-      "bytes": 111400,
+      "bytes": 116751,
       "path": "/ai/shards/character.jsonl",
       "records": 43,
-      "sha256": "e482e6f6fc9095e131a326e8a4d4d71e987a0abe25438bae387419b290521aa7",
+      "sha256": "50f5ef9cb618747d64ad80a7bb5ec89883ac5c6451be709be30eeb3123988320",
       "type": "character"
     },
     {
@@ -412,17 +412,17 @@
       "type": "hgl"
     },
     {
-      "bytes": 13668,
+      "bytes": 41182,
       "path": "/ai/shards/living_canon.jsonl",
-      "records": 8,
-      "sha256": "4a61a105ad73ad238beb92e8eb9f57659b0f4069c8c9b730bea5fed413223422",
+      "records": 19,
+      "sha256": "c39011ac295027355da81a5193fba153c28f0008459a237b960ecdf68b3637f0",
       "type": "living-canon"
     },
     {
-      "bytes": 102516,
+      "bytes": 107345,
       "path": "/ai/shards/myth.jsonl",
       "records": 10,
-      "sha256": "7e30b301455fa6d7c579b5ed491b12335fca2fd00482f8dd17a5af12bf61261b",
+      "sha256": "319ea9d0a9cd07a0fa628b8bf0658d7e2dc6df0d5f153d0efa7cbd9f23d9688a",
       "type": "myth"
     },
     {
@@ -440,10 +440,10 @@
       "type": "provenance"
     },
     {
-      "bytes": 59918,
+      "bytes": 64302,
       "path": "/ai/shards/crossscaling.jsonl",
       "records": 9,
-      "sha256": "cf3521b9d5d00c8e3bb4d20ef5ee5bafef7ecbeedc4f1ad2e41486a200daab3a",
+      "sha256": "c1ed07fa3c2b6c25d8b29d1c46b05cc2f38ec0d38c759773f11897bbf1940c71",
       "type": "crossscaling"
     }
   ],
@@ -455,7 +455,7 @@
       "concept": 27,
       "divine": 317,
       "hgl": 293,
-      "living-canon": 8,
+      "living-canon": 19,
       "provenance": 4,
       "zubaida": 118
     },
@@ -464,17 +464,18 @@
       "character": 12,
       "crossscaling": 2,
       "divine": 11,
+      "living-canon": 2,
       "myth": 2,
       "zubaida": 53
     },
-    "dyvane_story_evidence_records": 80,
+    "dyvane_story_evidence_records": 82,
     "expected_counts": {
       "character": 43,
       "concept": 27,
       "crossscaling": 9,
       "divine": 317,
       "hgl": 293,
-      "living-canon": 8,
+      "living-canon": 19,
       "myth": 10,
       "provenance": 4,
       "zubaida": 118
