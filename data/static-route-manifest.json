@@ -1,7 +1,7 @@
 {
-  "generated": "2026-09-05T10:37:29Z",
+  "generated": "2026-12-04T14:24:34Z",
   "origin": "https://arthratanmythology.com",
-  "count": 927,
+  "count": 939,
   "routes": [
     {
       "kind": "character",
@@ -6358,6 +6358,90 @@
       "url": "/masterpages/omniprecedent/",
       "source": "data/masterpages.json",
       "title": "Omniprecedent"
+    },
+    {
+      "kind": "canon",
+      "key": "sovereignty",
+      "url": "/canon/sovereignty/",
+      "source": "data/canon-v65.json",
+      "title": "Sovereignty & Archdeity Physiology"
+    },
+    {
+      "kind": "canon",
+      "key": "kanto",
+      "url": "/canon/kanto/",
+      "source": "data/canon-v65.json",
+      "title": "Kanto, Masokanto & Gilokanto"
+    },
+    {
+      "kind": "canon",
+      "key": "mythic-extents",
+      "url": "/canon/mythic-extents/",
+      "source": "data/canon-v65.json",
+      "title": "Mythic Feats & Divine Extents"
+    },
+    {
+      "kind": "canon",
+      "key": "dukra",
+      "url": "/canon/dukra/",
+      "source": "data/canon-v65.json",
+      "title": "Dukra, Divinity & Beauty"
+    },
+    {
+      "kind": "canon",
+      "key": "bloodlines",
+      "url": "/canon/bloodlines/",
+      "source": "data/canon-v65.json",
+      "title": "Bloodline Blessings & Retrolineal Law"
+    },
+    {
+      "kind": "canon",
+      "key": "deity-ranks",
+      "url": "/canon/deity-ranks/",
+      "source": "data/canon-v65.json",
+      "title": "Arthitean Ranks, Wings & Titles"
+    },
+    {
+      "kind": "canon",
+      "key": "outer-deity",
+      "url": "/canon/outer-deity/",
+      "source": "data/canon-v65.json",
+      "title": "Outer Deityhood & Paraage"
+    },
+    {
+      "kind": "canon",
+      "key": "clan-competition",
+      "url": "/canon/clan-competition/",
+      "source": "data/canon-v65.json",
+      "title": "Clans, Forging & Competitive Ascent"
+    },
+    {
+      "kind": "canon",
+      "key": "amero",
+      "url": "/canon/amero/",
+      "source": "data/canon-v65.json",
+      "title": "Amero, Velocity & Acceleration"
+    },
+    {
+      "kind": "canon",
+      "key": "raids-and-frontiers",
+      "url": "/canon/raids-and-frontiers/",
+      "source": "data/canon-v65.json",
+      "title": "Raid Teams, Outerverses & Rescue"
+    },
+    {
+      "kind": "canon",
+      "key": "editorial-boundaries",
+      "url": "/canon/editorial-boundaries/",
+      "source": "data/canon-v65.json",
+      "title": "What v65 Replaces and What It Retains"
+    },
+    {
+      "kind": "canon",
+      "key": "canon",
+      "url": "/canon/",
+      "source": "data/canon-v65.json",
+      "title": "Current Canon v65"
     },
     {
       "kind": "myth",

@@ -28,7 +28,7 @@
     {
       "rule_id": "RULE-WING-PAIR-COUNT",
       "principle": "Black-Phoenix Wing Progression",
-      "enforcement": "Arthitean = 1 pair (2 wings); Archarthitean = 2 pairs (4 wings); Arthitean Deity = 3 pairs (6 wings). Rhayhara is currently the sole Arthitean Deity."
+      "enforcement": "Retractable black-phoenix wing pairs mark status: 1 ordinary, 2 Archarthitean, 3 Lesser, 4 Greater, 5 High-Ranked, 6 True and 7 Outer."
     },
     {
       "rule_id": "RULE-OROTUS-MODEL-LOCK",
@@ -75,7 +75,7 @@
     "pressurised hyperenlightenment": "Pressurised-Hyperenlightenment",
     "arthitean god": "Arthitean Deity",
     "goddess of arthiteans": "Arthitean Deity (Rhayhara)",
-    "black phoenix wing": "Black-Phoenix Wings (1 pair, 2 pairs, or 3 pairs)",
+    "black phoenix wing": "Black-Phoenix Wings (1–7 pairs by status under the v65 hierarchy)",
     "lydextent": "Lydrextent (historical) / Apossible & Toren (contemporary)",
     "ultra arsayne": "Ultraarsayne",
     "hyper arsayne": "Hyperarsayne",

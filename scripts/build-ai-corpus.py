@@ -20,7 +20,7 @@ BASE_EXPECTED = {
     "zubaida": 118,
     "divine": 317,
     "hgl": 293,
-    "living-canon": 8,
+    "living-canon": 19,
     "concept": 27,
     "provenance": 4,
 }
@@ -137,6 +137,9 @@ for s in new_canon_doc.get("sections", []):
     sid = s["id"]
     route = {"negative-rewrite": "/#negative-rewrite", "arthitean-states": "/#arthiteans", "metagovernance": "/#scaling"}.get(sid, "/#scaling")
     add(id="living:" + sid, type="living-canon", title=s["title"], route=route, source_locator="/data/new-canon.json#" + sid, full_text=compact(s))
+
+for s in load("canon-v65.json")["sections"]:
+    add(id="v65:" + s["id"], type="living-canon", title=s["title"], route=s["route"], source_locator="/data/canon-v65.json#" + s["id"], full_text=compact(s))
 
 causal_doc = load("causal-ontology.json")
 for c in causal_doc.get("concepts", []):
@@ -266,6 +269,7 @@ manifest = {
 write_json(OUT / "index.json", manifest, pretty=True)
 
 index_lines = [
+    "Governing Arthitean canon v65: https://arthratanmythology.com/canon/ (takes precedence on direct conflicts)",
     "Arthratan Mythology — AI-native complete-text retrieval index",
     f"Generated from GitHub commit: {SOURCE_COMMIT}",
     f"Records: {len(records)}",

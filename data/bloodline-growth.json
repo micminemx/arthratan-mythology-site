@@ -5,7 +5,7 @@
   "timestamp_iso": "2026-09-03T16:00:00+01:00",
   "domain": "Bloodline, Growth & Adaptation",
   "route": "/#bloodline-growth",
-  "editorial_note": "Comprehensive formal masterpage documenting Arthitean hypergenetics, Degree Q thresholds, Rhayhara's four-tier seal suppression and restoration cascade, strict dimensional separation of Bloodline Blessings (acquisition, quality, strength, growth dynamics), Cold-War adaptation, Hyperclan systems, and the PHK feedback factors.",
+  "editorial_note": "Legacy seal, pressure and adaptation records are separate from v65’s hereditary Kanto and tier-specific Paraage Factors.",
   "summary_metrics": {
     "total_formalized_concepts": 16,
     "hierarchy_tiers": 7,
@@ -51,8 +51,8 @@
     },
     {
       "tier": 6,
-      "name": "PHK Loop Feedback Integration",
-      "scope": "Archarthitean & Deity Factors One/Two"
+      "name": "Tier Paraage Factors",
+      "scope": "Collective Kanto-development Quality from each immediately lower tier"
     }
   ],
   "concepts": [
@@ -103,14 +103,15 @@
       "name": "Bloodline Blessings",
       "tier": 2,
       "class": "Hereditary Endowments",
-      "canon_definition": "Metaphysical divine endowments uniquely possessed by Arthitean royal and warrior lineages. Historically hereditary and beginningless.",
+      "canon_definition": "Direct lineal hereditary Kanto endowments, expressed as Gilokanto or Masokanto through the inheritor’s own characteristics.",
       "clarification": "Possesses four strictly independent dimensions: Acquisition, Quality, Strength, and Growth Dynamics. Conflating these dimensions violates canon.",
-      "formal_logic": "BB = ⟨Possession_State, Quality(Q), Strength(S), Growth_Dynamics(G)⟩",
+      "formal_logic": "A successfully actualized rewrite integrates into hereditary identity retroactively. Possession, nature-quality, strength, and growth dynamics remain distinct; neither the ancestor’s current office nor a personality is copied.",
       "sources": [
         "site/data/new-canon.json:rhayhara-seals",
         "ANTIGRAVITY_CANON_UPDATE_APOSSIBLE_TOREN_ARTHITEAN_FACTORS.md"
       ],
-      "commonly_confused_with": "Spells or acquired powerups (Bloodline Blessings are inherent structural endowments)."
+      "commonly_confused_with": "Spells or acquired powerups (Bloodline Blessings are inherent structural endowments).",
+      "governing_reference": "/canon/bloodlines/"
     },
     {
       "id": "seal-factor-one",
@@ -250,31 +251,33 @@
     },
     {
       "id": "archarthitean-factor",
-      "name": "Archarthitean Factor",
+      "name": "Archarthitean Paraage Factors",
       "tier": 6,
-      "class": "PHK Loop Strength Factor",
-      "canon_definition": "A factor in the PHK loop; Toren of Pressurised-Enlightenment for increasing Bloodline Blessing strength per willpower used at the time the Pressurised-Enlightenment occurred.",
-      "clarification": "NON-NEGOTIABLE CANON RULE: Does NOT acquire new bloodline blessings. Scales strength of existing/retroacquired blessings by willpower at occurrence.",
-      "formal_logic": "ΔStrength(BB) = Toren(Pressurised_Enlightenment) × Willpower_at_Occurrence; New_BB = ∅",
+      "class": "Paraage Factor",
+      "canon_definition": "Factor One sets minimum guaranteed Archarthitean Paraage growth per collective ordinary-Arthitean Kanto-development Quality.",
+      "clarification": "Factor Two increases the first factor on the same input. These Paraage factors are not the separate pressure-based Bloodline Blessing Factors.",
+      "formal_logic": "Factor Two increases the first factor on the same input. These Paraage factors are not the separate pressure-based Bloodline Blessing Factors.",
       "sources": [
         "ANTIGRAVITY_CANON_UPDATE_APOSSIBLE_TOREN_ARTHITEAN_FACTORS.md",
         "site/data/new-canon.json:enlightenment-phk-factors"
       ],
-      "commonly_confused_with": "New blessing grant (Archarthitean factor exclusively strengthens; Supramajor acquires)."
+      "commonly_confused_with": "Pressure-based Bloodline Blessing Factors and Mythic Performance Factors are different measures.",
+      "governing_reference": "/canon/outer-deity/"
     },
     {
       "id": "arthitean-deity-factors",
-      "name": "Arthitean Deity Factors One & Two",
+      "name": "Arthitean Deity Paraage Factors",
       "tier": 6,
-      "class": "Apex PHK Loop Recursion Factors",
-      "canon_definition": "Factor One is Toren of Pressurised-Hyperenlightenment for increasing Bloodline Blessing strength per willpower at occurrence. Factor Two is Pressurised-Hyperenlightenment for Arthitean Deity Factor One, functioning as a recursive meta-amplifier within the PHK loop.",
-      "clarification": "Factor One scales strength. Factor Two applies Pressurised-Hyperenlightenment directly to Factor One, creating stress-amplified exponential meta-recursion.",
-      "formal_logic": "Factor_One = Toren(PH) × Willpower; Factor_Two = PH(Factor_One) ⟹ Exponential Loop Feedback",
+      "class": "Paraage Factor",
+      "canon_definition": "At each deity tier, collective Kanto-development Quality from the immediately lower tier drives the tier’s Paraage Factors One and Two.",
+      "clarification": "Factor One increases minimum guaranteed Paraage. Factor Two increases Factor One on the same input. Pressure-based Blessing Factors and Mythic Performance Factors are separate.",
+      "formal_logic": "Factor One increases minimum guaranteed Paraage. Factor Two increases Factor One on the same input. Pressure-based Blessing Factors and Mythic Performance Factors are separate.",
       "sources": [
         "ANTIGRAVITY_CANON_UPDATE_APOSSIBLE_TOREN_ARTHITEAN_FACTORS.md",
         "site/data/new-canon.json:enlightenment-phk-factors"
       ],
-      "commonly_confused_with": "Simple duplicate buffs (Factor Two is a meta-operator acting directly upon Factor One)."
+      "commonly_confused_with": "Pressure-based Bloodline Blessing Factors and Mythic Performance Factors are different measures.",
+      "governing_reference": "/canon/outer-deity/"
     }
   ],
   "distinction_matrix": [

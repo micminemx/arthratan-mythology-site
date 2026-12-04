@@ -1,0 +1,44 @@
+:root{color-scheme:dark;--ground:#100f18;--panel:#1b1926;--ink:#f7edf0;--muted:#c9bccd;--gold:#ffda92;--edge:#4d3e51;--rose:#e4b7df}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 85% 0,#302038,transparent 55%),var(--ground);color:var(--ink);font:1rem/1.65 system-ui,sans-serif}
+main,body>footer,.top{max-width:76rem;margin-inline:auto;padding-inline:clamp(1rem,4vw,3rem)}
+a{color:var(--gold);text-underline-offset:.2em}
+a:focus-visible{outline:2px solid var(--gold);outline-offset:.25rem}
+a:hover{color:#fff2be}
+.top{display:flex;flex-wrap:wrap;gap:.45rem 1.25rem;padding-block:1.2rem;border-bottom:1px solid var(--edge)}
+.top a{font-size:.91rem;text-decoration:none}
+.top a:first-child{font-weight:750;margin-right:auto}
+.top a:hover,.top a:focus-visible{text-decoration:underline}
+.skip{position:absolute;left:1rem;top:-6rem;background:var(--panel);padding:.6rem;z-index:5}
+.skip:focus{top:1rem}
+.hero,.chapter-head{padding:clamp(2rem,7vw,5rem) 0}
+.hero{margin-top:1.3rem;padding-inline:clamp(1.2rem,6vw,4rem);background:linear-gradient(90deg,rgba(18,14,24,.96),rgba(22,17,29,.83) 55%,rgba(22,17,29,.35)),url('/assets/art/arthratan-twilight-citadel.webp') center 53%/cover;border:1px solid var(--edge);border-radius:1.4rem}
+.hero p,.chapter-head>p{max-width:55ch}
+.hero em{color:var(--gold);font-weight:450}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(2.35rem,6.6vw,5.3rem);margin:.35em 0;letter-spacing:-.045em}
+h2{font-size:clamp(1.55rem,3vw,2.2rem);margin:.25rem 0 1rem}
+h3{font-size:1.3rem;margin:0 0 .45rem}
+p{margin:.5rem 0 0;color:var(--muted)}
+.kicker{font-size:.875rem;letter-spacing:.13em;text-transform:uppercase;color:var(--gold);font-weight:750}
+.pill{display:inline-block;margin-top:1.1rem;padding:.3rem .75rem;border:1px solid var(--edge);border-radius:3rem;color:var(--rose);background:#201725;font-size:.875rem}
+.callout{border-left:.25rem solid var(--gold);padding:.8rem 1rem;background:var(--panel);margin-block:1.2rem 2rem;border-radius:.35rem}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:.8rem}
+.tile{display:flex;flex-direction:column;align-items:flex-start;text-decoration:none;color:var(--ink);background:linear-gradient(155deg,#232031,var(--panel));border:1px solid var(--edge);padding:1.2rem;border-radius:.8rem;min-height:9.5rem}
+.tile:hover{border-color:var(--rose);color:var(--ink)}
+.tile span{margin-top:auto;padding-top:.7rem;font-size:.875rem;color:var(--gold);text-decoration:underline}
+.chapter-group,.related{margin:2rem 0}
+.chapter-group h2 span,.source{color:var(--rose);font:650 .875rem/1.5 system-ui,sans-serif}
+.reading{display:grid;grid-template-columns:minmax(0,15rem) minmax(0,1fr);gap:clamp(1rem,4vw,3rem);align-items:start}
+.toc{background:var(--panel);padding:1rem;border-radius:.8rem;border:1px solid var(--edge);position:sticky;top:1rem}
+.toc ul{padding-left:1.15rem;margin-bottom:0}
+.toc li+li{margin-top:.45rem}
+.reading article>section{padding:1.2rem 0 1.7rem;border-top:1px solid var(--edge);scroll-margin-top:1rem}
+.reading p{max-width:75ch}
+blockquote{border-left:.25rem solid var(--gold);margin:0;padding:.6rem 1.15rem;background:var(--panel);border-radius:.3rem;font:1.16rem/1.6 Georgia,serif}
+.tiers{list-style:none;padding:0;display:grid;gap:.55rem}
+.tiers li{display:flex;gap:.7rem 1rem;align-items:flex-start;background:var(--panel);padding:.85rem 1rem;border-radius:.55rem;border:1px solid var(--edge)}
+.tiers li>span{white-space:nowrap;min-width:4.3rem;color:var(--gold);font-size:.875rem}
+.tiers p{margin:0}
+body>footer{padding-block:1.5rem;border-top:1px solid var(--edge);color:var(--muted);font-size:.9rem}
+@media(max-width:46rem){.reading{grid-template-columns:minmax(0,1fr)}.toc{position:static}.top a:first-child{width:100%}.hero{background-position:66% 52%}}

@@ -328,6 +328,21 @@ for rec in chronology_data.get("supersessions", []):
         status="CANONICAL"
     )
 
+# Current governing canon, separate from historical supersession records.
+with open(os.path.join(data_dir, "canon-v65.json"), encoding="utf-8") as f:
+    for s in json.load(f)["sections"]:
+        add_entry(
+            entry_id=f"v65-{s['id']}",
+            label=s["title"],
+            domain="Living Canon & Cosmological Chronology",
+            category="Governing Canon v65",
+            aliases=[],
+            provenance="data/canon-v65.json",
+            target_url=s["route"],
+            description=s["summary"],
+            status="CANONICAL",
+        )
+
 # 2. Structure A to Z Partitioning
 a_to_z = {}
 for char_code in range(ord('A'), ord('Z') + 1):

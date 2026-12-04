@@ -211,7 +211,14 @@
       "model_art": "assets/asmouth-kartus-models.png",
       "model_note": "The Asmouth figure on this sheet is usable; only the sheet's Orotus depiction is invalid.",
       "privacy_note": "",
-      "canon_notes": []
+      "canon_notes": [
+        "Governing v65: Asmouth Varvadeil is the Midguard scientist of Unlimited Dawn, serving alongside its two Vanguard fighters and Rearguard mobility specialist."
+      ],
+      "governing_canon": {
+        "edition": "v65",
+        "route": "/canon/raids-and-frontiers/",
+        "summary": "Asmouth Varvadeil is the Midguard scientist of Unlimited Dawn, serving alongside its two Vanguard fighters and Rearguard mobility specialist."
+      }
     },
     {
       "slug": "commander-kaelthas",
@@ -435,7 +442,14 @@
       "model_art": "",
       "model_note": "",
       "privacy_note": "",
-      "canon_notes": []
+      "canon_notes": [
+        "Governing v65: Dariyus Venakan is Linaele Zolfer and Kronz Ajelmut’s long-time impartial mentor. He values demonstrated quality of craft in part because suitable equipment saves lives and supports ascent."
+      ],
+      "governing_canon": {
+        "edition": "v65",
+        "route": "/canon/clan-competition/",
+        "summary": "Dariyus Venakan is Linaele Zolfer and Kronz Ajelmut’s long-time impartial mentor. He values demonstrated quality of craft in part because suitable equipment saves lives and supports ascent."
+      }
     },
     {
       "slug": "deyhamora",
@@ -496,13 +510,16 @@
       "classification": "Imperial / Clan Head / Military",
       "role": "Head of Clan Redalious; Supreme Male General",
       "canon_level": "Extensive",
-      "summary": "The supreme male general and Redalious clan head, built around extraordinary endurance, brute-force pressure, deep Ke'enmon training and a bloodline specialized for thriving near defeat.",
+      "summary": "The supreme male general and Redalious clan head, built around extraordinary endurance, brute-force pressure, deep Ke'enmon training and a bloodline specialized for thriving near defeat. Holds the three current Outer God titles for Amero, Amero Velocity and Amero Acceleration.",
       "aliases": [],
       "titles": [
         "Supreme Male General",
         "Head of Clan Redalious",
         "Endurance Vanguard",
-        "Highest Endurance Record"
+        "Highest Endurance Record",
+        "Outer God of Amero",
+        "Outer God of Amero Velocity",
+        "Outer God of Amero Acceleration"
       ],
       "species": "Arthitean",
       "sex": "Male",
@@ -564,7 +581,14 @@
       "model_art": "assets/core-character-models.png",
       "model_note": "",
       "privacy_note": "",
-      "canon_notes": []
+      "canon_notes": [
+        "Governing v65: Dyvane leads Redalious and serves as a Vanguard of Unlimited Dawn. In v65 he is the current Outer God of Amero, Amero Velocity and Amero Acceleration. Each exact vested title triggers its own six-branch domain blessing for lineal descendants alongside the genuine Mid-Ranked floor, not the inheritance of his personal scores or offices."
+      ],
+      "governing_canon": {
+        "edition": "v65",
+        "route": "/canon/amero/",
+        "summary": "Dyvane leads Redalious and serves as a Vanguard of Unlimited Dawn. In v65 he is the current Outer God of Amero, Amero Velocity and Amero Acceleration. Each exact vested title triggers its own six-branch domain blessing for lineal descendants alongside the genuine Mid-Ranked floor, not the inheritance of his personal scores or offices."
+      }
     },
     {
       "slug": "grayus-venakan",
@@ -621,7 +645,8 @@
       "summary": "A Royal Family member characterized by intuitive royal intellect, exceptional divine agility and the ability to challenge projected-future threats.",
       "aliases": [],
       "titles": [
-        "Conqueror of the Infinite Parachallenge"
+        "Conqueror of the Infinite Parachallenge",
+        "Outer God of Outclimbing Climbers"
       ],
       "species": "Arthitean",
       "sex": "Unspecified in retrieved email canon",
@@ -664,7 +689,14 @@
       "model_art": "",
       "model_note": "",
       "privacy_note": "",
-      "canon_notes": []
+      "canon_notes": [
+        "Governing v65: Halatayo is Qai’lyth’s son and Rhayhara’s grandson. He is the current Outer God of Outclimbing Climbers."
+      ],
+      "governing_canon": {
+        "edition": "v65",
+        "route": "/canon/raids-and-frontiers/#outclimbing-climbers",
+        "summary": "Halatayo is Qai’lyth’s son and Rhayhara’s grandson. He is the current Outer God of Outclimbing Climbers."
+      }
     },
     {
       "slug": "vaeloria",
@@ -1180,10 +1212,11 @@
       "classification": "Imperial / Zolfer Clan",
       "role": "Leader of the Zolfer Clan",
       "canon_level": "Developed",
-      "summary": "The explicitly named leader of the Zolfer Clan, a Top-50-clan organization whose mandate is to engineer performance-amplifying artifacts that weaponize hostile entities against other evil entities while also generating challenge-pressure for Arthiteans.",
+      "summary": "Linaele leads Zolfer and is the Outer Goddess of forging and enhancement of suitable adaptive-growth mystical equipment that remains functional across higher Outerverses. She and Ajelmut leader Kronz are friendly, intense rivals mentored impartially by Dariyus Venakan.",
       "aliases": [],
       "titles": [
-        "Leader of the Zolfer Clan"
+        "Leader of the Zolfer Clan",
+        "Outer Goddess of Adaptive-Growth Forging and Enhancement"
       ],
       "species": "Arthitean",
       "sex": "Unspecified in retrieved email prose",
@@ -1225,7 +1258,14 @@
       "model_art": "",
       "model_note": "",
       "privacy_note": "",
-      "canon_notes": []
+      "canon_notes": [
+        "Governing v65: Linaele leads Zolfer and is the Outer Goddess of forging and enhancement of suitable adaptive-growth mystical equipment that remains functional across higher Outerverses. She and Ajelmut leader Kronz are friendly, intense rivals mentored impartially by Dariyus Venakan."
+      ],
+      "governing_canon": {
+        "edition": "v65",
+        "route": "/canon/clan-competition/",
+        "summary": "Linaele leads Zolfer and is the Outer Goddess of forging and enhancement of suitable adaptive-growth mystical equipment that remains functional across higher Outerverses. She and Ajelmut leader Kronz are friendly, intense rivals mentored impartially by Dariyus Venakan."
+      }
     },
     {
       "slug": "lord-kaelen",
@@ -1472,7 +1512,8 @@
       ],
       "titles": [
         "Architect of the Grand Reincarnation",
-        "Ultimate Relational Authority"
+        "Ultimate Relational Authority",
+        "Outer Goddess of Outclimbing Climbers"
       ],
       "species": "Arthitean",
       "sex": "Female",
@@ -1527,7 +1568,14 @@
       "model_art": "assets/core-character-models.png",
       "model_note": "",
       "privacy_note": "",
-      "canon_notes": []
+      "canon_notes": [
+        "Governing v65: Qai’lyth is Rhayhara’s daughter and Halatayo’s mother. She is the current Outer Goddess of Outclimbing Climbers."
+      ],
+      "governing_canon": {
+        "edition": "v65",
+        "route": "/canon/raids-and-frontiers/#outclimbing-climbers",
+        "summary": "Qai’lyth is Rhayhara’s daughter and Halatayo’s mother. She is the current Outer Goddess of Outclimbing Climbers."
+      }
     },
     {
       "slug": "qintara-unmatara",
@@ -1535,12 +1583,15 @@
       "classification": "Imperial / Clan Head / Military",
       "role": "Head of Clan Unmatara; Supreme Female General",
       "canon_level": "Extensive",
-      "summary": "The empire's supreme female general and Clan Unmatara head, repeatedly characterized by transmaximumless battle cognition, counterlogical tactical planning and benchmark-level strategy.",
+      "summary": "The empire's supreme female general and Clan Unmatara head, repeatedly characterized by transmaximumless battle cognition, counterlogical tactical planning and benchmark-level strategy. Holds the three current Outer Goddess titles for Amero, Amero Velocity and Amero Acceleration.",
       "aliases": [],
       "titles": [
         "Supreme Female General",
         "Head of Clan Unmatara",
-        "Best Strategist in the Omniverse"
+        "Best Strategist in the Omniverse",
+        "Outer Goddess of Amero",
+        "Outer Goddess of Amero Velocity",
+        "Outer Goddess of Amero Acceleration"
       ],
       "species": "Arthitean",
       "sex": "Female",
@@ -1601,7 +1652,14 @@
       "model_art": "assets/core-character-models.png",
       "model_note": "",
       "privacy_note": "",
-      "canon_notes": []
+      "canon_notes": [
+        "Governing v65: Qintara leads Unmatara and serves as a Vanguard of Unlimited Dawn. In v65 she is the current Outer Goddess of Amero, Amero Velocity and Amero Acceleration. Her lineal descendants inherit three exact six-branch domain blessings and a genuine Mid-Ranked floor, not her personal scores or offices."
+      ],
+      "governing_canon": {
+        "edition": "v65",
+        "route": "/canon/amero/",
+        "summary": "Qintara leads Unmatara and serves as a Vanguard of Unlimited Dawn. In v65 she is the current Outer Goddess of Amero, Amero Velocity and Amero Acceleration. Her lineal descendants inherit three exact six-branch domain blessings and a genuine Mid-Ranked floor, not her personal scores or offices."
+      }
     },
     {
       "slug": "rhayhara",
@@ -1689,8 +1747,14 @@
       "model_note": "",
       "privacy_note": "",
       "canon_notes": [
+        "Governing v65: Supreme Empress and Founder System bearer. Her Law of Retrolineal Kanto Integration applies to successfully actualized rewrites. The Founder System grants her the effects of Bloodline Blessings generated by previous Bloodline Blessing System rewrites. Founder-granted effects are not independently hereditary.",
         "Later retroactive-rewrite instructions take precedence over earlier contradictory baseline descriptions."
-      ]
+      ],
+      "governing_canon": {
+        "edition": "v65",
+        "route": "/canon/bloodlines/",
+        "summary": "Supreme Empress and Founder System bearer. Her Law of Retrolineal Kanto Integration applies to successfully actualized rewrites. The Founder System grants her the effects of Bloodline Blessings generated by previous Bloodline Blessing System rewrites. Founder-granted effects are not independently hereditary."
+      }
     },
     {
       "slug": "sylvanna-xylaris",

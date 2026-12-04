@@ -1,5 +1,11 @@
 # The Arthitean Codex / Arthratan Mythology — Full LLM Canonical Reference (llms-full.txt)
 
+## Governing Arthitean canon v65
+
+- [Current canon and chapter directory](https://arthratanmythology.com/canon/): authoritative interpretation where older explanations conflict.
+- [Structured v65 entries](https://arthratanmythology.com/data/canon-v65.json).
+
+
 > Comprehensive reference edition for Arthratan mythological canon, character dossiers, clan doctrines, and ontological mechanics.
 
 ## 1. Machine-Native Data Endpoints

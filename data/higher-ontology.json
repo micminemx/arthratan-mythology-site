@@ -5,7 +5,7 @@
   "timestamp_iso": "2026-09-03T16:20:00+01:00",
   "domain": "Higher Ontology, Species & World-Structure",
   "route": "/#higher-ontology",
-  "editorial_note": "Exhaustive formal masterpage codifying the species taxonomy, living concept dynamics, transavatar projections, primordial boundary realms (Holeisa), mechanical-metaphysical disciplines (Technogenesis), the Three Arthitean Ontostates with the 1/2/3 pair black-phoenix wing rule, and the strict canonical identity of Orotus as the Holy Black Phoenix Divine Beast (enforcing Orotus_Divine_Beast_Holy_Black_Phoenix_CANON_MODEL.png and rejecting the sheet-invalid reference).",
+  "editorial_note": "The Arthitean rank and wing taxonomy follows the seven-tier v65 ladder. Orotus and other independent ontology entries retain their own evidence.",
   "summary_metrics": {
     "total_formalized_concepts": 16,
     "hierarchy_tiers": 6,
@@ -42,7 +42,7 @@
     {
       "tier": 4,
       "name": "Arthitean Ontostate Progression",
-      "scope": "Arthitean ⊂ Archarthitean ⊂ Arthitean Deity"
+      "scope": "Ordinary → Archarthitean → Lesser → Greater → High-Ranked → True → Outer"
     },
     {
       "tier": 5,
@@ -175,45 +175,48 @@
     },
     {
       "id": "arthitean-base",
-      "name": "Arthitean (Base Ontostate)",
+      "name": "Ordinary Arthitean",
       "tier": 4,
       "class": "Foundational Royal Species",
-      "canon_definition": "The foundational royal and warrior species of the Arthratan Throne, possessing hypergenetic biology, high Degree Q bloodline purity, and one pair of black-phoenix wings.",
+      "canon_definition": "The base Arthitean rank has one pair of retractable black-phoenix wings, ordinary Bloodline Blessings and full Archdeity Physiology.",
       "clarification": "Possesses one pair (2 individual wings) of black-phoenix wings. High positive power skewity and extreme unstressableness.",
-      "formal_logic": "Ontostate(Arthitean) : Wings = 1_Pair ∧ Species = Arthratan_Royal",
+      "formal_logic": "Higher statuses add their own requirements without withholding ordinary Arthiteans’ Sovereign and Metasovereign functional completeness.",
       "sources": [
         "site/data/new-canon.json:arthitean-states",
         "ANTIGRAVITY_CANON_UPDATE_APOSSIBLE_TOREN_ARTHITEAN_FACTORS.md"
       ],
-      "commonly_confused_with": "Demonic dark angels (They are divine black-phoenix beings, holy and royal)."
+      "commonly_confused_with": "Demonic dark angels (They are divine black-phoenix beings, holy and royal).",
+      "governing_reference": "/canon/deity-ranks/"
     },
     {
       "id": "archarthitean",
       "name": "Archarthitean",
       "tier": 4,
       "class": "Ascended Inheritance State",
-      "canon_definition": "The second Arthitean level. Inherits all base Arthitean properties and adds higher capabilities, manifesting two pairs of black-phoenix wings.",
-      "clarification": "Possesses two pairs (4 individual wings) of black-phoenix wings. Capable of undergoing Pressurised-Enlightenment and activating the Archarthitean Factor in the PHK loop.",
-      "formal_logic": "Archarthitean = Arthitean + Arch_Property_Set; Wings = 2_Pairs",
+      "canon_definition": "An Arthitean with at least one Archarthitean Bloodline Blessing and its complete six-branch domain architecture, marked by two wing pairs.",
+      "clarification": "The accomplishment routes are species-wide far-surpassing in X or species-wide far-surpassing in Kanto strength for that objective. The established rules also allow inheritance and fair competitive transfers; a Top 50 clan position is not the general rank test.",
+      "formal_logic": "The accomplishment routes are species-wide far-surpassing in X or species-wide far-surpassing in Kanto strength for that objective. The established rules also allow inheritance and fair competitive transfers; a Top 50 clan position is not the general rank test.",
       "sources": [
         "site/data/new-canon.json:arthitean-states",
         "ANTIGRAVITY_CANON_UPDATE_APOSSIBLE_TOREN_ARTHITEAN_FACTORS.md"
       ],
-      "commonly_confused_with": "A separate species (It is strictly an additive ontoinheritance state: Arthitean ⊂ Archarthitean)."
+      "commonly_confused_with": "A separate species (It is strictly an additive ontoinheritance state: Arthitean ⊂ Archarthitean).",
+      "governing_reference": "/canon/deity-ranks/"
     },
     {
       "id": "arthitean-deity",
-      "name": "Arthitean Deity (Goddess/God of Arthiteans)",
+      "name": "Arthitean Deity Ranks",
       "tier": 4,
       "class": "Apex Ontostate Sovereignty",
-      "canon_definition": "The third and highest Arthitean level. Inherits both prior states (Arthitean and Archarthitean) and adds supreme deity ontology, manifesting three pairs of black-phoenix wings. Rhayhara is currently the only character who fits Arthitean Deity.",
-      "clarification": "Possesses three pairs (6 individual wings) of black-phoenix wings. Rhayhara's unique status: she simultaneously retains Archarthitean and Arthitean properties while commanding Arthitean Deity Factors One and Two.",
-      "formal_logic": "Arthitean_Deity = Archarthitean + Arthitean + Deity_State; Wings = 3_Pairs; Rhayhara = Unique",
+      "canon_definition": "Deityhood spans Lesser / Low-Ranked, Greater / Mid-Ranked, High-Ranked, True and Outer ranks, with three through seven wing pairs respectively.",
+      "clarification": "Each higher rank adds the appropriate blessing, title, accomplishment, and standing requirements. Rhayhara is not the only deity; Dyvane and Qintara, for example, hold vested Outer titles.",
+      "formal_logic": "Each higher rank adds the appropriate blessing, title, accomplishment, and standing requirements. Rhayhara is not the only deity; Dyvane and Qintara, for example, hold vested Outer titles.",
       "sources": [
         "site/data/new-canon.json:arthitean-states",
         "ANTIGRAVITY_CANON_UPDATE_APOSSIBLE_TOREN_ARTHITEAN_FACTORS.md"
       ],
-      "commonly_confused_with": "External gods (Arthitean Deity is the pinnacle of the Arthitean bloodline inheritance hierarchy)."
+      "commonly_confused_with": "All deity ranks are not a single pinnacle or a title exclusive to one individual.",
+      "governing_reference": "/canon/deity-ranks/"
     },
     {
       "id": "orotus",
@@ -231,44 +234,47 @@
     },
     {
       "id": "kafai-ranks",
-      "name": "Kafai Ranks",
+      "name": "Kafai & Mefuli Standing",
       "tier": 5,
       "class": "Hierarchical Rank System",
-      "canon_definition": "The ancient Arthitean martial, spiritual, and combat standing hierarchy, reversed and expanded to measure metaphysical prowess, unstressableness, and factor progression.",
-      "clarification": "Structure is reversed and expanded: the lowest traditional rank becomes the highest meta-rank, reflecting mastery over recursive difficulty.",
-      "formal_logic": "Kafai_Rank(x) ∝ Meta_Mastery(Adversity)",
+      "canon_definition": "Kafai and applicable Mefuli standing help determine eligibility for live, domain-specific deity titles.",
+      "clarification": "For a relevant title X, lower Kafai rank is better among same-sex holders of the requisite X blessing; lower Mefuli breaks same-Kafai standing. A favorable rank is not a substitute for the qualifying accomplishment, underlying status or legitimate vesting.",
+      "formal_logic": "For a relevant title X, lower Kafai rank is better among same-sex holders of the requisite X blessing; lower Mefuli breaks same-Kafai standing. A favorable rank is not a substitute for the qualifying accomplishment, underlying status or legitimate vesting.",
       "sources": [
         "Divine v144:sec-60"
       ],
-      "commonly_confused_with": "Conventional military ranks."
+      "commonly_confused_with": "Conventional military ranks.",
+      "governing_reference": "/canon/deity-ranks/"
     },
     {
       "id": "black-phoenix-wings",
       "name": "Black-Phoenix Wing Progression",
       "tier": 4,
       "class": "Physical Ontostate Marker",
-      "canon_definition": "The anatomical and spiritual black-phoenix wing system marking an Arthitean's ontoinheritance level: 1 pair for Arthiteans, 2 pairs for Archarthiteans, and 3 pairs for Arthitean Deities.",
-      "clarification": "Feathers are composed of metaphysical dark flame and compressed unstressable force. Directly linked to flight, dimensional phasing, and power emission.",
-      "formal_logic": "Wing_Pairs(State) = { Arthitean: 1, Archarthitean: 2, Arthitean_Deity: 3 }",
+      "canon_definition": "Retractable black-phoenix wing pairs mark status: 1 ordinary, 2 Archarthitean, 3 Lesser, 4 Greater, 5 High-Ranked, 6 True and 7 Outer.",
+      "clarification": "Three pairs marks the Lesser / Low-Ranked tier specifically, not all deity ranks.",
+      "formal_logic": "Three pairs marks the Lesser / Low-Ranked tier specifically, not all deity ranks.",
       "sources": [
         "site/data/new-canon.json:arthitean-states",
         "ANTIGRAVITY_CANON_UPDATE_APOSSIBLE_TOREN_ARTHITEAN_FACTORS.md"
       ],
-      "commonly_confused_with": "Decorative wings (They are functional metaphysical organs)."
+      "commonly_confused_with": "Decorative wings (They are functional metaphysical organs).",
+      "governing_reference": "/canon/deity-ranks/"
     },
     {
       "id": "ontoinheritance-law",
       "name": "Law of Additive Ontoinheritance",
       "tier": 4,
       "class": "Ontological Governance Law",
-      "canon_definition": "The structural law stating that state advancement in Arthitean ontology is additive inheritance, not type replacement: A → (A+B) → (A+B+C).",
-      "clarification": "A Deity of Arthiteans does not lose Archarthitean or Arthitean status; they irreducibly possess all three property-sets simultaneously.",
-      "formal_logic": "State_n ⊂ State_{n+1}; Property_Set(State_{n+1}) = Property_Set(State_n) ∪ New_Properties",
+      "canon_definition": "Higher Arthitean status retains the qualifying lower-tier architecture and adds its own requirements.",
+      "clarification": "Apply additive inheritance across the full seven-tier ladder, not just the earlier three-state shorthand. Independently held lineage floors do not depend on the ancestor continuing to hold office.",
+      "formal_logic": "Apply additive inheritance across the full seven-tier ladder, not just the earlier three-state shorthand. Independently held lineage floors do not depend on the ancestor continuing to hold office.",
       "sources": [
         "site/data/new-canon.json:arthitean-states",
         "site/app.js:arthiteans()"
       ],
-      "commonly_confused_with": "State transformation or shedding of prior humanity/biology."
+      "commonly_confused_with": "State transformation or shedding of prior humanity/biology.",
+      "governing_reference": "/canon/deity-ranks/"
     }
   ],
   "distinction_matrix": [
@@ -282,7 +288,7 @@
     },
     {
       "distinction": "Black-Phoenix Wings vs Ordinary Avian Wings",
-      "canonical_resolution": "Black-phoenix wings are metaphysical organs of dark flame and unstressable power that scale strictly by pair count: 1 pair (Arthitean), 2 pairs (Archarthitean), 3 pairs (Arthitean Deity)."
+      "canonical_resolution": "Retractable black-phoenix wing pairs mark status: 1 ordinary, 2 Archarthitean, 3 Lesser, 4 Greater, 5 High-Ranked, 6 True and 7 Outer."
     },
     {
       "distinction": "Living Concepts vs Abstract Ideas",

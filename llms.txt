@@ -1,5 +1,11 @@
 # Arthratan Mythology / The Arthitean Codex
 
+## Governing Arthitean canon v65
+
+- [Current canon and chapter directory](https://arthratanmythology.com/canon/): authoritative interpretation where older explanations conflict.
+- [Structured v65 entries](https://arthratanmythology.com/data/canon-v65.json).
+
+
 > Public reference edition for Arthratan mythological canon. Canon is preserved separately from explanatory and reader-aid layers.
 
 ## AI-native complete-text retrieval

@@ -12,6 +12,7 @@ on:
       - 'data/divine.json'
       - 'data/hgl-pages.json'
       - 'data/new-canon.json'
+      - 'data/canon-v65.json'
       - 'data/causal-ontology.json'
       - 'data/hgl-glossary.json'
       - 'myths/**'
@@ -65,7 +66,7 @@ jobs:
           import json, pathlib
           root=pathlib.Path('ai')
           m=json.loads((root/'index.json').read_text(encoding='utf-8'))
-          base={'character':43,'concept':27,'divine':317,'hgl':293,'living-canon':8,'provenance':4,'zubaida':118}
+          base={'character':43,'concept':27,'divine':317,'hgl':293,'living-canon':19,'provenance':4,'zubaida':118}
           assert m['validation']['base_expected_counts']==base
           assert m['record_count']==sum(m['counts'].values())
           assert m['counts'].get('myth',0)>=1
