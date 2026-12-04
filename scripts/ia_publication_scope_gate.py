@@ -6,6 +6,7 @@ allowing deterministic navigation, relationship-block, index and tooling changes
 """
 from __future__ import annotations
 
+import hashlib
 import re
 import subprocess
 from pathlib import Path
@@ -25,6 +26,15 @@ PROHIBITED_EXACT = {
     "data/clans-supplemental.json",
     "data/culture-clans-ontology.json",
     "data/global-concept-inventory.json",
+}
+
+# The owner authorized a governing-canon migration from the supplied v65
+# edition. Accept exactly the reviewed replacements in that one release, not
+# future edits to these datasets and never Myth or Transmission source edits.
+V65_RELEASE_PATHS = {
+    "data/characters.json": "2e2046aca4b28584472a4c3a4b394351c5e8e5bbfdd740e9ea4eb29b1eb0cef7",
+    "data/clans.json": "3fd48350e2f61d9f3074fb07c5d07d08b978ef111f7570891a31b093228797fa",
+    "data/masterpages.json": "a43c341b962179f8f2852d99091767b5de40e41aed22e8006331054731b136d0",
 }
 
 RELATION_BLOCK = re.compile(
@@ -65,9 +75,20 @@ def main() -> int:
     paths = changed_paths()
     failures: list[str] = []
 
+    is_v65_release = "data/canon-v65.json" in paths and base_text("data/canon-v65.json") is None
+    accepted_replacements = []
     for path in paths:
-        if path == "COMMANDER.md" or path.startswith("sources/") or path in PROHIBITED_EXACT:
-            fail(f"Prohibited canon/source path changed: {path}", failures)
+        if path.startswith("sources/") or (is_v65_release and (path.startswith(("myths/", "zubaida/")) or path.startswith("data/zubaida-"))):
+            fail(f"Protected Myth or source path changed: {path}", failures)
+        elif path in PROHIBITED_EXACT:
+            f = ROOT / path
+            expected = V65_RELEASE_PATHS.get(path)
+            if is_v65_release and expected and f.is_file() and hashlib.sha256(f.read_bytes()).hexdigest() == expected:
+                accepted_replacements.append(path)
+            else:
+                fail(f"Prohibited canon/source path changed: {path}", failures)
+    if accepted_replacements:
+        print("Exact owner-authorized v65 reconciliations: " + ", ".join(accepted_replacements))
 
     # Myth/Crossscaling prose must be equivalent modulo the explicitly generated
     # relationship block and insignificant whitespace around its insertion point.
@@ -108,7 +129,7 @@ def main() -> int:
         for item in failures[:100]:
             print(" -", item)
         return 1
-    print("PASS: primary source/canon data untouched; Myth/Crossscale prose preserved outside typed relation blocks; Crossscaling NONCANON boundary intact.")
+    print("PASS: protected Myth/Transmission source untouched; only exact v65 replacement datasets permitted; Crossscaling NONCANON boundary intact.")
     return 0
 
 

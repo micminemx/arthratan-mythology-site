@@ -122,10 +122,10 @@
       "tier": "AUTHORITATIVE_CLARIFICATION",
       "verbatim_anchor": "arthratan:new-canon:arthitean-states",
       "source_brief": "ANTIGRAVITY_CANON_UPDATE_APOSSIBLE_TOREN_ARTHITEAN_FACTORS.md (lines 158-166)",
-      "statement": "Arthitean = 1 pair black-phoenix wings; Archarthitean = 2 pairs; Arthitean Deity = 3 pairs; Rhayhara is currently the sole Arthitean Deity.",
+      "statement": "Retractable black-phoenix wing pairs mark status: 1 ordinary, 2 Archarthitean, 3 Lesser, 4 Greater, 5 High-Ranked, 6 True and 7 Outer. Earlier source passages are historical and superseded on this point by v65.",
       "invariants_enforced": [
         "Seven-tier wing count: 1 ordinary through 7 Outer (v65)",
-        "Rhayhara unique Deity",
+        "Only the Lesser / Low-Ranked tier has three pairs",
         "Additive inheritance"
       ]
     },

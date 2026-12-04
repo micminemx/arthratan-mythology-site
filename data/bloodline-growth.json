@@ -255,13 +255,13 @@
       "tier": 6,
       "class": "Paraage Factor",
       "canon_definition": "Factor One sets minimum guaranteed Archarthitean Paraage growth per collective ordinary-Arthitean Kanto-development Quality.",
-      "clarification": "NON-NEGOTIABLE CANON RULE: Does NOT acquire new bloodline blessings. Scales strength of existing/retroacquired blessings by willpower at occurrence.",
+      "clarification": "Factor Two increases the first factor on the same input. These Paraage factors are not the separate pressure-based Bloodline Blessing Factors.",
       "formal_logic": "Factor Two increases the first factor on the same input. These Paraage factors are not the separate pressure-based Bloodline Blessing Factors.",
       "sources": [
         "ANTIGRAVITY_CANON_UPDATE_APOSSIBLE_TOREN_ARTHITEAN_FACTORS.md",
         "site/data/new-canon.json:enlightenment-phk-factors"
       ],
-      "commonly_confused_with": "New blessing grant (Archarthitean factor exclusively strengthens; Supramajor acquires).",
+      "commonly_confused_with": "Pressure-based Bloodline Blessing Factors and Mythic Performance Factors are different measures.",
       "governing_reference": "/canon/outer-deity/"
     },
     {
@@ -270,13 +270,13 @@
       "tier": 6,
       "class": "Paraage Factor",
       "canon_definition": "At each deity tier, collective Kanto-development Quality from the immediately lower tier drives the tier’s Paraage Factors One and Two.",
-      "clarification": "Factor One scales strength. Factor Two applies Pressurised-Hyperenlightenment directly to Factor One, creating stress-amplified exponential meta-recursion.",
+      "clarification": "Factor One increases minimum guaranteed Paraage. Factor Two increases Factor One on the same input. Pressure-based Blessing Factors and Mythic Performance Factors are separate.",
       "formal_logic": "Factor One increases minimum guaranteed Paraage. Factor Two increases Factor One on the same input. Pressure-based Blessing Factors and Mythic Performance Factors are separate.",
       "sources": [
         "ANTIGRAVITY_CANON_UPDATE_APOSSIBLE_TOREN_ARTHITEAN_FACTORS.md",
         "site/data/new-canon.json:enlightenment-phk-factors"
       ],
-      "commonly_confused_with": "Simple duplicate buffs (Factor Two is a meta-operator acting directly upon Factor One).",
+      "commonly_confused_with": "Pressure-based Bloodline Blessing Factors and Mythic Performance Factors are different measures.",
       "governing_reference": "/canon/outer-deity/"
     }
   ],
