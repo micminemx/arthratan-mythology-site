@@ -1,17 +1,17 @@
 {
   "version": 3,
   "task": "SEARCH-003",
-  "generated_from_commit": "692929065fe9dc3aab601c206a3fa4c72f8094f4",
+  "generated_from_commit": "9623319f7f79e396d90300956de373b4690ae46d",
   "source_rule": "Discovery index only. Primary source canon remains authoritative. Myth records are canonical narrative realizations; Crossscaling records are explicitly noncanon analytical surfaces. canon_status is mandatory so retrieval clients can preserve that boundary. Follow route/source_path and linked primary evidence for proof.",
   "normalization": "Unicode NFKC; whitespace collapsed; keywords lowercase token-frequency ranking.",
-  "records": 908,
+  "records": 919,
   "counts": {
     "character": 43,
     "concept": 106,
     "crossscaling": 9,
     "divine": 317,
     "hgl": 293,
-    "living-canon": 8,
+    "living-canon": 19,
     "myth": 10,
     "provenance": 4,
     "zubaida": 118
@@ -21,7 +21,7 @@
     "zubaida_source_transmissions": 118,
     "divine_sections": 317,
     "hgl_pages": 293,
-    "living_canon_sections": 8,
+    "living_canon_sections": 19,
     "causal_concepts": 14,
     "hgl_glossary_entries": 13,
     "myth_routes": 10,
@@ -77,7 +77,7 @@
         "living-canon",
         "provenance"
       ],
-      "records": 118
+      "records": 129
     },
     {
       "name": "publications",

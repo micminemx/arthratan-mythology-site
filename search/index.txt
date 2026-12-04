@@ -1,5 +1,5 @@
 # Arthitean Codex unified search index
-# 908 records; JavaScript not required
+# 919 records; JavaScript not required
 # Format: title | type | canon_status | route | aliases | source/data path
 # Canonical site: https://arthratanmythology.com/
 
@@ -11,9 +11,9 @@ Dalroemar | character | canonical-source-or-dossier | /characters/dalroemar/ | T
 Daren | character | canonical-source-or-dossier | /characters/daren/ |  | /data/characters.json
 Dariyus Venakan | character | canonical-source-or-dossier | /characters/dariyus-venakan/ | Head of Clan Venakan; Prime Hyperascender; Hardest Working Arthitean | /data/characters.json
 Deyhamora | character | canonical-source-or-dossier | /characters/deyhamora/ | One of the Seven Disasters | /data/characters.json
-Dyvane Redalious | character | canonical-source-or-dossier | /characters/dyvane-redalious/ | Supreme Male General; Head of Clan Redalious; Endurance Vanguard; Highest Endurance Record | /data/characters.json
+Dyvane Redalious | character | canonical-source-or-dossier | /characters/dyvane-redalious/ | Supreme Male General; Head of Clan Redalious; Endurance Vanguard; Highest Endurance Record; Outer God of Amero; Outer God of Amero Velocity; Outer God of Amero Acceleration | /data/characters.json
 Grayus Venakan | character | canonical-source-or-dossier | /characters/grayus-venakan/ |  | /data/characters.json
-Halatayo | character | canonical-source-or-dossier | /characters/halatayo/ | Conqueror of the Infinite Parachallenge | /data/characters.json
+Halatayo | character | canonical-source-or-dossier | /characters/halatayo/ | Conqueror of the Infinite Parachallenge; Outer God of Outclimbing Climbers | /data/characters.json
 High Commander Vaeloria | character | canonical-source-or-dossier | /characters/vaeloria/ | Vaeloria; High Commander | /data/characters.json
 High Lord Kaelen (Vanguard) | character | canonical-source-or-dossier | /characters/high-lord-kaelen-vanguard/ | High Lord Kaelen of the Vanguard; High Lord | /data/characters.json
 Inzra | character | canonical-source-or-dossier | /characters/inzra/ | Archmedonite; Princess Engineer | /data/characters.json
@@ -22,13 +22,13 @@ Kaelen Redalious | character | canonical-source-or-dossier | /characters/kaelen-
 Kartus Vaeloria | character | canonical-source-or-dossier | /characters/kartus-vaeloria/ | Kartus; Counterlogical Oracle; Premier Intelligence Officer; Leader of Clan Vaeloria | /data/characters.json
 Lady Vaelia | character | canonical-source-or-dossier | /characters/lady-vaelia/ | Vaelia Unmatara Varvadeil — explicit name used in the reincarnation/proxy-war corpus; linkage to the later Lady Vaelia presentation remains source-qualified; Lady; Leading Archgynocologist; Supreme Chief / inaugural high clinical title in later competition material | /data/characters.json
 Lay | character | canonical-source-or-dossier | /characters/lay/ |  | /data/characters.json
-Linaele Zolfer | character | canonical-source-or-dossier | /characters/linaele-zolfer/ | Leader of the Zolfer Clan | /data/characters.json
+Linaele Zolfer | character | canonical-source-or-dossier | /characters/linaele-zolfer/ | Leader of the Zolfer Clan; Outer Goddess of Adaptive-Growth Forging and Enhancement | /data/characters.json
 Lord Kaelen | character | canonical-source-or-dossier | /characters/lord-kaelen/ | Lord; Leading Archandrologist / later chief-title competitor | /data/characters.json
 Lyra Unmatara | character | canonical-source-or-dossier | /characters/lyra-unmatara/ |  | /data/characters.json
 Ophidion the Omni-Watcher | character | canonical-source-or-dossier | /characters/ophidion/ | Ophidion; The Omni-Watcher | /data/characters.json
 Orotus | character | canonical-source-or-dossier | /characters/orotus/ | Supreme Rank Arbiter; Orotion Quest Granter; Smartest figure in several Arthitean ranking lists | /data/characters.json
-Qai'lyth | character | canonical-source-or-dossier | /characters/qailyth/ | Qailyth (email spelling variant); Architect of the Grand Reincarnation; Ultimate Relational Authority | /data/characters.json
-Qintara Unmatara | character | canonical-source-or-dossier | /characters/qintara-unmatara/ | Supreme Female General; Head of Clan Unmatara; Best Strategist in the Omniverse | /data/characters.json
+Qai'lyth | character | canonical-source-or-dossier | /characters/qailyth/ | Qailyth (email spelling variant); Architect of the Grand Reincarnation; Ultimate Relational Authority; Outer Goddess of Outclimbing Climbers | /data/characters.json
+Qintara Unmatara | character | canonical-source-or-dossier | /characters/qintara-unmatara/ | Supreme Female General; Head of Clan Unmatara; Best Strategist in the Omniverse; Outer Goddess of Amero; Outer Goddess of Amero Velocity; Outer Goddess of Amero Acceleration | /data/characters.json
 Rhayhara | character | canonical-source-or-dossier | /characters/rhayhara/ | Supreme Empress; Goddess of Arthiteans; Supreme Overworlder to All; Strongest Arthitean; Omnicausal Overworlder (metatitle) | /data/characters.json
 Sylvanna Xylaris | character | canonical-source-or-dossier | /characters/sylvanna-xylaris/ | Supreme Cold-War General; Commander of Clan Xylaris | /data/characters.json
 Thalyros Veyndarion | character | canonical-source-or-dossier | /characters/thalyros-veyndarion/ | Head of Clan Veyndarion; Weaver of the Arthitean Narrative | /data/characters.json
@@ -55,14 +55,13 @@ Antipossible | concept | governing-canon-or-formalization | /#masterpage:antipos
 Antiprecausality | concept | governing-canon-or-formalization | /#masterpage:antiprecausality |  | /data/masterpages.json
 Apossible | concept | governing-canon-or-formalization | /#masterpage:apossible |  | /data/masterpages.json
 Archarthitean | concept | governing-canon-or-formalization | /#masterpage:archarthitean |  | /data/masterpages.json
-Archarthitean Factor | concept | governing-canon-or-formalization | /#masterpage:archarthitean-factor |  | /data/masterpages.json
+Archarthitean Paraage Factors | concept | governing-canon-or-formalization | /#masterpage:archarthitean-factor |  | /data/masterpages.json
 Archmedonites | concept | governing-canon-or-formalization | /#masterpage:archmedonites |  | /data/masterpages.json
 Archnüreen | concept | governing-canon-or-formalization | /#masterpage:archnureen |  | /data/masterpages.json
 Arsayne | concept | governing-canon-or-formalization | /#masterpage:arsayne |  | /data/masterpages.json
-Arthitean (Base Ontostate) | concept | governing-canon-or-formalization | /#masterpage:arthitean-base |  | /data/masterpages.json
-Arthitean Deity (Goddess/God of Arthiteans) | concept | governing-canon-or-formalization | /#masterpage:arthitean-deity |  | /data/masterpages.json
-Arthitean Deity Factors One & Two | concept | governing-canon-or-formalization | /#masterpage:arthitean-deity-factors |  | /data/masterpages.json
-Arthitean Imperial Clan Hierarchy | concept | governing-canon-or-formalization | /#masterpage:clan-system |  | /data/masterpages.json
+Arthitean Clan Hierarchy | concept | governing-canon-or-formalization | /#masterpage:clan-system |  | /data/masterpages.json
+Arthitean Deity Paraage Factors | concept | governing-canon-or-formalization | /#masterpage:arthitean-deity-factors |  | /data/masterpages.json
+Arthitean Deity Ranks | concept | governing-canon-or-formalization | /#masterpage:arthitean-deity |  | /data/masterpages.json
 Arthitean Phenotypic Invariants | concept | governing-canon-or-formalization | /#masterpage:phenotypic-invariants |  | /data/masterpages.json
 Axiomatter | concept | governing-canon-or-formalization | /#masterpage:axiomatter |  | /data/masterpages.json
 Benzshin Meritocratic Oaths | concept | governing-canon-or-formalization | /#masterpage:benzshin-oaths |  | /data/masterpages.json
@@ -93,7 +92,7 @@ IH — Inheritance / provenance | concept | canonical-glossary | /hgl/ | IH | /d
 Impossibility-Governance | concept | governing-canon-or-formalization | /#masterpage:impossibility-governance |  | /data/masterpages.json
 Infracausality & Infracause | concept | governing-canon-or-formalization | /#masterpage:infracausality |  | /data/masterpages.json
 Inheritance Operator (IH) | concept | governing-canon-or-formalization | /#masterpage:operator-ih |  | /data/masterpages.json
-Kafai Ranks | concept | governing-canon-or-formalization | /#masterpage:kafai-ranks |  | /data/masterpages.json
+Kafai & Mefuli Standing | concept | governing-canon-or-formalization | /#masterpage:kafai-ranks |  | /data/masterpages.json
 Ke'enmon Martial Discipline | concept | governing-canon-or-formalization | /#masterpage:keenmon-discipline |  | /data/masterpages.json
 Law of Additive Ontoinheritance | concept | governing-canon-or-formalization | /#masterpage:ontoinheritance-law |  | /data/masterpages.json
 Learning | concept | governing-canon-or-formalization | /#masterpage:learning |  | /data/masterpages.json
@@ -113,6 +112,7 @@ Nullpattern Recognition | concept | governing-canon-or-formalization | /#masterp
 Nullrecognition | concept | governing-canon-or-formalization | /#masterpage:nullrecognition |  | /data/masterpages.json
 Nüreen | concept | governing-canon-or-formalization | /#masterpage:nureen |  | /data/masterpages.json
 Omniprecedent | concept | governing-canon-or-formalization | /#masterpage:omniprecedent |  | /data/masterpages.json
+Ordinary Arthitean | concept | governing-canon-or-formalization | /#masterpage:arthitean-base |  | /data/masterpages.json
 Orotion Quests | concept | governing-canon-or-formalization | /#masterpage:orotion-quests |  | /data/masterpages.json
 Orotus (Holy Black Phoenix Divine Beast) | concept | governing-canon-or-formalization | /#masterpage:orotus |  | /data/masterpages.json
 Outercausality Stage 1 | concept | governing-canon-or-formalization | /#masterpage:outercausality-stage-1 |  | /data/masterpages.json
@@ -152,14 +152,25 @@ Ultralearning | concept | governing-canon-or-formalization | /#masterpage:ultral
 Ω_H / Hyperomega — Minor-hypercategory saturation bound | concept | canonical-glossary | /hgl/ | Ω_H / Hyperomega | /data/hgl-glossary.json
 □ — Stage-relative biological necessity | concept | canonical-glossary | /hgl/ | □ | /data/hgl-glossary.json
 ◇ — Stage-relative biological possibility | concept | canonical-glossary | /hgl/ | ◇ | /data/hgl-glossary.json
+Amero, Velocity & Acceleration | living-canon | governing-canon | /canon/amero/ |  | /data/canon-v65.json
 Antipossibility Orders & Families | living-canon | governing-canon | /#scaling |  | /data/new-canon.json
 Arsayne → Supraarsayne → Hyperarsayne → Ultraarsayne | living-canon | governing-canon | /#scaling |  | /data/new-canon.json
+Arthitean Ranks, Wings & Lineal Status | living-canon | governing-canon | /#arthiteans |  | /data/new-canon.json
+Arthitean Ranks, Wings & Titles | living-canon | governing-canon | /canon/deity-ranks/ |  | /data/canon-v65.json
+Bloodline Blessings & Retrolineal Law | living-canon | governing-canon | /canon/bloodlines/ |  | /data/canon-v65.json
+Clans, Forging & Competitive Ascent | living-canon | governing-canon | /canon/clan-competition/ |  | /data/canon-v65.json
+Dukra, Divinity & Beauty | living-canon | governing-canon | /canon/dukra/ |  | /data/canon-v65.json
+Kanto, Masokanto & Gilokanto | living-canon | governing-canon | /canon/kanto/ |  | /data/canon-v65.json
 Lydrextent Ladder | living-canon | governing-canon | /#scaling |  | /data/new-canon.json
+Mythic Feats & Divine Extents | living-canon | governing-canon | /canon/mythic-extents/ |  | /data/canon-v65.json
 Negative Rewrite | living-canon | governing-canon | /#negative-rewrite |  | /data/new-canon.json
+Outer Deityhood & Paraage | living-canon | governing-canon | /canon/outer-deity/ |  | /data/canon-v65.json
+Raid Teams, Outerverses & Rescue | living-canon | governing-canon | /canon/raids-and-frontiers/ |  | /data/canon-v65.json
 Rhayhara's Sealed Bloodline Architecture | living-canon | governing-canon | /#scaling |  | /data/new-canon.json
 Rhayhara: Legacy-Overhang Character Arc | living-canon | governing-canon | /#scaling |  | /data/new-canon.json
 Rules, Metarules & Impossibility-Governance | living-canon | governing-canon | /#scaling |  | /data/new-canon.json
-Three Arthitean Ontostates | living-canon | governing-canon | /#arthiteans |  | /data/new-canon.json
+Sovereignty & Archdeity Physiology | living-canon | governing-canon | /canon/sovereignty/ |  | /data/canon-v65.json
+What v65 Replaces and What It Retains | living-canon | governing-canon | /canon/editorial-boundaries/ |  | /data/canon-v65.json
 SESSION 10: The Metapossible Realms and the Genesis of Outerdominance | zubaida | primary-canonical-evidence | /zubaida/19f810f599ae9ccc/ |  | /sources/zubaida/19f810f599ae9ccc.txt
 SESSION 14: The Antipossible Frontier and the Genesis of Archfitness | zubaida | primary-canonical-evidence | /zubaida/19f8750d4d5532be/ |  | /sources/zubaida/19f8750d4d5532be.txt
 SESSION 19: The Conduit of Impossibility and the Imbuement of the Keena Sigil | zubaida | primary-canonical-evidence | /zubaida/19f88f41fb16946b/ |  | /sources/zubaida/19f88f41fb16946b.txt
