@@ -32,7 +32,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: main
           fetch-depth: 0
+
+      - name: Record actual source snapshot
+        run: echo "AI_SOURCE_COMMIT=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
 
       - name: Align AI generator with current concept metadata
         run: |
@@ -56,8 +60,6 @@ jobs:
           PY
 
       - name: Generate complete-text AI corpus
-        env:
-          AI_SOURCE_COMMIT: ${{ github.sha }}
         run: python scripts/build-ai-corpus.py
 
       - name: Validate generated source/publication boundary
@@ -94,7 +96,7 @@ jobs:
       - name: Fail closed if main advanced during generation
         run: |
           git fetch origin main
-          test "$(git rev-parse origin/main)" = "${GITHUB_SHA}"
+          test "$(git rev-parse origin/main)" = "${AI_SOURCE_COMMIT}"
 
       - name: Commit generated public corpus
         run: |
