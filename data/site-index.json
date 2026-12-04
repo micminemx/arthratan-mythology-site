@@ -7,11 +7,11 @@
     "description": "Comprehensive human-oriented A–Z and hierarchical directory across all 7 knowledge domains, with full alias resolution and route mapping.",
     "generated_at": "2026-09-03T23:05:00Z",
     "metrics": {
-      "total_canonical_entries": 715,
-      "total_alias_mappings": 1297,
-      "total_indexable_terms": 2012,
+      "total_canonical_entries": 726,
+      "total_alias_mappings": 1308,
+      "total_indexable_terms": 2034,
       "domains_count": 7,
-      "alphabetical_partitions": 21
+      "alphabetical_partitions": 22
     }
   },
   "domains_summary": {
@@ -21,7 +21,7 @@
     "Hypergendered Logic (HGL)": 95,
     "World, Clans & Warfare Institutions": 18,
     "Zubaida Transmissions": 118,
-    "Living Canon & Cosmological Chronology": 7
+    "Living Canon & Cosmological Chronology": 18
   },
   "a_to_z": {
     "A": [
@@ -45,6 +45,17 @@
         "provenance": "data/characters.json | Threads: Destiny throne Transcendence",
         "target_url": "/characters/aliza/",
         "description": "An Earthling woman used in detailed Varvadeil/HGL simulation material to model progressive Archwomanhood, including Stage-1 through Stage-3 meta-phenotypic, endocrine, histological and provenance-sensitive development.",
+        "status": "CANONICAL"
+      },
+      {
+        "id": "v65-amero",
+        "label": "Amero, Velocity & Acceleration",
+        "domain": "Living Canon & Cosmological Chronology",
+        "category": "Governing Canon v65",
+        "aliases": [],
+        "provenance": "data/canon-v65.json",
+        "target_url": "/canon/amero/",
+        "description": "Position-standardized causal merit and its two signed rates of change.",
         "status": "CANONICAL"
       },
       {
@@ -171,18 +182,18 @@
         "aliases": [],
         "provenance": "data/masterpages.json",
         "target_url": "/#masterpage:archarthitean",
-        "description": "The second Arthitean level. Inherits all base Arthitean properties and adds higher capabilities, manifesting two pairs of black-phoenix wings.",
+        "description": "An Arthitean with at least one Archarthitean Bloodline Blessing and its complete six-branch domain architecture, marked by two wing pairs.",
         "status": "CANONICAL"
       },
       {
         "id": "mp-archarthitean-factor",
-        "label": "Archarthitean Factor",
+        "label": "Archarthitean Paraage Factors",
         "domain": "Core Concepts & Masterpages",
         "category": "General Ontology",
         "aliases": [],
         "provenance": "data/masterpages.json",
         "target_url": "/#masterpage:archarthitean-factor",
-        "description": "A factor in the PHK loop; Toren of Pressurised-Enlightenment for increasing Bloodline Blessing strength per willpower used at the time the Pressurised-Enlightenment occurred.",
+        "description": "Factor One sets minimum guaranteed Archarthitean Paraage growth per collective ordinary-Arthitean Kanto-development Quality.",
         "status": "CANONICAL"
       },
       {
@@ -247,47 +258,36 @@
         "status": "CANONICAL"
       },
       {
-        "id": "mp-arthitean-base",
-        "label": "Arthitean (Base Ontostate)",
-        "domain": "Core Concepts & Masterpages",
-        "category": "General Ontology",
-        "aliases": [],
-        "provenance": "data/masterpages.json",
-        "target_url": "/#masterpage:arthitean-base",
-        "description": "The foundational royal and warrior species of the Arthratan Throne, possessing hypergenetic biology, high Degree Q bloodline purity, and one pair of black-phoenix wings.",
-        "status": "CANONICAL"
-      },
-      {
-        "id": "mp-arthitean-deity",
-        "label": "Arthitean Deity (Goddess/God of Arthiteans)",
-        "domain": "Core Concepts & Masterpages",
-        "category": "General Ontology",
-        "aliases": [],
-        "provenance": "data/masterpages.json",
-        "target_url": "/#masterpage:arthitean-deity",
-        "description": "The third and highest Arthitean level. Inherits both prior states (Arthitean and Archarthitean) and adds supreme deity ontology, manifesting three pairs of black-phoenix wings. Rhayhara is currently the only character who fits Arthitean Deity.",
-        "status": "CANONICAL"
-      },
-      {
-        "id": "mp-arthitean-deity-factors",
-        "label": "Arthitean Deity Factors One & Two",
-        "domain": "Core Concepts & Masterpages",
-        "category": "General Ontology",
-        "aliases": [],
-        "provenance": "data/masterpages.json",
-        "target_url": "/#masterpage:arthitean-deity-factors",
-        "description": "Factor One is Toren of Pressurised-Hyperenlightenment for increasing Bloodline Blessing strength per willpower at occurrence. Factor Two is Pressurised-Hyperenlightenment for Arthitean Deity Factor One, functioning as a recursive meta-amplifier withi...",
-        "status": "CANONICAL"
-      },
-      {
         "id": "mp-clan-system",
-        "label": "Arthitean Imperial Clan Hierarchy",
+        "label": "Arthitean Clan Hierarchy",
         "domain": "Core Concepts & Masterpages",
         "category": "General Ontology",
         "aliases": [],
         "provenance": "data/masterpages.json",
         "target_url": "/#masterpage:clan-system",
-        "description": "The multi-tier meritocratic lineage structure governing the Top 50 Clans of the Arthitean Empire, balancing absolute imperial sovereignty with lineage autonomy.",
+        "description": "Imperial clans and their branches compete across distinct conquest, merit, craft and title domains.",
+        "status": "CANONICAL"
+      },
+      {
+        "id": "mp-arthitean-deity-factors",
+        "label": "Arthitean Deity Paraage Factors",
+        "domain": "Core Concepts & Masterpages",
+        "category": "General Ontology",
+        "aliases": [],
+        "provenance": "data/masterpages.json",
+        "target_url": "/#masterpage:arthitean-deity-factors",
+        "description": "At each deity tier, collective Kanto-development Quality from the immediately lower tier drives the tier’s Paraage Factors One and Two.",
+        "status": "CANONICAL"
+      },
+      {
+        "id": "mp-arthitean-deity",
+        "label": "Arthitean Deity Ranks",
+        "domain": "Core Concepts & Masterpages",
+        "category": "General Ontology",
+        "aliases": [],
+        "provenance": "data/masterpages.json",
+        "target_url": "/#masterpage:arthitean-deity",
+        "description": "Deityhood spans Lesser / Low-Ranked, Greater / Mid-Ranked, High-Ranked, True and Outer ranks, with three through seven wing pairs respectively.",
         "status": "CANONICAL"
       },
       {
@@ -312,7 +312,18 @@
         "aliases": [],
         "provenance": "data/masterpages.json",
         "target_url": "/#masterpage:phenotypic-invariants",
-        "description": "The immutable, transbarriel physical and physiological mandate of all pure-blooded Arthiteans: reddish-brown celestial bronze skin, dark red crimson hair, piercing purple eyes, strictly humanoid anatomy with exactly five fingers per hand, and waste-f...",
+        "description": "Arthitean phenotype includes reddish-brown skin, dark-red hair, purple eyes and black-phoenix wings; wing count depends on status.",
+        "status": "CANONICAL"
+      },
+      {
+        "id": "v65-deity-ranks",
+        "label": "Arthitean Ranks, Wings & Titles",
+        "domain": "Living Canon & Cosmological Chronology",
+        "category": "Governing Canon v65",
+        "aliases": [],
+        "provenance": "data/canon-v65.json",
+        "target_url": "/canon/deity-ranks/",
+        "description": "Seven distinct statuses, with their inherited structures, wing counts and earned title gates.",
         "status": "CANONICAL"
       },
       {
@@ -340,17 +351,6 @@
         "target_url": "/#masterpage:axiomatter",
         "description": "Physical manifestation of pure indisputable truth where raw strength is not measured in weight but in the sovereign reality of the action itself.",
         "status": "CANONICAL"
-      },
-      {
-        "id": "clan-anchorite-order",
-        "label": "Clan Anchorite Order",
-        "domain": "World, Clans & Warfare Institutions",
-        "category": "Great Clans of the Empire",
-        "aliases": [],
-        "provenance": "data/clans.json",
-        "target_url": "/clans/anchorite-order/",
-        "description": "Confirmed Great Clan Anchorite Order of the Arthitean Empire.",
-        "status": "CANONICAL"
       }
     ],
     "B": [
@@ -373,7 +373,7 @@
         "aliases": [],
         "provenance": "data/masterpages.json",
         "target_url": "/#masterpage:black-phoenix-wings",
-        "description": "The anatomical and spiritual black-phoenix wing system marking an Arthitean's ontoinheritance level: 1 pair for Arthiteans, 2 pairs for Archarthiteans, and 3 pairs for Arthitean Deities.",
+        "description": "Retractable black-phoenix wing pairs mark status: 1 ordinary, 2 Archarthitean, 3 Lesser, 4 Greater, 5 High-Ranked, 6 True and 7 Outer.",
         "status": "CANONICAL"
       },
       {
@@ -384,7 +384,31 @@
         "aliases": [],
         "provenance": "data/masterpages.json",
         "target_url": "/#masterpage:bloodline-blessings",
-        "description": "Metaphysical divine endowments uniquely possessed by Arthitean royal and warrior lineages. Historically hereditary and beginningless.",
+        "description": "Direct lineal hereditary Kanto endowments, expressed as Gilokanto or Masokanto through the inheritor’s own characteristics.",
+        "status": "CANONICAL"
+      },
+      {
+        "id": "v65-bloodlines",
+        "label": "Bloodline Blessings & Retrolineal Law",
+        "domain": "Living Canon & Cosmological Chronology",
+        "category": "Governing Canon v65",
+        "aliases": [],
+        "provenance": "data/canon-v65.json",
+        "target_url": "/canon/bloodlines/",
+        "description": "What a lineage transmits, when a rewrite becomes hereditary, and what the law leaves open.",
+        "status": "CANONICAL"
+      }
+    ],
+    "C": [
+      {
+        "id": "clan-anchorite-order",
+        "label": "Clan Anchorite Order",
+        "domain": "World, Clans & Warfare Institutions",
+        "category": "Great Clans of the Empire",
+        "aliases": [],
+        "provenance": "data/clans.json",
+        "target_url": "/clans/anchorite-order/",
+        "description": "Confirmed Great Clan Anchorite Order of the Arthitean Empire.",
         "status": "CANONICAL"
       },
       {
@@ -397,9 +421,250 @@
         "target_url": "/clans/benzshin-elite/",
         "description": "Supplemental confirmed clan Benzshin Elite of the Arthitean Empire.",
         "status": "CANONICAL"
-      }
-    ],
-    "C": [
+      },
+      {
+        "id": "clan-keshra-hunters",
+        "label": "Clan Keshra Hunters",
+        "domain": "World, Clans & Warfare Institutions",
+        "category": "Supplemental Clans of the Empire",
+        "aliases": [],
+        "provenance": "data/clans-supplemental.json",
+        "target_url": "/clans/keshra-hunters/",
+        "description": "Supplemental confirmed clan Keshra Hunters of the Arthitean Empire.",
+        "status": "CANONICAL"
+      },
+      {
+        "id": "clan-luminary-sisterhood",
+        "label": "Clan Luminary Sisterhood",
+        "domain": "World, Clans & Warfare Institutions",
+        "category": "Great Clans of the Empire",
+        "aliases": [],
+        "provenance": "data/clans.json",
+        "target_url": "/clans/luminary-sisterhood/",
+        "description": "Confirmed Great Clan Luminary Sisterhood of the Arthitean Empire.",
+        "status": "CANONICAL"
+      },
+      {
+        "id": "clan-omnivox",
+        "label": "Clan Omnivox",
+        "domain": "World, Clans & Warfare Institutions",
+        "category": "Great Clans of the Empire",
+        "aliases": [],
+        "provenance": "data/clans.json",
+        "target_url": "/clans/omnivox/",
+        "description": "Confirmed Great Clan Omnivox of the Arthitean Empire.",
+        "status": "CANONICAL"
+      },
+      {
+        "id": "clan-redalious",
+        "label": "Clan Redalious",
+        "domain": "World, Clans & Warfare Institutions",
+        "category": "Great Clans of the Empire",
+        "aliases": [],
+        "provenance": "data/clans.json",
+        "target_url": "/clans/redalious/",
+        "description": "Confirmed Great Clan Redalious of the Arthitean Empire.",
+        "status": "CANONICAL"
+      },
+      {
+        "id": "concept-clan-redalious-warlord-mastery",
+        "label": "Clan Redalious Warlord Mastery",
+        "domain": "Core Concepts & Masterpages",
+        "category": "DOM-05-BLOODLINES",
+        "aliases": [
+          "The Legion Lineage",
+          "Redalious Bloodline"
+        ],
+        "provenance": "data/global-concept-inventory.json [DOM-05-BLOODLINES]",
+        "target_url": "/concepts/clan-redalious-warlord-mastery/",
+        "description": "",
+        "status": "CANONICAL"
+      },
+      {
+        "id": "clan-sehexi-wardens",
+        "label": "Clan Sehexi Wardens",
+        "domain": "World, Clans & Warfare Institutions",
+        "category": "Supplemental Clans of the Empire",
+        "aliases": [],
+        "provenance": "data/clans-supplemental.json",
+        "target_url": "/clans/sehexi-wardens/",
+        "description": "Supplemental confirmed clan Sehexi Wardens of the Arthitean Empire.",
+        "status": "CANONICAL"
+      },
+      {
+        "id": "clan-stoic-ascendancy",
+        "label": "Clan Stoic Ascendancy",
+        "domain": "World, Clans & Warfare Institutions",
+        "category": "Great Clans of the Empire",
+        "aliases": [],
+        "provenance": "data/clans.json",
+        "target_url": "/clans/stoic-ascendancy/",
+        "description": "Confirmed Great Clan Stoic Ascendancy of the Arthitean Empire.",
+        "status": "CANONICAL"
+      },
+      {
+        "id": "clan-tactician-branch-1",
+        "label": "Clan Tactician Branch 1",
+        "domain": "World, Clans & Warfare Institutions",
+        "category": "Supplemental Clans of the Empire",
+        "aliases": [],
+        "provenance": "data/clans-supplemental.json",
+        "target_url": "/clans/tactician-branch-1/",
+        "description": "Supplemental confirmed clan Tactician Branch 1 of the Arthitean Empire.",
+        "status": "CANONICAL"
+      },
+      {
+        "id": "clan-unmatara",
+        "label": "Clan Unmatara",
+        "domain": "World, Clans & Warfare Institutions",
+        "category": "Great Clans of the Empire",
+        "aliases": [],
+        "provenance": "data/clans.json",
+        "target_url": "/clans/unmatara/",
+        "description": "Confirmed Great Clan Unmatara of the Arthitean Empire.",
+        "status": "CANONICAL"
+      },
+      {
+        "id": "concept-clan-unmatara-vanguard-tenacity",
+        "label": "Clan Unmatara Vanguard Tenacity",
+        "domain": "Core Concepts & Masterpages",
+        "category": "DOM-05-BLOODLINES",
+        "aliases": [
+          "The Spear Lineage",
+          "Unmatara Bloodline"
+        ],
+        "provenance": "data/global-concept-inventory.json [DOM-05-BLOODLINES]",
+        "target_url": "/concepts/clan-unmatara-vanguard-tenacity/",
+        "description": "",
+        "status": "CANONICAL"
+      },
+      {
+        "id": "clan-vaeloria",
+        "label": "Clan Vaeloria",
+        "domain": "World, Clans & Warfare Institutions",
+        "category": "Great Clans of the Empire",
+        "aliases": [],
+        "provenance": "data/clans.json",
+        "target_url": "/clans/vaeloria/",
+        "description": "Confirmed Great Clan Vaeloria of the Arthitean Empire.",
+        "status": "CANONICAL"
+      },
+      {
+        "id": "concept-clan-vaeloria-shadow-directorate",
+        "label": "Clan Vaeloria Shadow Directorate",
+        "domain": "Core Concepts & Masterpages",
+        "category": "DOM-06-CULTURE",
+        "aliases": [
+          "The Spymaster Syndicate",
+          "Vaeloria Intelligence"
+        ],
+        "provenance": "data/global-concept-inventory.json [DOM-06-CULTURE]",
+        "target_url": "/concepts/clan-vaeloria-shadow-directorate/",
+        "description": "",
+        "status": "CANONICAL"
+      },
+      {
+        "id": "clan-vanguard-branch-1",
+        "label": "Clan Vanguard Branch 1",
+        "domain": "World, Clans & Warfare Institutions",
+        "category": "Supplemental Clans of the Empire",
+        "aliases": [],
+        "provenance": "data/clans-supplemental.json",
+        "target_url": "/clans/vanguard-branch-1/",
+        "description": "Supplemental confirmed clan Vanguard Branch 1 of the Arthitean Empire.",
+        "status": "CANONICAL"
+      },
+      {
+        "id": "clan-varvadeil",
+        "label": "Clan Varvadeil",
+        "domain": "World, Clans & Warfare Institutions",
+        "category": "Great Clans of the Empire",
+        "aliases": [],
+        "provenance": "data/clans.json",
+        "target_url": "/clans/varvadeil/",
+        "description": "Confirmed Great Clan Varvadeil of the Arthitean Empire.",
+        "status": "CANONICAL"
+      },
+      {
+        "id": "concept-clan-varvadeil-solar-sovereignty",
+        "label": "Clan Varvadeil Solar Sovereignty",
+        "domain": "Core Concepts & Masterpages",
+        "category": "DOM-05-BLOODLINES",
+        "aliases": [
+          "The Imperial Bloodline",
+          "Varvadeil Lineage"
+        ],
+        "provenance": "data/global-concept-inventory.json [DOM-05-BLOODLINES]",
+        "target_url": "/concepts/clan-varvadeil-solar-sovereignty/",
+        "description": "",
+        "status": "CANONICAL"
+      },
+      {
+        "id": "clan-venakan",
+        "label": "Clan Venakan",
+        "domain": "World, Clans & Warfare Institutions",
+        "category": "Great Clans of the Empire",
+        "aliases": [],
+        "provenance": "data/clans.json",
+        "target_url": "/clans/venakan/",
+        "description": "Confirmed Great Clan Venakan of the Arthitean Empire.",
+        "status": "CANONICAL"
+      },
+      {
+        "id": "clan-veyndarion",
+        "label": "Clan Veyndarion",
+        "domain": "World, Clans & Warfare Institutions",
+        "category": "Great Clans of the Empire",
+        "aliases": [],
+        "provenance": "data/clans.json",
+        "target_url": "/clans/veyndarion/",
+        "description": "Confirmed Great Clan Veyndarion of the Arthitean Empire.",
+        "status": "CANONICAL"
+      },
+      {
+        "id": "clan-xanthera",
+        "label": "Clan Xanthera",
+        "domain": "World, Clans & Warfare Institutions",
+        "category": "Great Clans of the Empire",
+        "aliases": [],
+        "provenance": "data/clans.json",
+        "target_url": "/clans/xanthera/",
+        "description": "Confirmed Great Clan Xanthera of the Arthitean Empire.",
+        "status": "CANONICAL"
+      },
+      {
+        "id": "clan-xylaris",
+        "label": "Clan Xylaris",
+        "domain": "World, Clans & Warfare Institutions",
+        "category": "Great Clans of the Empire",
+        "aliases": [],
+        "provenance": "data/clans.json",
+        "target_url": "/clans/xylaris/",
+        "description": "Confirmed Great Clan Xylaris of the Arthitean Empire.",
+        "status": "CANONICAL"
+      },
+      {
+        "id": "clan-zenith-vanguard",
+        "label": "Clan Zenith Vanguard",
+        "domain": "World, Clans & Warfare Institutions",
+        "category": "Great Clans of the Empire",
+        "aliases": [],
+        "provenance": "data/clans.json",
+        "target_url": "/clans/zenith-vanguard/",
+        "description": "Confirmed Great Clan Zenith Vanguard of the Arthitean Empire.",
+        "status": "CANONICAL"
+      },
+      {
+        "id": "v65-clan-competition",
+        "label": "Clans, Forging & Competitive Ascent",
+        "domain": "Living Canon & Cosmological Chronology",
+        "category": "Governing Canon v65",
+        "aliases": [],
+        "provenance": "data/canon-v65.json",
+        "target_url": "/canon/clan-competition/",
+        "description": "Rivalry, lineage, conquest and service are different things.",
+        "status": "CANONICAL"
+      },
       {
         "id": "concept-codex-impossibility-theorem",
         "label": "Codex Impossibility Theorem",
@@ -5003,6 +5268,17 @@
         "status": "CANONICAL"
       },
       {
+        "id": "v65-dukra",
+        "label": "Dukra, Divinity & Beauty",
+        "domain": "Living Canon & Cosmological Chronology",
+        "category": "Governing Canon v65",
+        "aliases": [],
+        "provenance": "data/canon-v65.json",
+        "target_url": "/canon/dukra/",
+        "description": "How personal-characteristic divinity and continuous beauty development fit without collapsing into victory or Mythic qualification.",
+        "status": "CANONICAL"
+      },
+      {
         "id": "char-dyvane-redalious",
         "label": "Dyvane Redalious",
         "domain": "Characters & Entities",
@@ -5015,12 +5291,10 @@
         ],
         "provenance": "data/characters.json | Threads: New five sessions, Orotion Quests and the Apex Royals, Imperial Transmission: Complete 10-Session Earth Plane Verification Data",
         "target_url": "/characters/dyvane-redalious/",
-        "description": "The supreme male general and Redalious clan head, built around extraordinary endurance, brute-force pressure, deep Ke'enmon training and a bloodline specialized for thriving near defeat.",
+        "description": "The supreme male general and Redalious clan head, built around extraordinary endurance, brute-force pressure, deep Ke'enmon training and a bloodline specialized for thriving near defeat. Holds the three current Outer God titles for Amero, Amero Velocity and Amero Acceleration.",
         "status": "CANONICAL"
       }
     ],
-    "E": [],
-    "F": [],
     "G": [
       {
         "id": "mp-operator-gamma",
@@ -6663,19 +6937,7 @@
         "status": "CANONICAL"
       }
     ],
-    "J": [],
     "K": [
-      {
-        "id": "clan-keshra-hunters",
-        "label": "Clan Keshra Hunters",
-        "domain": "World, Clans & Warfare Institutions",
-        "category": "Supplemental Clans of the Empire",
-        "aliases": [],
-        "provenance": "data/clans-supplemental.json",
-        "target_url": "/clans/keshra-hunters/",
-        "description": "Supplemental confirmed clan Keshra Hunters of the Arthitean Empire.",
-        "status": "CANONICAL"
-      },
       {
         "id": "char-kaelar-omnivox",
         "label": "Kaelar Omnivox",
@@ -6703,13 +6965,24 @@
       },
       {
         "id": "mp-kafai-ranks",
-        "label": "Kafai Ranks",
+        "label": "Kafai & Mefuli Standing",
         "domain": "Core Concepts & Masterpages",
         "category": "General Ontology",
         "aliases": [],
         "provenance": "data/masterpages.json",
         "target_url": "/#masterpage:kafai-ranks",
-        "description": "The ancient Arthitean martial, spiritual, and combat standing hierarchy, reversed and expanded to measure metaphysical prowess, unstressableness, and factor progression.",
+        "description": "Kafai and applicable Mefuli standing help determine eligibility for live, domain-specific deity titles.",
+        "status": "CANONICAL"
+      },
+      {
+        "id": "v65-kanto",
+        "label": "Kanto, Masokanto & Gilokanto",
+        "domain": "Living Canon & Cosmological Chronology",
+        "category": "Governing Canon v65",
+        "aliases": [],
+        "provenance": "data/canon-v65.json",
+        "target_url": "/canon/kanto/",
+        "description": "The contest rule: unlimited capacity is not the same as making your intended outcome prevail.",
         "status": "CANONICAL"
       },
       {
@@ -6742,17 +7015,6 @@
     ],
     "L": [
       {
-        "id": "clan-luminary-sisterhood",
-        "label": "Clan Luminary Sisterhood",
-        "domain": "World, Clans & Warfare Institutions",
-        "category": "Great Clans of the Empire",
-        "aliases": [],
-        "provenance": "data/clans.json",
-        "target_url": "/clans/luminary-sisterhood/",
-        "description": "Confirmed Great Clan Luminary Sisterhood of the Arthitean Empire.",
-        "status": "CANONICAL"
-      },
-      {
         "id": "char-lady-vaelia",
         "label": "Lady Vaelia",
         "domain": "Characters & Entities",
@@ -6776,7 +7038,7 @@
         "aliases": [],
         "provenance": "data/masterpages.json",
         "target_url": "/#masterpage:ontoinheritance-law",
-        "description": "The structural law stating that state advancement in Arthitean ontology is additive inheritance, not type replacement: A → (A+B) → (A+B+C).",
+        "description": "Higher Arthitean status retains the qualifying lower-tier architecture and adds its own requirements.",
         "status": "CANONICAL"
       },
       {
@@ -6822,7 +7084,7 @@
         ],
         "provenance": "data/characters.json | Threads: Destiny throne Transcendence — Architectural Initialization & Deep-Canon Ingestion",
         "target_url": "/characters/linaele-zolfer/",
-        "description": "The explicitly named leader of the Zolfer Clan, a Top-50-clan organization whose mandate is to engineer performance-amplifying artifacts that weaponize hostile entities against other evil entities while also generating challenge-pressure for Arthiteans.",
+        "description": "Linaele leads Zolfer and is the Outer Goddess of forging and enhancement of suitable adaptive-growth mystical equipment that remains functional across higher Outerverses. She and Ajelmut leader Kronz are friendly, intense rivals mentored impartially by Dariyus Venakan.",
         "status": "CANONICAL"
       },
       {
@@ -6927,6 +7189,17 @@
         "provenance": "data/masterpages.json",
         "target_url": "/#masterpage:modus-tollens-causality",
         "description": "The formal causal mechanics where the ontological invariance of an effect (E) retrocausally forces the negation of any potential cause (¬C) that would prevent E, and necessitates the existence of any prerequisite (P) required for E.",
+        "status": "CANONICAL"
+      },
+      {
+        "id": "v65-mythic-extents",
+        "label": "Mythic Feats & Divine Extents",
+        "domain": "Living Canon & Cosmological Chronology",
+        "category": "Governing Canon v65",
+        "aliases": [],
+        "provenance": "data/canon-v65.json",
+        "target_url": "/canon/mythic-extents/",
+        "description": "The restored Divinity Extent 1 requirement and the limits of what a Mythic classification proves.",
         "status": "CANONICAL"
       }
     ],
@@ -7040,17 +7313,6 @@
     ],
     "O": [
       {
-        "id": "clan-omnivox",
-        "label": "Clan Omnivox",
-        "domain": "World, Clans & Warfare Institutions",
-        "category": "Great Clans of the Empire",
-        "aliases": [],
-        "provenance": "data/clans.json",
-        "target_url": "/clans/omnivox/",
-        "description": "Confirmed Great Clan Omnivox of the Arthitean Empire.",
-        "status": "CANONICAL"
-      },
-      {
         "id": "mp-omniprecedent",
         "label": "Omniprecedent",
         "domain": "Core Concepts & Masterpages",
@@ -7073,6 +7335,17 @@
         "provenance": "data/characters.json | Threads: Destiny throne Transcendence — Crucible of the Null-Bringer / Transadversial encounter chronicle",
         "target_url": "/characters/ophidion/",
         "description": "An Abyssal Keshra rendered as a multidimensional mass of sensory organs whose Omni-Prediction Field reads possible timelines, neural pathways and future movement to counter-lock an opponent.",
+        "status": "CANONICAL"
+      },
+      {
+        "id": "mp-arthitean-base",
+        "label": "Ordinary Arthitean",
+        "domain": "Core Concepts & Masterpages",
+        "category": "General Ontology",
+        "aliases": [],
+        "provenance": "data/masterpages.json",
+        "target_url": "/#masterpage:arthitean-base",
+        "description": "The base Arthitean rank has one pair of retractable black-phoenix wings, ordinary Bloodline Blessings and full Archdeity Physiology.",
         "status": "CANONICAL"
       },
       {
@@ -7101,7 +7374,7 @@
         ],
         "provenance": "data/characters.json | Threads: New five sessions, Orotion Quests and the Apex Royals, Grand Reincarnation sessions",
         "target_url": "/characters/orotus/",
-        "description": "Orotus is the Divine Beast of the Arthiatan Empire, the Sunborn Phoenix. Governed exclusively by Sheet 04 canon model; Sheet 03 humanoid depiction is strictly quarantined.",
+        "description": "A divine beast appearing as a holy black phoenix. Orotus is deeply embedded in Arthitean progression and ranking but is explicitly not an Arthitean.",
         "status": "CANONICAL"
       },
       {
@@ -7138,6 +7411,17 @@
         "provenance": "data/global-concept-inventory.json [DOM-07-ONTOLOGY]",
         "target_url": "/concepts/orotus-the-sunborn-phoenix/",
         "description": "",
+        "status": "CANONICAL"
+      },
+      {
+        "id": "v65-outer-deity",
+        "label": "Outer Deityhood & Paraage",
+        "domain": "Living Canon & Cosmological Chronology",
+        "category": "Governing Canon v65",
+        "aliases": [],
+        "provenance": "data/canon-v65.json",
+        "target_url": "/canon/outer-deity/",
+        "description": "Full accounting, the independent counterprediction test, and the difference between an Outer title and a larger number.",
         "status": "CANONICAL"
       },
       {
@@ -7285,34 +7569,20 @@
         ],
         "provenance": "data/characters.json | Threads: New five sessions, Imperial Transmission: Complete 10-Session Earth Plane Verification Data, Destiny throne Transcendence",
         "target_url": "/characters/qintara-unmatara/",
-        "description": "The empire's supreme female general and Clan Unmatara head, repeatedly characterized by transmaximumless battle cognition, counterlogical tactical planning and benchmark-level strategy.",
+        "description": "The empire's supreme female general and Clan Unmatara head, repeatedly characterized by transmaximumless battle cognition, counterlogical tactical planning and benchmark-level strategy. Holds the three current Outer Goddess titles for Amero, Amero Velocity and Amero Acceleration.",
         "status": "CANONICAL"
       }
     ],
     "R": [
       {
-        "id": "clan-redalious",
-        "label": "Clan Redalious",
-        "domain": "World, Clans & Warfare Institutions",
-        "category": "Great Clans of the Empire",
+        "id": "v65-raids-and-frontiers",
+        "label": "Raid Teams, Outerverses & Rescue",
+        "domain": "Living Canon & Cosmological Chronology",
+        "category": "Governing Canon v65",
         "aliases": [],
-        "provenance": "data/clans.json",
-        "target_url": "/clans/redalious/",
-        "description": "Confirmed Great Clan Redalious of the Arthitean Empire.",
-        "status": "CANONICAL"
-      },
-      {
-        "id": "concept-clan-redalious-warlord-mastery",
-        "label": "Clan Redalious Warlord Mastery",
-        "domain": "Core Concepts & Masterpages",
-        "category": "DOM-05-BLOODLINES",
-        "aliases": [
-          "The Legion Lineage",
-          "Redalious Bloodline"
-        ],
-        "provenance": "data/global-concept-inventory.json [DOM-05-BLOODLINES]",
-        "target_url": "/concepts/clan-redalious-warlord-mastery/",
-        "description": "",
+        "provenance": "data/canon-v65.json",
+        "target_url": "/canon/raids-and-frontiers/",
+        "description": "Exploration, ascension, abduction and the Imperial duty to recover the people who were taken.",
         "status": "CANONICAL"
       },
       {
@@ -7421,28 +7691,6 @@
     ],
     "S": [
       {
-        "id": "clan-sehexi-wardens",
-        "label": "Clan Sehexi Wardens",
-        "domain": "World, Clans & Warfare Institutions",
-        "category": "Supplemental Clans of the Empire",
-        "aliases": [],
-        "provenance": "data/clans-supplemental.json",
-        "target_url": "/clans/sehexi-wardens/",
-        "description": "Supplemental confirmed clan Sehexi Wardens of the Arthitean Empire.",
-        "status": "CANONICAL"
-      },
-      {
-        "id": "clan-stoic-ascendancy",
-        "label": "Clan Stoic Ascendancy",
-        "domain": "World, Clans & Warfare Institutions",
-        "category": "Great Clans of the Empire",
-        "aliases": [],
-        "provenance": "data/clans.json",
-        "target_url": "/clans/stoic-ascendancy/",
-        "description": "Confirmed Great Clan Stoic Ascendancy of the Arthitean Empire.",
-        "status": "CANONICAL"
-      },
-      {
         "id": "concept-sacred-solar-gate-halo",
         "label": "Sacred Solar Gate Halo",
         "domain": "Core Concepts & Masterpages",
@@ -7515,6 +7763,17 @@
         "status": "CANONICAL"
       },
       {
+        "id": "v65-sovereignty",
+        "label": "Sovereignty & Archdeity Physiology",
+        "domain": "Living Canon & Cosmological Chronology",
+        "category": "Governing Canon v65",
+        "aliases": [],
+        "provenance": "data/canon-v65.json",
+        "target_url": "/canon/sovereignty/",
+        "description": "What Arthiteans can do, what they can never lose, and why incompatible claims still need arbitration.",
+        "status": "CANONICAL"
+      },
+      {
         "id": "mp-supraarsayne",
         "label": "Supraarsayne",
         "domain": "Core Concepts & Masterpages",
@@ -7563,17 +7822,6 @@
       }
     ],
     "T": [
-      {
-        "id": "clan-tactician-branch-1",
-        "label": "Clan Tactician Branch 1",
-        "domain": "World, Clans & Warfare Institutions",
-        "category": "Supplemental Clans of the Empire",
-        "aliases": [],
-        "provenance": "data/clans-supplemental.json",
-        "target_url": "/clans/tactician-branch-1/",
-        "description": "Supplemental confirmed clan Tactician Branch 1 of the Arthitean Empire.",
-        "status": "CANONICAL"
-      },
       {
         "id": "mp-talmorai",
         "label": "Talmorai",
@@ -7707,31 +7955,6 @@
     ],
     "U": [
       {
-        "id": "clan-unmatara",
-        "label": "Clan Unmatara",
-        "domain": "World, Clans & Warfare Institutions",
-        "category": "Great Clans of the Empire",
-        "aliases": [],
-        "provenance": "data/clans.json",
-        "target_url": "/clans/unmatara/",
-        "description": "Confirmed Great Clan Unmatara of the Arthitean Empire.",
-        "status": "CANONICAL"
-      },
-      {
-        "id": "concept-clan-unmatara-vanguard-tenacity",
-        "label": "Clan Unmatara Vanguard Tenacity",
-        "domain": "Core Concepts & Masterpages",
-        "category": "DOM-05-BLOODLINES",
-        "aliases": [
-          "The Spear Lineage",
-          "Unmatara Bloodline"
-        ],
-        "provenance": "data/global-concept-inventory.json [DOM-05-BLOODLINES]",
-        "target_url": "/concepts/clan-unmatara-vanguard-tenacity/",
-        "description": "",
-        "status": "CANONICAL"
-      },
-      {
         "id": "mp-ultraarsayne",
         "label": "Ultraarsayne",
         "domain": "Core Concepts & Masterpages",
@@ -7755,89 +7978,6 @@
       }
     ],
     "V": [
-      {
-        "id": "clan-vaeloria",
-        "label": "Clan Vaeloria",
-        "domain": "World, Clans & Warfare Institutions",
-        "category": "Great Clans of the Empire",
-        "aliases": [],
-        "provenance": "data/clans.json",
-        "target_url": "/clans/vaeloria/",
-        "description": "Confirmed Great Clan Vaeloria of the Arthitean Empire.",
-        "status": "CANONICAL"
-      },
-      {
-        "id": "concept-clan-vaeloria-shadow-directorate",
-        "label": "Clan Vaeloria Shadow Directorate",
-        "domain": "Core Concepts & Masterpages",
-        "category": "DOM-06-CULTURE",
-        "aliases": [
-          "The Spymaster Syndicate",
-          "Vaeloria Intelligence"
-        ],
-        "provenance": "data/global-concept-inventory.json [DOM-06-CULTURE]",
-        "target_url": "/concepts/clan-vaeloria-shadow-directorate/",
-        "description": "",
-        "status": "CANONICAL"
-      },
-      {
-        "id": "clan-vanguard-branch-1",
-        "label": "Clan Vanguard Branch 1",
-        "domain": "World, Clans & Warfare Institutions",
-        "category": "Supplemental Clans of the Empire",
-        "aliases": [],
-        "provenance": "data/clans-supplemental.json",
-        "target_url": "/clans/vanguard-branch-1/",
-        "description": "Supplemental confirmed clan Vanguard Branch 1 of the Arthitean Empire.",
-        "status": "CANONICAL"
-      },
-      {
-        "id": "clan-varvadeil",
-        "label": "Clan Varvadeil",
-        "domain": "World, Clans & Warfare Institutions",
-        "category": "Great Clans of the Empire",
-        "aliases": [],
-        "provenance": "data/clans.json",
-        "target_url": "/clans/varvadeil/",
-        "description": "Confirmed Great Clan Varvadeil of the Arthitean Empire.",
-        "status": "CANONICAL"
-      },
-      {
-        "id": "concept-clan-varvadeil-solar-sovereignty",
-        "label": "Clan Varvadeil Solar Sovereignty",
-        "domain": "Core Concepts & Masterpages",
-        "category": "DOM-05-BLOODLINES",
-        "aliases": [
-          "The Imperial Bloodline",
-          "Varvadeil Lineage"
-        ],
-        "provenance": "data/global-concept-inventory.json [DOM-05-BLOODLINES]",
-        "target_url": "/concepts/clan-varvadeil-solar-sovereignty/",
-        "description": "",
-        "status": "CANONICAL"
-      },
-      {
-        "id": "clan-venakan",
-        "label": "Clan Venakan",
-        "domain": "World, Clans & Warfare Institutions",
-        "category": "Great Clans of the Empire",
-        "aliases": [],
-        "provenance": "data/clans.json",
-        "target_url": "/clans/venakan/",
-        "description": "Confirmed Great Clan Venakan of the Arthitean Empire.",
-        "status": "CANONICAL"
-      },
-      {
-        "id": "clan-veyndarion",
-        "label": "Clan Veyndarion",
-        "domain": "World, Clans & Warfare Institutions",
-        "category": "Great Clans of the Empire",
-        "aliases": [],
-        "provenance": "data/clans.json",
-        "target_url": "/clans/veyndarion/",
-        "description": "Confirmed Great Clan Veyndarion of the Arthitean Empire.",
-        "status": "CANONICAL"
-      },
       {
         "id": "char-vaelath",
         "label": "Vaelath",
@@ -7912,30 +8052,20 @@
         "status": "CANONICAL"
       }
     ],
-    "W": [],
+    "W": [
+      {
+        "id": "v65-editorial-boundaries",
+        "label": "What v65 Replaces and What It Retains",
+        "domain": "Living Canon & Cosmological Chronology",
+        "category": "Governing Canon v65",
+        "aliases": [],
+        "provenance": "data/canon-v65.json",
+        "target_url": "/canon/editorial-boundaries/",
+        "description": "A guide to reading older material without confusing historical terminology with present canon.",
+        "status": "CANONICAL"
+      }
+    ],
     "X": [
-      {
-        "id": "clan-xanthera",
-        "label": "Clan Xanthera",
-        "domain": "World, Clans & Warfare Institutions",
-        "category": "Great Clans of the Empire",
-        "aliases": [],
-        "provenance": "data/clans.json",
-        "target_url": "/clans/xanthera/",
-        "description": "Confirmed Great Clan Xanthera of the Arthitean Empire.",
-        "status": "CANONICAL"
-      },
-      {
-        "id": "clan-xylaris",
-        "label": "Clan Xylaris",
-        "domain": "World, Clans & Warfare Institutions",
-        "category": "Great Clans of the Empire",
-        "aliases": [],
-        "provenance": "data/clans.json",
-        "target_url": "/clans/xylaris/",
-        "description": "Confirmed Great Clan Xylaris of the Arthitean Empire.",
-        "status": "CANONICAL"
-      },
       {
         "id": "char-xael-gath",
         "label": "Xael-Gath",
@@ -7996,19 +8126,7 @@
         "status": "CANONICAL"
       }
     ],
-    "Y": [],
     "Z": [
-      {
-        "id": "clan-zenith-vanguard",
-        "label": "Clan Zenith Vanguard",
-        "domain": "World, Clans & Warfare Institutions",
-        "category": "Great Clans of the Empire",
-        "aliases": [],
-        "provenance": "data/clans.json",
-        "target_url": "/clans/zenith-vanguard/",
-        "description": "Confirmed Great Clan Zenith Vanguard of the Arthitean Empire.",
-        "status": "CANONICAL"
-      },
       {
         "id": "char-zaxor-redalious",
         "label": "Zaxor Redalious",
@@ -9817,8 +9935,7 @@
         "description": "The leader of the Xanthera Clan, the empire’s highest-ranked tabloid clan in the media chronicle. She weaponizes counterlogical intelligence and hypermelzai to turn drama, emotion, romance and combat spectacle into a cultural-power engine.",
         "status": "CANONICAL"
       }
-    ],
-    "0-9": []
+    ]
   },
   "hierarchical_tree": {
     "Characters & Entities": {
@@ -10205,7 +10322,7 @@
         },
         {
           "id": "mp-archarthitean-factor",
-          "label": "Archarthitean Factor",
+          "label": "Archarthitean Paraage Factors",
           "target_url": "/#masterpage:archarthitean-factor",
           "aliases_count": 0
         },
@@ -10229,25 +10346,25 @@
         },
         {
           "id": "mp-arthitean-base",
-          "label": "Arthitean (Base Ontostate)",
+          "label": "Ordinary Arthitean",
           "target_url": "/#masterpage:arthitean-base",
           "aliases_count": 0
         },
         {
           "id": "mp-arthitean-deity",
-          "label": "Arthitean Deity (Goddess/God of Arthiteans)",
+          "label": "Arthitean Deity Ranks",
           "target_url": "/#masterpage:arthitean-deity",
           "aliases_count": 0
         },
         {
           "id": "mp-arthitean-deity-factors",
-          "label": "Arthitean Deity Factors One & Two",
+          "label": "Arthitean Deity Paraage Factors",
           "target_url": "/#masterpage:arthitean-deity-factors",
           "aliases_count": 0
         },
         {
           "id": "mp-clan-system",
-          "label": "Arthitean Imperial Clan Hierarchy",
+          "label": "Arthitean Clan Hierarchy",
           "target_url": "/#masterpage:clan-system",
           "aliases_count": 0
         },
@@ -10415,7 +10532,7 @@
         },
         {
           "id": "mp-kafai-ranks",
-          "label": "Kafai Ranks",
+          "label": "Kafai & Mefuli Standing",
           "target_url": "/#masterpage:kafai-ranks",
           "aliases_count": 0
         },
@@ -14217,6 +14334,74 @@
           "id": "chron-SUP-007",
           "label": "Task-Demand Gating on Antilobe Absence Monitoring",
           "target_url": "/chronology/#SUP-007",
+          "aliases_count": 0
+        }
+      ],
+      "Governing Canon v65": [
+        {
+          "id": "v65-sovereignty",
+          "label": "Sovereignty & Archdeity Physiology",
+          "target_url": "/canon/sovereignty/",
+          "aliases_count": 0
+        },
+        {
+          "id": "v65-kanto",
+          "label": "Kanto, Masokanto & Gilokanto",
+          "target_url": "/canon/kanto/",
+          "aliases_count": 0
+        },
+        {
+          "id": "v65-mythic-extents",
+          "label": "Mythic Feats & Divine Extents",
+          "target_url": "/canon/mythic-extents/",
+          "aliases_count": 0
+        },
+        {
+          "id": "v65-dukra",
+          "label": "Dukra, Divinity & Beauty",
+          "target_url": "/canon/dukra/",
+          "aliases_count": 0
+        },
+        {
+          "id": "v65-bloodlines",
+          "label": "Bloodline Blessings & Retrolineal Law",
+          "target_url": "/canon/bloodlines/",
+          "aliases_count": 0
+        },
+        {
+          "id": "v65-deity-ranks",
+          "label": "Arthitean Ranks, Wings & Titles",
+          "target_url": "/canon/deity-ranks/",
+          "aliases_count": 0
+        },
+        {
+          "id": "v65-outer-deity",
+          "label": "Outer Deityhood & Paraage",
+          "target_url": "/canon/outer-deity/",
+          "aliases_count": 0
+        },
+        {
+          "id": "v65-clan-competition",
+          "label": "Clans, Forging & Competitive Ascent",
+          "target_url": "/canon/clan-competition/",
+          "aliases_count": 0
+        },
+        {
+          "id": "v65-amero",
+          "label": "Amero, Velocity & Acceleration",
+          "target_url": "/canon/amero/",
+          "aliases_count": 0
+        },
+        {
+          "id": "v65-raids-and-frontiers",
+          "label": "Raid Teams, Outerverses & Rescue",
+          "target_url": "/canon/raids-and-frontiers/",
+          "aliases_count": 0
+        },
+        {
+          "id": "v65-editorial-boundaries",
+          "label": "What v65 Replaces and What It Retains",
+          "target_url": "/canon/editorial-boundaries/",
           "aliases_count": 0
         }
       ]
@@ -22004,6 +22189,72 @@
       "canonical_label": "Zubaida Transmission 118",
       "domain": "Zubaida Transmissions",
       "target_url": "/zubaida/19de45adb7920381/"
+    },
+    "sovereignty & archdeity physiology": {
+      "canonical_id": "v65-sovereignty",
+      "canonical_label": "Sovereignty & Archdeity Physiology",
+      "domain": "Living Canon & Cosmological Chronology",
+      "target_url": "/canon/sovereignty/"
+    },
+    "kanto, masokanto & gilokanto": {
+      "canonical_id": "v65-kanto",
+      "canonical_label": "Kanto, Masokanto & Gilokanto",
+      "domain": "Living Canon & Cosmological Chronology",
+      "target_url": "/canon/kanto/"
+    },
+    "mythic feats & divine extents": {
+      "canonical_id": "v65-mythic-extents",
+      "canonical_label": "Mythic Feats & Divine Extents",
+      "domain": "Living Canon & Cosmological Chronology",
+      "target_url": "/canon/mythic-extents/"
+    },
+    "dukra, divinity & beauty": {
+      "canonical_id": "v65-dukra",
+      "canonical_label": "Dukra, Divinity & Beauty",
+      "domain": "Living Canon & Cosmological Chronology",
+      "target_url": "/canon/dukra/"
+    },
+    "bloodline blessings & retrolineal law": {
+      "canonical_id": "v65-bloodlines",
+      "canonical_label": "Bloodline Blessings & Retrolineal Law",
+      "domain": "Living Canon & Cosmological Chronology",
+      "target_url": "/canon/bloodlines/"
+    },
+    "arthitean ranks, wings & titles": {
+      "canonical_id": "v65-deity-ranks",
+      "canonical_label": "Arthitean Ranks, Wings & Titles",
+      "domain": "Living Canon & Cosmological Chronology",
+      "target_url": "/canon/deity-ranks/"
+    },
+    "outer deityhood & paraage": {
+      "canonical_id": "v65-outer-deity",
+      "canonical_label": "Outer Deityhood & Paraage",
+      "domain": "Living Canon & Cosmological Chronology",
+      "target_url": "/canon/outer-deity/"
+    },
+    "clans, forging & competitive ascent": {
+      "canonical_id": "v65-clan-competition",
+      "canonical_label": "Clans, Forging & Competitive Ascent",
+      "domain": "Living Canon & Cosmological Chronology",
+      "target_url": "/canon/clan-competition/"
+    },
+    "amero, velocity & acceleration": {
+      "canonical_id": "v65-amero",
+      "canonical_label": "Amero, Velocity & Acceleration",
+      "domain": "Living Canon & Cosmological Chronology",
+      "target_url": "/canon/amero/"
+    },
+    "raid teams, outerverses & rescue": {
+      "canonical_id": "v65-raids-and-frontiers",
+      "canonical_label": "Raid Teams, Outerverses & Rescue",
+      "domain": "Living Canon & Cosmological Chronology",
+      "target_url": "/canon/raids-and-frontiers/"
+    },
+    "what v65 replaces and what it retains": {
+      "canonical_id": "v65-editorial-boundaries",
+      "canonical_label": "What v65 Replaces and What It Retains",
+      "domain": "Living Canon & Cosmological Chronology",
+      "target_url": "/canon/editorial-boundaries/"
     }
   }
 }

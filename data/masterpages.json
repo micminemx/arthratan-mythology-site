@@ -17,9 +17,10 @@
       "domain_key": "BIOLOGY",
       "domain_name": "Arthitean Biology, Gender & HGL Bridge",
       "class": "Canonical Principle",
-      "summary": "The immutable, transbarriel physical and physiological mandate of all pure-blooded Arthiteans: reddish-brown celestial bronze skin, dark red crimson hair, piercing purple eyes, strictly humanoid anatomy with exactly five fingers per hand, and waste-f...",
+      "summary": "Arthitean phenotype includes reddish-brown skin, dark-red hair, purple eyes and black-phoenix wings; wing count depends on status.",
       "source_canon": [
-        "The immutable, transbarriel physical and physiological mandate of all pure-blooded Arthiteans: reddish-brown celestial bronze skin, dark red crimson hair, piercing purple eyes, strictly humanoid anatomy with exactly five fingers per hand, and waste-free cellular metabolism."
+        "Arthitean phenotype includes reddish-brown skin, dark-red hair, purple eyes and black-phoenix wings; wing count depends on status.",
+        "Archdeity Physiology converts waste to energy without the named human disposal anatomy. Natural Dukra beauty develops continuously in every aspect and does not require the visible phenotype to change."
       ],
       "explanation": "",
       "formalization": [],
@@ -28,7 +29,8 @@
       "source_occurrences": [
         "19f9518411db997b"
       ],
-      "commonly_confused_with": ""
+      "commonly_confused_with": [],
+      "governing_reference": "/canon/dukra/"
     },
     {
       "id": "operator-gamma",
@@ -132,47 +134,47 @@
     },
     {
       "id": "archarthitean-factor",
-      "title": "Archarthitean Factor",
+      "title": "Archarthitean Paraage Factors",
       "domain_key": "BLOODLINE",
       "domain_name": "Bloodline & Growth",
       "class": "PHK Loop Strength Factor",
-      "summary": "A factor in the PHK loop; Toren of Pressurised-Enlightenment for increasing Bloodline Blessing strength per willpower used at the time the Pressurised-Enlightenment occurred.",
+      "summary": "Factor One sets minimum guaranteed Archarthitean Paraage growth per collective ordinary-Arthitean Kanto-development Quality.",
       "source_canon": [
-        "A factor in the PHK loop; Toren of Pressurised-Enlightenment for increasing Bloodline Blessing strength per willpower used at the time the Pressurised-Enlightenment occurred."
+        "Factor One sets minimum guaranteed Archarthitean Paraage growth per collective ordinary-Arthitean Kanto-development Quality.",
+        "Factor Two increases the first factor on the same input. These Paraage factors are not the separate pressure-based Bloodline Blessing Factors."
       ],
-      "explanation": "NON-NEGOTIABLE CANON RULE: Does NOT acquire new bloodline blessings. Scales strength of existing/retroacquired blessings by willpower at occurrence.",
-      "formalization": [
-        "ΔStrength(BB) = Toren(Pressurised_Enlightenment) × Willpower_at_Occurrence; New_BB = ∅"
-      ],
+      "explanation": "",
+      "formalization": [],
       "related_concepts": [],
       "related_characters": [],
       "source_occurrences": [
         "ANTIGRAVITY_CANON_UPDATE_APOSSIBLE_TOREN_ARTHITEAN_FACTORS.md",
         "site/data/new-canon.json:enlightenment-phk-factors"
       ],
-      "commonly_confused_with": "New blessing grant (Archarthitean factor exclusively strengthens; Supramajor acquires)."
+      "commonly_confused_with": [],
+      "governing_reference": "/canon/outer-deity/"
     },
     {
       "id": "arthitean-deity-factors",
-      "title": "Arthitean Deity Factors One & Two",
+      "title": "Arthitean Deity Paraage Factors",
       "domain_key": "BLOODLINE",
       "domain_name": "Bloodline & Growth",
       "class": "Apex PHK Loop Recursion Factors",
-      "summary": "Factor One is Toren of Pressurised-Hyperenlightenment for increasing Bloodline Blessing strength per willpower at occurrence. Factor Two is Pressurised-Hyperenlightenment for Arthitean Deity Factor One, functioning as a recursive meta-amplifier withi...",
+      "summary": "At each deity tier, collective Kanto-development Quality from the immediately lower tier drives the tier’s Paraage Factors One and Two.",
       "source_canon": [
-        "Factor One is Toren of Pressurised-Hyperenlightenment for increasing Bloodline Blessing strength per willpower at occurrence. Factor Two is Pressurised-Hyperenlightenment for Arthitean Deity Factor One, functioning as a recursive meta-amplifier within the PHK loop."
+        "At each deity tier, collective Kanto-development Quality from the immediately lower tier drives the tier’s Paraage Factors One and Two.",
+        "Factor One increases minimum guaranteed Paraage. Factor Two increases Factor One on the same input. Pressure-based Blessing Factors and Mythic Performance Factors are separate."
       ],
-      "explanation": "Factor One scales strength. Factor Two applies Pressurised-Hyperenlightenment directly to Factor One, creating stress-amplified exponential meta-recursion.",
-      "formalization": [
-        "Factor_One = Toren(PH) × Willpower; Factor_Two = PH(Factor_One) ⟹ Exponential Loop Feedback"
-      ],
+      "explanation": "",
+      "formalization": [],
       "related_concepts": [],
       "related_characters": [],
       "source_occurrences": [
         "ANTIGRAVITY_CANON_UPDATE_APOSSIBLE_TOREN_ARTHITEAN_FACTORS.md",
         "site/data/new-canon.json:enlightenment-phk-factors"
       ],
-      "commonly_confused_with": "Simple duplicate buffs (Factor Two is a meta-operator acting directly upon Factor One)."
+      "commonly_confused_with": [],
+      "governing_reference": "/canon/outer-deity/"
     },
     {
       "id": "bloodline-blessings",
@@ -180,14 +182,13 @@
       "domain_key": "BLOODLINE",
       "domain_name": "Bloodline & Growth",
       "class": "Hereditary Endowments",
-      "summary": "Metaphysical divine endowments uniquely possessed by Arthitean royal and warrior lineages. Historically hereditary and beginningless.",
+      "summary": "Direct lineal hereditary Kanto endowments, expressed as Gilokanto or Masokanto through the inheritor’s own characteristics.",
       "source_canon": [
-        "Metaphysical divine endowments uniquely possessed by Arthitean royal and warrior lineages. Historically hereditary and beginningless."
+        "Direct lineal hereditary Kanto endowments, expressed as Gilokanto or Masokanto through the inheritor’s own characteristics.",
+        "A successfully actualized rewrite integrates into hereditary identity retroactively. Possession, nature-quality, strength, and growth dynamics remain distinct; neither the ancestor’s current office nor a personality is copied."
       ],
-      "explanation": "Possesses four strictly independent dimensions: Acquisition, Quality, Strength, and Growth Dynamics. Conflating these dimensions violates canon.",
-      "formalization": [
-        "BB = ⟨Possession_State, Quality(Q), Strength(S), Growth_Dynamics(G)⟩"
-      ],
+      "explanation": "",
+      "formalization": [],
       "related_concepts": [],
       "related_characters": [
         "rhayhara"
@@ -196,7 +197,8 @@
         "site/data/new-canon.json:rhayhara-seals",
         "ANTIGRAVITY_CANON_UPDATE_APOSSIBLE_TOREN_ARTHITEAN_FACTORS.md"
       ],
-      "commonly_confused_with": "Spells or acquired powerups (Bloodline Blessings are inherent structural endowments)."
+      "commonly_confused_with": [],
+      "governing_reference": "/canon/bloodlines/"
     },
     {
       "id": "cold-war-adaptation",
@@ -1098,13 +1100,14 @@
     },
     {
       "id": "clan-system",
-      "title": "Arthitean Imperial Clan Hierarchy",
+      "title": "Arthitean Clan Hierarchy",
       "domain_key": "CULTURE",
       "domain_name": "Culture, Clans, Institutions & Warfare",
       "class": "Canonical Principle",
-      "summary": "The multi-tier meritocratic lineage structure governing the Top 50 Clans of the Arthitean Empire, balancing absolute imperial sovereignty with lineage autonomy.",
+      "summary": "Imperial clans and their branches compete across distinct conquest, merit, craft and title domains.",
       "source_canon": [
-        "The multi-tier meritocratic lineage structure governing the Top 50 Clans of the Arthitean Empire, balancing absolute imperial sovereignty with lineage autonomy."
+        "Imperial clans and their branches compete across distinct conquest, merit, craft and title domains.",
+        "Standing and responsibilities depend on the relevant comparison. Clan membership is not lineal descent; clan rank is not a substitute for a qualifying Bloodline Blessing or deity title."
       ],
       "explanation": "",
       "formalization": [],
@@ -1114,7 +1117,8 @@
         "19f9518411db997b",
         "ZUB-001"
       ],
-      "commonly_confused_with": ""
+      "commonly_confused_with": [],
+      "governing_reference": "/canon/clan-competition/"
     },
     {
       "id": "benzshin-oaths",
@@ -1220,21 +1224,21 @@
       "domain_key": "HIGHER_ONTOLOGY",
       "domain_name": "Higher Ontology, Species & World-Structure",
       "class": "Ascended Inheritance State",
-      "summary": "The second Arthitean level. Inherits all base Arthitean properties and adds higher capabilities, manifesting two pairs of black-phoenix wings.",
+      "summary": "An Arthitean with at least one Archarthitean Bloodline Blessing and its complete six-branch domain architecture, marked by two wing pairs.",
       "source_canon": [
-        "The second Arthitean level. Inherits all base Arthitean properties and adds higher capabilities, manifesting two pairs of black-phoenix wings."
+        "An Arthitean with at least one Archarthitean Bloodline Blessing and its complete six-branch domain architecture, marked by two wing pairs.",
+        "The accomplishment routes are species-wide far-surpassing in X or species-wide far-surpassing in Kanto strength for that objective. The established rules also allow inheritance and fair competitive transfers; a Top 50 clan position is not the general rank test."
       ],
-      "explanation": "Possesses two pairs (4 individual wings) of black-phoenix wings. Capable of undergoing Pressurised-Enlightenment and activating the Archarthitean Factor in the PHK loop.",
-      "formalization": [
-        "Archarthitean = Arthitean + Arch_Property_Set; Wings = 2_Pairs"
-      ],
+      "explanation": "",
+      "formalization": [],
       "related_concepts": [],
       "related_characters": [],
       "source_occurrences": [
         "site/data/new-canon.json:arthitean-states",
         "ANTIGRAVITY_CANON_UPDATE_APOSSIBLE_TOREN_ARTHITEAN_FACTORS.md"
       ],
-      "commonly_confused_with": "A separate species (It is strictly an additive ontoinheritance state: Arthitean ⊂ Archarthitean)."
+      "commonly_confused_with": [],
+      "governing_reference": "/canon/deity-ranks/"
     },
     {
       "id": "archmedonites",
@@ -1280,40 +1284,39 @@
     },
     {
       "id": "arthitean-base",
-      "title": "Arthitean (Base Ontostate)",
+      "title": "Ordinary Arthitean",
       "domain_key": "HIGHER_ONTOLOGY",
       "domain_name": "Higher Ontology, Species & World-Structure",
       "class": "Foundational Royal Species",
-      "summary": "The foundational royal and warrior species of the Arthratan Throne, possessing hypergenetic biology, high Degree Q bloodline purity, and one pair of black-phoenix wings.",
+      "summary": "The base Arthitean rank has one pair of retractable black-phoenix wings, ordinary Bloodline Blessings and full Archdeity Physiology.",
       "source_canon": [
-        "The foundational royal and warrior species of the Arthratan Throne, possessing hypergenetic biology, high Degree Q bloodline purity, and one pair of black-phoenix wings."
+        "The base Arthitean rank has one pair of retractable black-phoenix wings, ordinary Bloodline Blessings and full Archdeity Physiology.",
+        "Higher statuses add their own requirements without withholding ordinary Arthiteans’ Sovereign and Metasovereign functional completeness."
       ],
-      "explanation": "Possesses one pair (2 individual wings) of black-phoenix wings. High positive power skewity and extreme unstressableness.",
-      "formalization": [
-        "Ontostate(Arthitean) : Wings = 1_Pair ∧ Species = Arthratan_Royal"
-      ],
+      "explanation": "",
+      "formalization": [],
       "related_concepts": [],
       "related_characters": [],
       "source_occurrences": [
         "site/data/new-canon.json:arthitean-states",
         "ANTIGRAVITY_CANON_UPDATE_APOSSIBLE_TOREN_ARTHITEAN_FACTORS.md"
       ],
-      "commonly_confused_with": "Demonic dark angels (They are divine black-phoenix beings, holy and royal)."
+      "commonly_confused_with": [],
+      "governing_reference": "/canon/deity-ranks/"
     },
     {
       "id": "arthitean-deity",
-      "title": "Arthitean Deity (Goddess/God of Arthiteans)",
+      "title": "Arthitean Deity Ranks",
       "domain_key": "HIGHER_ONTOLOGY",
       "domain_name": "Higher Ontology, Species & World-Structure",
       "class": "Apex Ontostate Sovereignty",
-      "summary": "The third and highest Arthitean level. Inherits both prior states (Arthitean and Archarthitean) and adds supreme deity ontology, manifesting three pairs of black-phoenix wings. Rhayhara is currently the only character who fits Arthitean Deity.",
+      "summary": "Deityhood spans Lesser / Low-Ranked, Greater / Mid-Ranked, High-Ranked, True and Outer ranks, with three through seven wing pairs respectively.",
       "source_canon": [
-        "The third and highest Arthitean level. Inherits both prior states (Arthitean and Archarthitean) and adds supreme deity ontology, manifesting three pairs of black-phoenix wings. Rhayhara is currently the only character who fits Arthitean Deity."
+        "Deityhood spans Lesser / Low-Ranked, Greater / Mid-Ranked, High-Ranked, True and Outer ranks, with three through seven wing pairs respectively.",
+        "Each higher rank adds the appropriate blessing, title, accomplishment, and standing requirements. Rhayhara is not the only deity; Dyvane and Qintara, for example, hold vested Outer titles."
       ],
-      "explanation": "Possesses three pairs (6 individual wings) of black-phoenix wings. Rhayhara's unique status: she simultaneously retains Archarthitean and Arthitean properties while commanding Arthitean Deity Factors One and Two.",
-      "formalization": [
-        "Arthitean_Deity = Archarthitean + Arthitean + Deity_State; Wings = 3_Pairs; Rhayhara = Unique"
-      ],
+      "explanation": "",
+      "formalization": [],
       "related_concepts": [],
       "related_characters": [
         "rhayhara"
@@ -1322,7 +1325,8 @@
         "site/data/new-canon.json:arthitean-states",
         "ANTIGRAVITY_CANON_UPDATE_APOSSIBLE_TOREN_ARTHITEAN_FACTORS.md"
       ],
-      "commonly_confused_with": "External gods (Arthitean Deity is the pinnacle of the Arthitean bloodline inheritance hierarchy)."
+      "commonly_confused_with": [],
+      "governing_reference": "/canon/deity-ranks/"
     },
     {
       "id": "black-phoenix-wings",
@@ -1330,21 +1334,21 @@
       "domain_key": "HIGHER_ONTOLOGY",
       "domain_name": "Higher Ontology, Species & World-Structure",
       "class": "Physical Ontostate Marker",
-      "summary": "The anatomical and spiritual black-phoenix wing system marking an Arthitean's ontoinheritance level: 1 pair for Arthiteans, 2 pairs for Archarthiteans, and 3 pairs for Arthitean Deities.",
+      "summary": "Retractable black-phoenix wing pairs mark status: 1 ordinary, 2 Archarthitean, 3 Lesser, 4 Greater, 5 High-Ranked, 6 True and 7 Outer.",
       "source_canon": [
-        "The anatomical and spiritual black-phoenix wing system marking an Arthitean's ontoinheritance level: 1 pair for Arthiteans, 2 pairs for Archarthiteans, and 3 pairs for Arthitean Deities."
+        "Retractable black-phoenix wing pairs mark status: 1 ordinary, 2 Archarthitean, 3 Lesser, 4 Greater, 5 High-Ranked, 6 True and 7 Outer.",
+        "Three pairs marks the Lesser / Low-Ranked tier specifically, not all deity ranks."
       ],
-      "explanation": "Feathers are composed of metaphysical dark flame and compressed unstressable force. Directly linked to flight, dimensional phasing, and power emission.",
-      "formalization": [
-        "Wing_Pairs(State) = { Arthitean: 1, Archarthitean: 2, Arthitean_Deity: 3 }"
-      ],
+      "explanation": "",
+      "formalization": [],
       "related_concepts": [],
       "related_characters": [],
       "source_occurrences": [
         "site/data/new-canon.json:arthitean-states",
         "ANTIGRAVITY_CANON_UPDATE_APOSSIBLE_TOREN_ARTHITEAN_FACTORS.md"
       ],
-      "commonly_confused_with": "Decorative wings (They are functional metaphysical organs)."
+      "commonly_confused_with": [],
+      "governing_reference": "/canon/deity-ranks/"
     },
     {
       "id": "holeisa",
@@ -1370,24 +1374,24 @@
     },
     {
       "id": "kafai-ranks",
-      "title": "Kafai Ranks",
+      "title": "Kafai & Mefuli Standing",
       "domain_key": "HIGHER_ONTOLOGY",
       "domain_name": "Higher Ontology, Species & World-Structure",
       "class": "Hierarchical Rank System",
-      "summary": "The ancient Arthitean martial, spiritual, and combat standing hierarchy, reversed and expanded to measure metaphysical prowess, unstressableness, and factor progression.",
+      "summary": "Kafai and applicable Mefuli standing help determine eligibility for live, domain-specific deity titles.",
       "source_canon": [
-        "The ancient Arthitean martial, spiritual, and combat standing hierarchy, reversed and expanded to measure metaphysical prowess, unstressableness, and factor progression."
+        "Kafai and applicable Mefuli standing help determine eligibility for live, domain-specific deity titles.",
+        "For a relevant title X, lower Kafai rank is better among same-sex holders of the requisite X blessing; lower Mefuli breaks same-Kafai standing. A favorable rank is not a substitute for the qualifying accomplishment, underlying status or legitimate vesting."
       ],
-      "explanation": "Structure is reversed and expanded: the lowest traditional rank becomes the highest meta-rank, reflecting mastery over recursive difficulty.",
-      "formalization": [
-        "Kafai_Rank(x) ∝ Meta_Mastery(Adversity)"
-      ],
+      "explanation": "",
+      "formalization": [],
       "related_concepts": [],
       "related_characters": [],
       "source_occurrences": [
         "Divine v144:sec-60"
       ],
-      "commonly_confused_with": "Conventional military ranks."
+      "commonly_confused_with": [],
+      "governing_reference": "/canon/deity-ranks/"
     },
     {
       "id": "ontoinheritance-law",
@@ -1395,21 +1399,21 @@
       "domain_key": "HIGHER_ONTOLOGY",
       "domain_name": "Higher Ontology, Species & World-Structure",
       "class": "Ontological Governance Law",
-      "summary": "The structural law stating that state advancement in Arthitean ontology is additive inheritance, not type replacement: A → (A+B) → (A+B+C).",
+      "summary": "Higher Arthitean status retains the qualifying lower-tier architecture and adds its own requirements.",
       "source_canon": [
-        "The structural law stating that state advancement in Arthitean ontology is additive inheritance, not type replacement: A → (A+B) → (A+B+C)."
+        "Higher Arthitean status retains the qualifying lower-tier architecture and adds its own requirements.",
+        "Apply additive inheritance across the full seven-tier ladder, not just the earlier three-state shorthand. Independently held lineage floors do not depend on the ancestor continuing to hold office."
       ],
-      "explanation": "A Deity of Arthiteans does not lose Archarthitean or Arthitean status; they irreducibly possess all three property-sets simultaneously.",
-      "formalization": [
-        "State_n ⊂ State_{n+1}; Property_Set(State_{n+1}) = Property_Set(State_n) ∪ New_Properties"
-      ],
+      "explanation": "",
+      "formalization": [],
       "related_concepts": [],
       "related_characters": [],
       "source_occurrences": [
         "site/data/new-canon.json:arthitean-states",
         "site/app.js:arthiteans()"
       ],
-      "commonly_confused_with": "State transformation or shedding of prior humanity/biology."
+      "commonly_confused_with": [],
+      "governing_reference": "/canon/deity-ranks/"
     },
     {
       "id": "living-concepts",

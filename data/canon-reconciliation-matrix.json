@@ -46,11 +46,7 @@
     },
     "ontostates_and_wings": {
       "hierarchy": "Arthitean ⊂ Archarthitean ⊂ Arthitean Deity (additive inheritance: A → (A+B) → (A+B+C)).",
-      "wing_rules": {
-        "arthitean": "1 pair of black-phoenix wings",
-        "archarthitean": "2 pairs of black-phoenix wings",
-        "arthitean_deity": "3 pairs of black-phoenix wings (Rhayhara is currently the only Arthitean Deity)"
-      },
+      "wing_rules": "Historical three-state shorthand superseded. The governing hierarchy includes five distinct deity tiers; see /canon/deity-ranks/.",
       "rhayhara_status": "Currently the sole living Arthitean Deity, retaining Archarthitean and Arthitean properties with 3 pairs of black-phoenix wings."
     },
     "scaling_and_metagovernance": {
@@ -67,5 +63,7 @@
       },
       "migration_policy": "Apossible and Toren supersede Lydrextent and Ultraarsayne for current scaling; Lydrextent/Arsayne retained historically in source texts and Rhayhara's legacy seal narrative."
     }
-  }
+  },
+  "governing_reference": "/canon/editorial-boundaries/",
+  "status": "Historical September 2026 audit; v65 supersedes direct conflicts."
 }
