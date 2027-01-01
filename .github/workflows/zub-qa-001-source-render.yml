@@ -24,7 +24,8 @@ concurrency:
 
 jobs:
   verify-zubaida-source-render:
-    runs-on: ubuntu-latest
+    # Match the live archive and publication runners supported by this Playwright release.
+    runs-on: ubuntu-24.04
     timeout-minutes: 18
     steps:
       - name: Checkout exact candidate
