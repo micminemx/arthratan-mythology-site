@@ -101,6 +101,20 @@ jobs:
 
       - name: Commit generated public corpus
         run: |
+          # Preserve the checked-in manifests if only the source stamp changed.
+          if git diff --quiet -- ai/corpus.jsonl ai/shards/ ai/README.md &&
+             python - <<'PY'
+          import json, pathlib, subprocess
+          for path in pathlib.Path('ai/entities').glob('*.json'):
+              old=json.loads(subprocess.check_output(['git','show','HEAD:'+path.as_posix()]))
+              new=json.loads(path.read_bytes())
+              for item in (old,new): item.pop('generated_from_commit',None)
+              if old!=new: raise SystemExit(1)
+          PY
+          then
+            echo 'AI records and entity evidence already current.'
+            exit 0
+          fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add ai/

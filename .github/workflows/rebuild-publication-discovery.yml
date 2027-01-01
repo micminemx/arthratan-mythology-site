@@ -1,6 +1,7 @@
 name: Rebuild publication discovery graph
 
 on:
+  workflow_dispatch:
   push:
     paths:
       - "myths/**"
@@ -30,9 +31,11 @@ jobs:
         run: python -m py_compile scripts/register-publication-graph.py scripts/generate-comprehensive-sitemap.py
 
       - name: Register typed Myth, Crossscaling, character and source relationships
+        if: github.event_name == 'workflow_dispatch'
         run: python scripts/register-publication-graph.py
 
       - name: Regenerate comprehensive sitemap
+        if: github.event_name == 'workflow_dispatch'
         run: python scripts/generate-comprehensive-sitemap.py
 
       - name: Verify canon boundary, reciprocal relations and exact evidence paths
@@ -143,6 +146,7 @@ jobs:
           PY
 
       - name: Commit regenerated discovery and evidence surfaces
+        if: github.event_name == 'workflow_dispatch'
         shell: bash
         run: |
           set -euo pipefail

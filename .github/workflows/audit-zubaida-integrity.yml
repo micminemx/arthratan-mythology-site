@@ -4,7 +4,7 @@ on:
     paths:
       - '.github/workflows/audit-zubaida-integrity.yml'
 permissions:
-  contents: write
+  contents: read
 jobs:
   audit:
     runs-on: ubuntu-latest
@@ -105,12 +105,12 @@ jobs:
             'preservation_status_remaining_source_files':status.get('remaining_source_files')
           }
           (root/'data/zubaida-integrity-audit.json').write_bytes((json.dumps(report,indent=2,ensure_ascii=False)+'\n').encode('utf-8'))
-      - name: Commit audit report
-        shell: bash
-        run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/zubaida-integrity-audit.json
-          git diff --cached --quiet && exit 0
-          git commit -m 'Record Zubaida integrity audit'
-          git push
+          if not report['source_layer_complete'] or not report['checks']['attachment_inventory_current']:
+              raise SystemExit('Source or attachment inventory no longer matches this edition')
+
+      - name: Retain verification for this revision
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: archive-integrity-${{ github.sha }}
+          path: data/zubaida-integrity-audit.json

@@ -114,7 +114,18 @@ jobs:
 
       - name: Commit generated search data and static page when changed
         run: |
-          if git diff --quiet -- data/quick-search.json data/search-index.json data/search-index-meta.json data/search-index-*.json search/index.html search/index.txt search/opensearch.xml; then
+          # Disregard provenance-only changes so publication doesn't race itself.
+          if git diff --quiet -- data/quick-search.json 'data/search-index-*.json' ':!data/search-index-meta.json' search/index.html search/index.txt search/opensearch.xml &&
+             python - <<'PY'
+          import json, pathlib, subprocess
+          for name in ('data/search-index.json','data/search-index-meta.json'):
+              old=json.loads(subprocess.check_output(['git','show','HEAD:'+name]))
+              new=json.loads(pathlib.Path(name).read_bytes())
+              for item in (old,new):
+                  item.get('meta',item).pop('generated_from_commit',None)
+              if old!=new: raise SystemExit(1)
+          PY
+          then
             echo 'Search corpus and static search surface already current.'
             exit 0
           fi

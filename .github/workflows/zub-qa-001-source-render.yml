@@ -40,6 +40,18 @@ jobs:
           npm install --no-save playwright@1.55.0
           npx playwright install chromium
 
+      - name: Wait for this archive revision on the custom domain
+        shell: bash
+        run: |
+          set -eu
+          for attempt in {1..50}; do
+            if curl -fsSL --max-time 10 "https://arthratanmythology.com/data/zubaida-index.json?rev=$GITHUB_SHA&attempt=$attempt" | cmp -s - data/zubaida-index.json; then
+              exit 0
+            fi
+            sleep 6
+          done
+          exit 1
+
       - name: Compare all 179 live rendered source panels to preserved source
         env:
           ZUB_QA_BASE_URL: https://arthratanmythology.com/

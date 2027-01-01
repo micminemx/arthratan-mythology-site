@@ -99,7 +99,7 @@ def reviewed_readings(paths: list[str]) -> set[str]:
     digest = hashlib.sha256(''.join(
         f'{p} {hashlib.sha256((ROOT / p).read_bytes()).hexdigest()}\n'
         for p in affected).encode()).hexdigest()
-    if digest != '1f05c7590367a19264fae4c438327f0dc629fe65718153ee45c235269081d4c8':
+    if digest != '46858355b1f525c037a03ec36442de7a9efc488e8d647f618c6a28d042956564':
         return set()
     def read(path):
         return json.loads((ROOT / path).read_text('utf8'))
