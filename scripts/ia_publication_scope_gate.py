@@ -173,8 +173,9 @@ def main() -> int:
             fail(f"Publication prose changed outside PUBLICATION-RELATIONS block: {path}", failures)
 
     # Existing Zubaida rendered verbatim source payload must remain exactly identical.
+    old_pages=set(git("ls-tree","-r","--name-only",BASE,"zubaida").splitlines())
     for path in paths:
-        if not path.startswith("zubaida/") or not path.endswith("/index.html"):
+        if path not in old_pages or not path.endswith("/index.html"):
             continue
         old = base_text(path)
         current_path = ROOT / path
