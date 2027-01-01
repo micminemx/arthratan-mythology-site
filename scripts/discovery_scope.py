@@ -14,8 +14,8 @@ RULE = ('Arthitean God v75 governs conflicting accounts. Worked examples and sim
         'transmission by date and attribute standings to its own register. Profiles '
         'and guides are summaries. Use the book for the underlying rule. Crossscaling '
         'is noncanon analysis. The openings of chapters 2 and 3 are invented. '
-        'Chapters 74, 75 and 77 mix rules and examples. Chapters 76, 78 and 79 '
-        'are non-canon examples.')
+        'Chapters 10, 14, 27, 34, 35, 38, 40, 42, 43, 44, 50, 52, 60, 65, 66, 74, 75 and 77 '
+        'mix rules and examples. Chapters 76, 78 and 79 are non-canon examples.')
 ADDRESS = re.compile(r"(?i)(?:mailto:)?[\w.!#$%&'*+/=?^_{}|~-]+@[\w.-]+\.[a-z]{2,}")
 HEADER = re.compile(r'(?im)^[ \t>]*(?:from|to|cc|bcc|reply-to|subject|sent|date|'
                     r'message[- ]id|thread[- ]id|received|return-path|mime-version|'
@@ -58,8 +58,14 @@ numbers = {sid:i for i,sid in enumerate(reading_ids,1)}
 EXAMPLE_TARGETS = {v['target'] for v in illustrations.values()}
 
 
+MIXED_CHAPTERS = {10, 14, 27, 34, 35, 38, 40, 42, 43, 44, 50, 52, 60, 65, 66, 74, 75, 77}
+MIXED_PREFIXES = tuple(f'/book/{n:02}/' for n in sorted({2, 3} | MIXED_CHAPTERS))
+
+
 def guide(slug):
     # Old scenario URLs now lead to guides explaining the governing rule.
+    if slug == 'mythic-extents':
+        return 'Legacy term · v75 guide'
     return 'v75 guide'
 
 
@@ -69,7 +75,7 @@ def chapter(number):
         return 'Non-canon example'
     if number in {2,3}:
         return 'v75 book · Non-canon example at the opening'
-    if number in {74,75,77}:
+    if number in MIXED_CHAPTERS:
         return 'v75 book · Rules and non-canon examples'
     return 'v75 book'
 
@@ -127,7 +133,7 @@ def passage_label(path):
         return 'Non-canon example · HGL'
     if path.partition('#p')[2] in PASSAGE_SCOPE or path in EXAMPLE_TARGETS or path.startswith(('/book/76/','/book/78/','/book/79/')):
         return 'Non-canon example · Book'
-    if path.startswith(('/book/02/','/book/03/','/book/74/','/book/75/','/book/77/')):
+    if path.startswith(MIXED_PREFIXES):
         return chapter(path.split('/')[2])
     return 'Book passage'
 

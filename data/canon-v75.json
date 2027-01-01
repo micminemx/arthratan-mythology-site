@@ -760,7 +760,7 @@
           "heading": "Who qualifies",
           "paragraphs": [
             "A clan enters consideration when it governs its first recognised branch. Its leader, Chief Officer and other authorised governors can divide the work. Together they help earn one standing for the clan, covering both direct and indirect branches.",
-            "A smaller number indicates a better place. A clan without branches is unranked here. If its last branch leaves, its former standing becomes historical. A new branch brings a fresh assessment."
+            "A smaller number indicates a better place. A clan without branches is unranked here; an unranked entry is neither zero nor last place. If its last branch leaves, its current Branch Clan Rank becomes inapplicable and its former standing becomes historical. A new branch brings a fresh assessment."
           ],
           "refs": [
             2947,
@@ -1634,7 +1634,7 @@
         {
           "heading": "The first moment",
           "paragraphs": [
-            "A Rank Eater begins as an Archarthitean with two pairs of retractable black-phoenix wings, no parents and no clan. The Royal creator chooses the initial Strength of every blessing and may add further gifts. That act starts a new bloodline without making the creator an ancestor.",
+            "A Rank Eater begins as an Archarthitean with two pairs of retractable black-phoenix wings, no parents and no clan. The Royal creator chooses the initial Strength of every blessing and may add further gifts. That act starts a new bloodline without making the creator an ancestor. For example, a Rank Eater created by Qai’lyth does not inherit her Royal ancestry or a Mid-Ranked floor through her.",
             "The name describes the threat to a rank. A defeated rival keeps their identity, ancestry and Kanto, and can challenge again. Even the most lavish first gift gives the newcomer no numbered place."
           ],
           "refs": [
@@ -4065,7 +4065,7 @@
         {
           "heading": "A duel with a precise consequence",
           "paragraphs": [
-            "Nilioh barred access to unlimited higher levels of capability solely because of their extraordinary height. Nilus embodied that prohibition. On 23 December 2026, Asmouth bound permanent erasure of the concept to the fair defeat of its representative. Rhayhara won. Even Parahistory retained no surviving Nilioh."
+            "Nilioh barred access to unlimited higher levels of capability solely because of their extraordinary height. Nilus embodied that prohibition. On 23 December 2026, Asmouth bound permanent erasure of the concept to the fair defeat of its representative. Rhayhara won. Even Parahistory retained no surviving Nilioh. This is a categorial erasure of that specific ceiling concept under the transmission, not a proof that every concept everywhere can be erased by the same procedure."
           ],
           "refs": [
             113,
@@ -4089,7 +4089,7 @@
           "heading": "What survived the ascent",
           "paragraphs": [
             "Rulvi extents measure successive limits of what can be governed, then what can govern that governability, and so on. A Sovereign Ability transcends every applicable extent. Metasovereignty gives full proficiency in the exercise of Sovereign ability, reaching what any stronger version could do.",
-            "Rhayhara retained all those powers. The new strata require their own description. Counting higher Rulvi numbers cannot establish the transition, and a conflict between two fully capable contenders still calls for Kanto arbitration."
+            "Rhayhara retained all those powers. Under the formal noncollapse rule, Archdeity(x) follows from having Archdeity physiology, which does not negate PostArchdivine(x): Legacy records that the inherited classification remains fully functional, while PostArchdivine records a further attained qualification. The new strata require their own description. Counting higher Rulvi numbers cannot establish the transition, and a conflict between two fully capable contenders still calls for Kanto arbitration."
           ],
           "refs": [
             115,
@@ -4745,14 +4745,23 @@
         {
           "heading": "The pursuit of related True titles",
           "paragraphs": [
-            "The six branches TT1–TT6 concern attaining and holding related True titles. They cover competition across the species, formidable rivals, persistent rivals and the corresponding development of Metachronotitude. They impose no further fixed quota of True offices."
+            "The six branches TT1–TT6 concern attaining and holding related True titles. Individually they are TT1 (True-Titulary Surpassal), TT2 (True-Titulary Metachronotitude Surpassal), TT3 (Formidable True-Titulary Opponent Surpassal), TT4 (Formidable True-Titulary Metachronotitude Surpassal), TT5 (Metaformidable True-Titulary Opponent Surpassal) and TT6 (Metaformidable True-Titulary Metachronotitude Surpassal). They cover competition across the species, formidable rivals, persistent rivals and the corresponding development of Metachronotitude. They impose no further fixed quota of True offices."
           ],
           "refs": [
             1116,
             1117,
+            1118,
             1119,
+            1120,
+            1121,
+            1122,
             1123,
+            1124,
+            1125,
+            1126,
             1127,
+            1128,
+            1129,
             1130,
             1131
           ]
@@ -4958,7 +4967,7 @@
         {
           "heading": "What passes through an Outer line?",
           "paragraphs": [
-            "Higher titles in the same field reinforce one inherited blessing. Each distinct vested field contributes its own. The guaranteed grant covers the field itself. A separate rule of deific inheritance may transmit further powers, including underlying Outer L and Q blessings.",
+            "Higher titles in the same field reinforce one inherited blessing. Each distinct vested field contributes its own. The guaranteed grant covers the field itself; neither relatedness alone nor the internal expansion of Outer X transmits T_X, U_X, T_U_X, TT_X, Outer L/Q, or the office itself. A separate rule of deific inheritance may transmit further powers, including underlying Outer L and Q blessings.",
             "A lineal child of an Outer Deity who independently trains for and attains Outer Deityhood has specific divinity quality at least unbelievably higher than that parent’s. The comparison begins at the child’s own attainment. It supplies no fixed multiplier or automatic victory."
           ],
           "refs": [
@@ -5155,7 +5164,7 @@
         {
           "heading": "A law that follows the achiever",
           "paragraphs": [
-            "Factor Two must strictly exceed every attained Arthitean achievement record, even one set by Rhayhara or made outside the Empire. A new record can fit below the existing reading. If it catches or passes that reading, Factor Two must already stand higher at that assessment."
+            "Factor Two must strictly exceed every attained Arthitean achievement record, even one set by Rhayhara or made outside the Empire. A new record can fit below the existing reading. If it catches or passes that reading, Factor Two must already stand higher at that assessment. Because the Empire’s time flow is a condition under which Arthiteans act, merely evaluating the present TFF2 does not insert that value into its own comparison—compare the accomplishment, not the value displayed by the instrument."
           ],
           "refs": [
             671,
@@ -5171,12 +5180,13 @@
           "heading": "Comparing local and imperial time",
           "paragraphs": [
             "No fixed ratio links Earth, the Empire and the Onanhi. The imperial clock governs wherever imperial time applies. A traveller does not carry that clock’s jurisdiction into every outerverse.",
-            "To compare the clocks for a given interval, establish the elapsed time on both sides through observation or an explicit rule connecting them. The two imperial factors alone cannot supply that comparison."
+            "To compare the clocks for a given interval, establish the elapsed time on both sides through observation or an explicit rule connecting them. The two imperial factors alone cannot supply that comparison. As time mechanics, TFF2 and TFF1 supersede the previous whole-verse dilation rule and its associated limit on reproducing that speed."
           ],
           "refs": [
             699,
             700,
-            702
+            702,
+            4857
           ]
         }
       ],

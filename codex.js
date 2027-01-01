@@ -230,11 +230,20 @@
   }
   const search=one('#q');
   if (!search) return;
-  const filter=one('#kind'), count=one('#result-count'), next=one('.more'), out=one('#records');
+  const filter=one('#kind'), statusFilter=one('#status-filter'), count=one('#result-count'), next=one('.more'), out=one('#records');
   const records=all('.record').map(node=>({
     node,t:fold(node.querySelector('h2').textContent),a:JSON.parse(node.dataset.aliases).map(fold),
-    b:fold(node.dataset.words+' '+node.querySelector('.snippet').textContent),cat:node.dataset.type
+    b:fold(node.dataset.words+' '+node.querySelector('.snippet').textContent),cat:node.dataset.type,
+    status:node.dataset.status||''
   }));
+  function matchStatus(status,chosen) {
+    if (!chosen) return true;
+    if (chosen==='canon') return /^(v75|CANON|canonical-narrative|SYSTEMIC_RULE|Profile with book sources)/i.test(status);
+    if (chosen==='transmission') return /^(Transmission|Zubaida)/i.test(status);
+    if (chosen==='legacy') return /(archive|Legacy|Historical|Earlier|Reference guide)/i.test(status);
+    if (chosen==='noncanon') return /(non-?canon|NON_CANON|noncanon)/i.test(status);
+    return true;
+  }
   let passages, revision=0, shown, matches=[], timer;
   function loadBook() {
     if (!passages) passages=Promise.all(['/data/book-v75.json','/data/passage-scope.json'].map(u=>fetch(u).then(r=>r.json()))).then(([{chapters},scope])=>{
@@ -284,15 +293,19 @@
     next.hidden=shown>=matches.length;
   }
   async function run() {
-    const id=++revision, value=search.value.trim(), q=fold(value), words=q.split(' '), cat=filter.value;
+    const id=++revision, value=search.value.trim(), q=fold(value), words=q.split(' '), cat=filter.value, st=statusFilter?statusFilter.value:'';
     const url=new URL(location.href);
-    for (const [k,v] of [['q',value],['type',cat]]) v?url.searchParams.set(k,v):url.searchParams.delete(k);
+    for (const [k,v] of [['q',value],['type',cat],['status',st]]) v?url.searchParams.set(k,v):url.searchParams.delete(k);
     history.replaceState(null,'',url);
-    let input=records.filter(r=>!cat || cat===r.cat);
+    let input=records.filter(r=>(!cat || cat===r.cat) && matchStatus(r.status,st));
     if (cat==='passages') {
-      count.textContent='Opening the book…';
-      try {input=await loadBook();}
-      catch {count.textContent='The book could not load. Open the book from the Library or try again.';passages=null;return;}
+      if (st && st!=='canon') {
+        input=[];
+      } else {
+        count.textContent='Opening the book…';
+        try {input=await loadBook();}
+        catch {count.textContent='The book could not load. Open the book from the Library or try again.';passages=null;return;}
+      }
     }
     if (id!==revision) return;
     matches=input.map(r=>[rank(r.t,r.a,r.b,q,words),r]).filter(([n])=>n)
@@ -307,6 +320,11 @@
   search.value=query.get('q')||query.get('s')||'';
   filter.value=query.get('type')||'';
   if(filter.selectedIndex<0) filter.selectedIndex=0;
+  if(statusFilter){
+    statusFilter.value=query.get('status')||'';
+    if(statusFilter.selectedIndex<0) statusFilter.selectedIndex=0;
+    statusFilter.onchange=run;
+  }
   search.oninput=()=>{clearTimeout(timer);timer=setTimeout(run,100);};
   search.form.onsubmit=e=>{e.preventDefault();clearTimeout(timer);run();};
   filter.onchange=run;

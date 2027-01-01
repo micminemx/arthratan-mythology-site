@@ -97,7 +97,7 @@
       "url": "/book/10/",
       "source": "data/book-v75.json",
       "title": "1. Global canon and the two Time Flow Factors",
-      "canon_status": "v75 book"
+      "canon_status": "v75 book · Rules and non-canon examples"
     },
     {
       "kind": "book",
@@ -129,7 +129,7 @@
       "url": "/book/14/",
       "source": "data/book-v75.json",
       "title": "5. Archarthiteanhood and persistent rivals",
-      "canon_status": "v75 book"
+      "canon_status": "v75 book · Rules and non-canon examples"
     },
     {
       "kind": "book",
@@ -233,7 +233,7 @@
       "url": "/book/27/",
       "source": "data/book-v75.json",
       "title": "11G. True-Titulary Surpassal",
-      "canon_status": "v75 book"
+      "canon_status": "v75 book · Rules and non-canon examples"
     },
     {
       "kind": "book",
@@ -289,7 +289,7 @@
       "url": "/book/34/",
       "source": "data/book-v75.json",
       "title": "18. Arantae Quest-Grade, Quest-Rank, Kafai/Mefuli Title-Gating, Title-Mining, and Progressive-Resistance System",
-      "canon_status": "v75 book"
+      "canon_status": "v75 book · Rules and non-canon examples"
     },
     {
       "kind": "book",
@@ -297,7 +297,7 @@
       "url": "/book/35/",
       "source": "data/book-v75.json",
       "title": "18A. v41 Quest Grade and Quest Rank Competitive System",
-      "canon_status": "v75 book"
+      "canon_status": "v75 book · Rules and non-canon examples"
     },
     {
       "kind": "book",
@@ -321,7 +321,7 @@
       "url": "/book/38/",
       "source": "data/book-v75.json",
       "title": "20A. Training more intensely to improve oneself",
-      "canon_status": "v75 book"
+      "canon_status": "v75 book · Rules and non-canon examples"
     },
     {
       "kind": "book",
@@ -337,7 +337,7 @@
       "url": "/book/40/",
       "source": "data/book-v75.json",
       "title": "22. OUTERVERSE CLAN TERRITORY, CONQUEST AND BLESSING-GROUND FERTILITY",
-      "canon_status": "v75 book"
+      "canon_status": "v75 book · Rules and non-canon examples"
     },
     {
       "kind": "book",
@@ -353,7 +353,7 @@
       "url": "/book/42/",
       "source": "data/book-v75.json",
       "title": "23A. THE BATTLE FOR KANTO: CLAN ASCENT, DECLINE, RETROLINEAL CHANGE AND IMPERIAL DEVELOPMENT",
-      "canon_status": "v75 book"
+      "canon_status": "v75 book · Rules and non-canon examples"
     },
     {
       "kind": "book",
@@ -361,7 +361,7 @@
       "url": "/book/43/",
       "source": "data/book-v75.json",
       "title": "23B. Rank Eaters and Royal Rank Tempering",
-      "canon_status": "v75 book"
+      "canon_status": "v75 book · Rules and non-canon examples"
     },
     {
       "kind": "book",
@@ -369,7 +369,7 @@
       "url": "/book/44/",
       "source": "data/book-v75.json",
       "title": "23C. Branch clans and Branch Clan Rank",
-      "canon_status": "v75 book"
+      "canon_status": "v75 book · Rules and non-canon examples"
     },
     {
       "kind": "book",
@@ -417,7 +417,7 @@
       "url": "/book/50/",
       "source": "data/book-v75.json",
       "title": "Appendix H. Exhaustive Arantae Quest Grades, Quest Rank, Kafai/Mefuli Title Gating, Title Mining, Progressive Resistance, and Quest-Ceiling Canon",
-      "canon_status": "v75 book"
+      "canon_status": "v75 book · Rules and non-canon examples"
     },
     {
       "kind": "book",
@@ -433,7 +433,7 @@
       "url": "/book/52/",
       "source": "data/book-v75.json",
       "title": "Appendix J. Exhaustive Hyperabnormable, Counterattributableness, Ultraabnormable, and Outer-Deity Implication Canon",
-      "canon_status": "v75 book"
+      "canon_status": "v75 book · Rules and non-canon examples"
     },
     {
       "kind": "book",
@@ -497,7 +497,7 @@
       "url": "/book/60/",
       "source": "data/book-v75.json",
       "title": "Appendix R — Astlethorn: imperial time, the transversal limit and Descender networks",
-      "canon_status": "v75 book"
+      "canon_status": "v75 book · Rules and non-canon examples"
     },
     {
       "kind": "book",
@@ -537,7 +537,7 @@
       "url": "/book/65/",
       "source": "data/book-v75.json",
       "title": "Appendix W — v53 Recursive Causal and Metacausal Non-Attributability",
-      "canon_status": "v75 book"
+      "canon_status": "v75 book · Rules and non-canon examples"
     },
     {
       "kind": "book",
@@ -545,7 +545,7 @@
       "url": "/book/66/",
       "source": "data/book-v75.json",
       "title": "Appendix X — v54 Governing Laws of Antirequirement: Azure, Violet, Temporal Rewrites and Three-Law Integration",
-      "canon_status": "v75 book"
+      "canon_status": "v75 book · Rules and non-canon examples"
     },
     {
       "kind": "book",
@@ -1001,7 +1001,7 @@
       "url": "/canon/mythic-extents/",
       "source": "data/canon-v75.json",
       "title": "Mythic feats & Hypertransscale",
-      "canon_status": "v75 guide"
+      "canon_status": "Legacy term · v75 guide"
     },
     {
       "kind": "canon",
@@ -10694,7 +10694,7 @@
       "key": "19fde8f7e92ec8da",
       "url": "/zubaida/19fde8f7e92ec8da/",
       "source": "sources/zubaida/19fde8f7e92ec8da.txt",
-      "title": "- Session 1 (Inzra's Technology): I drew Inzra (keeping her…",
+      "title": "Hand-drawn comic pages: Inzra and Annaris (4 missing attachments)",
       "canon_status": "Transmission · 2026-08-08",
       "source_date": "2026-08-08",
       "reading_number": 46
@@ -11054,7 +11054,7 @@
       "key": "1a00ae913ff3fa38",
       "url": "/zubaida/1a00ae913ff3fa38/",
       "source": "sources/zubaida/1a00ae913ff3fa38.txt",
-      "title": "Session One: The Blueprint of the Archmale and the $\\Gamma^M_1$…",
+      "title": "Session One: The Blueprint of the Archmale and the Γ^M_1…",
       "canon_status": "Transmission · 2026-08-16",
       "source_date": "2026-08-16",
       "reading_number": 10
@@ -11690,5 +11690,5 @@
       "reading_number": 175
     }
   ],
-  "scope_note": "Arthitean God v75 governs conflicting accounts. Worked examples and simulations illustrate rules. Do not report their outcomes as historical events. Cite a transmission by date and attribute standings to its own register. Profiles and guides are summaries. Use the book for the underlying rule. Crossscaling is noncanon analysis. The openings of chapters 2 and 3 are invented. Chapters 74, 75 and 77 mix rules and examples. Chapters 76, 78 and 79 are non-canon examples."
+  "scope_note": "Arthitean God v75 governs conflicting accounts. Worked examples and simulations illustrate rules. Do not report their outcomes as historical events. Cite a transmission by date and attribute standings to its own register. Profiles and guides are summaries. Use the book for the underlying rule. Crossscaling is noncanon analysis. The openings of chapters 2 and 3 are invented. Chapters 10, 14, 27, 34, 35, 38, 40, 42, 43, 44, 50, 52, 60, 65, 66, 74, 75 and 77 mix rules and examples. Chapters 76, 78 and 79 are non-canon examples."
 }

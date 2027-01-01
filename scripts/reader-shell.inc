@@ -33,7 +33,7 @@
 <div class="main-wrap">
 <header class="topbar"><button aria-label="Open navigation" class="menu-btn" id="openNav">☰</button><div class="breadcrumbs" id="crumbs">Sanctuary</div><div class="top-actions"><button class="ghost art-mini-action" id="shareBtn"><img alt="" src="assets/art/chibi-search.webp"/>Copy view link</button></div></header>
 <main id="main" tabindex="-1"><p>Opening the reader… <a href="/library/">Browse the library</a></p></main>
-<footer><span>The Arthitean Codex · living visual canon</span><span>Arthitean God v75</span> · <a href="/masterpages/">Masterpages</a> · <a href="/concepts/">Concepts</a> · <a href="/404.html" style="opacity:0.7">404 Specification</a></footer>
+<footer><span>The Arthitean Codex · living visual canon</span><span>Arthitean God v75</span> · <a href="/masterpages/">Masterpages</a> · <a href="/concepts/">Concepts</a></footer>
 </div>
 </div>
 <div aria-live="polite" id="toast" role="status"></div>

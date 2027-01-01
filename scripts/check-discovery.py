@@ -58,7 +58,7 @@ def verify_rows(rows, key, status='canon_status', *, site=False, ai=False):
         assert index[url][status] == ds.profile(item), url
     assert index['/characters/kartus-vaeloria/'][status] == 'Archive profile'
     for guide in ds.load('canon-v75.json')['sections']:
-        assert index[guide['route']][status] == 'v75 guide', guide['id']
+        assert index[guide['route']][status] == ds.guide(guide['slug']), guide['id']
     for ident, date in ds.dates.items():
         row = index['/zubaida/' + ident + '/']
         assert row[status] == 'Transmission · ' + date
@@ -71,7 +71,7 @@ def verify_rows(rows, key, status='canon_status', *, site=False, ai=False):
                 assert label == 'Non-canon example'
             elif number in (2, 3):
                 assert 'Non-canon example at the opening' in label
-            elif number in (74, 75, 77):
+            elif number in ds.MIXED_CHAPTERS:
                 assert 'Rules and non-canon examples' in label
             else:
                 assert label == 'v75 book'

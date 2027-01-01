@@ -60,10 +60,18 @@ quick.extend([[t,path,ds.passage_label(path),[]] for t,path,_ in json.loads((DAT
 ds.require_public(json.dumps(quick,ensure_ascii=False))
 (DATA/'quick-search.json').write_text(json.dumps(quick,ensure_ascii=False,separators=(',',':')),encoding='utf8')
 intro=hero('Discovery','Search the Codex','Look up a name, a clan or a rule. Choose full book text to find the exact passage in Arthitean God v75.','archive-scholars')
+status_options = [
+    '<option value="">All statuses</option>',
+    '<option value="canon">Current canon (v75)</option>',
+    '<option value="transmission">Dated transmissions</option>',
+    '<option value="legacy">Legacy archives</option>',
+    '<option value="noncanon">Non-canon examples &amp; analysis</option>',
+]
 body=f'''<main id="results">{intro}<div class="wide room">
 <form class="tools" role="search" method="get" action="/search/">
 <input id="q" name="q" type="search" placeholder="Try Branch Clan Rank, Rhayhara or Kanto" aria-label="Words to find">
-<select id="kind" name="type" aria-label="Collection">{''.join(options)}</select><button type="submit">Search</button></form>
+<select id="kind" name="type" aria-label="Collection">{''.join(options)}</select>
+<select id="status-filter" name="status" aria-label="Canon status">{''.join(status_options)}</select><button type="submit">Search</button></form>
 <p id="result-count" role="status">{len(records):,} records</p>
 <a id="deep" href="/book/" hidden>Search inside the book →</a>
 <noscript>JavaScript is optional. All {len(records)} records are present below. Use Find in your browser to search the list.</noscript>

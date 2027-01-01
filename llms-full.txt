@@ -2,7 +2,7 @@
 
 ## Reading scope
 
-Arthitean God v75 governs conflicting accounts. Worked examples and simulations illustrate rules. Do not report their outcomes as historical events. Cite a transmission by date and attribute standings to its own register. Profiles and guides are summaries. Use the book for the underlying rule. Crossscaling is noncanon analysis. The openings of chapters 2 and 3 are invented. Chapters 74, 75 and 77 mix rules and examples. Chapters 76, 78 and 79 are non-canon examples.
+Arthitean God v75 governs conflicting accounts. Worked examples and simulations illustrate rules. Do not report their outcomes as historical events. Cite a transmission by date and attribute standings to its own register. Profiles and guides are summaries. Use the book for the underlying rule. Crossscaling is noncanon analysis. The openings of chapters 2 and 3 are invented. Chapters 10, 14, 27, 34, 35, 38, 40, 42, 43, 44, 50, 52, 60, 65, 66, 74, 75 and 77 mix rules and examples. Chapters 76, 78 and 79 are non-canon examples.
 
 - [Numbered chapters](https://arthratanmythology.com/ai/shards/book.jsonl)
 - [Source roles and canonical pages](https://arthratanmythology.com/data/static-route-manifest.json)
@@ -33,7 +33,7 @@ Arthitean God v75 governs conflicting accounts. Worked examples and simulations 
 - [Kanto, Masokanto & Gilokanto](https://arthratanmythology.com/canon/kanto/) · v75 guide · When two Sovereign beings want mutually exclusive outcomes, the contest turns on the Kanto each brings to that particular outcome.
 - [Dukra and personal character](https://arthratanmythology.com/canon/dukra/) · v75 guide · The word Dukra means “badassly holy”. Arthiteans use it to describe qualities of a person, from their manner of speaking to their presence in battle.
 - [Outerprodigyhood & Transprodigyhood](https://arthratanmythology.com/canon/prodigyhood/) · v75 guide · Outerprodigyhood develops the capacity to surpass future accomplishments and resist future threats. Transprodigyhood changes how those capacities develop.
-- [Mythic feats & Hypertransscale](https://arthratanmythology.com/canon/mythic-extents/) · v75 guide · The historical Mythic test concerns a feat that surpasses even the power that produced it. Hypertransscale measures a specified property of that feat.
+- [Mythic feats & Hypertransscale](https://arthratanmythology.com/canon/mythic-extents/) · Legacy term · v75 guide · The historical Mythic test concerns a feat that surpasses even the power that produced it. Hypertransscale measures a specified property of that feat.
 - [How to read the records](https://arthratanmythology.com/canon/editorial-boundaries/) · v75 guide · Use the numbered references to check a rule in its original context and trace changes in terminology.
 
 ## Worlds

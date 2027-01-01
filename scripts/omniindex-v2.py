@@ -126,7 +126,7 @@ def production_html(root: Path) -> list[Path]:
     out = []
     for path in root.rglob("*.html"):
         rel = path.relative_to(root)
-        if any(part in EXCLUDED_DIRS for part in rel.parts):
+        if any(part in EXCLUDED_DIRS for part in rel.parts) or rel.as_posix() == "404.html":
             continue
         out.append(path)
     return sorted(out)

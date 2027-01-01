@@ -1,7 +1,7 @@
 # Arthitean Codex unified search index
 # 1424 records; JavaScript not required
 # Format: title | type | canon_status | route | aliases | source/data path
-# Canonical site: https://arthratanmythology.com/ · Arthitean God v75 governs conflicting accounts. Worked examples and simulations illustrate rules. Do not report their outcomes as historical events. Cite a transmission by date and attribute standings to its own register. Profiles and guides are summaries. Use the book for the underlying rule. Crossscaling is noncanon analysis. The openings of chapters 2 and 3 are invented. Chapters 74, 75 and 77 mix rules and examples. Chapters 76, 78 and 79 are non-canon examples.
+# Canonical site: https://arthratanmythology.com/ · Arthitean God v75 governs conflicting accounts. Worked examples and simulations illustrate rules. Do not report their outcomes as historical events. Cite a transmission by date and attribute standings to its own register. Profiles and guides are summaries. Use the book for the underlying rule. Crossscaling is noncanon analysis. The openings of chapters 2 and 3 are invented. Chapters 10, 14, 27, 34, 35, 38, 40, 42, 43, 44, 50, 52, 60, 65, 66, 74, 75 and 77 mix rules and examples. Chapters 76, 78 and 79 are non-canon examples.
 
 A first walk through the Empire | living-canon | v75 guide | /canon/first-steps/ | start here; beginner; introduction; reading guide; Foundations | /data/canon-v75.json
 Ajelmut | living-canon | v75 guide | /canon/ajelmut/ | Ajelmut clan; Kronz Ajelmut; forge deities; mystical equipment; adaptive growth; Clans | /data/canon-v75.json
@@ -34,7 +34,7 @@ Lesser and Greater Deities | living-canon | v75 guide | /canon/low-and-mid-deiti
 Linaele Zolfer | living-canon | v75 guide | /canon/linaele-zolfer/ | Linaele; Zolfer; Forge Goddess; Adaptive armour; Mystical artefacts; People | /data/canon-v75.json
 Mefuli | living-canon | v75 guide | /canon/mefuli/ | Mefuli Rank; Five trials; Mefuli challenge; Battle; Rank exchange; Personal advancement; Quests | /data/canon-v75.json
 Metacompeting | living-canon | v75 guide | /canon/metacompeting/ | Metacompeting; Hypercompetitiveness; Metaconscientiousness; H1; H2; H3; Rank Eaters | /data/canon-v75.json
-Mythic feats & Hypertransscale | living-canon | v75 guide | /canon/mythic-extents/ | Divinity Extent; Hypertransscaler-X-Extent; Mythic Feat Extent; Performance Factors; PF1; PF2; Foundations | /data/canon-v75.json
+Mythic feats & Hypertransscale | living-canon | Legacy term · v75 guide | /canon/mythic-extents/ | Divinity Extent; Hypertransscaler-X-Extent; Mythic Feat Extent; Performance Factors; PF1; PF2; Foundations | /data/canon-v75.json
 Orotus | living-canon | v75 guide | /canon/orotus/ | Divine beast; Black phoenix; Kafai; Mefuli; Personal standings; People | /data/canon-v75.json
 Outclimbing Climbers | living-canon | v75 guide | /canon/outclimbing-climbers/ | Climbers; Outer Goddess of Outclimbing Climbers; Outer God of Outclimbing Climbers; Forced relocation; Pursuit; Quests | /data/canon-v75.json
 Outer Deityhood & Paraage | living-canon | v75 guide | /canon/outer-deity/ | Ultraabnormable; counterattributableness; Outerabnormalness; Paraage Factor One; Deityhood | /data/canon-v75.json
@@ -528,7 +528,7 @@ Ultralearning | concept | Reference guide | /masterpages/ultralearning/ |  | /da
 Ω_H / Hyperomega — Minor-hypercategory saturation bound | concept | HGL archive | /hgl/ | Ω_H / Hyperomega | /data/hgl-glossary.json
 □ — Stage-relative biological necessity | concept | HGL archive | /hgl/ | □ | /data/hgl-glossary.json
 ◇ — Stage-relative biological possibility | concept | HGL archive | /hgl/ | ◇ | /data/hgl-glossary.json
-1. Global canon and the two Time Flow Factors | book | v75 book | /book/10/ |  | /data/book-v75.json
+1. Global canon and the two Time Flow Factors | book | v75 book · Rules and non-canon examples | /book/10/ |  | /data/book-v75.json
 10. Greater Arthitean Deityhood: recursion in nature-quality | book | v75 book | /book/19/ |  | /data/book-v75.json
 11. Strength and nature-quality: how the two recursions interact | book | v75 book | /book/20/ |  | /data/book-v75.json
 11A. v41 Higher-Tier Propagation of the Archarthitean Hexabranch | book | v75 book | /book/21/ |  | /data/book-v75.json
@@ -537,32 +537,32 @@ Ultralearning | concept | Reference guide | /masterpages/ultralearning/ |  | /da
 11D. Outer Deityhood: the L1–L12 and Q1–Q12 branches | book | v75 book | /book/24/ |  | /data/book-v75.json
 11E. Divinity Irrelevancy in Arthitean Outer Deityhood | book | v75 book | /book/25/ |  | /data/book-v75.json
 11F. What a True title creates | book | v75 book | /book/26/ |  | /data/book-v75.json
-11G. True-Titulary Surpassal | book | v75 book | /book/27/ |  | /data/book-v75.json
+11G. True-Titulary Surpassal | book | v75 book · Rules and non-canon examples | /book/27/ |  | /data/book-v75.json
 13. Deific Inheritance and Lineage Escalation | book | v75 book | /book/28/ |  | /data/book-v75.json
 13A. v41 Immovable Deity-Titulineage Rewrite Law | book | v75 book | /book/29/ |  | /data/book-v75.json
 14. Fair Competitive Succession and Ascensive Transfer | book | v75 book | /book/30/ |  | /data/book-v75.json
 15. Rhayhara, Qintara, Dyvane, and the Founder System | book | v75 book | /book/31/ |  | /data/book-v75.json
 16. Onanhi Realm and Shae'ro | book | v75 book | /book/32/ |  | /data/book-v75.json
 17. Final Hierarchy and Canon Summary | book | v75 book | /book/33/ |  | /data/book-v75.json
-18. Arantae Quest-Grade, Quest-Rank, Kafai/Mefuli Title-Gating, Title-Mining, and Progressive-Resistance System | book | v75 book | /book/34/ |  | /data/book-v75.json
-18A. v41 Quest Grade and Quest Rank Competitive System | book | v75 book | /book/35/ |  | /data/book-v75.json
+18. Arantae Quest-Grade, Quest-Rank, Kafai/Mefuli Title-Gating, Title-Mining, and Progressive-Resistance System | book | v75 book · Rules and non-canon examples | /book/34/ |  | /data/book-v75.json
+18A. v41 Quest Grade and Quest Rank Competitive System | book | v75 book · Rules and non-canon examples | /book/35/ |  | /data/book-v75.json
 19. The polyouterversal Empire: Vanguard, ascension, avatars and relative rank | book | v75 book | /book/36/ |  | /data/book-v75.json
 2. Fate, Hyperfateability, Fateboundless, Ultraexpectation, Para-expectation, Transconceptuality, and Trans-expectation Structure | book | v75 book | /book/11/ |  | /data/book-v75.json
 20. v41 Amero Position-Standardized Causal-Merit Architecture, Velocity, Acceleration, Outer Titles, and Lineage Consequences | book | v75 book | /book/37/ |  | /data/book-v75.json
-20A. Training more intensely to improve oneself | book | v75 book | /book/38/ |  | /data/book-v75.json
+20A. Training more intensely to improve oneself | book | v75 book · Rules and non-canon examples | /book/38/ |  | /data/book-v75.json
 21. Forge Deities and the Ajelmut and Zolfer Clans | book | v75 book | /book/39/ |  | /data/book-v75.json
-22. OUTERVERSE CLAN TERRITORY, CONQUEST AND BLESSING-GROUND FERTILITY | book | v75 book | /book/40/ |  | /data/book-v75.json
+22. OUTERVERSE CLAN TERRITORY, CONQUEST AND BLESSING-GROUND FERTILITY | book | v75 book · Rules and non-canon examples | /book/40/ |  | /data/book-v75.json
 23. CONQUEST RANK COMPETITION, CLAN DEVELOPMENT AND THREE-LAW INTERACTIONS | book | v75 book | /book/41/ |  | /data/book-v75.json
-23A. THE BATTLE FOR KANTO: CLAN ASCENT, DECLINE, RETROLINEAL CHANGE AND IMPERIAL DEVELOPMENT | book | v75 book | /book/42/ |  | /data/book-v75.json
-23B. Rank Eaters and Royal Rank Tempering | book | v75 book | /book/43/ |  | /data/book-v75.json
-23C. Branch clans and Branch Clan Rank | book | v75 book | /book/44/ |  | /data/book-v75.json
+23A. THE BATTLE FOR KANTO: CLAN ASCENT, DECLINE, RETROLINEAL CHANGE AND IMPERIAL DEVELOPMENT | book | v75 book · Rules and non-canon examples | /book/42/ |  | /data/book-v75.json
+23B. Rank Eaters and Royal Rank Tempering | book | v75 book · Rules and non-canon examples | /book/43/ |  | /data/book-v75.json
+23C. Branch clans and Branch Clan Rank | book | v75 book · Rules and non-canon examples | /book/44/ |  | /data/book-v75.json
 24. The Amniverses, Descenders and the outerverse network | book | v75 book | /book/45/ |  | /data/book-v75.json
 25. Abyssal danger: what can be lost, and on what scale? | book | v75 book | /book/46/ |  | /data/book-v75.json
 26. Bloodline Blessings across the Abyssal campaign | book | v75 book | /book/47/ |  | /data/book-v75.json
 27. Complete conquest, recovery of every abducted Arthitean and the resulting Empire | book | v75 book | /book/48/ |  | /data/book-v75.json
 3. Aptitude, Hyperchronotitude and the history of a capacity | book | v75 book | /book/12/ |  | /data/book-v75.json
 4. Bloodline Blessing Strength, nature-quality and pressure | book | v75 book | /book/13/ |  | /data/book-v75.json
-5. Archarthiteanhood and persistent rivals | book | v75 book | /book/14/ |  | /data/book-v75.json
+5. Archarthiteanhood and persistent rivals | book | v75 book · Rules and non-canon examples | /book/14/ |  | /data/book-v75.json
 6. Archarthitean Qualification, Inheritance, Quality, and Aptitude Modes | book | v75 book | /book/15/ |  | /data/book-v75.json
 7. Domain Examples and Major Archarthiteans | book | v75 book | /book/16/ |  | /data/book-v75.json
 8. Low- and Mid-Ranked Deityhood: the L and G branches | book | v75 book | /book/17/ |  | /data/book-v75.json
@@ -580,22 +580,22 @@ Appendix AH. The Empty Ferry | book | Non-canon example | /book/76/ |  | /data/b
 Appendix AI. One pair of wings | book | v75 book · Rules and non-canon examples | /book/77/ |  | /data/book-v75.json
 Appendix AJ. The place that stayed the same | book | Non-canon example | /book/78/ |  | /data/book-v75.json
 Appendix AK. The handover at Salth | book | Non-canon example | /book/79/ |  | /data/book-v75.json
-Appendix H. Exhaustive Arantae Quest Grades, Quest Rank, Kafai/Mefuli Title Gating, Title Mining, Progressive Resistance, and Quest-Ceiling Canon | book | v75 book | /book/50/ |  | /data/book-v75.json
+Appendix H. Exhaustive Arantae Quest Grades, Quest Rank, Kafai/Mefuli Title Gating, Title Mining, Progressive Resistance, and Quest-Ceiling Canon | book | v75 book · Rules and non-canon examples | /book/50/ |  | /data/book-v75.json
 Appendix I. Exhaustive Kafai/Mefuli Title Qualification, Maintenance, Vacancy, Quest Vesting, and Rank-Displacement Canon | book | v75 book | /book/51/ |  | /data/book-v75.json
-Appendix J. Exhaustive Hyperabnormable, Counterattributableness, Ultraabnormable, and Outer-Deity Implication Canon | book | v75 book | /book/52/ |  | /data/book-v75.json
+Appendix J. Exhaustive Hyperabnormable, Counterattributableness, Ultraabnormable, and Outer-Deity Implication Canon | book | v75 book · Rules and non-canon examples | /book/52/ |  | /data/book-v75.json
 Appendix K. Exhaustive Polyouterversal Empire, Outerversal Vanguard, Avatar, Rank, and Velocity Canon | book | v75 book | /book/53/ |  | /data/book-v75.json
 Appendix L. Exhaustive Immovable Deity-Titulineage Rewrite Canon | book | v75 book | /book/54/ |  | /data/book-v75.json
 Appendix M. Exhaustive Amero Causal-Merit, Velocity, Acceleration, Outer-Title, and Titulineage Canon | book | v75 book | /book/55/ |  | /data/book-v75.json
 Appendix N. How the four reward categories work at each rank | book | v75 book | /book/57/ |  | /data/book-v75.json
 Appendix O. Bloodline Hypersystem Blessings and four-category recursion | book | v75 book | /book/58/ |  | /data/book-v75.json
 Appendix P. Astlethorn: conditions, campaigns and rewards | book | v75 book | /book/59/ |  | /data/book-v75.json
-Appendix R — Astlethorn: imperial time, the transversal limit and Descender networks | book | v75 book | /book/60/ |  | /data/book-v75.json
+Appendix R — Astlethorn: imperial time, the transversal limit and Descender networks | book | v75 book · Rules and non-canon examples | /book/60/ |  | /data/book-v75.json
 Appendix S — v51 Governing Canon: Blessing Indivisibleness, Causal Systems, and Color Packages | book | v75 book | /book/61/ |  | /data/book-v75.json
 Appendix T — v51 Controlling Astlethorn and Outerverse Canon | book | v75 book | /book/62/ |  | /data/book-v75.json
 Appendix U — Worked causal audits and exhaustive interaction cases | book | v75 book | /book/63/ |  | /data/book-v75.json
 Appendix V — v52 Governing Law of Bloodline Blessing Antiredundancy | book | v75 book | /book/64/ |  | /data/book-v75.json
-Appendix W — v53 Recursive Causal and Metacausal Non-Attributability | book | v75 book | /book/65/ |  | /data/book-v75.json
-Appendix X — v54 Governing Laws of Antirequirement: Azure, Violet, Temporal Rewrites and Three-Law Integration | book | v75 book | /book/66/ |  | /data/book-v75.json
+Appendix W — v53 Recursive Causal and Metacausal Non-Attributability | book | v75 book · Rules and non-canon examples | /book/65/ |  | /data/book-v75.json
+Appendix X — v54 Governing Laws of Antirequirement: Azure, Violet, Temporal Rewrites and Three-Law Integration | book | v75 book · Rules and non-canon examples | /book/66/ |  | /data/book-v75.json
 Appendix Y — v55 Controlling Conquest-Clan System, Violet Fertility and Three-Law Implications | book | v75 book | /book/67/ |  | /data/book-v75.json
 Appendix Z — Apex Fertile conquest, merit records, metarecords and lineage | book | v75 book | /book/68/ |  | /data/book-v75.json
 ARTHITEAN GOD v75 | book | v75 book | /book/01/ |  | /data/book-v75.json

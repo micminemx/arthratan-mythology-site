@@ -17,10 +17,14 @@
 </div></header><main id="content" class="wide legacy">
     <h1>Hypergendered Logic source archive</h1>
 <p class="notice"><a class="" href="/canon/">Read the current canon where the archive differs →</a></p>
-    <p class="panel">Hypergendered Logic (HGL) is preserved as 293 source pages. This static page gives search engines, AI retrieval systems, accessibility tools and non-JavaScript browsers a direct entry point to the complete preserved corpus.</p>
-    <p><a href="/data/hgl-pages.json">Complete structured HGL preserved page dataset</a> · <a href="/#hgl">Open the interactive HGL reader</a> · <a href="/crawl/">Return to the crawlable corpus index</a></p>
+    <p class="panel">Hypergendered Logic (HGL) is an archived formal logic system in the Arthitean Codex exploring gender-indexed predicates, relations, and inference rules across 293 preserved source pages. See <a href="/canon/editorial-boundaries/">Editorial Boundaries</a> for how this historical archive relates to current v75 canon.</p>
+    <p><a href="/data/hgl-pages.json">Complete structured HGL preserved page dataset</a> · <a href="/#hgl">Open the interactive HGL reader</a> · <a href="/canon/editorial-boundaries/">Editorial boundaries</a> · <a href="/crawl/">Return to the crawlable corpus index</a></p>
+    <div class="wiki-find" role="search">
+      <input id="hgl-filter" type="search" placeholder="Filter by page number (e.g. 42, 120, 293)" aria-label="Filter HGL pages">
+      <output id="hgl-count" aria-live="polite">293 of 293</output>
+    </div>
     <h2>All 293 Preserved HGL Pages</h2>
-    <ol>
+    <ol id="hgl-pages" class="hgl-list">
       <li><a href="/hgl/001/">Hypergendered Logic — Page 1</a></li>
       <li><a href="/hgl/002/">Hypergendered Logic — Page 2</a></li>
       <li><a href="/hgl/003/">Hypergendered Logic — Page 3</a></li>
@@ -315,5 +319,6 @@
       <li><a href="/hgl/292/">Hypergendered Logic — Page 292</a></li>
       <li><a href="/hgl/293/">Hypergendered Logic — Page 293</a></li>
     </ol>
+    <script>(()=>{const q=document.getElementById('hgl-filter'),out=document.getElementById('hgl-count'),items=[...document.querySelectorAll('#hgl-pages li')];if(!q||!items.length)return;const apply=()=>{const t=q.value.trim().toLowerCase();let n=0;for(const li of items){const show=!t||li.textContent.toLowerCase().includes(t);li.hidden=!show;if(show)n++;}out.textContent=n+' of '+items.length;};q.addEventListener('input',apply);})();</script>
   </main><footer class="foot75"><div class="wide"><a class="brand75" href="/"><img width="40" height="38" src="/crest.svg" alt="">Arthitean Codex</a>
 <nav aria-label="More places"><a href="/search/">Search</a><a href="/book/">The book</a><a href="/#index">A–Z index</a><a href="/zubaida/">Zubaida transmissions</a><a href="/crawl/">Source index</a><a href="#top">Back to top ↑</a></nav></div></footer></body></html>

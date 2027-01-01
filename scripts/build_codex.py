@@ -90,9 +90,14 @@ def emit(url,*args,**kwargs):
     write(url.strip('/')+'/index.html' if url!='/' else 'index.html',page(url,*args,**kwargs))
 
 
+MIXED_CHAPTERS = (2, 3, 10, 14, 27, 34, 35, 38, 40, 42, 43, 44, 50, 52, 60, 65, 66, 74, 75, 77)
+NONCANON_CHAPTERS = (76, 78, 79)
+
+
 def hero(label,title,desc,scene,above=''):
+    desc_html = f'<p>{e(desc)}</p>' if desc else ''
     return f'''<div class="banner" style="--scene:url({art(scene)})"><div class="wide">{above}<span class="kicker">{e(label)}</span>
-<h1>{e(title)}</h1><p>{e(desc)}</p></div></div>'''
+<h1>{e(title)}</h1>{desc_html}</div></div>'''
 
 
 def picture(path,name,scene,caption):
@@ -165,9 +170,11 @@ def book_pages():
     def block_html(block, in_cell=False):
         if block[0]=='image':
             name=block[1]
-            subject='men' if name=='image4.png' else 'women'
+            is_male = (name=='image4.png')
+            plate_num = 1 if is_male else 2
+            subject = 'male' if is_male else 'female'
             path='/assets/book/'+name
-            return f'<figure><a href="{path}"><img loading="lazy" alt="Illustrated comparison of human and Arthitean {subject}" src="{path}"></a><figcaption>Open the full illustration</figcaption></figure>'
+            return f'<figure><a href="{path}"><img loading="lazy" alt="Illustrated comparison of human and Arthitean {subject} baselines" src="{path}"></a><figcaption>Plate {plate_num}. Comparative anatomy: human and Arthitean {subject} baselines (open full resolution).</figcaption></figure>'
         if block[0]=='table':
             rows=[]
             for i,r in enumerate(block[1]):
@@ -180,7 +187,9 @@ def book_pages():
             return f'<div class="scrolltable" role="region" aria-labelledby="{nearest}" tabindex="0"><table>'+''.join(rows)+'</table></div>'
         n,style,runs=block
         words=''.join(t for t,_,_ in runs)
-        if 23<=n<=39 or n==47 or 7874<=n<8292 or n>=8839 or case_name.search(words) or re.match(r'(?i)^(invented example|worked example|illustrative case|hypothetical case)',words):
+        if (23<=n<=39 or n==47 or 7874<=n<8292 or n>=8839 or case_name.search(words)
+                or re.match(r'(?i)^(invented example|worked example|illustrative case|hypothetical case|example\s*[-—:.])',words)
+                or re.search(r'(?i)\b(?:fictional minor branch|invented challenger)\b',words)):
             cues[n]='Non-canon example'
         elif 7281<=n<=7294 or re.search(r'(?i)\bin (?:this|the) simulation\b',words):
             cues[n]='Simulation'
@@ -207,10 +216,10 @@ def book_pages():
                 description=t[:174].rsplit(' ',1)[0]+('…' if len(t)>174 else '')
         title=c['title']
         scope='Arthitean God v75   ·   1 January 2027'
-        if i in (76,78,79):
+        if i in NONCANON_CHAPTERS:
             scope='Non-canon example · This is a teaching case. Its events, appointments and results do not establish imperial history.'
             description=scope
-        elif i in (2,3,43,74,75,77):
+        elif i in MIXED_CHAPTERS:
             scope='Rules and non-canon examples · Imagined contests, appointments and simulations illustrate the rules. Their results apply only to the exercise.'
             description=scope
         header=hero(f'Book  /  {i:02} of {len(ch)}',title,scope,'archive-scholars')
@@ -223,12 +232,14 @@ def book_pages():
                 nearest='p'+str(b[0])
             segments.append(block_html(b))
         content=''.join(segments)
-        if i not in (76,78,79):
+        content=re.sub(r'(<figure>.*?</figure>\s*<figure>.*?</figure>)',r'<div class="plate-pair">\1</div>',content,flags=re.S)
+        if i not in NONCANON_CHAPTERS:
             extra='Non-canon example · These standings are invented.' if i in (2,3) else 'Non-canon example · This case illustrates the rule.'
-            for ident in (23,47,5282,5416,693,762,4877,1811,3242,4090):
+            for ident in (23,47,5282,5416,693,762,4877,1811,3242,4090,1231,1545,1550,1609,2079,2127,4021,4137):
                 marker=f'<p id="p{ident}">'
-                content=content.replace(marker,f'<aside class="scope-note">{extra}</aside>'+marker)
-        if i in (76,78,79):
+                if marker in content and f'</aside>{marker}' not in content:
+                    content=content.replace(marker,f'<aside class="scope-note">{extra}</aside>'+marker)
+        if i in NONCANON_CHAPTERS:
             content='<aside class="scope-note">Non-canon example · The author uses this case to explain the rules.</aside>'+content
         around=''.join(row(book_url(j),ch[j-1]['title'],'','Previous chapter' if j<i else 'Next chapter') for j in (i-1,i+1) if 0<j<=len(ch))
         emit(book_url(i),title,description or title,reader_layout(header,menu,content,'<div class="next">'+around+'</div>'),'Book','archive-scholars')
@@ -239,7 +250,9 @@ def book_pages():
         i=c['number']
         if i in groups:
             body+=f'<h2 class="sub" id="{key(groups[i])}">{groups[i]}</h2>'
-        notice='<small>Non-canon example · </small>' if i in (76,78,79) else ''
+        notice=('<small>Non-canon example · </small>' if i in NONCANON_CHAPTERS
+                else '<small>Rules &amp; non-canon examples · </small>' if i in MIXED_CHAPTERS
+                else '')
         body+=f'<a class="chapter" href="{book_url(i)}"><small>{i:02}</small><span>{notice}{e(c["title"])}</span><b aria-hidden="true">→</b></a>'
     emit('/book/','Arthitean God v75','Complete book with 79 chapters, tables, illustrations and cross-references.',body+'</div></main>','Book','archive-scholars')
     # A compact heading list powers suggestions without loading the Word manuscript.
@@ -283,9 +296,6 @@ def guides(items,dest,titles):
             status_note = 'Editorial guide · Explains which edition governs current rules versus dated Zubaida transmissions.'
         toc=[('wing-ladder','The seven-tier ladder')] if slug=='wing-ranks' else []
         copy=f'<aside class="scope-note canon-status">{e(status_note)} · <a href="/zubaida/">Compare dated transmissions</a></aside>'
-        if s.get('aliases'):
-            alias_chips=', '.join(e(a) for a in s['aliases'])
-            copy+=f'<div class="aliases75"><strong>Canonical terms &amp; aliases:</strong> {alias_chips}</div>'
         copy+=special(slug)
         ids=set(x for x,_ in toc)
         for j,sec in enumerate(s['sections']):
@@ -337,7 +347,7 @@ def guides(items,dest,titles):
         parts+=f'<h2 class="sub" id="{key(c)}">{c}</h2><div class="pairs">'
         for name,item in items.items():
             if item['category']==c:
-                tag='Legacy term · v75' if name=='mythic-extents' else 'Editorial guide' if name=='editorial-boundaries' else 'Current canon · v75'
+                tag='Legacy term · v75' if name=='mythic-extents' else 'Editorial guide' if name=='editorial-boundaries' else ''
                 parts+=row(route(name),item['title'],item['summary'],tag).replace('class="entry"','class="entry tile"' if PATHS.get(name,name) in basics else 'class="entry"')
         parts+='</div>'
     parts+='<h2 class="sub" id="all">All guides A–Z</h2><div class="alphabet">'+''.join(link(route(i['slug']),'Wing ranks' if i['slug']=='wing-ranks' else i['title']) for i in sorted(items.values(),key=lambda x:'wing ranks' if x['slug']=='wing-ranks' else x['title'].casefold()))+'</div>'
