@@ -190,7 +190,7 @@ def book_pages():
             if mark:
                 output+=f'<a href="{dest[marks[mark]]}">{e(s)}</a>'
             else:
-                output+='<strong>'+e(s)+'</strong>' if bold and tag=='p' and not in_cell else e(s)
+                output+='<strong>'+e(s)+'</strong>' if bold and (tag=='p' or in_cell) else e(s)
         return f'<{tag} id="p{n}">{output}</{tag}>\n'
     for c in ch:
         i=c['number']
@@ -276,8 +276,17 @@ def guides(items,dest,titles):
         scene=ART[cat]
         back='/canon/#'+key(cat)
         top=hero(cat,title,s['summary'],scene,link(back,'← Browse guides','back'))
+        status_note = 'Current canon · Arthitean God v75'
+        if slug=='mythic-extents':
+            status_note = 'Legacy term & current rule · Hypertransscale is the current general measure; Mythic Feat Extent is the historical Archdeity term.'
+        elif slug=='editorial-boundaries':
+            status_note = 'Editorial guide · Explains which edition governs current rules versus dated Zubaida transmissions.'
         toc=[('wing-ladder','The seven-tier ladder')] if slug=='wing-ranks' else []
-        copy=special(slug)
+        copy=f'<aside class="scope-note canon-status">{e(status_note)} · <a href="/zubaida/">Compare dated transmissions</a></aside>'
+        if s.get('aliases'):
+            alias_chips=', '.join(e(a) for a in s['aliases'])
+            copy+=f'<div class="aliases75"><strong>Canonical terms &amp; aliases:</strong> {alias_chips}</div>'
+        copy+=special(slug)
         ids=set(x for x,_ in toc)
         for j,sec in enumerate(s['sections']):
             ident=key(sec['heading'])
@@ -328,7 +337,8 @@ def guides(items,dest,titles):
         parts+=f'<h2 class="sub" id="{key(c)}">{c}</h2><div class="pairs">'
         for name,item in items.items():
             if item['category']==c:
-                parts+=row(route(name),item['title'],item['summary']).replace('class="entry"','class="entry tile"' if PATHS.get(name,name) in basics else 'class="entry"')
+                tag='Legacy term · v75' if name=='mythic-extents' else 'Editorial guide' if name=='editorial-boundaries' else 'Current canon · v75'
+                parts+=row(route(name),item['title'],item['summary'],tag).replace('class="entry"','class="entry tile"' if PATHS.get(name,name) in basics else 'class="entry"')
         parts+='</div>'
     parts+='<h2 class="sub" id="all">All guides A–Z</h2><div class="alphabet">'+''.join(link(route(i['slug']),'Wing ranks' if i['slug']=='wing-ranks' else i['title']) for i in sorted(items.values(),key=lambda x:'wing ranks' if x['slug']=='wing-ranks' else x['title'].casefold()))+'</div>'
     emit('/canon/','The canon','Read the current Arthitean God v75 guides to clans, character histories, the seven ranks and the worlds of the Empire.',parts+'</div></main>','Canon','gates')

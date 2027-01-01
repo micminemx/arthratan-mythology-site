@@ -233,6 +233,15 @@ def archive():
                 rows=re.split(r'\n(?=\s*\*(?:\d+\*|Kafai \d+\b))',block)
                 escaped='<br>'.join(e(' '.join(r.split()),quote=False) for r in rows if r.strip())
                 if not escaped:continue
+                # Cleanly display simple inline LaTeX markers in HTML without altering source .txt files.
+                def _fmt_tex(m):
+                    inner=m.group(1)
+                    inner=re.sub(r'\\text\{([^}]*)\}',r'\1',inner)
+                    inner=inner.replace(r'\times','×').replace(r'\le','≤').replace(r'\ge','≥').replace(r'\to','→').replace(r'\neq','≠').replace('^2','²').replace('^3','³')
+                    inner=re.sub(r'_\{([^}]*)\}',r'<sub>\1</sub>',inner)
+                    inner=re.sub(r'\^\{([^}]*)\}',r'<sup>\1</sup>',inner)
+                    return '<em>'+inner+'</em>'
+                escaped=re.sub(r'\$([^$\n]{1,120})\$',_fmt_tex,escaped)
                 # Plain MIME uses paired asterisks for emphasis. Preserve all
                 # characters in the adjacent plain-text edition.
                 marked=re.sub(r'(?<!\w)\*([^*\n]{1,340})\*(?!\w)',r'<strong>\1</strong>',escaped)
@@ -254,17 +263,18 @@ def archive():
         nav=link('/sources/zubaida/'+mid+'.txt','Plain text')+link('/#transmission:'+mid,'Classic reader')
         if k+1<len(ordered):nav+=link('/zubaida/'+ordered[k+1]['id']+'/','Older reading →')
         if k>0:nav+=link('/zubaida/'+ordered[k-1]['id']+'/','Newer reading →')
-        note='Dated account · Standings and appointments refer to this reading.'
-        if x['number'] in (153,154):note='Excerpt · This page preserves part of the original message.'
-        elif x['number']==164:note='One value is missing from the retrieved text. The gap is marked below.'
-        elif x['number'] in (173,174):note='This reading includes simulations. Their outcomes apply only to those cases.'
-        elif x['number']==46:note='Four image attachments are unavailable in this edition.'
+        note='Historical transmission · Dated account — standings and appointments refer to this date, not necessarily current v75 canon.'
+        if x['number'] in (153,154):note='Historical excerpt · Preserves part of the original dated message; consult Arthitean God v75 for current rules.'
+        elif x['number']==164:note='Historical transmission · One value is missing from the retrieved text (marked below); consult Arthitean God v75 for current rules.'
+        elif x['number'] in (173,174):note='Historical transmission with simulations · Simulation outcomes apply only to those cases.'
+        elif x['number']==46:note='Historical transmission · Four image attachments are unavailable in this edition.'
         header=hero('Zubaida  ·  '+tag,x['title'],note,'archive-scholars',link('/zubaida/','← Transmissions','back'))
-        article='<div class="shortcuts">'+nav+'</div>'+''.join(pieces)+'<div class="shortcuts">'+nav+'</div>'
+        edition_bar='<aside class="scope-note">Historical / legacy source record · For current governing rules, read <a href="/canon/editorial-boundaries/">Current vs legacy rules</a> or <a href="/book/">Arthitean God v75</a>.</aside>'
+        article='<div class="shortcuts">'+nav+'</div>'+edition_bar+''.join(pieces)+'<div class="shortcuts">'+nav+'</div>'
         emit(url,x['title'],preview,reader_layout(header,reader_menu(menu,'/zubaida/','All transmissions'),article),'Library','archive-scholars')
-    directory('Zubaida transmissions','The correspondence',f'{len(rows)} readings, newest first. Each account reflects the events and standings described on its own date.',
+    directory('Zubaida transmissions','The correspondence',f'{len(rows)} historical, dated readings, newest first. Each account reflects the events and standings described on its own date; for current governing rules, read Arthitean God v75.',
               'archive-scholars','/zubaida/',rows,list(dict.fromkeys(r[3] for r in rows)),'Library',
-              link(rows[0][0],'Latest reading →')+link('/#stories','Search full texts')+link('/characters/','Characters')+link('/clans/','Clans'))
+              link('/canon/editorial-boundaries/','Current vs legacy rules')+link('/book/','Arthitean God v75')+link(rows[0][0],'Latest reading →')+link('/#stories','Search full texts')+link('/characters/','Characters')+link('/clans/','Clans'))
 
 def core(w):
     u=w['url']

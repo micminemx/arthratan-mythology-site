@@ -14,7 +14,9 @@
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 @media print{.mast,.foot75,.side,.reading-tools,.next,.back{display:none!important}.readwrap{display:block}.wide{width:100%}.banner:before,.banner:after{display:none}*{background:white!important;color:black!important}.scrolltable{overflow:visible}td,th{min-width:0;font-size:10pt}}
 
-.aliases75{margin:34px 0;color:var(--gold)}.aliases75 summary{cursor:pointer;padding:14px 0}
+.aliases75{margin:18px 0 26px;padding:12px 16px;border:1px solid var(--faint);border-radius:5px;background:#1a1721;font:14px/1.55 var(--sans);color:var(--muted)}.aliases75 strong{color:var(--gold)}.aliases75 summary{cursor:pointer;padding:14px 0}
+.panel{background:var(--panel);border:1px solid var(--faint);border-radius:6px;padding:16px 20px;margin:18px 0}
+.canon-status a{color:#fff3d7;text-decoration:underline;text-underline-offset:4px}
 html:not(.js) .reading-tools,html:not(.js) .menu75{display:none}
 @media(max-width:960px){html:not(.js) .bar{height:auto;padding:12px 0;flex-wrap:wrap}html:not(.js) .bar nav{display:flex;position:static;width:100%;order:4;background:transparent;padding:0;gap:10px 20px;border:0}}
 .legacy .lead{font:23px/1.56 var(--serif);color:#e6dac9}.legacy .dossier dd{margin-bottom:12px}
