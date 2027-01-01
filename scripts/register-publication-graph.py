@@ -386,11 +386,11 @@ def source_dependency_block(reader_route: str, uses: list[tuple[dict, str]]) -> 
             f'<li><strong>{html.escape(role)}</strong>: {links}<br><span>Characters: {chars}</span></li>'
         )
     return (
-        f"{SOURCE_START}<section class=\"notice source-dependencies\" aria-label=\"Published pages using this evidence\">"
-        "<h2>Published pages using this evidence</h2>"
-        "<p>This reverse index shows where this preserved transmission is used. It does not alter the verbatim source above.</p>"
+        f"{SOURCE_START}<section class=\"notice source-dependencies\" aria-label=\"Related stories and analysis\">"
+        "<h2>Related stories and analysis</h2>"
+        "<p>These stories draw on this reading. Each comparison is labelled separately.</p>"
         f"<ul>{''.join(items)}</ul>"
-        "<p><strong>Canon boundary:</strong> source-grounded Myths are canonical narrative surfaces; Crossscaling remains NONCANON analysis.</p>"
+        "<p>Myths retell the account. Crossscaling comparisons are non-canon.</p>"
         f"</section>{SOURCE_END}"
     )
 

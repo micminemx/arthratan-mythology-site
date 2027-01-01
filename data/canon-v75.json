@@ -5,7 +5,7 @@
       "slug": "first-steps",
       "title": "A first walk through the Empire",
       "category": "Foundations",
-      "summary": "Start at the crossing at Salth. One small dispute there opens up the difference between power, office and the credit a clan earns.",
+      "summary": "A clan can outrank its parent and still take orders from it. Learn how authority, personal standing and divine rank fit together.",
       "aliases": [
         "start here",
         "beginner",
@@ -13,48 +13,54 @@
         "reading guide"
       ],
       "related": [
-        "branch-clans",
+        "clan-competition",
+        "kafai",
         "rank-eaters",
         "wing-ranks",
         "rhayhara"
       ],
       "sections": [
         {
-          "heading": "Two entries for Salth",
+          "heading": "Authority and standing",
           "refs": [
-            23,
             3,
             5,
-            13
+            10,
+            2965,
+            2967,
+            2954,
+            2956
           ],
           "paragraphs": [
-            "Oris has opened a passage. The herald wants to know where Salth stands. The keeper of the register has to ask which entry he means.",
-            "In this worked story, Oris answers to Salth, and Salth answers to Talren. Salth has a record of its own achievements and another for how well it governs its branches. It can answer to Talren and still outrank it. The family at the crossing illustrates the rules. The story leaves the Empire’s current standings open."
+            "To find out who gives orders, follow each branch back to the clan that governs it. Even a clan with no parent answers to Empress Rhayhara.",
+            "Rhayhara gives every recognised clan a place in Clan Rank for its overall performance. Clans with branches also compete in Branch Clan Rank for how well they govern them."
           ]
         },
         {
           "heading": "Who gets the credit?",
           "refs": [
             4,
-            6,
             10,
-            2031
+            3839,
+            3924
           ],
           "paragraphs": [
-            "Rhayhara judges both clan standings. A leader can leave a Chief Officer in charge of the branches while tending to the main membership. If a new leader takes over tomorrow, Salth keeps the record. The work of the officer still matters when judging individual merit."
+            "A leader can entrust the branches to a Chief Officer. When command changes hands the clan keeps its record. Personal merit follows each contributor’s work.",
+            "Orotus oversees two personal standings. Compare Kafai first. Mefuli determines the order of competitors who share a Kafai rank."
           ]
         },
         {
           "heading": "What the wings tell you",
           "refs": [
+            6,
             7,
             789,
             790,
             795
           ],
           "paragraphs": [
-            "A new Rank Eater arrives with two pairs of wings and no clan at all. That makes a useful test for anyone reading the register. The wings tell you the bearer’s stage. To learn whom they lead, you need a different record.",
-            "Follow the branch to see what happens at the handover, or follow the Rank Eater to see how a rival can change the way an entire generation competes."
+            "Wings indicate a person’s stage of divinity. A newly created Rank Eater begins as an Archarthitean with two pairs of wings and no clan.",
+            "Rank Eaters learn to compete for personal standing and for both clan standings. To claim a clan’s advance in either of those contests, the Rank Eater must lead it."
           ]
         }
       ],
@@ -83,8 +89,7 @@
           "heading": "Governability and Rulvi",
           "refs": [
             202,
-            203,
-            204
+            203
           ],
           "paragraphs": [
             "At Rulvi Extent 1, an attribute exceeds the limits of its own governability. At the second extent it exceeds whatever can govern that governability. Each further order takes the preceding one as its subject."
@@ -94,12 +99,11 @@
           "heading": "Sovereign and Metasovereign",
           "refs": [
             206,
-            220,
-            222
+            220
           ],
           "paragraphs": [
-            "A Sovereign ability goes beyond every applicable Rulvi extent. Its name identifies a function while leaving its breadth unrestricted. In the book’s example, someone doing the washing up can use that very ability to stop time.",
-            "Metasovereignty concerns proficiency in exercising the ability, including what a stronger or better version could accomplish. New ways of ascending beyond Archdivinity leave that proficiency intact."
+            "A Sovereign ability exceeds every applicable Rulvi extent. Its name identifies a function, yet it can also produce the effects of other Sovereign abilities.",
+            "Metasovereignty concerns proficiency in exercising the ability, including what a stronger or better version could accomplish. This proficiency remains available through ascent beyond Archdivinity."
           ]
         },
         {
@@ -117,7 +121,6 @@
           "heading": "Paradox Prevalenceness",
           "refs": [
             232,
-            233,
             240
           ],
           "paragraphs": [
@@ -155,7 +158,7 @@
             240
           ],
           "paragraphs": [
-            "Name the outcome first. Kanto for a rescue arises from the bearer’s personal characteristics. It includes the predisposition to develop further predispositions towards that rescue, recursively. Its magnitude can change with the circumstances."
+            "Kanto favours a particular outcome. It arises from the bearer’s personal characteristics and includes the predisposition to develop further predispositions towards that outcome. The magnitude of Kanto can change with the circumstances."
           ]
         },
         {
@@ -182,12 +185,12 @@
         {
           "heading": "The Battle for Kanto",
           "refs": [
-            461,
-            462,
-            143
+            386,
+            387,
+            461
           ],
           "paragraphs": [
-            "A challenger may try to abolish a law while Rhayhara protects it. Either can also try to change the Kanto that decides the dispute. Keeping the law, rewriting the decisive Kanto and blocking a rival’s rewrite are three different aims."
+            "Opponents can contest the outcome itself, try to rewrite the Kanto that determines it or resist each other’s attempts to rewrite it. Each of these aims has its own Kanto."
           ]
         }
       ],
@@ -215,10 +218,11 @@
           "heading": "The two forms",
           "refs": [
             414,
-            415
+            444,
+            545
           ],
           "paragraphs": [
-            "Andronative joins masculinity with unfemininity. Gynonative joins unmasculinity with femininity. The book gives its own meanings to these terms. An austere fighter and a playful companion can each express the same form of Dukra."
+            "Andronative joins masculinity with unfemininity. Gynonative joins unmasculinity with femininity. The same form of Dukra can find expression in many different temperaments."
           ]
         },
         {
@@ -228,10 +232,10 @@
             441,
             443,
             444,
-            546
+            3837
           ],
           "paragraphs": [
-            "Every aspect of beauty grows continually, including voice, movement, bearing and the way these qualities combine. Rhayhara illustrates how a presence can become more beautiful while her reddish-brown skin, dark-red hair and purple eyes stay the same."
+            "Every aspect of beauty develops continually, including voice, movement, bearing and the way these qualities combine. Venteric growth can leave visible features unchanged. This development preserves each bearer’s individual personality."
           ]
         },
         {
@@ -239,10 +243,13 @@
           "refs": [
             135,
             417,
-            418
+            418,
+            427,
+            2325
           ],
           "paragraphs": [
-            "Greater Kanto magnitude entails greater Hypertransscale extent of the relevant Dukra characteristics. On a rescue mission the result still has its own measure. How many people did the team bring home?"
+            "For the same bearer and outcome under comparable conditions, greater Gilokanto entails a greater Hypertransscale extent of the underlying Dukra Gynonativeness. The corresponding property for Masokanto is Dukra Andronativeness.",
+            "The inference runs one way. The extent of a Dukra property alone cannot establish a Kanto gain. There is no fixed conversion or general ranking across different pursuits."
           ]
         }
       ],
@@ -253,7 +260,7 @@
       "slug": "prodigyhood",
       "title": "Outerprodigyhood & Transprodigyhood",
       "category": "Foundations",
-      "summary": "A better shield can stop a stronger blow. A different kind of forge can change the way every future shield learns to resist.",
+      "summary": "Outerprodigyhood develops the capacity to surpass future accomplishments and resist future threats. Transprodigyhood changes how those capacities develop.",
       "aliases": [
         "Outerprodigyhood",
         "Transprodigyhood",
@@ -270,23 +277,22 @@
         {
           "heading": "Accomplishment and resistance",
           "refs": [
-            128,
-            132
+            128
           ],
           "paragraphs": [
-            "Outerprodigyhood develops along two channels. One concerns exceeding the accomplishments available to the bearer’s future versions. The other concerns developing resistance to the threats they could face. Both include ways to reach remote possibilities."
+            "Outerprodigyhood works back through the bearer’s history. One channel enhances the capacity to surpass future accomplishments. The other enhances the capacity to develop resistance to future threats. Both extend to remote possibilities and to the means of reaching them.",
+            "Having the capacity to surpass a future achievement still leaves the work of accomplishing it."
           ]
         },
         {
-          "heading": "What the forge changes",
+          "heading": "Three orders of Quality",
           "refs": [
             129,
-            130,
-            132
+            130
           ],
           "paragraphs": [
-            "In the worked rivalry between Kronz Ajelmut and Linaele Zolfer, producing more equipment gives a count. Changing how a forge develops resistance can change the quality of that development itself.",
-            "Transprodigyhood surpasses future-obtainable Quality, Metaquality and Metaquality² of Outerprodigyhood. Each asks about the nature of the preceding order. Every Arthitean possesses this capacity."
+            "Quality describes what kind of capacity the bearer has. Metaquality concerns the nature of that Quality. Metaquality² applies the same question to Metaquality.",
+            "Every Arthitean possesses Transprodigyhood. It continually surpasses the future attainable levels of all three qualities of Outerprodigyhood. It can change both the way resistance develops and the mechanism that improves that process."
           ]
         }
       ],
@@ -297,7 +303,7 @@
       "slug": "mythic-extents",
       "title": "Mythic feats & Hypertransscale",
       "category": "Foundations",
-      "summary": "What makes a feat Mythic? Start with what actually happened, then ask what the feat surpassed and why its scale defeats classification.",
+      "summary": "The historical Mythic test concerns a feat that surpasses even the power that produced it. Hypertransscale measures a specified property of that feat.",
       "aliases": [
         "Divinity Extent",
         "Hypertransscaler-X-Extent",
@@ -336,15 +342,17 @@
         {
           "heading": "Four different measures",
           "refs": [
+            517,
             522,
             525,
             526,
             527,
-            532
+            529,
+            530
           ],
           "paragraphs": [
-            "In the corridor example Dyvane stops twelve attacks. Twelve counts the attacks. His weakest available defence establishes a floor. Hypertransscale asks how far the height of that floor alone defeats categorisation. A Mythic claim requires the separate feat test above.",
-            "The earlier terms Divine-X-Extent and Divinity Extent map to Hypertransscaler-X-Extent and its indexed form for the same property. Missing records or a sealed archive can make classification difficult without establishing any such extent."
+            "A count measures how many actions took place. A minimum measures the lowest performance available. Hypertransscale asks how far the magnitude of a specified property itself defeats classification. The historical Mythic test asks what a feat surpassed and why its paradox resists resolution.",
+            "The earlier terms Divine-X-Extent and Divinity Extent correspond to Hypertransscaler-X-Extent and its indexed form for the same property. A gap in the evidence cannot establish the extent."
           ]
         },
         {
@@ -354,7 +362,7 @@
             549
           ],
           "paragraphs": [
-            "PF1 measures the Hypertransscale extent of performance per extent of physiological exertion. PF2 tracks the permanent increase in the Hypertransscale extent of two floors, minimum PF1 and minimum invulnerability, per level of exertion. A temporary surge leaves both floors unproven."
+            "Performance Factor One measures the Hypertransscale extent of performance per unit of physiological exertion. Performance Factor Two tracks how much each level of exertion permanently raises the Hypertransscale extent of two separate minimums, PF1 and invulnerability. A temporary surge cannot establish either gain."
           ]
         }
       ],
@@ -365,7 +373,7 @@
       "slug": "raids-and-frontiers",
       "title": "The frontiers of the Empire",
       "category": "Worlds",
-      "summary": "The clans now lead the imperial campaigns. An older four-person formation shows why a rescue can still fail after a victory.",
+      "summary": "Clans direct the Empire’s campaigns. The historical Unlimited Dawn formation helps explain the different responsibilities of combat, investigation and rescue.",
       "aliases": [
         "Unlimited Dawn",
         "Vanguard",
@@ -390,8 +398,8 @@
             3768
           ],
           "paragraphs": [
-            "In the historical formation, Dyvane and Qintara hold the front, Asmouth investigates and Restaysha secures the way out. The four roles still make sense on a clan mission. The old expeditionary rankings ended when the Age of Full Outerverse Conquest began.",
-            "An escort can win every fight and take the wrong captive home. Asmouth must establish who is really being held, and Restaysha needs a route to a place where the captive will be safe."
+            "The Age of Full Outerverse Conquest put clans and their branches in charge of external campaigns. It ended the old expeditionary rankings.",
+            "The historical Unlimited Dawn formation illustrates how the work divides. Dyvane and Qintara protect the front, Asmouth investigates from the middle and Restaysha secures the return route."
           ]
         },
         {
@@ -401,21 +409,25 @@
             211,
             1666,
             1668,
+            1669,
             1670
           ],
           "paragraphs": [
-            "Defining transversal requires going beyond the relevant upper limit. A true state can reside higher than the avatar seen below. The standing Outerversal Vanguard includes every legitimate Outer Deity. The two tactical positions at the head of a formation have a narrower meaning."
+            "An Arthitean can live in a higher outerverse and maintain a presence below through an avatar. To reach a new type of outerverse by defining transversal, the traveller must surpass the upper limit of all verses lacking its defining condition.",
+            "Every Outer Deity belongs to the standing Outerversal Vanguard. The Empire selects a formation for each mission. Within that formation, the tactical vanguard protects the front."
           ]
         },
         {
           "heading": "The Abyssal Amniverse",
           "refs": [
             3334,
+            3335,
             3338,
-            3339
+            3339,
+            3340
           ],
           "paragraphs": [
-            "A Descender inhabits a lower outerverse by avatar while the true body resides higher. The Abyssal Amniverse contains actual Descenders across the required depths and kinds. Some abduct. Others observe, guide or help with the recovery."
+            "A Descender inhabits a lower outerverse through an avatar while the true body resides higher. The Abyssal Amniverse contains Descenders of every kind and depth relative to the inhabitants of Shallow and Deep. Some abduct people. Others guide rescuers or help bring captives home."
           ]
         }
       ],
@@ -445,10 +457,12 @@
             944,
             951,
             953,
+            959,
             963
           ],
           "paragraphs": [
-            "Account for the bearer’s inherited, developmental, temporal and other relevant determinants together, including predestinability. A lack of explanation can leave the prediction neutral. Counterattributableness requires the combined evidence to point towards a lower value."
+            "Assess all relevant determinants together, including inheritance, development, temporal effects and predestinability. Missing evidence can leave the prediction unknown. A complete assessment may yield a neutral result. Neither satisfies the test for Counterattributableness.",
+            "The combined determinants must positively predict a lower value of the very property in which the bearer stands exceptionally high."
           ]
         },
         {
@@ -484,7 +498,7 @@
       "slug": "editorial-boundaries",
       "title": "How to read the records",
       "category": "Foundations",
-      "summary": "Follow the links beneath each guide to compare its claims with the book, then use the archives to trace older accounts.",
+      "summary": "Use the numbered references to check a rule in its original context and trace changes in terminology.",
       "aliases": [
         "sources",
         "provenance",
@@ -513,24 +527,29 @@
         {
           "heading": "Following a change in terminology",
           "refs": [
+            120,
+            121,
             124,
-            130,
             134,
+            239,
+            240,
+            241,
             527
           ],
           "paragraphs": [
-            "The current account gives Chronotitude and Kanto different jobs, restores Transprodigyhood and spells out all five endowments. When an earlier account uses Divinity Extent, follow the same property and index into Hypertransscale."
+            "Chronotitude shapes how a person’s aptitude develops across time. Kanto determines which of two incompatible intentions prevails when one has the decisive advantage.",
+            "An older passage may call a measure Divinity Extent. Read it as Hypertransscale applied to the same property at the same index."
           ]
         },
         {
-          "heading": "Reading an example",
+          "heading": "How to check a claim",
           "refs": [
             13,
             23
           ],
           "paragraphs": [
-            "The appointments and scores at Salth illustrate the rules. They leave the current imperial standings open. The numbered passage links count non-empty paragraphs and table cells in the supplied edition, so you can return to the same sentence regardless of screen size.",
-            "The Zubaida transmissions, Divine v144 and Hypergendered Logic retain their source wording. Myths tell stories. Crossscaling is a separate collection of noncanonical comparisons."
+            "The book identifies invented appointments, contests and figures as teaching examples. They leave current standings open. Read the surrounding passage before treating a name or score as historical.",
+            "On this site, passage numbers count nonempty paragraphs and table cells. Follow the links under a section to read the relevant passages together with their surrounding text."
           ]
         }
       ],
@@ -541,7 +560,7 @@
       "slug": "clan-competition",
       "title": "Which clan is ahead?",
       "category": "Clans",
-      "summary": "A governor, a herald and a keeper of the land register can each give a different answer. Start with the question each of them is judging.",
+      "summary": "Clan Rank compares overall performance. Branch Clan Rank measures governance. Conquest Rank counts qualifying territory.",
       "aliases": [
         "Clan competition",
         "Three rankings",
@@ -551,32 +570,32 @@
         "clan-rank",
         "branch-clan-rank",
         "conquest-rank",
-        "salth"
+        "clan-governance"
       ],
       "sections": [
         {
           "heading": "Who performs best overall?",
           "paragraphs": [
-            "Every recognised clan holds a Clan Rank. Salth can answer to Talren while standing higher in the same register. A smaller number means a better place."
+            "Every recognised clan has a Clan Rank. A smaller number means a better place. A branch can stand higher than its parent while still answering to it."
           ],
           "refs": [
             3,
-            23,
-            2957,
-            2958
+            2954,
+            2957
           ]
         },
         {
           "heading": "Who governs branches best?",
           "paragraphs": [
-            "Salth governs Oris. That gives Salth a second record covering how it and its officers direct the branches beneath it. If Oris has no branches of its own, its entry for Branch Clan Rank stays empty. It has no place in that comparison yet."
+            "A clan enters Branch Clan Rank when it governs its first branch. Rhayhara considers the work of the clan and its officers across all direct and indirect branches. Losing the last branch ends eligibility for a current place."
           ],
           "refs": [
             4,
             5,
-            23,
             2949,
-            3072
+            2956,
+            3072,
+            3073
           ]
         },
         {
@@ -627,10 +646,10 @@
           ]
         },
         {
-          "heading": "Follow a single chain",
+          "heading": "Direct branches and depth",
           "paragraphs": [
-            "In the Salth example, Talren governs Salth, Salth governs Oris and Oris governs Namar. From Salth, Oris is a direct branch and Namar an indirect one. From Oris, Namar is a direct branch. Count three parent links from Namar to reach the root at Talren. That gives Namar a depth of three.",
-            "All four have a Clan Rank. As soon as Oris establishes Namar, Oris becomes eligible for Branch Clan Rank as well. Namar can enter that comparison by establishing a branch of its own."
+            "A direct branch answers to the clan itself. An indirect branch answers through at least one intervening clan. Count the parent links back to the root to determine depth.",
+            "Every branch has a Clan Rank. Establishing its own first branch also makes it eligible for Branch Clan Rank."
           ],
           "refs": [
             2954,
@@ -638,29 +657,23 @@
             2971,
             2973,
             2975,
-            2976,
-            9380,
-            9420
+            2976
           ]
         },
         {
           "heading": "When a branch moves",
           "paragraphs": [
-            "In a later example, Aven moves from Tess to Irel with the necessary approvals. Its depth changes from six to two. Sera still leads it. Tess loses its only branch and leaves the current governance ranking. Irel now qualifies for assessment. Tess’s former 47th place remains in its history.",
-            "When Sera later steps down and goes home to Tess, Aven stays under Irel. The return of a daughter and the return of a branch would require different decisions."
+            "After an authorised transfer, trace the branch and its descendants through the new parent. Recalculate their depths and the territorial totals of the affected clans. Assess each parent for the period when it held responsibility.",
+            "A parent that loses its last branch retains its history and Clan Rank. Its current Branch Clan Rank lapses. A parent receiving its first branch becomes eligible for assessment."
           ],
           "refs": [
             3196,
-            9806,
-            9811,
-            9812,
-            9814,
-            9815,
-            9818,
-            9826,
-            9836,
-            9840,
-            9846
+            3068,
+            3069,
+            3070,
+            3071,
+            3072,
+            3073
           ]
         }
       ],
@@ -681,57 +694,43 @@
       "aliases": [
         "overall clan standing",
         "clan rankings",
-        "Talren",
-        "Veshal",
         "H2"
       ],
       "sections": [
         {
           "heading": "Reading a place",
           "paragraphs": [
-            "A lower number means a better place. Every recognised clan competes in the same ordering, regardless of its parent or depth. A change of leader leaves the standing with the clan.",
-            "A clan might excel on every expedition its own crews lead while its branches wait hours for permission to unload food. The delays matter to the whole clan’s record. They also bear directly on a second judgement, Branch Clan Rank, which concerns how the clan governs its branches."
+            "Every recognised clan competes in the same ordering, regardless of its parent or depth. A smaller number means a better place. A change of leader leaves the standing with the clan."
           ],
           "refs": [
             2954,
             2957,
-            2958,
             3008,
             3063
           ]
         },
         {
-          "heading": "The race Talren kept losing",
+          "heading": "Overall performance and governance",
           "paragraphs": [
-            "In a worked example, Veshal can replace three injured commanders in the time Talren takes to replace one. Another race will tell Zarathiel what he already knows. At his daughter Lethra’s prompting, he asks candidates to teach a deputy who can train a further replacement. One of his quickest candidates has been quietly doing the deputy’s work.",
-            "Zarathiel compares the results with how the successors fare in command. He drops misleading trials and invites the clans that exposed his worst predictions to devise new ones. This change in how he learns from competition illustrates H2, the Rank Eater pursuit of higher Clan Rank."
+            "Rhayhara considers the performance of the clan as a whole. The way its governors support the branches contributes to that record. Branch Clan Rank examines this part of the work separately. A clan can hold different places in the two comparisons."
           ],
           "refs": [
-            2521,
-            9068,
-            9069,
-            9071,
-            9072
+            3,
+            5,
+            10,
+            2947,
+            2954,
+            2957
           ]
         },
         {
-          "heading": "Two reversals",
+          "heading": "The pursuit of higher Clan Rank",
           "paragraphs": [
-            "Rhayhara considers relief, succession and service. Talren closes from 18th to 14th while Veshal moves from 12th to 11th. Talren finally passes Veshal, ninth to tenth. Then Veshal learns to test the people who design the trials and rises to seventh. Talren stays ninth.",
-            "The second reversal costs Talren the lead over its rival. It also shows why the Royal Family might value Zarathiel’s influence far beyond his own clan."
+            "H2 is the Rank Eater domain devoted to surpassing clans with a better Clan Rank. The bearer must lead the clan and continually improve at Metacompeting. H3 applies the same discipline to Branch Clan Rank."
           ],
           "refs": [
-            9078,
-            9079,
-            9082,
-            9083,
-            9086,
-            9087,
-            9090,
-            9091,
-            9092,
-            9093,
-            9094
+            6,
+            2521
           ]
         }
       ],
@@ -776,8 +775,8 @@
         {
           "heading": "What the branches can do",
           "paragraphs": [
-            "Rhayhara examines how efficiently the clan fulfils its functions, achieves its aims and extends its desired influence through its branches. Who chose the governors? Could the crews act when a familiar route failed? Did a saving at headquarters leave a distant branch exhausted?",
-            "A forge clan may want wearers to maintain armour after ascent. A relief clan may want every crew to have a way home. Difficulty, scale, resources, reach and lasting results help her compare the two. There are no fixed weights or automatic points for raising another banner."
+            "Rhayhara examines how efficiently the clan fulfils its functions, achieves its aims and extends its desired influence through its branches. She considers the choice and training of governors, the authority they receive, how quickly they correct mistakes and what the branches accomplish.",
+            "Difficulty, scale, resources, reach and lasting results help her compare clans with different purposes. There are no fixed weights or automatic points for adding branches."
           ],
           "refs": [
             2947,
@@ -793,18 +792,14 @@
           ]
         },
         {
-          "heading": "Eight safe returns and a lost place",
+          "heading": "Why a better record can mean a lower place",
           "paragraphs": [
-            "In an illustration, two clans face ten difficult returns each season at comparable cost. The first improves from six successes to eight. The second improves from five to nine. After weighing the full evidence, Rhayhara places the first clan ninth, down from eighth. Its crews have brought more people home even as a rival has passed them."
+            "A clan can improve its governance and still lose a place when rivals improve more. Its operating results and its position among eligible clans answer different questions."
           ],
           "refs": [
-            3309,
-            3315,
-            3316,
-            3317,
-            3319,
-            3320,
-            3321,
+            2947,
+            2956,
+            2957,
             3322
           ]
         }
@@ -822,7 +817,7 @@
       "slug": "clan-governance",
       "title": "Who gives the orders?",
       "category": "Clans",
-      "summary": "A Chief Officer can oversee many branches while each keeps its own leader. Two orders to the same captain show how authority travels.",
+      "summary": "A Chief Officer can supervise many branches. Each branch keeps its own leader, with authority over its members and any branches it governs.",
       "aliases": [
         "clan governance",
         "Chief Officer",
@@ -852,31 +847,31 @@
           ]
         },
         {
-          "heading": "Send the ship. Close the passage.",
+          "heading": "Where a mandate ends",
           "paragraphs": [
-            "In an imagined Redalious rescue, the exploration governor orders a ship to leave. The research governor closes its usual passage after discovering that it opens on the wrong side of the destination. Both orders reach the captain together.",
-            "The first order controls departure. The second controls the route. The captain chooses an approved detour, and the economic governor releases extra stores. A genuine dispute could go to Chief Officer Zarvayne within his mandate. Dyvane decides the questions he has reserved to himself."
+            "The leader determines which disputes return to them. Within a delegated mandate, the Chief Officer can reconcile competing demands and appoint deputies. A senior governor can inspect assigned branches and release supplies within an allowance.",
+            "Check the subject and limits of each order before deciding whether two instructions conflict. An officer with authority over one decision may have no authority over another."
           ],
           "refs": [
-            9740,
-            9741,
-            9747,
-            9750,
-            9753,
-            9754,
-            9756
+            3016,
+            3019,
+            3022,
+            3023,
+            3025,
+            3026,
+            3027
           ]
         },
         {
           "heading": "Who earned the credit?",
           "paragraphs": [
-            "A captain who understands the arrangement in advance gives the clan evidence that it taught its officers well. If the governors had both been promised the final say over departure, a safe return might instead testify to the captain’s ingenuity in a crisis of the clan’s own making."
+            "A good result may reflect a sound division of authority or an individual’s skill in overcoming poor organisation. Trace who made each decision and what the clan enabled its officers to do. This separates the evidence for personal merit from the evidence for effective governance."
           ],
           "refs": [
+            10,
             3029,
-            9758,
-            9759,
-            9760
+            3061,
+            3064
           ]
         }
       ],
@@ -891,90 +886,69 @@
     },
     {
       "slug": "salth",
-      "title": "The handover at Salth",
+      "title": "What changes when a clan leader steps down?",
       "category": "Clans",
-      "summary": "In this worked story, Lethra leaves command. Her son Iven stays at Oris and sets out to overtake his new superior.",
+      "summary": "A change of command leaves the clan’s standings intact. Its former leader keeps credit for the work they did.",
       "aliases": [
-        "Salth",
-        "Lethra",
-        "Meris",
-        "Iven",
-        "Oris",
-        "Talren",
-        "Namar",
-        "Daru",
-        "Tess",
-        "Appendix AK"
+        "clan succession",
+        "leadership handover",
+        "transfer of command"
       ],
       "sections": [
         {
-          "heading": "The seal Lethra keeps",
+          "heading": "Who keeps the record?",
           "paragraphs": [
-            "Three seals lie on the table. One identifies Lethra as leader of Salth. Another lets her recall the relief fleet. The smallest records what she accomplished in the Benzshin test set by her father, Zarathiel. Meris, her successor, slides that one back.",
-            "Lethra returns to Talren. Meris has earned command without sharing Zarathiel’s ancestry. Salth keeps both clan standings. Iven, Lethra’s son, still leads Oris, a branch of Salth. He now answers to Meris."
+            "The clan keeps its history, Clan Rank and any current Branch Clan Rank through a change of leader. Earlier contributors retain their personal achievements. The incoming leader begins a record of their own decisions."
           ],
           "refs": [
-            9358,
-            9359,
-            9365,
-            9368,
-            9371,
-            9373,
-            9374,
-            9377
+            3,
+            4,
+            10,
+            3062,
+            3063,
+            3064
           ]
         },
         {
-          "heading": "The wrong winner",
+          "heading": "What happens to the branches?",
           "paragraphs": [
-            "Several seasons later, Oris governs Namar and stands eighth in Branch Clan Rank. Salth stands third. Iven challenges Meris to a contest between governors. His candidate brings two crews home first. A week later, with the winner away, neither crew can choose a passage. Iven has found a splendid pilot. He needs a teacher.",
-            "He tests deputies alone. Salth wins. When he notices his officers training only the likely substitute, he lets the rival choose who will be absent after training ends. He compares those exercises with real absences. The crew whose experience the last exercise predicted least accurately gets to choose the next conditions."
+            "A branch keeps its own leader and its place in the parent chain unless a separate decision changes the arrangement. When a governor moves, identify the officer who now supervises the branch and the commitments that follow the office."
           ],
           "refs": [
-            9380,
-            9579,
-            9580,
-            9582,
-            9586,
-            9588,
-            9590,
-            9591
+            3011,
+            3025,
+            3065,
+            3066,
+            3067,
+            3196
           ]
         },
         {
-          "heading": "The herald brings four results",
+          "heading": "Personal standing and Benzshin",
           "paragraphs": [
-            "In this possible outcome, Iven stays at Kafai 12 and wins a Mefuli challenge, moving from 27 to 19. Oris slips from 37th to 41st overall after neglecting other commitments. Its branches have learnt to work through disruptions, and Rhayhara raises its Branch Clan Rank from eighth to second.",
-            "Salth stays 24th overall and third in branch governance. Iven has passed the clan he still obeys in one comparison. Meris now wants him to show her how he did it."
+            "Benzshin assesses the descendant entrusted with responsibility. Kafai and Mefuli record personal standing. Rhayhara judges the clan’s overall performance and its governance of branches separately. A predecessor’s personal result cannot be assigned to a successor simply by transferring command."
           ],
           "refs": [
-            9579,
-            9592,
-            9596,
-            9604,
-            9608,
-            9610,
-            9611,
-            9612,
-            9616,
-            9620,
-            9622
+            4,
+            10,
+            3063,
+            3064,
+            4348,
+            4351
           ]
         },
         {
-          "heading": "Six nights of silence",
+          "heading": "Judging a handover",
           "paragraphs": [
-            "In another test, four branches send no distress calls over six scheduled crossings apiece. Meris asks for the passenger lists. North has six matching lists and a deputy’s account of the alternative route. East’s relay broke. South borrowed a neighbour’s ship every time. West cancelled every departure.",
-            "Only six of the twenty-four scheduled journeys show an independent return. Meris sends help to the east. Until someone finds the passengers, that part of the report stays open."
+            "A sound handover identifies which powers were delegated, which decisions the leader reserved and which obligations remain unfinished. Review the evidence for results under each leader. The value of a well-chosen appointment can continue long after its maker steps down."
           ],
           "refs": [
-            9784,
-            9790,
-            9793,
-            9796,
-            9799,
-            9800,
-            9803
+            3016,
+            3019,
+            3061,
+            3064,
+            3067,
+            3074
           ]
         }
       ],
@@ -1019,25 +993,22 @@
         {
           "heading": "Count each world once",
           "paragraphs": [
-            "Consider the example of Unmatara. The root holds two qualifying worlds directly. Its northern branch holds one, and a further branch beneath it holds three. The lowest branch reports three, the northern branch four, and the root six. The Empire has six distinct holdings here.",
-            "One world in the lowest branch falls below Apex. The three totals become two, three and five. Every affected clan loses a point in its own account because the same world appeared once in each."
+            "An outerverse has one immediate controlling clan. Its point also appears once in the total of each ancestor in the chain. Adding the totals of parents and branches together would count the same territory several times.",
+            "If the holding falls below Apex Fertile, remove the point from the controlling clan and from every ancestor whose total included it."
           ],
           "refs": [
             2033,
             2057,
-            2079,
             3180
           ]
         },
         {
-          "heading": "What a rescue earns",
+          "heading": "Territory and imperial benefit",
           "paragraphs": [
-            "Imagine Qintara liberating an Extremely Infertile outerverse. The campaign earns no Conquest Point. Its benefit to the Empire could still yield positive Amero. If genuinely new challenges later make the world Apex Fertile under the shared assessment, the holding can begin to count."
+            "Conquest Rank measures only current Apex holdings. Amero measures the net benefit a person causes for the Empire. An effective rescue can earn positive Amero on territory worth no Conquest Points. Avoidable losses can outweigh the benefit of a new holding."
           ],
           "refs": [
-            2075,
-            2083,
-            2087
+            2075
           ]
         }
       ],
@@ -1076,22 +1047,19 @@
             2047,
             2104,
             5472,
-            5473,
             5475
           ]
         },
         {
           "heading": "Three ways to grow",
           "paragraphs": [
-            "Apex Fertile grounds show accelerating growth. Extreme Fertile grounds gain at a constant positive rate. Fertile grounds keep gaining while the rate slows.",
-            "The difference is easy to see in the illustrative sequences. Apex goes from 3 to 7 to 15 to 31. Extreme goes from 3 to 7 to 11 to 15. Fertile goes from 3 to 9 to 13 to 15. The last two end at the same value by different paths. These figures illustrate growth patterns and carry no official units."
+            "Compare the change in potential over equal intervals. Apex Fertile grounds gain at an accelerating rate. Extreme Fertile grounds gain at a constant positive rate. Fertile grounds keep gaining while the rate slows. Two grounds can reach the same potential by different paths and receive different grades."
           ],
           "refs": [
             2037,
             2039,
             2041,
-            5469,
-            5470
+            5469
           ]
         },
         {
@@ -1105,8 +1073,7 @@
             2045,
             2049,
             2071,
-            2081,
-            2087
+            2075
           ]
         }
       ],
@@ -1134,15 +1101,14 @@
       ],
       "sections": [
         {
-          "heading": "Two contests over a single rescue",
+          "heading": "Present outcomes and future capability",
           "paragraphs": [
             "The Battle for Kanto is the unrestricted contest to develop, rewrite, surpass and counter Kanto and Bloodline Blessings. Kanto draws on a bearer’s personal characteristics to favour a particular outcome when Sovereign intentions cannot coexist.",
-            "A rival may try to stop a rescuer from bringing someone home today. Another may oppose the rescuer’s attempt to become better qualified for future rescues. The same traits can matter to both conflicts. The advantage can differ."
+            "Success in an immediate contest and the ability to improve for future contests are distinct aims. The same traits can matter to both, yet the advantage can differ."
           ],
           "refs": [
             386,
             387,
-            388,
             2115,
             2245
           ]
@@ -1151,7 +1117,7 @@
           "heading": "Gilokanto and Masokanto",
           "paragraphs": [
             "Female Arthiteans express Gilokanto, grounded in their Dukra Gynonative characteristics. Male Arthiteans express Masokanto, grounded in their Dukra Andronative characteristics. Both forms can compete directly. Neither has automatic precedence, and a tie or incomparable result stays open unless a further rule settles it.",
-            "For a given bearer, outcome and set of conditions, greater Kanto entails a greater Hypertransscale extent of the relevant Dukra property. The reverse inference has no fixed conversion."
+            "For a given bearer, outcome and set of conditions, greater Kanto entails a greater Hypertransscale extent of the relevant Dukra property. The reverse inference does not follow, and there is no fixed numerical conversion."
           ],
           "refs": [
             2315,
@@ -1165,24 +1131,21 @@
         {
           "heading": "A clan at work",
           "paragraphs": [
-            "In one example, a scout finds a captive, a strategist arranges extraction and a rear guard protects the return. Their Kantos can complement one another. Two leaders insisting on incompatible evacuation plans can instead oppose each other. Adding the members’ strengths together would miss both possibilities."
+            "The Kantos of clan members can reinforce each other when their aims are compatible. They can oppose each other when members insist on incompatible outcomes. To assess a clan, identify the outcome each member seeks and how their efforts interact."
           ],
           "refs": [
             394,
-            2249,
-            2250,
-            2251
+            2249
           ]
         },
         {
           "heading": "What a rewrite changes",
           "paragraphs": [
-            "Suppose Linaele rewrites her Kanto for improving armour during a contest. Under Rhayhara’s Retrolineal Kanto Integration, the resulting blessing has always belonged to her in the revised hereditary history. To establish that she won an earlier commission, one still needs the history of that commission."
+            "Rhayhara’s Retrolineal Kanto Integration applies to a successful self-rewrite of Kanto or Bloodline Blessings. In the revised hereditary history the bearer has always possessed the resulting blessing.",
+            "Parahistory can still record the change. Establishing whether the rewrite altered an earlier victory, title or succession requires separate evidence."
           ],
           "refs": [
-            402,
             2312,
-            2338,
             2415
           ]
         }
@@ -1201,7 +1164,7 @@
       "slug": "clan-merit",
       "title": "Clan merit and metarecords",
       "category": "Clans",
-      "summary": "Zarvayne Redalious and Qelyra Unmatara each earned twelve Outer merit titles. Six concern records. Six concern what can be established about records themselves.",
+      "summary": "Zarvayne Redalious and Qelyra Unmatara each earned six Outer titles for merit records and six for metarecords, which describe the records themselves.",
       "aliases": [
         "interclan merit",
         "intraclan merit",
@@ -1214,13 +1177,11 @@
         {
           "heading": "Where the work belongs",
           "paragraphs": [
-            "Each leader sets the clan’s merit standards. Intraclan work takes place within the recognised membership boundary. Interclan work crosses it. The Empire sets no ceiling on a single award or an accumulated total.",
-            "Imagine Qelyra negotiating a rescue compact at home with an outside Ajelmut branch. Her work can earn interclan merit. Zarvayne could travel to another outerverse to train three branches within the declared Redalious boundary and earn intraclan merit."
+            "Each leader sets the clan’s merit standards. Intraclan work takes place within the recognised membership boundary. Interclan work crosses it. Neither a single award nor the total a person can earn has a fixed ceiling."
           ],
           "refs": [
             2172,
-            2190,
-            2191,
+            2188,
             5591,
             5594,
             5597,
@@ -1229,38 +1190,30 @@
           ]
         },
         {
-          "heading": "Three leaders in one comparison",
+          "heading": "Six direct records",
           "paragraphs": [
-            "For each kind of merit, the direct records track total points, rate of increase and acceleration of increase. In a worked example, Zarvayne reaches 255 points. A branch rival earns the largest recent gain, 38. Qelyra’s gains jump from 8 to 25 over equal intervals, giving her the largest acceleration, 17.",
-            "Suppose the previous bests across every clan and branch are 260, 38 and 16. Zarvayne falls short, the rival ties, and Qelyra alone surpasses every previous record in her measure. Even a competitor’s own previous best counts."
+            "For both kinds of merit, direct records track total points, rate of increase and acceleration of increase. A high total can reflect years of steady work. A rapidly rising rate measures how quickly gains are growing.",
+            "Surpassing all previous records requires beating every valid predecessor in that measure across every clan and branch, including the competitor’s own previous best. A tie falls short."
           ],
           "refs": [
             2173,
-            2188,
-            2194,
-            2200,
-            2201,
-            2204,
-            2205,
-            2208,
-            2209,
-            2211,
-            2212
+            2176,
+            2180,
+            2182,
+            2186,
+            2188
           ]
         },
         {
-          "heading": "The witnesses behind the score",
+          "heading": "Six metarecords",
           "paragraphs": [
-            "In another example, Qelyra’s 940 stands. Zarvayne discovers that twelve observers across eleven outerverses watched the convoy in succession. Each handover mattered. If no earlier record depended on more than eight indispensable handovers, these eleven set a metarecord while Qelyra’s score stays exactly where it was."
+            "A metarecord concerns a fact about a record or a relationship between records. A new finding can establish a metarecord while the original scores remain unchanged. Zarvayne and Qelyra each earned six such offices alongside six direct record offices."
           ],
           "refs": [
+            2172,
+            2173,
             5558,
-            5606,
-            6033,
-            6034,
-            6036,
-            6037,
-            6041
+            5606
           ]
         }
       ],
@@ -1277,7 +1230,7 @@
       "slug": "redalious",
       "title": "Redalious",
       "category": "Clans",
-      "summary": "Dyvane’s conquest clan holds contested ground long enough for scouts to find a route and rescuers to use it. His son Zarvayne serves as Chief Officer.",
+      "summary": "Dyvane leads the Redalious conquest clan. His son Zarvayne serves as Chief Officer. The clan specialises in endurance.",
       "aliases": [
         "Redalious clan",
         "Dyvane Redalious",
@@ -1305,33 +1258,29 @@
           ]
         },
         {
-          "heading": "The price of a successful conquest",
+          "heading": "Dyvane’s conquest titles",
           "paragraphs": [
-            "Dyvane holds separate Outer God titles in Outerverse Conquest and Outerverse Conquest Rank Hypercompetitiveness. His four Apex Fertile titles concern conquest itself, surpassing point records, surpassing records for the rate of increase and surpassing records for the extent of acceleration of that increase.",
-            "Consider the illustrated contest with Unmatara. Redalious starts with 18 Apex holdings. A descendant finds five new ones, but three older worlds have ceased to qualify. The clan reaches 20. A leader who counted only new captures would be planning the next campaign with three points he no longer had."
+            "Dyvane holds separate Outer God titles in Outerverse Conquest and Outerverse Conquest Rank Hypercompetitiveness.",
+            "He also holds four Apex Fertile titles. The first recognises conquest. The other three concern surpassing records for Conquest Points, the rate at which those points increase and the extent to which that rate accelerates."
           ],
           "refs": [
             2065,
-            2071,
             2159,
-            2160,
-            2161,
+            5558,
             5564,
             5576
           ]
         },
         {
-          "heading": "A million branches, one standing",
+          "heading": "The Chief Officer’s authority",
           "paragraphs": [
-            "In a hypothetical division of work, Dyvane entrusts 300,000 of a million direct branches to Zarvayne and divides the rest among four governors. Every branch keeps its own leader and Clan Rank. Redalious earns a single Branch Clan Rank for how the whole arrangement works."
+            "Zarvayne serves directly under Dyvane. A Chief Officer can coordinate several groups of branches, resolve competing demands and appoint deputies within the authority the leader grants. The clan earns a single Branch Clan Rank for the collective results of its governors."
           ],
           "refs": [
-            9712,
-            9718,
-            9733,
-            9734,
-            9735,
-            9737
+            4,
+            5,
+            3019,
+            5588
           ]
         }
       ],
@@ -1349,7 +1298,7 @@
       "slug": "unmatara",
       "title": "Unmatara",
       "category": "Clans",
-      "summary": "Qintara’s clan turns a brief opening into a chance to act. A rescue can depend as much on a local leader’s timing as on the agreement that opened the way.",
+      "summary": "Qintara leads Unmatara, a conquest clan known for developing skills and adapting to opposition. Her daughter Qelyra serves as Chief Officer.",
       "aliases": [
         "Unmatara clan",
         "Qintara Unmatara",
@@ -1388,18 +1337,17 @@
           ]
         },
         {
-          "heading": "One crew comes home",
+          "heading": "Merit within Unmatara",
           "paragraphs": [
-            "In a worked example, a Redalious crew asks for another way home before its usual gate closes. Zarvayne trained the crew to ask early. Qelyra negotiated the right to use an Unmatara passage. The local branch leader decides when to open it, and a third clan offers shelter.",
-            "Without the drill, the request might have come too late. Without local discretion, the passage might have opened too soon. A single safe return can reveal several people’s judgement."
+            "Qintara sets Unmatara’s merit standards. Qelyra serves directly under her and competes with Zarvayne Redalious in both internal and external merit. Each earned twelve Outer offices independently. Those personal achievements are distinct from the clan’s conquest standing."
           ],
           "refs": [
-            9763,
-            9768,
-            9771,
-            9774,
-            9777,
-            9779
+            2172,
+            2173,
+            5558,
+            5588,
+            5591,
+            5594
           ]
         }
       ],
@@ -1427,25 +1375,22 @@
       ],
       "sections": [
         {
-          "heading": "One commission, two answers",
+          "heading": "The craft shared by two clans",
           "paragraphs": [
-            "Kronz is the Outer God of forging and enhancing suitable adaptive-growth mystical equipment, weapons, artefacts and armour that retain their effectiveness, usefulness and reliability through ascent. Linaele Zolfer holds the Outer Goddess office in that same craft.",
-            "Imagine the two smiths competing to equip a rescue party. Linaele’s armour lets a crew extract people more easily. Kronz’s repairs itself repeatedly under prolonged exposure. The urgency of the evacuation and how long the wearer must stay behind can change which design wins."
+            "Kronz is the Outer God of forging and enhancing suitable adaptive-growth mystical equipment, weapons, artefacts and armour that retain their effectiveness, usefulness and reliability through ascent. Linaele Zolfer holds the Outer Goddess office in that same craft."
           ],
           "refs": [
             1818,
             1819,
             1821,
             1822,
-            2148,
-            2149,
-            2150
+            1951
           ]
         },
         {
           "heading": "What Dariyus taught",
           "paragraphs": [
-            "Their longtime mentor Dariyus Venakan wanted to save lives and make ascent faster and safer. When one piece served its wearer better, he chose it and showed both smiths why. Either smith can make the better armour or weapon on a given commission."
+            "Their longtime mentor Dariyus Venakan wanted to save lives and make ascent faster and safer. When one piece served its wearer better, he could choose it and show both smiths why. Either smith can make the better armour or weapon on a given commission."
           ],
           "refs": [
             1850,
@@ -1484,13 +1429,12 @@
       "slug": "zolfer",
       "title": "Zolfer",
       "category": "Clans",
-      "summary": "Linaele Zolfer’s smiths face a demanding question. Will their armour still serve its wearers when ascent takes them beyond the reach of the forge?",
+      "summary": "Linaele Zolfer leads a clan of smiths who design equipment that adapts as its bearer ascends.",
       "aliases": [
         "Zolfer clan",
         "Linaele Zolfer",
         "adaptive armour",
-        "craft inheritance",
-        "workshop invitations"
+        "craft inheritance"
       ],
       "sections": [
         {
@@ -1508,19 +1452,19 @@
           ]
         },
         {
-          "heading": "Twelve invitations",
+          "heading": "How the smiths compare their work",
           "paragraphs": [
-            "In a hypothetical commission, Linaele wants twelve settlements able to maintain their own armour. Her branch delivers superb work and returns with twelve invitations to open permanent workshops. Only three settlements can make the adjustments themselves.",
-            "A senior governor had promised an award for every invitation. The branch passed that incentive on to two more branches. Kronz Ajelmut proposes a different contest. Send an unfamiliar wearer through an ascent, then ask a locally trained smith to make the next adjustment."
+            "Linaele and Kronz Ajelmut trained under Dariyus Venakan. He judged their work against the intended task. Does the piece produce the desired effect? Does that effect help the bearer? Can the bearer rely on it as conditions change? These are the tests of effectiveness, usefulness and reliability."
           ],
           "refs": [
-            3101,
-            3102,
-            3110,
-            3115,
-            3116,
-            3117,
-            3118
+            1818,
+            1819,
+            1850,
+            1932,
+            1933,
+            1934,
+            1936,
+            1937
           ]
         },
         {
@@ -1570,7 +1514,6 @@
           "refs": [
             114,
             115,
-            118,
             3659,
             3660
           ]
@@ -1586,15 +1529,14 @@
           ]
         },
         {
-          "heading": "Who reached the rendezvous?",
+          "heading": "Identifying the captive",
           "paragraphs": [
-            "In an illustrative mission, Redalious holds the route, Unmatara prevents another displacement, Varvadeil locates the captives and Paliasteri moves them to safety. An avatar arriving at the rendezvous can make the party look complete while its owner is still captive. The rescuers have to account for every actual person."
+            "A Descender can appear by avatar while the true body remains higher. Rescue requires identifying the actual captive, tracing any changes of location and finding a route that preserves the person in transit. Reaching an avatar alone leaves the question of the captive’s safety open."
           ],
           "refs": [
+            3334,
             3447,
-            3525,
             3663,
-            3766,
             3767
           ]
         }
@@ -1644,8 +1586,7 @@
         {
           "heading": "Who teaches the storytellers?",
           "paragraphs": [
-            "A Veyndarion chronicle that inspires a marriage custom shapes culture. If other chroniclers use it as their standard for judging future histories, it also shapes metaculture, the customs governing how a society creates and revises its traditions.",
-            "Thalyros Veyndarion helped his friend Zayfalon Arantae give Quests stories that made their tasks personally meaningful."
+            "Veyndarion shapes culture through stories, poetry and chronicles. Its influence on how people create, judge and revise traditions belongs to metaculture. Thalyros Veyndarion helped his friend Zayfalon Arantae give Quests stories that made their tasks personally meaningful."
           ],
           "refs": [
             146,
@@ -1728,8 +1669,8 @@
         {
           "heading": "Why the Royal choice is final",
           "paragraphs": [
-            "The special Royal provision closes at the first moment of independent existence in Parahistory. Suppose Qai’lyth sees a weakness centuries later. She cannot then insert a counter into the original gift by dating it earlier or sending it through a proxy.",
-            "A self-developing gift chosen at the outset can still meet a problem its maker never foresaw. The Rank Eater can also train, cooperate and make legitimate temporal advances. Qai’lyth can apply her new insight when she creates the next challenger."
+            "The Royal right to choose a Rank Eater’s gifts ends at the first moment of independent existence in Parahistory. A creator cannot backdate a later addition or insert it through a proxy.",
+            "A gift designed to develop can meet unforeseen problems. The bearer can train, cooperate and make legitimate temporal advances. The creator can apply lessons from that career to the next creation."
           ],
           "refs": [
             2472,
@@ -1763,17 +1704,16 @@
         "Metacompeting",
         "Hypercompetitiveness",
         "Metaconscientiousness",
-        "Nerai",
-        "Deran",
         "H1",
+        "H2",
         "H3"
       ],
       "sections": [
         {
           "heading": "What the contest is for",
           "paragraphs": [
-            "Hypercompetitiveness describes how proficient someone is at competing. Metacompeting means entering competition to become a better competitor in a particular pursuit. A Rank Eater goes further by continually improving how they choose those contests and learn from them.",
-            "Working harder to become better at working hard has its own name, Metaconscientiousness. Sometimes a shorter drill reveals the mistake fatigue was hiding."
+            "Hypercompetitiveness measures how well someone competes. Metacompeting means entering a contest to improve that ability. A Rank Eater keeps refining the choice of opponents, the choice of contest and the way they learn from the result.",
+            "Metaconscientiousness concerns effort. The aim is to develop the capacity for hard work by working harder. In either pursuit, a later challenge can reveal whether the lesson lasted."
           ],
           "refs": [
             2442,
@@ -1786,40 +1726,33 @@
           ]
         },
         {
-          "heading": "The exercise every crew failed",
+          "heading": "Learning through personal rivalry",
           "paragraphs": [
-            "In an example of H1, Nerai wins a training exercise. Deran chooses a task that every crew fails. His crew alone recognises an obsolete order on the later expedition. Nerai begins judging exercises by the important errors they expose. She invites captains who disagree with her to challenge her choices.",
-            "Deran stands at Kafai 11, Mefuli 40. Nerai’s Mefuli 9 belongs to Kafai 12. She can compete with him in open events, but only after Orotus places her in Kafai 11 can she challenge for his Mefuli place from 46."
+            "In H1 the Rank Eater seeks to surpass people ahead in Kafai or Mefuli. A contest can expose a weakness in how the bearer chooses opponents, prepares for a trial or learns from a loss. Improving those choices can make future contests more instructive.",
+            "Actual advancement follows the rules of the personal standings. A Mefuli exchange takes place within one Kafai rank. Orotus decides Kafai placement separately."
           ],
           "refs": [
-            8948,
-            8949,
-            8951,
-            8952,
-            8956,
-            8957,
-            8958,
-            8959,
-            8960,
-            8962,
-            8963,
-            8965
+            6,
+            2442,
+            2447,
+            2451,
+            2518,
+            2667,
+            3924
           ]
         },
         {
-          "heading": "Let the losing crew choose",
+          "heading": "Learning to lead a clan",
           "paragraphs": [
-            "In another illustration, Nerai leads the first clan overall yet five clans stand above it in branch governance. Her deputies win rehearsed trials and fail in storms. She gives the losing crew a choice of conditions the winner has never faced, then compares each trial with real relief work.",
-            "This time her changing method serves H3. Even if her clan stays sixth, she can learn which tests expose a governor who depends on familiar weather."
+            "H2 directs the same process towards a clan’s overall performance. H3 concerns governance of branches. For either pursuit, ask what competition taught the leader to change and how that change helped the clan in the relevant comparison. The bearer must lead the clan whose advance they claim."
           ],
           "refs": [
-            3225,
-            3230,
-            3232,
-            3234,
-            3236,
-            3238,
-            3239
+            6,
+            2521,
+            2523,
+            2524,
+            2525,
+            2526
           ]
         }
       ],
@@ -1879,20 +1812,20 @@
           ]
         },
         {
-          "heading": "Five endowments in a single contest",
+          "heading": "Five endowments for each aim",
           "paragraphs": [
-            "Imagine a rival who keeps finding ways to expose flawed trials for governors. For H3.5, Hyperchronotitude develops the bearer’s capacity to overcome this rival and the mechanism of that development. Kanto bears on whose incompatible intention prevails. Hyperqualifiedness gives a reserve deep enough to be overqualified even for being overqualified.",
-            "Now the bearer discovers that every check relied on the same witness. A second Hyperchronotitude concerns developing deeper qualification. A second Kanto matters if the rival concedes today’s trial to block that future gain."
+            "For each aim, Hyperchronotitude develops the capacity to accomplish it and the mechanism behind that development. Kanto bears on whose incompatible intention prevails. Hyperqualifiedness means being overqualified even for being overqualified.",
+            "A second Hyperchronotitude and a second Kanto concern the growth of that reserve of qualification. Improving the reserve and prevailing in today’s contest are distinct objectives."
           ],
           "refs": [
             124,
-            2643,
-            2648,
-            2650,
-            2652,
-            2654,
-            2656,
-            2657
+            2595,
+            2616,
+            2617,
+            2618,
+            2619,
+            2620,
+            2621
           ]
         },
         {
@@ -1929,16 +1862,12 @@
       "slug": "second-sons-and-daughters",
       "title": "Second Sons and Second Daughters",
       "category": "Rank Eaters",
-      "summary": "A Rank Eater’s firstborn can be a Second Daughter. Her great-grandson can be a Second Son. The names follow descent at every generation.",
+      "summary": "Second Son and Second Daughter describe descent from a Rank Eater at any generation. Birth order and clan office have no bearing on the designation.",
       "aliases": [
         "Second Son",
         "Second Daughter",
         "Rank Eater descendants",
-        "lineal inheritance",
-        "Talla",
-        "Iven",
-        "Zarathiel",
-        "Lethra"
+        "lineal inheritance"
       ],
       "sections": [
         {
@@ -1959,41 +1888,25 @@
           ]
         },
         {
-          "heading": "Two paths to Talla",
+          "heading": "What passes down the line",
           "paragraphs": [
-            "In the family example, Talla descends from Zarathiel through her father Veyan and from Vaelkarion through her mother Amren. She is one Second Daughter with two lines. Both can reinforce H1, H2 and H3. Count each common field once.",
-            "Suppose she also inherits one complete field for keeping expert crews and another for recognising reliable testimony. That makes five distinct fields, thirty primaries and 150 endowments. Talla brings both extra gifts to bear when she investigates why captains stay with a crew."
+            "The three compulsory domains pass down the line with applicable further blessings. One complete six-branch domain suffices for Archarthiteanhood. Possessing all three still corresponds to two pairs of wings at that stage."
           ],
           "refs": [
-            9115,
-            9120,
-            9121,
-            9129,
-            9130,
-            9131,
-            9133,
-            9134
+            7,
+            107,
+            2712
           ]
         },
         {
-          "heading": "How Iven reaches a different total",
+          "heading": "What a vested title adds",
           "paragraphs": [
-            "In another illustration, Iven receives H1, H2 and H3 through Lethra. A paternal line to Dyvane adds six exact rank specialities from vested offices, including Benzshin. The guaranteed Mid-Ranked floor brings two more shared sets, Low and Mid.",
-            "These eleven selected sets give Iven 66 primaries and 330 endowments. His claim to command Oris rests on his appointment. His family tree alone could never tell us his Mefuli place."
+            "A legitimately vested title in the ancestry brings its own inheritance. The descendant gains at least Mid-Ranked Deityhood and the complete Archarthitean domain of that exact field. Holding the office personally still requires qualification, current standing and vesting."
           ],
           "refs": [
-            2712,
             2715,
             2716,
-            9137,
-            9138,
-            9143,
-            9147,
-            9151,
-            9157,
-            9158,
-            9159,
-            9161
+            1353
           ]
         }
       ],
@@ -2008,79 +1921,56 @@
     },
     {
       "slug": "dyvane-challenge",
-      "title": "The ships Vaelkarion sent empty",
+      "title": "What decides a Mefuli challenge?",
       "category": "Rank Eaters",
-      "summary": "In this illustrative challenge, a Rank Eater beats Dyvane in battle and leaves without his place. It is the crossing that Dyvane wants to see again.",
+      "summary": "A challenger can win the battle and leave both Mefuli places unchanged. Only the overall result determines whether the competitors exchange places.",
       "aliases": [
-        "Vaelkarion",
-        "Dyvane’s challenge",
-        "the place that stayed the same",
-        "Appendix AJ",
         "Mefuli trial",
-        "empty ships"
+        "Mefuli challenge",
+        "Rank Eater challenges"
       ],
       "sections": [
         {
           "heading": "Four trials before the fight",
           "paragraphs": [
-            "Qai’lyth’s creation Vaelkarion stands at Mefuli 9 in Kafai 12. He challenges Dyvane Redalious at 4. As incumbent, Dyvane chooses the first four trials.",
-            "Vaelkarion trusts an accurate passenger list drawn up for the wrong voyage. He loses the first trial. In the second he sends two empty ships ahead of the convoy. They hold a closing passage open long enough for the slower vessels to come through full.",
-            "Dyvane wins the next two trials. His deputy repeats a rescue unaided, then he reconstructs a journey after a witness retracts a statement. Vaelkarion wins the fifth trial, battle. The overall verdict goes to Dyvane. The three wins to two describe this encounter. They establish no general scoring rule."
+            "A challenger targets someone with a better Mefuli place in the same Kafai rank. The incumbent chooses four trials. The fifth is always battle. The same procedure applies to a Royal creation."
           ],
           "refs": [
-            8841,
-            8842,
-            8847,
-            8848,
-            8850,
-            8851,
-            8853,
-            8854,
-            8856,
-            8857,
-            8859,
-            8860,
-            8861,
-            8862,
-            8865
+            3924,
+            2666,
+            2667
           ]
         },
         {
-          "heading": "A dangerous lesson",
+          "heading": "When the places change",
           "paragraphs": [
-            "The next morning Dyvane tries the manoeuvre. On one route the empty ship keeps the passage open. On another it draws the passage shut. Within a month he replaces four exercises. One asks crews to recognise the warning sign before they commit a ship.",
-            "Vaelkarion’s deputy had memorised every order without learning why the ships went first. He starts seeking contests in which someone else must repeat the success under unfamiliar conditions. Three competitors below him begin exchanging deputies."
+            "Victory in battle alone cannot establish victory in the overall contest. When the challenger wins overall, the two competitors exchange Mefuli positions. Other competitors keep their places and both participants remain in their Kafai rank."
           ],
           "refs": [
-            8865,
-            8866,
-            8870,
-            8872,
-            8874,
-            8876,
-            8877,
-            8878,
-            8879
+            2667,
+            2670,
+            3924
           ]
         },
         {
-          "heading": "The one route nobody tried",
+          "heading": "What the result leaves open",
           "paragraphs": [
-            "At the next challenge, Dyvane arranges for two explanations to fit every result. Replaying the journey cannot tell them apart. Afterwards Vaelkarion and his deputy identify a route they would never risk with a crew. In practice they send an empty ship. On that route the explanations predict opposite results.",
-            "Dyvane wins again. The board still reads 4 and 9."
+            "A Rank Eater can put pressure on a rival without taking a place. Rank Tempering asks whether the challenge raised the standard others must meet. Metacompeting asks how the experience improved the bearer’s ability to compete."
           ],
           "refs": [
-            8882,
-            8883,
-            8885,
-            8891,
-            8897
+            2432,
+            2433,
+            2442,
+            2447,
+            2803,
+            2860
           ]
         }
       ],
       "related": [
-        "dyvane",
         "mefuli",
+        "kafai",
+        "rank-tempering",
         "metacompeting",
         "royal-competition"
       ],
@@ -2091,7 +1981,7 @@
       "slug": "rank-tempering",
       "title": "Rank Tempering",
       "category": "Rank Eaters",
-      "summary": "Rhayhara wants to know what it took to keep first place. A champion who has gone unbeaten for centuries may have had to reinvent her methods every year.",
+      "summary": "The Royal Family creates rivals to raise the standards for personal standing, clan performance and branch governance.",
       "aliases": [
         "Royal Rank Tempering",
         "Kafai Rank Tempering",
@@ -2118,13 +2008,10 @@
         {
           "heading": "When the pressure compounds",
           "paragraphs": [
-            "Suppose a Rank Eater exposes a flaw in a leader’s preparations. The leader corrects it and teaches two rivals. A Second Daughter discovers a weakness common to all three improved defences. Now the original challenger must contend with three stronger competitors and a descendant who can defeat their answer.",
-            "A later Royal creation enters a field shaped by the earlier one. That is how Rank Tempering can compound. It can also stall if one answer defeats a whole cohort of similar challengers."
+            "A successful challenger can join the elite that later creations must test. As incumbents adapt and teach others, the Royal Family faces a stronger field. The pressure compounds when the next generation has to overcome improvements inspired by earlier challengers."
           ],
           "refs": [
             2863,
-            2875,
-            2876,
             2879,
             2885,
             2887,
@@ -2133,13 +2020,11 @@
           ]
         },
         {
-          "heading": "What changed for the fifth crew?",
+          "heading": "Evidence of a higher standard",
           "paragraphs": [
-            "Imagine that finalists used to recover four crews at once and send a second expedition for the fifth. Now they bring all five home on the first attempt. Check the terrain, equipment, experience and time allowed. Does the old route still lose the fifth crew in a replay? Can someone who brings back four still hold a place?",
-            "The strongest evidence comes when the improvement persists under harder conditions and the change can be traced to the challenge."
+            "Compare results under conditions of similar difficulty. Look for improvements that persist when opponents adapt. Ask which changes would have happened anyway, which arrived sooner because of the challenger and which depended on that influence."
           ],
           "refs": [
-            2847,
             2851,
             2853,
             2855,
@@ -2169,9 +2054,7 @@
         "Halatayo",
         "Evolvingly Formidable",
         "Evolvingly More Formidable",
-        "Metaformidable",
-        "Nerai",
-        "Vaelkarion"
+        "Metaformidable"
       ],
       "sections": [
         {
@@ -2193,51 +2076,34 @@
         {
           "heading": "When the challenger has to defend",
           "paragraphs": [
-            "In the worked story, Halatayo’s Nerai challenges Qai’lyth’s Vaelkarion. He changes one trial and wins. Next he replaces two preparations and barely holds on. By their third encounter, Nerai can exploit his choice of tests before the crossing begins. He replaces all four preparations. She wins.",
-            "Nerai moves from Mefuli 16 to 9. Vaelkarion takes 16. Both remain in Kafai 12."
+            "An effective challenger forces an incumbent to improve. When that challenger reaches a leading place, the next Royal creation faces a field already strengthened by earlier competition. The Royal Family must keep learning how to create rivals capable of testing that field."
           ],
           "refs": [
-            8929,
-            8930,
-            8935,
-            8938,
-            8939,
-            8941,
-            8942,
-            8943,
-            8944
+            2432,
+            2433,
+            2803,
+            2863
           ]
         },
         {
-          "heading": "Why Rhayhara can favour Qai’lyth",
+          "heading": "What the Royal Family compares",
           "paragraphs": [
-            "In one possible future, Nerai leads the individual order and her clan ranks first overall. Vaelkarion stays at 16. Yet the exercises his challenges inspired spread across unrelated clans and survive their teachers’ departure. On that evidence Rhayhara awards Qai’lyth the Royal comparison. Vaelkarion receives no promotion."
+            "Rhayhara’s family gives greater weight to the influence of a creation than to that individual’s own results. The assessment includes the Rank Eater, their clan and their descendants. It reaches Kafai, Mefuli, Clan Rank and Branch Clan Rank."
+          ],
+          "refs": [
+            2437,
+            2438,
+            2803
+          ]
+        },
+        {
+          "heading": "Tracing influence across clans",
+          "paragraphs": [
+            "Trace changes back to their causes. A rival may have introduced a new practice, persuaded others to adopt it sooner or contributed to a change that needed several influences. Distinguish those effects from improvements that would have happened independently."
           ],
           "refs": [
             2803,
-            9227,
-            9232,
-            9236,
-            9239,
-            9244,
-            9245,
-            9246
-          ]
-        },
-        {
-          "heading": "Seven clans, two challengers",
-          "paragraphs": [
-            "A later inquiry follows eight clans training successors. Three changed because of Vaelkarion, two acted sooner because of Nerai and two needed both influences. One had already changed independently. Seven clans felt the effect. If Nerai’s two exclusive cases prove decisive for the whole elite, the next judgement could favour Halatayo."
-          ],
-          "refs": [
-            9892,
-            9893,
-            9898,
-            9901,
-            9904,
-            9907,
-            9909,
-            9910
+            2860
           ]
         }
       ],
@@ -2332,8 +2198,7 @@
         "Qailyth",
         "Royal Family",
         "Outer Goddess of Power",
-        "Outclimbing Climbers",
-        "Vaelkarion"
+        "Outclimbing Climbers"
       ],
       "sections": [
         {
@@ -2351,14 +2216,12 @@
           ]
         },
         {
-          "heading": "A rival who can change how he learns",
+          "heading": "What makes a rival Metaformidable?",
           "paragraphs": [
-            "Qai’lyth is the Outer Goddess of Making Evolvingly Formidable and Metaformidable Arthitean Rank Eaters. The second difficulty begins when an opponent tries to make the challenger cease to be a serious rival.",
-            "In the example of Vaelkarion, Dyvane learns to anticipate his tactics. Vaelkarion turns to the way Dyvane chooses his trials. When Dyvane makes practice results unreliable, Vaelkarion learns from disagreements among independent observers. Even his way of finding a new answer has changed."
+            "Qai’lyth is the Outer Goddess of Making Evolvingly Formidable and Metaformidable Arthitean Rank Eaters. A formidable rival is difficult to face. A Metaformidable rival is also difficult to prevent from remaining a threat. Sustaining both qualities against an improving incumbent can require continual changes in how a challenger learns."
           ],
           "refs": [
             2747,
-            2749,
             2755,
             2757,
             2759,
@@ -2396,12 +2259,11 @@
       "slug": "halatayo",
       "title": "Halatayo",
       "category": "People",
-      "summary": "Qai’lyth’s son creates Rank Eaters who grow harder both to defeat today and to contain in the next contest.",
+      "summary": "Halatayo creates Rank Eaters who grow harder to defeat and harder to keep from becoming a threat again.",
       "aliases": [
         "Royal Family",
         "Rhayhara’s grandson",
         "Outer God of Outclimbing Climbers",
-        "Nerai",
         "Raw Power"
       ],
       "sections": [
@@ -2422,21 +2284,16 @@
           ]
         },
         {
-          "heading": "Nerai’s third attempt",
+          "heading": "The limits of a creator’s role",
           "paragraphs": [
-            "In a worked example Halatayo gives Nerai a gift for spotting misleading explanations of victory. Vaelkarion beats her twice. At first he can conceal the decisive evidence by separating it from the trial it explains. Soon she can reconstruct it from the crews’ different mistakes.",
-            "By their third meeting he has replaced all four preparations. She wins and takes his Mefuli place. The series shows what he had to change to face her, and what she learned for herself after creation."
+            "Halatayo chooses initial gifts at creation. The gifts can evolve as a Rank Eater competes, but he cannot insert a new answer into that original endowment after seeing a defeat. The Royal comparison also considers how his creations influence the standards facing other competitors."
           ],
           "refs": [
-            8929,
-            8935,
-            8938,
-            8939,
-            8941,
-            8942,
-            8943,
-            8944,
-            8945
+            2471,
+            2506,
+            2511,
+            2513,
+            2803
           ]
         },
         {
@@ -2448,7 +2305,6 @@
             3384,
             4335,
             6439,
-            6440,
             7461
           ]
         }
@@ -2501,8 +2357,7 @@
             2667,
             2670,
             2673,
-            2676,
-            2684
+            2676
           ]
         }
       ],
@@ -2534,7 +2389,7 @@
           "heading": "The childhood contest",
           "paragraphs": [
             "Dyvane reached Archarthiteanhood as a child. Endurance was among the combat fields in which he qualified as a metaprodigy. He and his sparring partner Qintara competed to complete more of their friend Zayfalon’s Quests, driving him to set harder ones.",
-            "His Outer offices include Raw Endurance and Raw Physical Strength. He trained for an additional title in outgrowing opponents who begin ahead of him in combat prowess, potential or even the capacity to increase that potential."
+            "His Outer offices include Raw Endurance and Raw Physical Strength. He also earned an Outer title for outgrowing and surpassing opponents who begin ahead of him in raw combat prowess, potential or Hyperpotential."
           ],
           "refs": [
             807,
@@ -2548,14 +2403,19 @@
         {
           "heading": "What his defence achieves",
           "paragraphs": [
-            "As Outer God of War, Dyvane can face two contests at a single crossing. In one example Unmatara takes the crossing while his own Masokanto helps him extract the stranded trainees. The territory goes to the rival. The rescued trainees owe their safety to the defender.",
-            "When calculating his Amero, the Empire weighs the benefit he actually secured against what someone with his powers and responsibilities could reasonably be expected to do."
+            "Dyvane holds the office of Outer God of War. His specialisation in endurance can give allies time to investigate a threat or move people to safety. His conquest titles recognise separate achievements in taking territory and competing for Conquest Rank.",
+            "Amero measures the net benefit he causes relative to what his abilities and responsibilities make reasonable to expect. A territorial gain alone cannot settle that assessment."
           ],
           "refs": [
+            3911,
+            2000,
+            2001,
+            2002,
+            2003,
+            2065,
+            2075,
             1783,
-            2349,
-            2350,
-            3911
+            3663
           ]
         },
         {
@@ -2624,11 +2484,9 @@
         {
           "heading": "When the best answer stops working",
           "paragraphs": [
-            "One of her offices concerns using her skills to make an opponent’s repertoire useless against her. Another concerns adapting her own skills when someone tries to do the same to her.",
-            "In an illustrative rescue drill she lets the opponent disable a familiar skill. A fallback still works every time. Qintara changes the test again, forcing herself to recognise the moment that dependable fallback becomes dangerous."
+            "One of her offices concerns using her skills to make an opponent’s repertoire useless against her. Another concerns adapting her own skills when someone tries to do the same to her."
           ],
           "refs": [
-            1812,
             4546,
             4547,
             4549
@@ -2663,7 +2521,7 @@
       "slug": "zarvayne-redalious",
       "title": "Zarvayne Redalious",
       "category": "People",
-      "summary": "Dyvane’s son serves as Redalious Chief Officer. If his teaching works, the next person to beat his record may be someone he trained.",
+      "summary": "Dyvane’s son serves as Redalious Chief Officer and holds twelve Outer offices for merit records and metarecords.",
       "aliases": [
         "Zarvayne",
         "Redalious Chief Officer",
@@ -2691,29 +2549,27 @@
           ]
         },
         {
-          "heading": "When the alarms fall silent",
+          "heading": "Which clan sets the standard?",
           "paragraphs": [
-            "In one imagined campaign three branches lose contact when their ascent anchors fail. Zarvayne holds the routes open twice. He then teaches the branch leaders to restore contact for themselves.",
-            "An empty rescue queue could mean nobody crossed, or the alarms broke. If the same faults recur on comparable crossings and the teams now repair them before anyone is stranded, he has evidence that his teaching worked. The leaders earn credit for their recoveries."
+            "Dyvane sets the standards for Redalious. Zarvayne’s qualifying work within the clan counts towards intraclan merit. Qualifying work outside the membership boundary counts towards interclan merit. Both categories compare records across the entire Empire."
           ],
           "refs": [
-            5868,
-            5870,
-            5873,
-            5875
+            2172,
+            2188,
+            5591,
+            5594
           ]
         },
         {
-          "heading": "A witness for the other side",
+          "heading": "Competing with Qelyra",
           "paragraphs": [
-            "In another case, a stranded instructor may prove that a rival school produced six consecutive record holders to Redalious’s five. Qelyra can reach the witness if Zarvayne holds the route open. They agree to bring the instructor home whatever the testimony reveals. Even if the sixth claim fails, five against five is still a tie."
+            "Zarvayne and Qelyra Unmatara compete as friendly rivals. Each can surpass a direct record or establish a new record about records. A metarecord may concern the relationship between several records without changing any individual score."
           ],
           "refs": [
-            6311,
-            6313,
-            6314,
-            6315,
-            6316
+            2173,
+            2188,
+            5558,
+            5606
           ]
         }
       ],
@@ -2731,7 +2587,7 @@
       "slug": "qelyra-unmatara",
       "title": "Qelyra Unmatara",
       "category": "People",
-      "summary": "As Unmatara Chief Officer, Qelyra can earn merit by helping the very rival whose record she hopes to surpass.",
+      "summary": "Qelyra serves under her mother Qintara as Unmatara Chief Officer. Her rivalry with Zarvayne spans six merit records and six metarecords.",
       "aliases": [
         "Qelyra",
         "Unmatara Chief Officer",
@@ -2743,40 +2599,39 @@
         {
           "heading": "The reach of a record",
           "paragraphs": [
-            "Qelyra is Qintara’s daughter and second in command. Like her friendly rival Zarvayne, she independently earned six Outer titles in merit records and six in metarecords.",
-            "A rehearsal for Unmatara observers can count as internal work in any outerverse. Negotiating a recovery with Paliasteri can be external work even at home. The boundary follows the people and organisations involved. Both kinds of records face comparison across all clans."
+            "Qelyra is Qintara’s daughter and second in command. Qintara sets Unmatara’s merit standards. The recognised membership boundary determines whether qualifying work is internal or external, wherever the work takes place."
           ],
           "refs": [
             2172,
-            2173,
-            2188,
-            5558,
             5588,
             5591,
             5594
           ]
         },
         {
-          "heading": "Two orders for one crossing",
+          "heading": "Twelve Outer offices",
           "paragraphs": [
-            "An imagined evacuation unit receives two destinations. One observer follows the captive, the other a Descender’s avatar. Qelyra trains her observers to agree on whose body moved and which route remains open.",
-            "She then works with Paliasteri to establish a signal that survives another relocation. The agreement gives the unit authority to stop a crossing when confirmation fails. Using that authority makes the next recovery possible."
+            "Qelyra’s direct records concern total merit, its rate of increase and the acceleration of that increase. Each measure has a separate office for interclan and intraclan work. Six further offices concern metarecords, which can describe relationships between records."
           ],
           "refs": [
-            5878,
-            5879,
-            5880,
-            5881
+            2173,
+            2176,
+            2180,
+            2182,
+            2186,
+            5558,
+            5606
           ]
         },
         {
-          "heading": "A rival gets there first",
+          "heading": "The standard for a new record",
           "paragraphs": [
-            "Suppose Zarvayne is about to make the same mistake. Qelyra warns him, he completes the rescue and he beats her interclan total. His record stands. Her warning may earn merit of its own if it prevented a loss. Each officer has given the other a harder standard to beat."
+            "Qelyra and Zarvayne each earned their offices independently. The standard includes every valid predecessor in the relevant measure, across all clans and branches. To surpass the record she must also beat her own earlier best. Matching it leaves the record intact."
           ],
           "refs": [
-            5884,
-            5885
+            2172,
+            2173,
+            2188
           ]
         }
       ],
@@ -2792,56 +2647,50 @@
     },
     {
       "slug": "vaelia",
-      "title": "Vaelia’s rescue trial",
-      "category": "People",
-      "summary": "In a simulation, Vaelia earns a rescue office while Qintara stands a full Kafai rank above her. The difference lies in whose return the rescue must secure.",
+      "title": "Which rivals count for a title?",
+      "category": "Quests",
+      "summary": "A title depends on the exact field of a blessing. A higher-ranked specialist in a related field may fall outside the comparison.",
       "aliases": [
-        "Vaelia",
-        "Talyra",
-        "Identity-Anchored Counter-Invalidation Extraction",
+        "title comparison",
+        "exact field",
         "Bronze qualification"
       ],
       "sections": [
         {
-          "heading": "The right person must arrive",
+          "heading": "Identify the field",
           "paragraphs": [
-            "In the recorded simulation Vaelia defeats Talyra 3–2 and reaches Kafai 2. Her Bronze qualification concerns the office of Goddess of Identity-Anchored Counter-Invalidation Extraction. The rescuer must get the missing person back despite false destinations and attacks on the operation. Every technique could work perfectly on the wrong person."
-          ],
-          "refs": [
-            7282,
-            7283,
-            7287,
-            7289
-          ]
-        },
-        {
-          "heading": "The higher-ranked rival",
-          "paragraphs": [
-            "Qintara stands at Kafai 1, Mefuli 3 in that same simulation. She has related powers against skillset invalidation. For the office, only women with the exact Archarthitean blessing enter the comparison.",
-            "Vaelia’s valid appointment therefore tells us something quite specific. In that snapshot Qintara cannot have held the very same blessing. The conclusion concerns one field at one moment in the simulation."
+            "Identify the exact Archarthitean Bloodline Blessing associated with the office. Compare the candidate with all same-sex possessors of that blessing. A related ability alone does not put someone in the comparison."
           ],
           "refs": [
             4084,
-            7283,
-            7291,
-            7295
+            4086
           ]
         },
         {
-          "heading": "An imagined rematch",
+          "heading": "Who can block an appointment?",
           "paragraphs": [
-            "If Qintara later obtained the exact blessing while still ahead, the office could fall vacant until she also qualified by accomplishment. Vaelia’s rescue would remain hers. Rising to True in this field would require her own additional, independently justified offices."
+            "Compare Kafai first. Within the same Kafai rank, the better Mefuli place takes precedence. Include even a rival who has never completed the title Quest. Such a rival can prevent a qualified candidate from holding the office."
           ],
           "refs": [
-            7293,
-            7294
+            4084,
+            4086
+          ]
+        },
+        {
+          "heading": "Why a title can remain vacant",
+          "paragraphs": [
+            "The leading candidate must also meet the accomplishment requirement. Bronze can establish qualification for an ordinary title. Higher offices require further qualifications. If the leader lacks the required accomplishment, the office can remain vacant."
+          ],
+          "refs": [
+            4086,
+            4088
           ]
         }
       ],
       "related": [
-        "qintara",
         "title-standing",
         "kafai",
+        "mefuli",
         "quest-grade",
         "true-titles"
       ],
@@ -2852,7 +2701,7 @@
       "slug": "asmouth-varvadeil",
       "title": "Asmouth Varvadeil",
       "category": "People",
-      "summary": "Asmouth helped the Empress reach beyond Archdivinity. His work begins with a question about what an observation can actually establish.",
+      "summary": "Asmouth tied the erasure of Nilioh to a fair duel. His research with the Varvadeil helped Rhayhara reach higher levels of power.",
       "aliases": [
         "Asmouth",
         "Varvadeil",
@@ -2871,8 +2720,7 @@
           "refs": [
             114,
             115,
-            116,
-            811
+            116
           ]
         },
         {
@@ -2888,15 +2736,15 @@
           ]
         },
         {
-          "heading": "The name missing from the manifest",
+          "heading": "What an investigation can establish",
           "paragraphs": [
-            "In an imagined rescue, every name on the first manifest is accounted for. A family still reports someone missing. A signal nobody can match to a return survives.",
-            "Asmouth finds that the signal follows every forced transfer and never a voluntary departure. It points towards a second route. Restaysha’s team still has to reach the captive, who may be the one keeping that signal alive."
+            "Asmouth’s research can establish which apparent person is the captive, trace a forced relocation and locate a higher true body. It can also test whether a route preserves the people using it. These findings guide the intervention and the return."
           ],
           "refs": [
-            7025,
-            7026,
-            7028
+            3659,
+            3660,
+            3767,
+            3768
           ]
         }
       ],
@@ -2949,17 +2797,14 @@
           ]
         },
         {
-          "heading": "The patient who asks her to wait",
+          "heading": "What counts as a rescue?",
           "paragraphs": [
-            "In the Empty Ferry illustration, Restaysha can carry a patient across the river before word reaches the far bank. The patient asks her to wait. Under the neutral evacuation agreement, anyone taken outside the agreed procedure could be reported as a prisoner.",
-            "The rescuer has the speed. The patient needs to know whether the agreement will protect her once she arrives."
+            "Paliasteri’s work extends beyond reaching the missing person. An extraction must remain possible throughout the journey, preserve each person in transit and restore meaningful freedom. A rapid arrival alone cannot establish those results."
           ],
           "refs": [
-            8040,
-            8041,
-            8042,
-            8057,
-            8061
+            3662,
+            3767,
+            3768
           ]
         }
       ],
@@ -2999,16 +2844,16 @@
           ]
         },
         {
-          "heading": "A gift that spoils the test",
+          "heading": "How difficult should a Quest be?",
           "paragraphs": [
-            "In a worked example a navigator inherits a sense of direction two weeks before a Silver trial. Her gift has made the route easy. Zayfalon redesigns the journey so that trusting her sense of direction all the way home would strand a slower companion.",
-            "Her gift remains accurate. The challenge is deciding when to stop following it. Recognising that the old trial had lost its purpose is an accomplishment for the designer."
+            "The challenge must suit the recipient’s current abilities. Too little resistance fails to call for growth. A task beyond the recipient’s reach may teach them nothing. Arantae seeks the greatest difficulty that still serves the person and purpose.",
+            "The designer must reconsider that balance as the recipient gains blessings and titles."
           ],
           "refs": [
-            7364,
-            7366,
-            7367,
-            7368
+            1565,
+            1574,
+            1575,
+            1581
           ]
         },
         {
@@ -3039,19 +2884,17 @@
       "slug": "dariyus-venakan",
       "title": "Dariyus Venakan",
       "category": "People",
-      "summary": "Mentor to two rival smiths, Dariyus would choose the better work and show both makers how he knew.",
+      "summary": "Dariyus mentored Linaele Zolfer and Kronz Ajelmut. He judged each design by how well it served the person who would use it.",
       "aliases": [
         "Dariyus",
         "Venakan",
-        "Forge mentor",
-        "Armour trial"
+        "Forge mentor"
       ],
       "sections": [
         {
           "heading": "The standard he set",
           "paragraphs": [
-            "For Dariyus, better equipment could save lives and let Arthiteans ascend faster and more safely. He judged Linaele’s and Kronz’s work by what it did for the person who would use it. Giving each smith a fair hearing could mean pointing out a clear winner.",
-            "A powerful burst tells him little about an instrument designed for investigation. There he needs to see whether the readings are accurate and whether the investigator can make sense of them."
+            "For Dariyus, better equipment could save lives and let Arthiteans ascend faster and more safely. He judged Linaele’s and Kronz’s work by what it did for the person who would use it. Giving each smith a fair hearing could mean pointing out a clear winner."
           ],
           "refs": [
             1819,
@@ -3062,30 +2905,27 @@
           ]
         },
         {
-          "heading": "The armour test",
+          "heading": "Testing a design against its purpose",
           "paragraphs": [
-            "Imagine two suits tested through successive ascents. Impact becomes heat. At the next boundary, resisting heat broadcasts the wearer’s location. Linaele’s suit withstands the heavier first blow. Kronz’s keeps its wearer hidden longer.",
-            "Then the wearers exchange suits. The first advantage follows the armour. Part of the second belongs to the wearer, who had learned to move between pulses."
+            "The task determines what evidence matters. During ascent, protective equipment has to keep its bearer safe and remain usable. For an investigative instrument, the accuracy of its readings and the bearer’s ability to interpret them matter more than a display of power."
           ],
           "refs": [
-            7036,
-            7037,
-            7038,
-            7047,
-            7049
+            1936,
+            1937
           ]
         },
         {
-          "heading": "A useful defeat",
+          "heading": "Fair judgement between rivals",
           "paragraphs": [
-            "A stronger resistance might expose the wearer to an ambush. A subtler defence might fail under the next blow. Dariyus can show which work serves a particular commission and give both smiths something to improve. Their divine offices have their own conditions for staying in force."
+            "Dariyus could prefer one piece over another and show both smiths why. The demonstration depends on the commission, its intended bearer and the conditions of use. The same smith need not win every comparison."
           ],
           "refs": [
-            1878,
+            1932,
+            1933,
+            1934,
+            1936,
             1937,
-            1938,
-            7051,
-            7052
+            1938
           ]
         }
       ],
@@ -3125,26 +2965,25 @@
           ]
         },
         {
-          "heading": "The buckle that learnt too much",
+          "heading": "The limits of added power",
           "paragraphs": [
-            "In a workshop illustration, Dariyus lays out three identical buckles. One has never left the workshop. One has crossed into a higher outerverse. The last has crossed twice. Linaele rejects the second. It has learnt to imitate the wearer’s last safe movement, right down to a hesitation before a fall."
+            "Suitability depends on the bearer’s capabilities, control and development. More output can make an item less useful if the bearer loses control. Adaptive growth must preserve that relationship as both the equipment and its user change."
           ],
           "refs": [
-            7405,
-            7406,
-            7407
+            1846,
+            1847,
+            1850
           ]
         },
         {
-          "heading": "The memory worth keeping",
+          "heading": "Her clan and her descendants",
           "paragraphs": [
-            "In another trial her steering brace remembers every correction an injured pilot made. A relief pilot risks repeating the same mistakes. Linaele keeps what a new pilot needs, the location of the submerged rocks. Kronz supplies a way to release the old pilot’s habits. Together the rivals make a brace fit for a handover."
+            "Linaele leads Zolfer. Her lineal descendants receive at least Mid-Ranked Deityhood and the full six-branch blessing of her craft. Other members can learn from her without acquiring that inheritance through clan membership alone."
           ],
           "refs": [
-            8064,
-            8065,
-            8073,
-            8074
+            1940,
+            1951,
+            1960
           ]
         }
       ],
@@ -3161,7 +3000,7 @@
       "slug": "kronz-ajelmut",
       "title": "Kronz Ajelmut",
       "category": "People",
-      "summary": "The leader of Ajelmut shares Linaele’s demanding craft. A tool can work flawlessly for the first bearer and fail the person sent to relieve them.",
+      "summary": "Kronz leads Ajelmut and shares a craft with Linaele Zolfer. His equipment must remain useful, effective and reliable through ascent.",
       "aliases": [
         "Kronz",
         "Ajelmut",
@@ -3184,18 +3023,15 @@
           ]
         },
         {
-          "heading": "A change of hands",
+          "heading": "What makes equipment suitable?",
           "paragraphs": [
-            "In the buckle illustration Kronz rejects the example that has crossed twice into higher outerverses. It still serves the original wearer perfectly. It can no longer recognise an injured substitute.",
-            "A second example turns that problem around. Kronz’s steering brace forgets too much whenever a hand changes on the oar. He refines it to distinguish a new pilot from the same pilot switching hands. Linaele’s contribution preserves the map of the riverbed."
+            "Kronz leads the Ajelmut clan. A commission calls for equipment suited to its bearer’s powers, degree of control and conditions of use. The distinction between a true body and an avatar can matter to that judgement. Growth that leaves an item unusable fails the test."
           ],
           "refs": [
-            7405,
-            7406,
-            8064,
-            8065,
-            8066,
-            8074
+            1846,
+            1847,
+            1936,
+            1951
           ]
         },
         {
@@ -3222,21 +3058,18 @@
       "slug": "kafai",
       "title": "Kafai",
       "category": "Quests",
-      "summary": "Kafai comes first in every comparison of personal standing. Even the last place in Kafai 11 outranks the first place in Kafai 12.",
+      "summary": "Kafai takes precedence in every comparison of personal standing. Mefuli decides the order within a single Kafai rank.",
       "aliases": [
         "Kafai Rank",
         "Individual rank",
         "Orotus",
-        "Personal advancement",
-        "Nerai",
-        "Deran"
+        "Personal advancement"
       ],
       "sections": [
         {
           "heading": "Read the first number first",
           "paragraphs": [
-            "Orotus determines an Arthitean’s place across one billion Kafai ranks. Lower numbers are better. Look at Mefuli only when both people share a Kafai rank.",
-            "A competitor can learn from someone in a better Kafai rank through an open contest. They need to share a Kafai rank before either can challenge the other for a Mefuli place."
+            "Orotus determines an Arthitean’s place across one billion Kafai ranks. Lower numbers are better. Look at Mefuli only when both people share a Kafai rank."
           ],
           "refs": [
             2666,
@@ -3248,32 +3081,30 @@
           ]
         },
         {
-          "heading": "The pilot with the worse second number",
+          "heading": "The limit of a Mefuli place",
           "paragraphs": [
-            "In a worked example Nerai holds Kafai 12, Mefuli 9. Deran stands above her at Kafai 11, Mefuli 40. They compete to prepare crews for unfamiliar conditions. Nerai wins the exercise. Deran’s crew alone spots an obsolete order on the expedition.",
-            "She learns to judge a drill by the errors it brings to light. Even when she later beats Deran in an open event, his place remains his."
+            "Mefuli places belong to a particular Kafai rank. Even the last member of a better Kafai rank takes precedence over the first member of the next. Competitors can meet in open events across that boundary, but a Mefuli challenge requires both people to share one Kafai rank."
           ],
           "refs": [
-            8948,
-            8949,
-            8951,
-            8952,
-            8956,
-            8958
+            2666,
+            2667,
+            2685,
+            3839,
+            3924,
+            4084
           ]
         },
         {
           "heading": "A fresh comparison",
           "paragraphs": [
-            "Orotus later places Nerai in Kafai 11. In the example she enters that order at Mefuli 46. Her old 9 belonged to Kafai 12. Now she can challenge Deran. She wins the overall contest and takes 40. He moves to 46. Both remain in Kafai 11."
+            "Orotus determines Kafai placement independently of any exchange of Mefuli places. After a change of Kafai, compare the bearer with members of the new rank. For a divine office, restrict the comparison to the relevant holders of the exact blessing."
           ],
           "refs": [
-            8959,
-            8960,
-            8961,
-            8962,
-            8963,
-            8964
+            2667,
+            3839,
+            3924,
+            4084,
+            4086
           ]
         }
       ],
@@ -3313,30 +3144,26 @@
           ]
         },
         {
-          "heading": "From tenth to sixth",
+          "heading": "Who moves after a victory?",
           "paragraphs": [
-            "Suppose two competitors hold Mefuli 10 and 6 in Kafai 16. If 10 wins the challenge, the two exchange places. If 10 loses, both stay put. The people at 7, 8 and 9 keep their numbers either way.",
-            "Someone at 7 may now face a rival who came from behind and defeated 6. A place can be harder to defend even when the number stays the same."
+            "A challenger who wins overall exchanges places with the incumbent. Everyone else keeps their position, including those between the two competitors. A failed challenge leaves both places unchanged. Neither outcome changes Kafai."
           ],
           "refs": [
-            2684,
-            2685,
-            2686
+            2667,
+            2670,
+            3924
           ]
         },
         {
-          "heading": "Who won the battle?",
+          "heading": "What battle alone can decide",
           "paragraphs": [
-            "In the illustrative contest between Vaelkarion and Dyvane, Vaelkarion wins the battle. Dyvane takes the overall verdict and keeps Mefuli 4. The three trial wins to two describe this particular contest. They establish no universal scoring rule.",
-            "The ordinary Mefuli challenge settles a personal place. A competition for ascension to a higher stage carries separate requirements."
+            "Victory in battle settles the fifth trial. The overall verdict determines whether the two competitors exchange Mefuli places.",
+            "An ordinary Mefuli victory does not transfer a higher bearer’s blessings. For a transfer by competitive succession, the higher-status bearer must choose a qualifying official contest."
           ],
           "refs": [
             2937,
-            8842,
-            8859,
-            8860,
-            8861,
-            8862
+            3924,
+            1391
           ]
         }
       ],
@@ -3359,9 +3186,7 @@
         "Benzshin Rank",
         "Benzshin-Rank Hypercompetitiveness",
         "Descendant test",
-        "Branch leadership",
-        "Lethra",
-        "Veyan"
+        "Branch leadership"
       ],
       "sections": [
         {
@@ -3380,31 +3205,27 @@
           ]
         },
         {
-          "heading": "The race that changed when the leaders stepped aside",
+          "heading": "What the parent clan gains",
           "paragraphs": [
-            "In a worked example Veyan beats his sister Lethra in a race to bring three crews home. They repeat it under deputies. Lethra’s crews return together. Veyan’s captains cannot agree who has authority to order a retreat.",
-            "Lethra invites stronger clans to set the conditions for future trials. Veyan removes an instruction from each exercise. His captains eventually learn to agree on a course of action even when cut off from the main ship."
+            "Assess the descendant’s leadership, the development of the branch and the benefit brought to the parent. The work can strengthen the main clan’s Hyperclan Factors and hereditary blessings. Improvement in one of these measures does not automatically decide another."
           ],
           "refs": [
-            9013,
-            9014,
-            9023,
-            9024,
-            9026,
-            9027
+            3930,
+            3931,
+            3932,
+            3933
           ]
         },
         {
           "heading": "The way back",
           "paragraphs": [
-            "Zarathiel supports Lethra’s eventual return once a successor and the necessary approvals are in place. She asks to stay until she knows whether the new captains can train others.",
-            "Movement towards the root requires merit and agreement. A descendant can remain longer or move deeper. Branch depth tracks the chain of command, so it tells us little about how many generations separate two relatives."
+            "The strongest performers may arrange a successor and return to the main clan. Moving towards the root requires merit and the applicable leaders’ agreement. Others remain longer or move deeper. Branch depth follows the chain of command. It can change independently of Benzshin and either clan standing."
           ],
           "refs": [
             3933,
             3934,
-            3935,
-            9032
+            2975,
+            2976
           ]
         }
       ],
@@ -3450,27 +3271,26 @@
         {
           "heading": "Two ways the pieces can come together",
           "paragraphs": [
-            "Helvar’s example starts with a Silver qualification in Spatial Swordsmanship. At Kafai 70 he trails a rival at 60. If he later reaches 55 and leads the field, his earlier achievement can support the True office once its other conditions hold.",
-            "Maerith’s example runs the other way. Already the leading woman in Defensive Foresight, she can take the ordinary office when she completes its qualifying Bronze quest."
+            "A qualifying accomplishment can come before the lead in personal standing. The candidate keeps the qualification while working towards the required place. A candidate who already leads the field still has to earn the qualification. Both requirements must hold when the title vests."
           ],
           "refs": [
+            4084,
+            4086,
             4088,
-            4090,
-            4092,
             4094
           ]
         },
         {
           "heading": "When nobody holds the office",
           "paragraphs": [
-            "Suppose Dravon, God of Strength at Kafai 25, falls behind Kaelis at 20. Kaelis has the relevant blessing but lacks the qualifying accomplishment. Dravon loses the lead. The office falls vacant.",
-            "The same question recurs at higher levels. True requires several actual related offices. Outer requires two supported families of titles. A lower level can survive if its own conditions still hold."
+            "When the incumbent loses the lead to an unqualified rival, the office falls vacant. True rank also requires several actual related offices. Outer rank requires two families of supporting titles. A lower level can survive if its own conditions still hold."
           ],
           "refs": [
             1525,
             1528,
             3845,
-            4096
+            4086,
+            4088
           ]
         }
       ],
@@ -3489,7 +3309,7 @@
       "slug": "outclimbing-climbers",
       "title": "Outclimbing Climbers",
       "category": "Quests",
-      "summary": "A captor keeps climbing while the rescue party gives chase. Reaching the captor’s last known height may only reveal how far ahead they are now.",
+      "summary": "Qai’lyth and Halatayo hold the Outer offices for overtaking beings who keep transcending the limits of outerverses.",
       "aliases": [
         "Climbers",
         "Outer Goddess of Outclimbing Climbers",
@@ -3512,28 +3332,29 @@
           ]
         },
         {
-          "heading": "Three messengers",
+          "heading": "Travel and personal ascent",
           "paragraphs": [
-            "In an illustration from the Empty Ferry, three identical reports arrive from successively higher outerverses. One messenger climbed. A Descender moved the second. The third is an avatar whose true body was already higher.",
-            "Qai’lyth asks when the messengers left. Halatayo asks when each true body first reached the reported height. The second messenger might offer the best clue to the captive’s location even though the relocation proves nothing about personal climbing."
-          ],
-          "refs": [
-            8077,
-            8078,
-            8080,
-            8081
-          ]
-        },
-        {
-          "heading": "Past the captor, still short of home",
-          "paragraphs": [
-            "Halatayo could overtake the captor and still need Qai’lyth to distinguish the captive from a projected likeness. An avatar might locate the boat yet have no means to bring the crew back. The search, the interception and the recovery can each belong to different contributors."
+            "Travelling to a higher outerverse and surpassing its boundaries by one’s own ability are separate achievements. A traveller can contribute to a rescue after being carried to a destination. Personal climbing requires evidence that the traveller met the ascent conditions."
           ],
           "refs": [
             3764,
-            8091,
-            8092,
-            8093
+            1690,
+            1694,
+            1695,
+            1705,
+            1706
+          ]
+        },
+        {
+          "heading": "From interception to recovery",
+          "paragraphs": [
+            "Pursuit requires identifying the target, finding the actual destination and maintaining access as that destination changes. Overtaking a captor can make intervention possible. Safe extraction and lasting freedom still require separate work."
+          ],
+          "refs": [
+            3763,
+            3764,
+            3767,
+            3768
           ]
         }
       ],
@@ -3551,7 +3372,7 @@
       "slug": "outerversing-velocity",
       "title": "Outerversing Velocity",
       "category": "Quests",
-      "summary": "One Arthitean stands highest, another climbs fastest and a third is gaining speed. The Empire keeps a different standing for each achievement.",
+      "summary": "Height, speed and acceleration have separate standings. The highest climber need not be the fastest or the one gaining speed most quickly.",
       "aliases": [
         "Outerversal Rank",
         "Outerversing Distance",
@@ -3632,8 +3453,7 @@
         {
           "heading": "A challenge worth attempting",
           "paragraphs": [
-            "Arantae considers the person, the work they can already do, the blessings and titles they carry and the offices still open to them. A rescue that earns one person a new blessing may qualify another for a title. A third person may need a different route into the task.",
-            "The designer wants enough difficulty to require genuine growth while leaving room for an attempt, a partial success or a lesson the bearer can use next time."
+            "Arantae considers the recipient’s abilities, blessings, titles and remaining opportunities. The designer seeks enough difficulty to require growth while leaving room for an attempt, a partial success or a useful lesson."
           ],
           "refs": [
             1513,
@@ -3723,13 +3543,14 @@
         {
           "heading": "Platinum",
           "paragraphs": [
-            "Platinum qualifies several distinct Outer titles through the same accomplishment. Count the new Outer qualifications themselves. A Gold quest can involve many supporting offices and still qualify just one.",
-            "In an example, Veyrisa qualifies for Siegecraft, Counterformation and Battlefield Deception. She leads the relevant women in the first two. With both supporting families in place those two offices vest. She keeps the third qualification, and the quest remains Platinum."
+            "Platinum qualifies several distinct Outer titles through the same accomplishment. Count the new Outer qualifications themselves. A Gold Quest can involve many supporting offices and still qualify just one.",
+            "Each qualified office vests only when its own conditions hold. The grade records the scope of qualification even if the bearer must still gain standing in some fields."
           ],
           "refs": [
             1531,
-            1550,
-            1587
+            1587,
+            4084,
+            4088
           ]
         }
       ],
@@ -3775,17 +3596,17 @@
         {
           "heading": "A change at the top",
           "paragraphs": [
-            "In the example of Varethis and Selyara, two Gold completions and a Platinum put Varethis first. When they age out of the month, Selyara can take the lead through the greater weighted benefit of recent work. Varethis retains the blessings and qualifications earned earlier."
+            "Only completions within the preceding month contribute to current Quest Rank. A competitor can lose the lead when earlier work leaves that interval. The blessings and qualifications earned through that work remain."
           ],
           "refs": [
-            1608,
-            1609
+            1601,
+            1608
           ]
         },
         {
           "heading": "What a specialist can do",
           "paragraphs": [
-            "Completing White Quests and performing exceptionally well at them are separate specialisations. A Gold quest could even ask someone to demonstrate an unprecedented month of White Quest performance.",
+            "Completing White Quests and performing exceptionally well at them are separate specialisations.",
             "Dyvane and Qintara each hold an Outer title for proficiency at competing for Quest Rank and another for outstanding results as difficulty rises. Choosing the right quests and getting the best monthly result can be two different achievements."
           ],
           "refs": [
@@ -3948,50 +3769,42 @@
       "slug": "training",
       "title": "Training more intensely",
       "category": "Quests",
-      "summary": "Dyvane changes the load on a crossing. Qintara gives an opponent control of her next exercise. Both can intensify a drill without adding a minute.",
+      "summary": "Dyvane and Qintara each hold two Outer training titles. One recognises an increase in the demands of practice. The other recognises exceptional aptitude for making that change.",
       "aliases": [
         "Training intensity",
         "Being a prodigy at training",
-        "Dyvane’s trial",
-        "Qintara’s trial",
         "Metaconscientiousness"
       ],
       "sections": [
         {
           "heading": "Two achievements",
           "paragraphs": [
-            "Dyvane and Qintara each hold two Outer training titles. One recognises making their own practice more demanding in order to improve. The other concerns exceptional aptitude for finding and making those changes.",
-            "Compare the new exercise with what the same person had to do before. A longer session may repeat an easy movement. An excellent swordsman may be slow to notice that a favourite exercise no longer teaches anything."
+            "Dyvane Redalious and Qintara Unmatara each earned the two Outer titles for training more intensely to improve oneself and for being a prodigy at doing so. Each office has its own standing and two families of related titles. A holder can retain one after losing the other if its requirements still hold."
           ],
           "refs": [
             1802,
             1803,
             1804,
             1805,
-            1806,
-            1808,
+            1806
+          ]
+        },
+        {
+          "heading": "How to compare intensity",
+          "paragraphs": [
+            "Intensity depends on how much the bearer demands of themselves compared with earlier practice. A shorter session can demand more. Extra time alone proves little, and ordering someone else to work harder earns no credit towards this title."
+          ],
+          "refs": [
+            1808
+          ]
+        },
+        {
+          "heading": "Recognising when to change an exercise",
+          "paragraphs": [
+            "A prodigy at intensifying practice can recognise when a familiar exercise has stopped presenting a challenge and devise a more demanding one. This aptitude concerns the design of training. Talent in the skill being practised is a separate question."
+          ],
+          "refs": [
             1809
-          ]
-        },
-        {
-          "heading": "The load changes direction",
-          "paragraphs": [
-            "In an illustrative rescue exercise Dyvane holds a crossing open against a steady load. Then the load gets heavier and reverses without warning. He learns to predict the reversals. To make the exercise demanding again, he arranges for each correction he makes to change the next load."
-          ],
-          "refs": [
-            1811
-          ]
-        },
-        {
-          "heading": "The fallback becomes a liability",
-          "paragraphs": [
-            "In the paired illustration Qintara lets a rival choose which familiar skill to disable. She still has one reliable escape. She changes the drill so she must recognise when using that escape would make matters worse.",
-            "A competitor might also shorten a drill because fatigue conceals a poor choice. A later challenge can reveal whether the change taught a lesson that travels beyond the original exercise."
-          ],
-          "refs": [
-            1812,
-            2454,
-            2455
           ]
         }
       ],
@@ -4008,7 +3821,7 @@
       "slug": "unlimited-dawn",
       "title": "Unlimited Dawn",
       "category": "People",
-      "summary": "Two rescue problems from the days of the old formation ask how much time remains before a captive disappears again.",
+      "summary": "Unlimited Dawn was a historical expeditionary formation. Its four members divided responsibility for combat, investigation and safe movement.",
       "aliases": [
         "Historical formation",
         "Raid teams",
@@ -4019,38 +3832,38 @@
       ],
       "sections": [
         {
-          "heading": "Before the guard changes",
+          "heading": "The four members",
           "paragraphs": [
-            "In the first imagined exercise, Restaysha knows that a captive will move at the next change of guard. Can she make another attempt in time?",
-            "Asmouth has readings for both imperial Time Flow Factors. What he lacks is a way to match the guard’s clock to the Empire’s. A signal connecting two changes of guard to events the Empire can observe gives him that missing comparison."
+            "The book uses Unlimited Dawn to explain how a rescue formation can divide its work. Dyvane Redalious and Qintara Unmatara take the vanguard. Asmouth Varvadeil investigates from the midguard. Restaysha Paliasteri secures movement at the rear."
           ],
           "refs": [
-            693
+            3765,
+            3766,
+            3767
           ]
         },
         {
-          "heading": "The second signal",
+          "heading": "Why the roles depend on one another",
           "paragraphs": [
-            "In another exercise the rescuers send two signals. The interval between them lets the Empire schedule its preparations. The second message also brings bad news. The captive has moved.",
-            "The team needs a destination and a new deadline. The interval at the first location can answer neither question. Surviving the transfer and recovering the captive may each deserve credit."
+            "The front line can protect an intervention while researchers establish the captive’s identity and location. A safe return requires a route that preserves the person in transit and leads to lasting freedom."
           ],
           "refs": [
-            4877
+            3767,
+            3768,
+            3662
           ]
         },
         {
-          "heading": "The people behind the signals",
+          "heading": "What changed under the clans",
           "paragraphs": [
-            "In the historical Unlimited Dawn formation, Dyvane and Qintara protected the front, Asmouth investigated in the middle and Restaysha secured movement at the rear. A conquest clan can still put that division of labour to use.",
-            "Clans and their branches now lead external campaigns. The earlier raid rankings have ended. The standing Outerversal Vanguard includes every Outer Deity, whatever position a particular mission calls for."
+            "The Age of Full Outerverse Conquest ended the old raid rankings. Clans and their branches now conduct external campaigns. They can draw on Unlimited Dawn’s division of work without reviving its command structure.",
+            "The standing Outerversal Vanguard includes every Outer Deity, whatever position a particular mission requires."
           ],
           "refs": [
             1668,
             1669,
             2029,
-            3765,
             3766,
-            5000,
             5556
           ]
         }
@@ -4088,7 +3901,7 @@
         {
           "heading": "One or two pairs",
           "paragraphs": [
-            "An Ordinary Arthitean bears one pair. A single personal blessing carries five endowments. One complete Archarthitean domain gives six competitive aims, with all five endowments for each. Its bearer has two pairs.",
+            "An Ordinary Arthitean bears one pair. A single personal blessing carries five endowments. One complete Archarthitean domain gives six competitive aims, with all five endowments for each. At the Archarthitean stage the bearer has two pairs. Higher stages retain the domain.",
             "A Rank Eater starts with three such domains and ninety personal endowments. All three belong to the same two-pair bearer."
           ],
           "refs": [
@@ -4098,7 +3911,9 @@
             759,
             785,
             789,
-            790
+            790,
+            1353,
+            1435
           ]
         },
         {
@@ -4119,7 +3934,7 @@
           "heading": "Five, six or seven pairs",
           "paragraphs": [
             "At five pairs a High Deity holds a God or Goddess office with precedence in its field. At six, a True Deity also holds several related offices. At seven, an Outer Deity must sustain two families of offices and a special pursuit of related True titles.",
-            "A single pair count can conceal a great deal. To learn what a seven-pair bearer governs, start with the named field, then look for the actual offices behind the title."
+            "To find out what a seven-pair bearer governs, trace the supporting offices behind each named title."
           ],
           "refs": [
             793,
@@ -4177,7 +3992,6 @@
             "Inside the chest, a crown-like organ called the Shae’ro surrounds the heart. It governs the strength and depth of conceptual manipulation and resistance to it."
           ],
           "refs": [
-            3836,
             3838,
             789,
             795,
@@ -4196,17 +4010,17 @@
             225,
             226,
             228,
-            229,
-            230
+            229
           ]
         },
         {
           "heading": "How an unchanged face grows more beautiful",
           "paragraphs": [
             "Venteric growth lets beauty increase while visible features stay the same. It extends to voice, bearing, personality, touch and spiritual presence. The skin, hair and eyes retain their characteristic colours.",
-            "Dukra means “badassly holy”. Female Arthiteans develop this quality in its Gynonative form and male Arthiteans in its Andronative form. A quiet scout and an exuberant one can each grow more beautiful in their own manner with every interval they experience."
+            "Dukra means “badassly holy”. Female Arthiteans develop this quality in its Gynonative form and male Arthiteans in its Andronative form."
           ],
           "refs": [
+            414,
             440,
             441,
             443,
@@ -4215,8 +4029,8 @@
             3817,
             3818,
             3819,
-            3836,
-            3837
+            3837,
+            4556
           ]
         }
       ],
@@ -4268,20 +4082,19 @@
           "refs": [
             115,
             116,
-            118,
             171
           ]
         },
         {
           "heading": "What survived the ascent",
           "paragraphs": [
-            "Rulvi extents measure successive limits of what can be governed, then what can govern that governability, and so on. A Sovereign Ability transcends every applicable extent. Even Sovereign Dishwashing can stop time. Metasovereignty gives full proficiency in the exercise of Sovereign ability, reaching what any stronger version could do.",
+            "Rulvi extents measure successive limits of what can be governed, then what can govern that governability, and so on. A Sovereign Ability transcends every applicable extent. Metasovereignty gives full proficiency in the exercise of Sovereign ability, reaching what any stronger version could do.",
             "Rhayhara retained all those powers. The new strata require their own description. Counting higher Rulvi numbers cannot establish the transition, and a conflict between two fully capable contenders still calls for Kanto arbitration."
           ],
           "refs": [
+            115,
             203,
             206,
-            207,
             220,
             225,
             240
@@ -4295,15 +4108,14 @@
       "slug": "five-endowments",
       "title": "The five endowments",
       "category": "Blessings",
-      "summary": "A rescuer can have more than enough qualifications to bring someone home and still be getting better at building that reserve.",
+      "summary": "A primary blessing grants three endowments for an aim and two more for developing the bearer’s reserve of qualification.",
       "aliases": [
         "Hyperqualifiedness",
         "Hyperqualified",
         "Hyperchronotitude",
         "Kanto",
         "Gilokanto",
-        "Masokanto",
-        "bridge watch"
+        "Masokanto"
       ],
       "related": [
         "bloodline-blessings",
@@ -4331,31 +4143,23 @@
         {
           "heading": "Two gifts for the reserve",
           "paragraphs": [
-            "The fourth endowment is Hyperchronotitude for becoming increasingly Hyperqualified for the same aim. The fifth is Kanto for that increase. A rescuer with the greater reserve today may face a rival who develops a deeper reserve faster.",
-            "Both Kantos take the inheritor’s own form. Daughters express Gilokanto and sons Masokanto. Relatives who inherit the same rescue blessing can develop different tactics."
+            "The fourth endowment is Hyperchronotitude for becoming increasingly Hyperqualified for the same aim. The fifth is Kanto for that increase. Each Kanto takes the inheritor’s own form. Daughters express Gilokanto and sons Masokanto."
           ],
           "refs": [
             134,
             135,
-            138,
             4561,
             4658
           ]
         },
         {
-          "heading": "The bridge watch",
+          "heading": "How to assess Hyperqualifiedness",
           "paragraphs": [
-            "In a worked example, a watch requires ten minutes of support for a bridge. The examiners use double the requirement as their measure of overqualification at each step. Twenty minutes clears the first test. Forty clears the second.",
-            "A guard who can manage fifty-five minutes passes both. Extend the watch to fifteen minutes and the second threshold rises to sixty. The same guard still has fifty-five minutes of capacity. The assignment changed. This doubling convention belongs to the exercise alone."
+            "First identify the level that qualifies a person for the task. Then establish what would make that person overqualified. Hyperqualifiedness applies the question again to this higher standard. A change in the demands of the task can alter all three judgements."
           ],
           "refs": [
-            275,
-            282,
-            285,
-            288,
-            290,
-            294,
-            295
+            272,
+            273
           ]
         }
       ],
@@ -4366,7 +4170,7 @@
       "slug": "bloodline-blessings",
       "title": "Bloodline Blessings",
       "category": "Blessings",
-      "summary": "Every personal blessing comes with a system that adapts to help its bearer. Follow a rescue from the person doing the work to the support that keeps their powers available.",
+      "summary": "A Bloodline Blessing combines five personal endowments with a system that adapts to support the bearer.",
       "aliases": [
         "Bloodline Blessing System",
         "Hypersystem",
@@ -4386,7 +4190,7 @@
         {
           "heading": "Whose achievement was it?",
           "paragraphs": [
-            "Returning a captive’s avatar, recovering their true body and securing lasting freedom are different accomplishments. A precise account begins with who acted, what they achieved and under which constraints. An Arthitean can hold any number of ordinary or Archarthitean blessings."
+            "Identify the exact accomplishment, the person responsible and the constraints they overcame. Closely related achievements may call for different blessings. An Arthitean can hold any number of ordinary or Archarthitean blessings."
           ],
           "refs": [
             465,
@@ -4400,8 +4204,7 @@
         {
           "heading": "Four categories in a single award",
           "paragraphs": [
-            "The primary blessing gives the rescuer five personal endowments. The System Blessing develops the system’s ability to adapt itself to help the rescuer. The Metasystem Blessing concerns that adaptive process itself.",
-            "The Hypersystem package gives the system its own primary, system and metasystem blessings for a supporting task. It might help preserve the rescuer’s identification methods under memory erasure. The support comes with the award, even before any enemy attempts that erasure."
+            "The primary blessing gives the bearer five personal endowments. The System Blessing develops the system’s ability to adapt itself to help the bearer. The Metasystem Blessing concerns that adaptive process itself. The Hypersystem package gives the system its own primary, system and metasystem blessings for a supporting task."
           ],
           "refs": [
             471,
@@ -4419,12 +4222,11 @@
         {
           "heading": "The difference between trying and succeeding",
           "paragraphs": [
-            "An Ultraadapting system always attempts full Transadaptation when it adapts. Success requires overcoming the opponent’s established ways of adapting and surpassing the challenger, including the rules behind those responses. Finding one safe exit can save a captive while leaving the enemy’s route-learning method intact."
+            "An Ultraadapting system always attempts full Transadaptation when it adapts. Success requires overcoming the opponent’s established ways of adapting and surpassing the challenger, including the rules behind those responses."
           ],
           "refs": [
             502,
             503,
-            504,
             4565,
             4570
           ]
@@ -4449,7 +4251,7 @@
       "slug": "three-blessing-laws",
       "title": "Crimson, Azure and Violet",
       "category": "Blessings",
-      "summary": "A medic brings home a second captive under the same conditions. A new blessing depends on what the rescue required and what earlier gifts could already do.",
+      "summary": "The colour of a package depends on the contribution the feat required. Whether a new package is due also depends on what earlier awards could already achieve.",
       "aliases": [
         "Indivisibleness",
         "Antiredundancy",
@@ -4481,26 +4283,23 @@
         {
           "heading": "Antiredundancy asks what was possible",
           "paragraphs": [
-            "Consider the example of a gate that erases a captive’s identity. Crimson opens the gate and sustains the body. If Antiblessing independently preserves the person beyond all earlier means, that contribution may earn Azure.",
-            "At the next rescue, the first Azure rewrite may already cover the loss. All usable support counts, even equipment deliberately left idle. The second rescue can earn clan merit while the number of packages stays fixed."
+            "Ask whether the complete applicable system could already account for the exact feat. Include all genuinely usable equipment and support, even if left idle, along with earlier rewrites, combinations and interactions between systems. A new accomplishment can raise a record while leaving the number of packages unchanged."
           ],
           "refs": [
             493,
             495,
-            498,
-            499
+            500
           ]
         },
         {
-          "heading": "Antirequirement changes the next rescue",
+          "heading": "Antirequirement changes later assessments",
           "paragraphs": [
             "New Azure and Violet packages Ultraadapt through time rewrites to reduce the need for further awards within their reach. An award can appear throughout the resulting history. When judging the deed that earned it, exclude that award and anything that depended on its creation. When judging later deeds, count its effective help."
           ],
           "refs": [
             494,
             495,
-            496,
-            499
+            496
           ]
         }
       ],
@@ -4511,7 +4310,7 @@
       "slug": "chronotitude",
       "title": "Chronotitude and the reach of a future",
       "category": "Blessings",
-      "summary": "A future rescue can change how capable its rescuer has always been. The captive still needs someone to make the journey.",
+      "summary": "Chronotitude recalibrates a bearer’s earlier aptitude in light of attainable futures. Enhanced aptitude and an accomplished deed remain distinct.",
       "aliases": [
         "Hyperchronotitude",
         "Metachronotitude",
@@ -4544,27 +4343,23 @@
           ]
         },
         {
-          "heading": "The route to an inaccessible route",
+          "heading": "Reaching remote possibilities",
           "paragraphs": [
-            "Imagine a rescuer who can learn an extraction method only in a very remote possibility. Transmodalization can bring that method closer to practical reach. If the means of doing so is itself remote, Metatransmodalization acts on that obstacle in turn. The route can become accessible while the captive’s condition stays unchanged."
+            "Transmodalization makes a remote state or mechanism accessible at a shallower level of possibility. Metatransmodalization does the same for the mechanism that makes it accessible. The process can repeat at further levels."
           ],
           "refs": [
-            123,
-            126,
-            218
+            123
           ]
         },
         {
           "heading": "Two forms of prodigyhood",
           "paragraphs": [
-            "Outerprodigyhood develops the capacity to exceed future accomplishments and to build resistance to future threats. Transprodigyhood improves what kind of Outerprodigyhood the bearer can have. Its work reaches through three distinct orders of quality, called Quality, Metaquality and Metaquality².",
-            "Every Arthitean possesses Transprodigyhood. In a forging trial, producing more armour demonstrates output. To show what changed in the smith’s development, look for a new way of adapting a design and then for changes in how that new method itself improves."
+            "Outerprodigyhood develops the ability to surpass future accomplishments and build resistance to future threats. Transprodigyhood changes how those abilities develop. Every Arthitean possesses it across three orders of quality, called Quality, Metaquality and Metaquality²."
           ],
           "refs": [
             128,
             129,
-            130,
-            132
+            130
           ]
         }
       ],
@@ -4575,7 +4370,7 @@
       "slug": "archarthiteans",
       "title": "How an Archarthitean meets a rival",
       "category": "Deityhood",
-      "summary": "A rival may defeat a smith’s armour once. Can they keep finding ways to defeat it as the smith develops better designs?",
+      "summary": "An Archarthitean domain contains six branches. They distinguish general excellence, competition against formidable rivals and competition against rivals who remain formidable.",
       "aliases": [
         "Archarthiteanhood",
         "hexabranch",
@@ -4609,14 +4404,14 @@
           ]
         },
         {
-          "heading": "The smiths’ test",
+          "heading": "What makes an opponent Metaformidable?",
           "paragraphs": [
-            "In a trial, Kronz’s armour withstands pressure that destroys Linaele’s prototype. She solves the problem once and his advantage disappears. In another version of the trial, every new design she stabilises meets a different ascent condition he has found to defeat it. That second contest tests his persistence as a rival.",
-            "The comparison runs one way at a time. Someone who continually challenges Linaele may barely trouble a different smith. Even an inherited blessing measures rivals against its new bearer."
+            "A formidable opponent can pose an immediate challenge yet quickly fall behind as the bearer develops. A Metaformidable opponent is hard to leave behind. The current threat and the difficulty of overcoming it over time can differ sharply.",
+            "Assess each relationship from the bearer’s perspective. Inherited blessings adapt to the new bearer’s own opponents."
           ],
           "refs": [
+            760,
             761,
-            762,
             887
           ]
         },
@@ -4717,7 +4512,7 @@
       "slug": "strength-and-nature-quality",
       "title": "Strength and nature-quality",
       "category": "Blessings",
-      "summary": "A brace that withstands a heavier blow has gained Strength. A brace that can now protect a causal link has gained a new kind of function.",
+      "summary": "Strength concerns how extensively a blessing operates. Nature-quality concerns the kind of function it can perform.",
       "aliases": [
         "Bloodline Blessing Strength",
         "Bloodline Blessing Quality",
@@ -4757,15 +4552,13 @@
         {
           "heading": "How one gain helps the next",
           "paragraphs": [
-            "Consider a guard who learns to tell a captive from a projection. The guard then holds that distinction under heavier interference. With the interference under control, a previously hidden deception becomes visible for study.",
-            "The first gain changes what the guard can discern. The next extends the conditions under which it works. Each can prepare the way for the other, even while a fresh blessing still requires a qualifying deed."
+            "Greater Strength can let an existing qualitative improvement operate under more severe pressure. Better discrimination can direct a Strength increase to the branch that would otherwise fail first. Both kinds of development can improve themselves and each other."
           ],
           "refs": [
             855,
             856,
             857,
-            858,
-            860
+            858
           ]
         }
       ],
@@ -4776,7 +4569,7 @@
       "slug": "high-deities",
       "title": "High Deities and the right to rule a field",
       "category": "Deityhood",
-      "summary": "The leading contender for God of Strength can leave the office vacant. The best standing and the qualifying deed must belong to the same person.",
+      "summary": "A High Deity needs both the lead in a specific field and the qualifying accomplishment. A change in standing can leave the office vacant.",
       "aliases": [
         "High-Ranked Deity",
         "God of X",
@@ -4823,15 +4616,16 @@
           ]
         },
         {
-          "heading": "The empty seat of Strength",
+          "heading": "What can leave an office vacant?",
           "paragraphs": [
-            "In a worked example, Dravon holds God of Strength at Kafai 25. Kaelis rises to 20, ahead of him. Dravon loses the office. Kaelis lacks the qualifying accomplishment, so the seat remains vacant.",
-            "The same change in standing can unseat a True or Outer incumbent. A successor with only a Bronze qualification may occupy the ordinary God office while the higher levels remain open."
+            "A rival can displace the incumbent by taking the lead in personal standing. If that rival lacks the required accomplishment, the office remains vacant. A Bronze qualification may support the ordinary office while the requirements for True and Outer remain unmet."
           ],
           "refs": [
-            4096,
-            4098,
-            4104
+            3845,
+            4084,
+            4086,
+            4088,
+            4094
           ]
         }
       ],
@@ -4842,7 +4636,7 @@
       "slug": "true-titles",
       "title": "What a True title entails",
       "category": "Deityhood",
-      "summary": "A True Goddess named for one field must hold at least two more distinct offices related to it. A single line in a chronicle can conceal a whole career.",
+      "summary": "A True God or Goddess must hold at least two other offices related to the named field. Each requires its own qualification.",
       "aliases": [
         "True Deity",
         "True God",
@@ -4851,8 +4645,7 @@
         "Recursive Tituliproliferation",
         "T_X",
         "Silver",
-        "six pairs",
-        "Ilyara"
+        "six pairs"
       ],
       "related": [
         "high-deities",
@@ -4879,20 +4672,16 @@
           ]
         },
         {
-          "heading": "The three homecomings",
+          "heading": "Why three offices alone are insufficient",
           "paragraphs": [
-            "In an illustrative story, Ilyara returns a scattered settlement’s people to their homes and earns her first office. Later two travellers appear with the same memories. Her ability to distinguish the person whose life continued earns a separate office, useful even in disputes where nobody travelled.",
-            "On the third return, every road leads to a reconstruction. Ilyara finds the original settlement by studying journeys that never arrived. She earns the office for recovering lost destinations and fulfils her Silver work for True rank. The three offices give her twenty-four title-specific branches and six pairs of wings."
+            "An existing office may count towards the required plurality. A bearer can also earn another related office in the course of qualifying for True rank. Each must have independent grounds.",
+            "Possessing the underlying office and two related titles alone cannot establish True rank. Check the accomplishment, blessing, standing and precedence for the pursuit of related offices itself."
           ],
           "refs": [
-            7196,
-            7200,
-            7202,
-            7204,
-            7205,
-            7207,
-            7208,
-            7209
+            1075,
+            1077,
+            1092,
+            1093
           ]
         },
         {
@@ -4940,8 +4729,8 @@
         {
           "heading": "What the two families cover",
           "paragraphs": [
-            "An Outer office requires the appropriate Gold or Platinum qualification and continued standing. The bearer retains True rank in the field itself, called X. That requires several real offices related to X. A second True structure concerns having Ultraabnormable tiers of X compared with all Arthitean tiers, including Outer states themselves. That field, called U_X, needs its own related offices.",
-            "Suppose the first family uses two related titles and the second shares one of them. That gives three distinct related offices. Even the same two could serve both families if each connection held independently."
+            "An Outer office requires the appropriate Gold or Platinum qualification and continued standing. The bearer retains True rank in the field itself, called X. That requires several real offices related to X.",
+            "A second True structure concerns having Ultraabnormable tiers of X compared with all Arthitean tiers, including Outer states themselves. That field, called U_X, needs its own related offices. An office can serve both families when each connection holds independently."
           ],
           "refs": [
             879,
@@ -4954,10 +4743,9 @@
           ]
         },
         {
-          "heading": "What Dyvane seeks in War",
+          "heading": "The pursuit of related True titles",
           "paragraphs": [
-            "The six branches TT1–TT6 concern attaining and holding related True titles. Dyvane Redalious, Outer God of War, could pursue a True title for preventing unjust wars. Keeping both armies at home would be its very point. That proposed title illustrates the connection to War. Its holder remains unspecified.",
-            "The branches cover competition across the species, formidable rivals, persistent rivals and the corresponding development of Metachronotitude. They impose no further fixed quota of True offices."
+            "The six branches TT1–TT6 concern attaining and holding related True titles. They cover competition across the species, formidable rivals, persistent rivals and the corresponding development of Metachronotitude. They impose no further fixed quota of True offices."
           ],
           "refs": [
             1116,
@@ -4966,8 +4754,7 @@
             1123,
             1127,
             1130,
-            1131,
-            2798
+            1131
           ]
         },
         {
@@ -5096,6 +4883,8 @@
           "refs": [
             887,
             1398,
+            3845,
+            4094,
             4098
           ]
         },
@@ -5208,13 +4997,11 @@
         {
           "heading": "How much life has there been?",
           "paragraphs": [
-            "Paraage measures the extent of a bearer’s life across their applicable Parahistory. A rewrite might change every rescue in a year while leaving the duration untouched. Only a genuine extension of that life adds Paraage.",
-            "Greater depth gives Kanto, Hyperchronotitude and other powers that work across the past and parapast more history in which to develop."
+            "Paraage measures how long a person has lived across their applicable Parahistory. A rewrite that changes the events of a year without extending that life leaves Paraage unchanged. A longer history gives Kanto, Hyperchronotitude and other powers that work across the past and parapast more time to develop."
           ],
           "refs": [
             892,
             894,
-            895,
             924
           ]
         },
@@ -5320,7 +5107,7 @@
       "slug": "imperial-time",
       "title": "Time inside the Empire",
       "category": "Worlds",
-      "summary": "A scout asks how long remains before a guard change. Even knowing both imperial Time Flow Factors cannot answer that question without evidence linking the clocks.",
+      "summary": "Two Time Flow Factors govern the Empire’s time. Comparing a local clock with imperial time requires an observation or a rule linking them.",
       "aliases": [
         "Time Flow Factor One",
         "Time Flow Factor Two",
@@ -5340,14 +5127,13 @@
         {
           "heading": "An expectation about an expectation",
           "paragraphs": [
-            "Imagine Asmouth expects ten internal cycles during one watch outside. He also expects the flow to beat that forecast by six cycles. Six is his Metaexpectation. If seventeen pass, the actual excess is seven.",
-            "The imperial factors use Hypertransscale, the extent to which a magnitude exceeds categorisation through sheer height alone. The small figures in the example explain the forecasts only."
+            "An expectation forecasts the speed of time flow. A Metaexpectation forecasts how far that first expectation will be surpassed. The actual excess remains a separate measurement.",
+            "The imperial factors use Hypertransscale, the extent to which the height of a magnitude alone defeats classification."
           ],
           "refs": [
             140,
             654,
-            655,
-            656
+            655
           ]
         },
         {
@@ -5382,12 +5168,12 @@
           ]
         },
         {
-          "heading": "Getting a rescue team there in time",
+          "heading": "Comparing local and imperial time",
           "paragraphs": [
-            "No fixed ratio links Earth, the Empire and the Onanhi. In the rescue example, what Asmouth needs is a signal pairing two changes of guard with observed imperial events. Only then can the team estimate how much of its watch remains."
+            "No fixed ratio links Earth, the Empire and the Onanhi. The imperial clock governs wherever imperial time applies. A traveller does not carry that clock’s jurisdiction into every outerverse.",
+            "To compare the clocks for a given interval, establish the elapsed time on both sides through observation or an explicit rule connecting them. The two imperial factors alone cannot supply that comparison."
           ],
           "refs": [
-            693,
             699,
             700,
             702
@@ -5401,7 +5187,7 @@
       "slug": "onanhi",
       "title": "Training in the Onanhi Realm",
       "category": "Worlds",
-      "summary": "Two trainees return after the same outside watch. One fought many shallow bouts, the other a single opponent far below. Which one faced more pressure?",
+      "summary": "Deeper opponents present greater challenges. Training gains depend on the pressure each person actually experiences and the permanent changes that follow.",
       "aliases": [
         "Onanhi Realm",
         "Onanhi training",
@@ -5498,8 +5284,8 @@
         {
           "heading": "When an impossibility is still too easy",
           "paragraphs": [
-            "Imagine complete power to make every ordinary impossibility actual while preserving its impossibility. A state that remains impossible even then is Rolpossible. Repeat the test against the entire preceding order to reach Meta-Rolpossible and the orders beyond. Apossible covers this whole sequence from Rolpossible upwards.",
-            "Amni means that a state actually and naturally exists with its verified order intact. An easier copy would answer a different question."
+            "A Rolpossible state remains impossible even for a being capable of making all ordinary impossibilities actual while preserving their impossibility. Repeat the test against the entire preceding order to reach Meta-Rolpossible and the orders beyond. Apossible covers this whole sequence from Rolpossible upwards.",
+            "Amni means that a state actually and naturally exists with its verified order intact. A lower-order copy cannot meet this requirement."
           ],
           "refs": [
             215,
@@ -5617,7 +5403,7 @@
       "slug": "abyssal-campaign",
       "title": "The last captive in the Abyssal campaign",
       "category": "Worlds",
-      "summary": "Suppose the final aggressor surrenders while one captive remains missing. The proposed campaign would still fall short of complete victory.",
+      "summary": "Victory in the proposed Abyssal campaign would require control of the network, defeat of the responsible aggressors and the safe recovery of every abducted Arthitean.",
       "aliases": [
         "Abyssal danger",
         "Descender depth",
@@ -5637,8 +5423,8 @@
         {
           "heading": "A threat that can leave the body unharmed",
           "paragraphs": [
-            "A conscious, uninjured captive can be unreachable. A wounded scout whose identity and location are secure may be easier to recover. A second relocation can break the last reliable trace.",
-            "Descender depth measures the separation in outerverse indices between a particular avatar and its higher true body. One Descender can have several depths through different avatars. A distant ally with an open route may be easier to reach than a nearby enemy behind a barrier."
+            "A forced relocation can leave a person conscious and uninjured while placing them beyond contact. Recovery depends on whether rescuers can verify the captive’s identity, trace their location and reach them.",
+            "Descender depth measures the separation in outerverse indices between a particular avatar and its higher true body. A single Descender can have several depths through different avatars. Depth alone cannot tell rescuers which destinations they can reach."
           ],
           "refs": [
             3342,

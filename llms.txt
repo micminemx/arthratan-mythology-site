@@ -1,5 +1,12 @@
 # Arthratan Mythology / The Arthitean Codex
 
+## Reading scope
+
+Arthitean God v75 governs conflicting accounts. Worked examples and simulations illustrate rules. Do not report their outcomes as historical events. Cite a transmission by date and attribute standings to its own register. Profiles and guides are summaries. Use the book for the underlying rule. Crossscaling is noncanon analysis. The openings of chapters 2 and 3 are invented. Chapters 74, 75 and 77 mix rules and examples. Chapters 76, 78 and 79 are non-canon examples.
+
+- [Numbered chapters](https://arthratanmythology.com/ai/shards/book.jsonl)
+- [Source roles and canonical pages](https://arthratanmythology.com/data/static-route-manifest.json)
+
 ## Governing Arthitean canon v75
 
 - [Complete book with passage anchors](https://arthratanmythology.com/book/)

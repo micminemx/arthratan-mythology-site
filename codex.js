@@ -6,6 +6,16 @@
   const classic = one('#classic');
   const hasReader = () => classic && location.hash.length > 1 && !['#content','#top','#home'].includes(location.hash);
   const query = new URLSearchParams(location.search);
+  // Older bookmarks should open the same reviewed profiles as full search.
+  function openProfile() {
+    if (!classic) return false;
+    const match=location.hash.match(/^#character:([a-z0-9-]+)$/);
+    if (!match && location.hash!=='#characters') return false;
+    location.replace('/characters/'+(match?match[1]+'/':''));
+    return true;
+  }
+  if (openProfile()) return;
+  if (classic) addEventListener('hashchange',openProfile);
   if (classic && (location.hash === '#search' || (!location.hash && query.has('s')))) {
     location.replace('/search/?q=' + encodeURIComponent(query.get('q') || query.get('s') || ''));
     return;
@@ -145,20 +155,71 @@
       setTimeout(()=>copy.textContent='Copy link',1800);
     };
   }
+  // Preserve table semantics but display wide rows as labelled groups on
+  // phones. Restore the question as well as the column for deep links.
+  const tables=all('.scrolltable');
+  for (const region of tables) {
+    const rows=Array.from(region.querySelector('table').rows);
+    rows.slice(1).forEach(row=>Array.from(row.cells).forEach((cell,i)=>{
+      cell.dataset.column=rows[0].cells[i]?.textContent.trim()||'';
+    }));
+    const hint=document.createElement('div');
+    hint.className='swipe';hint.textContent='Scroll sideways to see every column.';
+    region.before(hint);
+    function sizeTable(){
+      hint.hidden=region.scrollWidth<=region.clientWidth+1;
+    }
+    sizeTable();
+    if (window.ResizeObserver) new ResizeObserver(sizeTable).observe(region);
+  }
+  if (location.pathname.startsWith('/book/')) {
+    let cues;
+    async function context() {
+      all('.passage-info').forEach(n=>n.remove());
+      const id=location.hash.slice(1);
+      if (!/^p\d+$/.test(id)) return;
+      const p=document.getElementById(id);
+      if (!p || !p.closest('article')) return;
+      cues ||= fetch('/data/passage-scope.json').then(r=>r.json()).catch(()=>({}));
+      const label=(await cues)[id.slice(1)];
+      if (location.hash.slice(1)!==id) return;
+      const cell=p.closest('th,td'),parts=[];
+      if (label) parts.push(label);
+      if (cell?.cellIndex>0 && cell.dataset.column) {
+        const row=cell.parentElement;
+        parts.push(row.cells[0].textContent.trim(),cell.dataset.column);
+      }
+      if (!parts.length) return;
+      const n=document.createElement('aside');
+      n.className='passage-info scope-note';n.textContent=parts.join(' · ');
+      p.before(n);
+      requestAnimationFrame(()=>n.scrollIntoView({block:'start',inline:'nearest'}));
+    }
+    addEventListener('hashchange',context);
+    if(document.readyState==='complete') context();else addEventListener('load',context,{once:true});
+  }
   const list=one('#filter-list');
   if (list) {
     const pick=one('#filter-kind'), count=one('#filter-total');
-    const clean=v=>v.normalize('NFKD').toLowerCase().replace(/['‘’\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
-    const cards=all('.index-card').map(node=>({
-      node, hay:clean([...node.children].map(x=>x.textContent).join(' ')+' '+node.dataset.also)
+    const cards=all('.index-card').map((node,i)=>({
+      node,i,t:fold(node.querySelector('strong').textContent),a:node.dataset.also.split('|').map(fold),
+      hay:fold([...node.children].map(x=>x.textContent).join(' ')+' '+node.dataset.also)
     }));
+    list.value=query.get('q')||'';
+    if([...pick.options].some(o=>o.value===query.get('group')))pick.value=query.get('group');
     const apply=()=>{
-      const terms=clean(list.value).split(' ');
+      const q=fold(list.value), terms=q.split(' ');
       let visible=0;
-      for (const {node,hay} of cards) {
-        node.hidden=!!(pick.value && node.dataset.group!==pick.value) || !terms.every(t=>hay.includes(t));
-        if (!node.hidden) visible++;
+      for (const card of cards) {
+        card.score=rank(card.t,card.a,card.hay,q,terms);
+        card.node.hidden=!!(pick.value && card.node.dataset.group!==pick.value)||!card.score;
+        if (!card.node.hidden) visible++;
       }
+      const grid=one('.index-grid');
+      if(grid)grid.replaceChildren(...cards.slice().sort((a,b)=>b.score-a.score||a.i-b.i).map(c=>c.node));
+      const url=new URL(location.href);
+      for(const [key,val] of [['q',list.value.trim()],['group',pick.value]])val?url.searchParams.set(key,val):url.searchParams.delete(key);
+      if(url.href!==location.href)history.replaceState(null,'',url);
       count.textContent=visible+' of '+cards.length;
       one('#empty-wiki').hidden=visible!==0;
     };
@@ -176,14 +237,14 @@
   }));
   let passages, revision=0, shown, matches=[], timer;
   function loadBook() {
-    if (!passages) passages=fetch('/data/book-v75.json').then(r=>r.json()).then(({chapters})=>{
+    if (!passages) passages=Promise.all(['/data/book-v75.json','/data/passage-scope.json'].map(u=>fetch(u).then(r=>r.json()))).then(([{chapters},scope])=>{
       const rows=[];
       chapters.forEach((c,i)=>{
         function unpack(block) {
           if(block[0]==='image') return;
           if(block[0]==='table') {block[1].flat(2).forEach(unpack);return;}
           const [n,,runs]=block, text=runs.map(x=>x[0]).join('');
-          rows.push({t:'',a:[],b:fold(text),cat:'passages',text,title:c.title+' · ¶'+n,url:'/book/'+String(i+1).padStart(2,'0')+'/#p'+n});
+          rows.push({t:'',a:[],b:fold(text),cat:'passages',text,title:(scope[n]?scope[n]+' · ':'')+c.title+' · ¶'+n,url:'/book/'+String(i+1).padStart(2,'0')+'/#p'+n});
         }
         c.blocks.forEach(unpack);
       });

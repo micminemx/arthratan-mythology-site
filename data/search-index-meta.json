@@ -2,13 +2,13 @@
   "version": 3,
   "task": "SEARCH-003",
   "generated_from_commit": "unspecified-build-snapshot",
-  "source_rule": "Discovery index only. Arthitean God v75 governs conflicts. Archives retain historical wording. Myth records are canonical narrative realizations; Crossscaling records are explicitly noncanon analytical surfaces. canon_status is mandatory so retrieval clients can preserve that boundary. Follow route/source_path and linked primary evidence for proof.",
+  "source_rule": "Arthitean God v75 governs conflicting accounts. Worked examples and simulations illustrate rules. Do not report their outcomes as historical events. Cite a transmission by date and attribute standings to its own register. Profiles and guides are summaries. Use the book for the underlying rule. Crossscaling is noncanon analysis. The openings of chapters 2 and 3 are invented. Chapters 74, 75 and 77 mix rules and examples. Chapters 76, 78 and 79 are non-canon examples.",
   "normalization": "Unicode NFKC; whitespace collapsed; keywords lowercase token-frequency ranking.",
-  "records": 1495,
+  "records": 1424,
   "counts": {
     "book": 79,
-    "character": 258,
-    "clan": 125,
+    "character": 196,
+    "clan": 116,
     "concept": 130,
     "crossscaling": 9,
     "divine": 317,
@@ -19,8 +19,8 @@
     "zubaida": 179
   },
   "coverage": {
-    "characters": 258,
-    "clans": 125,
+    "characters": 196,
+    "clans": 116,
     "zubaida_source_transmissions": 179,
     "divine_sections": 317,
     "hgl_pages": 293,
@@ -46,7 +46,7 @@
       "types": [
         "character"
       ],
-      "records": 258
+      "records": 196
     },
     {
       "name": "zubaida",
@@ -82,7 +82,7 @@
         "living-canon",
         "provenance"
       ],
-      "records": 429
+      "records": 420
     },
     {
       "name": "publications",

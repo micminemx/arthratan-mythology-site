@@ -631,6 +631,28 @@ def main():
     out_dir = (root / args.out_dir).resolve()
 
     pages = parse_pages(root)
+    # A retired address is a one-way route to a passage, not an article
+    # readers should discover through a canon directory. Validate each of
+    # these bookmarks before computing pair reachability on reading pages.
+    redirects = root/'data/illustrations.json'
+    if redirects.is_file():
+        registry=json.loads(redirects.read_text('utf8'))
+        nodes_before=set(pages)
+        for url,case in registry.items():
+            src=route_to_rel(url)
+            target=case['target']
+            dest=urlsplit(target)
+            end=route_to_rel(dest.path)
+            raw=(root/src).read_text('utf8')
+            if (not url.startswith(('/characters/','/clans/')) or src not in nodes_before
+                or not target.startswith(('/book/','/hgl/')) or end not in pages
+                or (dest.fragment and dest.fragment not in pages[end].ids)
+                or '<meta name="robots" content="noindex,follow">' not in raw
+                or f'http-equiv="refresh" content="0;url={target}"' not in raw
+                or f'href="{target}"' not in raw or 'Non-canon example' not in raw):
+                raise RuntimeError(f'Invalid teaching-case bookmark: {url}')
+            del pages[src]
+        print(f"Checked {len(registry)} one-way source redirects and their precise destinations.")
     reg = spa_registry(root)
     edge_types, edge_instances, invalid_dynamic, broken_internal, broken_fragments, internal_resources = build_graph(root, pages, reg)
     nodes = set(pages)

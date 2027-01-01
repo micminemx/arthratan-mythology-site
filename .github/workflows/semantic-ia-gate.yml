@@ -14,6 +14,8 @@ on:
       - "scripts/normalize-static-spa-links.py"
       - "scripts/normalize-clan-links.py"
       - "scripts/build-site-index.py"
+      - "scripts/discovery_scope.py"
+      - "scripts/check-discovery.py"
       - "scripts/normalize-site-index-targets.py"
       - "scripts/site_index_target_gate.py"
       - "scripts/harden-spa-rendering.py"
@@ -54,6 +56,7 @@ jobs:
           set -euo pipefail
           python scripts/build-site-index.py
           python scripts/normalize-site-index-targets.py
+          python scripts/check-discovery.py site
           git diff --exit-code -- data/site-index.json chronology/index.html
 
       - name: Gate every runtime A-Z destination

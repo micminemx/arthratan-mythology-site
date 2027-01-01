@@ -1,11 +1,12 @@
 import json, re, unicodedata, pathlib, collections, os, html
+import discovery_scope as ds
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 D=ROOT/'data'
 SOURCE_COMMIT=os.environ.get('SEARCH_SOURCE_COMMIT') or os.environ.get('GITHUB_SHA') or 'unspecified-build-snapshot'
 
 def load(n): return json.load(open(D/n,encoding='utf-8'))
 def norm(s):
-    return re.sub(r'\s+',' ',unicodedata.normalize('NFKC',str(s or '')).replace('’',"'")).strip()
+    return re.sub(r'\s+',' ',unicodedata.normalize('NFKC',ds.clean(s)).replace('’',"'")).strip()
 def snippet(s,n=200):
     s=norm(s); return s if len(s)<=n else s[:n].rsplit(' ',1)[0]+'…'
 def tokens(s):
@@ -61,7 +62,9 @@ for pg in load('hgl-pages.json')['pages']:
 zi=load('zubaida-index.json'); srcdir=ROOT/'sources'/'zubaida'; existing={p.stem for p in srcdir.glob('*.txt')}; source_ids=[x for x in zi['ids'] if x in existing]
 assert set(source_ids)==existing and len(source_ids)==179, len(source_ids)
 for pos,id_ in enumerate(source_ids,1):
-    raw=(srcdir/f'{id_}.txt').read_text(encoding='utf-8',errors='replace'); lines=[norm(x) for x in raw.splitlines() if norm(x)]
+    raw=ds.body((srcdir/f'{id_}.txt').read_text(encoding='utf-8',errors='strict'))
+    ds.require_public(raw)
+    lines=[norm(x) for x in raw.splitlines() if norm(x)]
     heading=next((x for x in lines if re.match(r'(?i)^(session|transmission|imperial transmission|arthratan|the )',x)), lines[0] if lines else id_)
     if heading.startswith('From:'): heading=next((x for x in lines if x.lower().startswith('session')), f'Zubaida transmission {pos}')
     item=zi.get('recent',{}).get(id_,{})
@@ -140,7 +143,7 @@ for dirname,typ in [('myths','myth'),('crossscaling','crossscaling')]:
     for key,p,route in pages:
         raw=p.read_text(encoding='utf-8',errors='replace')
         title=html_title(raw,key.replace('-',' ').title())
-        body=html_text(raw)
+        body=html_text(ds.body(raw))
         if typ=='myth':
             boundary='Canonical Myth narrative; verify feats through linked primary evidence.'
             status='canonical-narrative'
@@ -153,7 +156,16 @@ for id_,title,route,path,snip in [('sources:zubaida','Zubaida source archive','/
     add(id=id_,type='provenance',title=title,aliases=[],route=route,source_id=id_,source_path=path,snippet=snip,keywords=keyword_terms(title,snip),canon_status='provenance-discovery')
 
 priority={'character':100,'clan':96,'book':76,'concept':90,'living-canon':110,'zubaida':70,'myth':65,'divine':60,'hgl':50,'provenance':40,'crossscaling':35}
-for r in records: r['rank_priority']=priority.get(r['type'],10)
+for r in records:
+    fallback=r['canon_status']
+    if fallback=='governing-canon-or-formalization':
+        fallback='Reference guide'
+    if fallback=='canonical-glossary':
+        fallback='HGL archive'
+    r.update(ds.metadata(r['type'],r['route'],r['id'],fallback))
+    r['rank_priority']=priority.get(r['type'],10)
+    if r['canon_status']=='Earlier explanation':
+        r['rank_priority']=55
 records.sort(key=lambda r:(-r['rank_priority'],r['title'].lower(),r['id']))
 counts=collections.Counter(r['type'] for r in records)
 meta={'version':3,'task':'SEARCH-003','generated_from_commit':SOURCE_COMMIT,'source_rule':'Discovery index only. Arthitean God v75 governs conflicts. Archives retain historical wording. Myth records are canonical narrative realizations; Crossscaling records are explicitly noncanon analytical surfaces. canon_status is mandatory so retrieval clients can preserve that boundary. Follow route/source_path and linked primary evidence for proof.','normalization':'Unicode NFKC; whitespace collapsed; keywords lowercase token-frequency ranking.','records':len(records),'counts':dict(sorted(counts.items())),'coverage':{'characters':counts['character'],'clans':counts['clan'],'zubaida_source_transmissions':len(source_ids),'divine_sections':len(load('divine.json')['sections']),'hgl_pages':len(load('hgl-pages.json')['pages']),'living_canon_sections':len(load('new-canon.json').get('sections',[]))+len(load('canon-v75.json')['sections']),'causal_concepts':len(load('causal-ontology.json').get('concepts',[])),'hgl_glossary_entries':len(hg.get('entries',[])),'myth_routes':publication_counts.get('myth',0),'crossscaling_routes':publication_counts.get('crossscaling',0)},'validation':{'unique_ids':len({r['id'] for r in records})==len(records),'routes_present':all(r['route'] for r in records),'source_paths_present':all(r['source_path'] for r in records),'source_files_modified':False,'canon_status_present':all(r.get('canon_status') for r in records),'myths_canonical_narrative':all(r.get('canon_status')=='canonical-narrative' for r in records if r['type']=='myth'),'crossscaling_noncanon_boundary':all(r.get('canon_status')=='noncanon-analytical' for r in records if r['type']=='crossscaling')}}
@@ -162,13 +174,16 @@ shards=[]
 for name,types in shard_specs:
     rs=[r for r in records if r['type'] in types]; path=f'data/search-index-{name}.json'
     encoded=json.dumps({'version':3,'types':sorted(types),'records':rs},ensure_ascii=False,separators=(',',':'))
+    ds.require_public(encoded)
     if name=='zubaida':
-        prior=json.loads((ROOT/path).read_text('utf-8'))['records']
-        current={r['id']:r for r in rs}
-        assert len(prior)>=118 and all(current.get(row['id'])==row for row in prior), 'Archive search record changed'
+        assert {r['source_id'] for r in rs}==existing
+        for row in rs:
+            source=(ROOT/row['source_path'].lstrip('/')).read_text('utf8')
+            assert row['snippet']==snippet(ds.body(source)), 'Search preview differs from the public reading'
     (ROOT/path).write_text(encoded,encoding='utf-8',newline='')
     shards.append({'name':name,'path':'/'+path,'types':sorted(types),'records':len(rs)})
 meta['shards']=shards
+meta['source_rule']=ds.RULE
 manifest={'meta':meta,'shards':shards,'record_schema':['id','type','title','aliases','route','source_id','source_path','canon_status','snippet','keywords','rank_priority']}
 (D/'search-index.json').write_text(json.dumps(manifest,ensure_ascii=False,separators=(',',':')),encoding='utf-8',newline='')
 (D/'search-index-meta.json').write_text(json.dumps(meta,ensure_ascii=False,indent=2),encoding='utf-8',newline='')

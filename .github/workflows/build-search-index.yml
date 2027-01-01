@@ -13,6 +13,9 @@ on:
       - 'myths/**'
       - 'crossscaling/**'
       - 'scripts/build-search-index.py'
+      - 'scripts/discovery_scope.py'
+      - 'scripts/check-discovery.py'
+      - 'scripts/build_codex.py'
       - 'scripts/build-static-search.py'
       - '.github/workflows/build-search-index.yml'
 
@@ -106,11 +109,14 @@ jobs:
           assert 'NONCANON analytical record.' in page
           assert 'canonical-narrative' in page
           assert 'JavaScript is optional' in page
-          assert 'Dyvane Redalious | character | canonical-source-or-dossier | /characters/dyvane-redalious/' in plain
+          assert 'Dyvane Redalious | character | Profile with book sources | /characters/dyvane-redalious/' in plain
           assert 'Rhayhara and Othrys: Five Orthogonal Escalations | myth | canonical-narrative | /myths/rhayhara-and-othrys-five-orthogonal-escalations/' in plain
           assert (root/'search/opensearch.xml').exists()
           print(f"validated {meta['records']} unified records including {len(myths)} Myth and {len(scales)} typed Crossscaling routes")
           PY
+
+      - name: Verify dated search records, direct examples and public text
+        run: python scripts/check-discovery.py search
 
       - name: Commit generated search data and static page when changed
         run: |

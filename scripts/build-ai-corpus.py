@@ -7,6 +7,7 @@ import os
 import pathlib
 import re
 import unicodedata
+import discovery_scope as ds
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
@@ -15,6 +16,7 @@ SOURCE_COMMIT = os.environ.get("AI_SOURCE_COMMIT") or os.environ.get("GITHUB_SHA
 BASE_URL = "https://arthratanmythology.com"
 
 BASE_EXPECTED = {
+    "book": 79,
     "character": 43,
     "zubaida": 179,
     "divine": 317,
@@ -33,7 +35,7 @@ def compact(value):
     return json.dumps(value, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
 
 def norm(value):
-    return re.sub(r"\s+", " ", unicodedata.normalize("NFKC", str(value or "")).replace("’", "'")).strip()
+    return re.sub(r"\s+", " ", unicodedata.normalize("NFKC", ds.clean(value)).replace("’", "'")).strip()
 
 def sha256_text(text):
     return hashlib.sha256(text.encode("utf-8")).hexdigest()
@@ -70,9 +72,12 @@ def publication_pages(dirname):
 records = []
 
 def add(*, id, type, title, route, source_locator, full_text, aliases=None, entities_mentioned=None, concepts=None):
-    text = str(full_text or "")
+    text = ds.clean(full_text)
+    ds.require_public(text)
     digest = sha256_text(text)
     records.append({
+        **ds.metadata(type,route,id),
+        "scope_note": ds.RULE,
         "id": id,
         "type": type,
         "title": norm(title),
@@ -118,7 +123,7 @@ existing = {p.stem for p in srcdir.glob("*.txt")}
 source_ids = [x for x in z_index["ids"] if x in existing]
 assert len(source_ids) == BASE_EXPECTED["zubaida"], f"Zubaida source count mismatch: {len(source_ids)}"
 for pos, source_id in enumerate(source_ids, 1):
-    raw = (srcdir / f"{source_id}.txt").read_text(encoding="utf-8", errors="strict")
+    raw = ds.body((srcdir / f"{source_id}.txt").read_text(encoding="utf-8", errors="strict"))
     lines = [norm(x) for x in raw.splitlines() if norm(x)]
     heading = next((x for x in lines if re.match(r"(?i)^(session|transmission|imperial transmission|arthratan|the )", x)), lines[0] if lines else source_id)
     if heading.startswith("From:"):
@@ -149,6 +154,33 @@ for s in new_canon_doc.get("sections", []):
 for s in load("canon-v75.json")["sections"]:
     add(id="v75:" + s["id"], type="living-canon", title=s["title"], route=s["route"], source_locator="/data/canon-v75.json#" + s["id"], aliases=s["aliases"], full_text=compact(s))
 
+# Retain the location of each paragraph, including every table cell. The
+# structured book remains the reference for formatting and table boundaries.
+def paragraphs(blocks):
+    for block in blocks:
+        if block[0]=='image':
+            # The two inline figures remain on the canonical book page.
+            continue
+        if block[0]=='table':
+            for row in block[1]:
+                for cell in row:
+                    yield from paragraphs(cell)
+        else:
+            number,style,runs=block
+            yield number, ''.join(run[0] for run in runs)
+
+seen_numbers=set()
+for i,chapter in enumerate(load('book-v75.json')['chapters'],1):
+    route=f'/book/{i:02d}/'
+    rows=list(paragraphs(chapter['blocks']))
+    assert rows and all(number not in seen_numbers for number,_ in rows)
+    seen_numbers.update(number for number,_ in rows)
+    add(id=f'book:{i}',type='book',title=chapter['title'],route=route,
+        source_locator=f'/data/book-v75.json#/chapters/{i-1}',
+        full_text='\n'.join(f'¶{number} {text}' for number,text in rows))
+    records[-1]['paragraph_route']=route_url(route+'#p{number}')
+    records[-1]['illustrations']=[v for v in ds.illustrations.values() if v['target'].startswith(route)]
+
 causal_doc = load("causal-ontology.json")
 for c in causal_doc.get("concepts", []):
     cid = c["id"]
@@ -160,7 +192,8 @@ for e in hgl_glossary_doc.get("entries", []):
     add(id="hgl-glossary:" + eid, type="concept", title=f"{e.get('term', '')} — {e.get('label', 'HGL glossary')}", route="/hgl/", source_locator="/data/hgl-glossary.json#" + eid, aliases=[e.get("term", "")], full_text=compact(e))
 
 provenance = [
-    ("sources:zubaida", "Zubaida source archive", "/zubaida/", "/data/zubaida-index.json", z_index),
+    ("sources:zubaida", "Zubaida source archive", "/zubaida/", "/data/zubaida-index.json",
+     {"readings":[{"number":ds.numbers[sid],"date":ds.dates[sid],"route":f"/zubaida/{sid}/"} for sid in source_ids]}),
     ("sources:divine", "Divine v144 source archive", "/divine/", "/data/divine.json", {k: v for k, v in divine_doc.items() if k != "sections"}),
     ("sources:hgl", "Hypergendered Logic source archive", "/hgl/", "/data/hgl-pages.json", {k: v for k, v in hgl_doc.items() if k != "pages"}),
     ("sources:characters", "Character encyclopedia", "/characters/", "/data/characters.json", {k: v for k, v in characters_doc.items() if k != "characters"}),
@@ -180,7 +213,7 @@ for dirname, typ, status in [
     publication_counts[typ] = len(pages)
     for key, page, route in pages:
         raw = page.read_text(encoding="utf-8", errors="replace")
-        body = html_text(raw)
+        body = html_text(ds.body(raw))
         add(
             id=f"{typ}:{key}",
             type=typ,
@@ -205,6 +238,7 @@ for r in records:
 assert all("NONCANON" in r["full_text"] for r in records if r["type"] == "crossscaling")
 
 order = {"character": 0, "zubaida": 1, "divine": 2, "hgl": 3, "living-canon": 4, "myth": 5, "concept": 6, "provenance": 7, "crossscaling": 8, "wiki": 9}
+order['book']=-1
 records.sort(key=lambda r: (order[r["type"]], r["id"]))
 
 OUT.mkdir(parents=True, exist_ok=True)
@@ -213,17 +247,20 @@ OUT.mkdir(parents=True, exist_ok=True)
 
 def write_json(path, obj, pretty=False):
     text = json.dumps(obj, ensure_ascii=False, sort_keys=True, indent=2 if pretty else None, separators=None if pretty else (",", ":")) + "\n"
-    if path.name == "zubaida.jsonl":
-        prior=set(path.read_text("utf-8").splitlines())
-        assert len(prior)>=118 and prior.issubset(text.splitlines()), "Archive record mismatch"
+    ds.require_public(text)
     path.write_text(text, encoding="utf-8", newline="")
     return {"bytes": len(text.encode("utf-8")), "sha256": sha256_text(text)}
 
 def write_jsonl(path, rows):
     text = "".join(json.dumps(r, ensure_ascii=False, sort_keys=True, separators=(",", ":")) + "\n" for r in rows)
     if path.name == "zubaida.jsonl":
-        prior=set(path.read_text("utf-8").splitlines())
-        assert len(prior)>=118 and prior.issubset(text.splitlines()), "Archive record mismatch"
+        # Compare to the reviewed local readings, never to a stale export
+        # containing correspondence headers or personal contact information.
+        assert {r["id"].split(":",1)[1] for r in rows}==existing
+        for row in rows:
+            source=(ROOT / row["source_locator"].lstrip("/")).read_text(encoding="utf8")
+            assert row["full_text"]==ds.body(source) and row["source_date"]
+    ds.require_public(text)
     path.write_text(text, encoding="utf-8", newline="")
     return {"bytes": len(text.encode("utf-8")), "sha256": sha256_text(text)}
 
@@ -248,11 +285,18 @@ for c in characters:
     patterns = [re.compile(r"(?<!\w)" + re.escape(t) + r"(?!\w)", re.I) for t in terms]
     evidence = []
     for r in records:
+        # Complete chapters live in the book shard. Copying a whole chapter
+        # for a single name match would conflate unrelated worked cases and
+        # attribute every passage in that chapter to the same person.
+        if r["type"]=="book":
+            continue
         hay = r["title"] + "\n" + r["full_text"]
         if any(p.search(hay) for p in patterns):
-            evidence.append({"id": r["id"], "type": r["type"], "title": r["title"], "canonical_route": r["canonical_route"], "source_locator": r["source_locator"], "text_sha256": r["text_sha256"], "full_text": r["full_text"]})
+            evidence.append({k:r[k] for k in ("id","type","title","canonical_route","source_locator","text_sha256","full_text","canon_status","scope_note","source_date","reading_number") if k in r})
     slug = c["slug"]
     dossier = {"entity": {"slug": slug, "name": c["name"], "aliases": terms}, "generated_from_commit": SOURCE_COMMIT, "records": len(evidence), "counts": dict(sorted(collections.Counter(x["type"] for x in evidence).items())), "evidence": evidence}
+    dossier["scope_note"]="Name matches are reading suggestions. Profiles and dossiers for one URL are not independent sources. "+ds.RULE
+    dossier["book"]="/ai/shards/book.jsonl"
     meta = write_json(OUT / "entities" / f"{slug}.json", dossier)
     entity_manifest.append({"slug": slug, "name": c["name"], "path": f"/ai/entities/{slug}.json", "records": len(evidence), **meta})
 
@@ -278,9 +322,16 @@ manifest = {
     "access": "Public read-only HTTP; JavaScript and API keys are not required.",
     "validation": {"expected_counts": expected_counts, "base_expected_counts": BASE_EXPECTED, "publication_counts_dynamic": publication_counts, "unique_ids": True, "record_hashes_verified": True, "crossscaling_noncanon_boundary_verified": True, "dyvane_story_evidence_records": dyvane_doc["records"], "dyvane_story_evidence_counts": dyvane_doc["counts"]},
 }
+manifest["record_schema"].extend(["canon_status","scope_note"])
+manifest["optional_fields"]=["source_date","reading_number","paragraph_route","illustrations"]
+manifest["source_rule"]=ds.RULE+" Profiles with the same canonical route are parallel accounts of one subject."
+manifest["book"]={"structured":"/data/book-v75.json","chapters":"/ai/shards/book.jsonl","paragraphs":len(seen_numbers)}
 write_json(OUT / "index.json", manifest, pretty=True)
 
 index_lines = [
+    ds.RULE,
+    f"Complete numbered chapters {BASE_URL}/ai/shards/book.jsonl",
+    f"Book tables and original structure {BASE_URL}/data/book-v75.json",
     "Governing Arthitean canon v75: https://arthratanmythology.com/canon/ (takes precedence on direct conflicts)",
     "Arthratan Mythology — AI-native complete-text retrieval index",
     f"Generated from GitHub commit: {SOURCE_COMMIT}",
@@ -307,6 +358,13 @@ index_lines += [
 (OUT / "index.txt").write_text("\n".join(index_lines) + "\n", encoding="utf-8",newline='')
 
 readme = f"""# Arthratan AI Retrieval Surface\n\nThis directory is generated by `scripts/build-ai-corpus.py` for **AI-LIVE-001**.\n\n- `index.json` — deterministic manifest, counts, hashes and schema.\n- `corpus.jsonl` — {len(records)} complete-text records.\n- `shards/` — source/publication-type NDJSON shards, including canonical Myths and explicitly noncanon Crossscaling.\n- `entities/` — precomputed entity evidence dossiers; use `dyvane-redalious.json` as the acceptance canary for Character → Myth → Crossscaling → primary-evidence retrieval.\n- `index.txt` — plain-text discovery entry point.\n\nThe surface is public, read-only and requires neither JavaScript nor a secret key. Primary source canon is not replaced: each record exposes its canonical route and source locator. Myth records are canonical narrative realizations; Crossscaling records are analytical and explicitly NONCANON.\n"""
+readme = "# Reading the Arthitean Codex\n\n"+ds.RULE+"\n\n"+(
+    "The [manifest](index.json) describes the [corpus](corpus.jsonl). "
+    "Read the [numbered chapters](shards/book.jsonl) alongside the "
+    "[structured book](../data/book-v75.json). Each paragraph number links to "
+    "the same number after #p on its chapter page.\n\n"
+    "A name match in an entity file is a reading suggestion. Parallel profiles "
+    "under the same URL do not count as independent evidence.\n")
 (OUT / "README.md").write_text(readme, encoding="utf-8",newline='')
 
 print(json.dumps({"records": len(records), "counts": dict(counts), "corpus": corpus_meta, "dyvane": dyvane_doc["counts"]}, indent=2))

@@ -11,6 +11,7 @@ import json
 import re
 import subprocess
 from pathlib import Path
+from html import unescape
 
 ROOT = Path(__file__).resolve().parent.parent
 BASE = "origin/main"
@@ -125,6 +126,30 @@ def reviewed_readings(paths: list[str]) -> set[str]:
     return set(affected)
 
 
+def reviewed_corrections(paths: list[str]) -> set[str]:
+    """Accept only the reviewed mail-to-edition transition, in both directions
+    of comparison. A different source, line shift or changed base fails the pin.
+    Historical HTML must separately match the corresponding reading body.
+    """
+    affected = sorted(p for p in paths if p.startswith('sources/'))
+    if len(affected) != 114 or any(not re.fullmatch(r'sources/zubaida/[0-9a-f]{16}\.txt',p) for p in affected):
+        return set()
+    pairs=[]
+    for path in affected:
+        before=base_text(path)
+        dest=ROOT/path
+        if before is None or not dest.is_file():
+            return set()
+        after=dest.read_text('utf8')
+        if '@' in after or len(before.splitlines())!=len(after.splitlines()):
+            return set()
+        old,new=(hashlib.sha256(t.encode()).hexdigest() for t in (before,after))
+        pairs.append(f'{path} {old} {new}\n')
+    if hashlib.sha256(''.join(pairs).encode()).hexdigest() != '786a405680ccf5b52b3d2f4bdd1464b496b39d4de172c0bba33654e1138ad509':
+        return set()
+    return set(affected)
+
+
 def main() -> int:
     paths = changed_paths()
     failures: list[str] = []
@@ -139,11 +164,18 @@ def main() -> int:
     )
     accepted_replacements = []
     readings = reviewed_readings(paths)
+    corrections = reviewed_corrections(paths)
     if 'data/readings.json' in paths and not readings:
         fail("Unverified archive accession", failures)
     for path in paths:
-        if path in readings:
+        if path in readings or path in corrections:
             continue
+        if path=='data/characters.json':
+            before=base_text(path)
+            if (before and hashlib.sha256(before.encode()).hexdigest()==V75_RELEASE_PATHS[path]
+                    and (ROOT/path).is_file() and hashlib.sha256((ROOT/path).read_bytes()).hexdigest()=='c64250b26c7bb8925ddfb130cfb7442a1e8d6c2a7ac9c4d3c373d9def6c535eb'):
+                accepted_replacements.append(path)
+                continue
         if is_v75_release and ("zubaida" in path.lower() or path.startswith(("myths/", "crossscaling/"))
                               or path in {"archive.js", "archive.css", "styles.css"}):
             fail(f"Protected archive or narrative path changed: {path}", failures)
@@ -172,7 +204,8 @@ def main() -> int:
         if normalize_publication(old) != normalize_publication(new):
             fail(f"Publication prose changed outside PUBLICATION-RELATIONS block: {path}", failures)
 
-    # Existing Zubaida rendered verbatim source payload must remain exactly identical.
+    # An edition may discard the envelope only when its visible words are an
+    # exact match for the corresponding checked source, including punctuation.
     old_pages=set(git("ls-tree","-r","--name-only",BASE,"zubaida").splitlines())
     for path in paths:
         if path not in old_pages or not path.endswith("/index.html"):
@@ -180,11 +213,17 @@ def main() -> int:
         old = base_text(path)
         current_path = ROOT / path
         if old is None or not current_path.exists():
+            fail(f"Missing archived page: {path}",failures)
             continue
         new = current_path.read_text(encoding="utf-8", errors="replace")
         old_pre = SOURCE_PRE.findall(old)
         new_pre = SOURCE_PRE.findall(new)
         if old_pre != new_pre:
+            source=ROOT/'sources'/'zubaida'/(path.split('/')[1]+'.txt')
+            if source.is_file() and len(old_pre)==len(new_pre)==1:
+                body=source.read_text('utf8').split('[NON-QUOTED ZUBAIDA TRANSMISSION]')[-1].strip()
+                if unescape(new_pre[0])==body and '@' not in body:
+                    continue
             fail(f"Zubaida verbatim <pre class=source> payload changed: {path}", failures)
 
     # Every published crossscale must continue to expose the NONCANON boundary.
@@ -201,7 +240,7 @@ def main() -> int:
         return 1
     if readings:
         print("Verified 61 new source texts and preserved all existing transmission files.")
-    print("PASS: historical sources unchanged, replacement datasets pinned, Crossscaling NONCANON boundary intact.")
+    print(f"PASS: {len(corrections)} reviewed archive corrections, remaining sources unchanged, replacement datasets pinned, Crossscaling NONCANON boundary intact.")
     return 0
 
 

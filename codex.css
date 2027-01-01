@@ -47,3 +47,22 @@ html:not(.js) .reading-tools,html:not(.js) .menu75{display:none}
 .reading p a.wiki-name{display:inline;margin:0;text-underline-offset:.17em;text-decoration-color:#eec88860}
 .reading .dispatch{margin-top:2em;border-top:1px solid var(--faint);padding-top:1.25em}
 .reading .dispatch .session-opener::first-line{color:var(--gold);font-size:1.18em}
+.scope-note,.swipe{font:15px/1.55 var(--sans);color:var(--gold);padding:12px 16px;border-left:3px solid #d4a563;background:#29222a;margin:18px 0;scroll-margin-top:20px}
+.swipe{padding:5px 0;border:0;background:none;margin-bottom:-16px}
+.reading .source{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;color:inherit;margin:1.6em 0}
+.refs summary{cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+.reading .dispatch br{display:block;content:"";margin:.65em 0}
+.reading .dispatch p{overflow-wrap:anywhere}
+.reading .refs details{max-width:100%}
+.index-card small{line-height:1.55}
+@media(min-width:961px) and (max-width:1210px){.bar nav{gap:14px}.bar .brand75{font-size:19px;gap:7px}.bar{gap:13px}.lookup{max-width:175px}.bar nav a{font-size:14px}}
+.reading table{font-size:calc(var(--reading) - 2px)}
+@media screen and (max-width:950px){
+  html.js .reading .scrolltable{overflow:visible}
+  html.js .scrolltable table,html.js .scrolltable tbody,html.js .scrolltable tr,html.js .scrolltable td,html.js .scrolltable th{display:block;width:100%;min-width:0;overflow-wrap:anywhere}
+  html.js .scrolltable tr{margin:0 0 18px}
+  html.js .scrolltable tr:first-child:not(:only-child):not(:has(:target)){position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}
+  html.js .scrolltable td{border-top:none}
+  html.js .scrolltable td:before,html.js .scrolltable th[scope=row]:before{content:attr(data-column);display:block;color:var(--gold);font:600 13px/1.45 var(--sans);margin-bottom:5px}
+  .reading .passage-info{font-size:14px;margin-top:2px;padding:9px 12px}
+}
