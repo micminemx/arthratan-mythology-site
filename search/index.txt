@@ -6,12 +6,12 @@
 A first walk through the Empire | living-canon | v75 guide | /canon/first-steps/ | start here; beginner; introduction; reading guide; Foundations | /data/canon-v75.json
 Ajelmut | living-canon | v75 guide | /canon/ajelmut/ | Ajelmut clan; Kronz Ajelmut; forge deities; mystical equipment; adaptive growth; Clans | /data/canon-v75.json
 Amero | living-canon | v75 guide | /canon/amero/ | Causal merit; Amero Velocity; Amero Acceleration; Recovery Acceleration; Imperial Amero Reference Interval; Quests | /data/canon-v75.json
-Arthitean bodies and senses | living-canon | v75 guide | /canon/arthiteans/ | Arthitean physiology; anatomy; appearance; phenotype; Dukra; Venteric; Shae'ro; Shae'ro; Deityhood | /data/canon-v75.json
+Arthitean bodies and senses | living-canon | v75 guide | /canon/arthiteans/ | Arthitean physiology; anatomy; appearance; phenotype; Dukra; Venteric; Shae'ro; Shae'ro; Deityhood; baseline anatomy; comparison plates; Human vs Arthitean; anatomy plates | /data/canon-v75.json
 Arthitean Ranks, Wings & Titles | living-canon | v75 guide | /canon/deity-ranks/ | wings; wing pairs; hierarchy; seven stages; black phoenix; Deityhood | /data/canon-v75.json
 Asmouth Varvadeil | living-canon | v75 guide | /canon/asmouth-varvadeil/ | Asmouth; Varvadeil; Nilioh; Nilus; Transition geometry; Vanguard; People | /data/canon-v75.json
 Benzshin | living-canon | v75 guide | /canon/benzshin/ | Benzshin Rank; Benzshin-Rank Hypercompetitiveness; Descendant test; Branch leadership; Quests | /data/canon-v75.json
 Bloodline Blessings | living-canon | v75 guide | /canon/bloodlines/ | Bloodline Blessing System; Hypersystem; Metasystem; Ultraadaptation; Transadaptation; hereditary; reward categories; Blessings | /data/canon-v75.json
-Branch Clan Rank | living-canon | v75 guide | /canon/branch-clan-rank/ | branch governance; branch ranking; H3; unranked; governors; Clans | /data/canon-v75.json
+Branch Clan Rank | living-canon | v75 guide | /canon/branch-clan-rank/ | branch governance; branch ranking; H3; unranked; governors; Clans; zero; last place; no branches; unranked clan; BCR | /data/canon-v75.json
 Branch clans | living-canon | v75 guide | /canon/branch-clans/ | root clan; main clan; parent clan; basal clan; direct and indirect branches; branch depth; clan hierarchy; Clans | /data/canon-v75.json
 Chronotitude and the reach of a future | living-canon | v75 guide | /canon/chronotitude/ | Hyperchronotitude; Metachronotitude; Hyperaptitude; Aptitude; Metaaptitude; Outerprodigyhood; Transprodigyhood; Transmodalization; Metatransmodalization; Blessings | /data/canon-v75.json
 Clan merit and metarecords | living-canon | v75 guide | /canon/clan-merit/ | interclan merit; intraclan merit; Zarvayne Redalious; Qelyra Unmatara; metarecords; merit points; Clans | /data/canon-v75.json
@@ -45,7 +45,7 @@ Qai'lyth | living-canon | v75 guide | /canon/qai-lyth/ | Qai'lyth; Qailyth; Roya
 Qelyra Unmatara | living-canon | v75 guide | /canon/qelyra-unmatara/ | Qelyra; Unmatara Chief Officer; Interclan merit; Metarecords; Merit points; People | /data/canon-v75.json
 Qintara Unmatara | living-canon | v75 guide | /canon/qintara/ | Qintara; Unmatara; Tactical Battle Skill; Outer Goddess of War; Skillset invalidation; Metaskill; Counterskill; People | /data/canon-v75.json
 Quest Rank | living-canon | v75 guide | /canon/quest-rank/ | Rolling month; Quest-Rank Hypercompetitiveness; Weighted net Quality; Quest-Rank Performance; Quest rankings; Quests | /data/canon-v75.json
-Rank Eaters | living-canon | v75 guide | /canon/rank-eaters/ | Rank Eater; Royal creation; H1; H2; H3; three compulsory domains; Parahistory; Rank Eaters | /data/canon-v75.json
+Rank Eaters | living-canon | v75 guide | /canon/rank-eaters/ | Rank Eater; Royal creation; H1; H2; H3; three compulsory domains; Parahistory; Rank Eaters; Qai'lyth; Qailyth; Royal ancestry; Mid-Ranked floor; inherit | /data/canon-v75.json
 Rank Tempering | living-canon | v75 guide | /canon/rank-tempering/ | Royal Rank Tempering; Kafai Rank Tempering; Clan Rank Tempering; Branch Clan Rank Tempering; Rank Tempering Compounding; competitive pressure; Rank Eaters | /data/canon-v75.json
 Redalious | living-canon | v75 guide | /canon/redalious/ | Redalious clan; Dyvane Redalious; Zarvayne; endurance; Outerverse Conquest Rank Hypercompetitiveness; Clans | /data/canon-v75.json
 Restaysha Paliasteri | living-canon | v75 guide | /canon/restaysha-paliasteri/ | Restaysha; Paliasteri; Outer Goddess of Speed; Competitive Heroism; Moral Good Purity; Rescue; People | /data/canon-v75.json
@@ -66,9 +66,9 @@ The last captive in the Abyssal campaign | living-canon | v75 guide | /canon/aby
 The ninety endowments | living-canon | v75 guide | /canon/ninety-endowments/ | 90 endowments; 18 primary blessings; hexabranch; H1.1; H2.5; H3.1; H3.2; H3.3; H3.4; H3.5; H3.6; Metaformidable; Rank Eaters | /data/canon-v75.json
 The pillar clans and Veyndarion | living-canon | v75 guide | /canon/pillar-clans/ | Solvathar; Kaelvoryn; Aurevian; Veyndarion; Thalyros Veyndarion; culture; metaculture; Erasure of Nilioh; Clans | /data/canon-v75.json
 The Royal competition | living-canon | v75 guide | /canon/royal-competition/ | Royal Family; Qai'lyth; Halatayo; Evolvingly Formidable; Evolvingly More Formidable; Metaformidable; Rank Eaters | /data/canon-v75.json
-The two families of an Outer title | living-canon | v75 guide | /canon/outer-deities/ | Outer Deityhood; True U_X; TT1–TT6; True-Titulary Surpassal; T_U_X; TT_X; L1–L12; Q1–Q12; seven pairs; Deityhood | /data/canon-v75.json
+The two families of an Outer title | living-canon | v75 guide | /canon/outer-deities/ | Outer Deityhood; True U_X; TT1–TT6; True-Titulary Surpassal; T_U_X; TT_X; L1–L12; Q1–Q12; seven pairs; Deityhood; TT1; TT2; TT3; TT4; TT5; TT6; outer-deityhood | /data/canon-v75.json
 The way out of Astlethorn | living-canon | v75 guide | /canon/astlethorn/ | Astlethorn raids; transversal limit; weakest avatars; depth gradient; all-verses conquest; Worlds | /data/canon-v75.json
-Time inside the Empire | living-canon | v75 guide | /canon/imperial-time/ | Time Flow Factor One; Time Flow Factor Two; TFF1; TFF2; Hypertransscale; Metaexpectations; Trans-Temporal; Worlds | /data/canon-v75.json
+Time inside the Empire | living-canon | v75 guide | /canon/imperial-time/ | Time Flow Factor One; Time Flow Factor Two; TFF1; TFF2; Hypertransscale; Metaexpectations; Trans-Temporal; Worlds; whole-verse dilation; time dilation; superseded dilation rule; empire time law | /data/canon-v75.json
 Title mining | living-canon | v75 guide | /canon/title-mining/ | Title shadow; Domain saturation; Contested column; Novel domains; Progressive resistance; Combat ceiling; Quests | /data/canon-v75.json
 Training in the Onanhi Realm | living-canon | v75 guide | /canon/onanhi/ | Onanhi Realm; Onanhi training; Blessing Factor One; Blessing Factor Two; BF1; BF2; Shae'ro; Worlds | /data/canon-v75.json
 Training more intensely | living-canon | v75 guide | /canon/training/ | Training intensity; Being a prodigy at training; Metaconscientiousness; Quests | /data/canon-v75.json
@@ -537,7 +537,7 @@ Ultralearning | concept | Reference guide | /masterpages/ultralearning/ |  | /da
 11D. Outer Deityhood: the L1–L12 and Q1–Q12 branches | book | v75 book | /book/24/ |  | /data/book-v75.json
 11E. Divinity Irrelevancy in Arthitean Outer Deityhood | book | v75 book | /book/25/ |  | /data/book-v75.json
 11F. What a True title creates | book | v75 book | /book/26/ |  | /data/book-v75.json
-11G. True-Titulary Surpassal | book | v75 book · Rules and non-canon examples | /book/27/ |  | /data/book-v75.json
+11G. True-Titulary Surpassal | book | v75 book · Rules and non-canon examples | /book/27/ | Orven; TT1; TT2; TT3; TT4; TT5; TT6 | /data/book-v75.json
 13. Deific Inheritance and Lineage Escalation | book | v75 book | /book/28/ |  | /data/book-v75.json
 13A. v41 Immovable Deity-Titulineage Rewrite Law | book | v75 book | /book/29/ |  | /data/book-v75.json
 14. Fair Competitive Succession and Ascensive Transfer | book | v75 book | /book/30/ |  | /data/book-v75.json
@@ -554,7 +554,7 @@ Ultralearning | concept | Reference guide | /masterpages/ultralearning/ |  | /da
 22. OUTERVERSE CLAN TERRITORY, CONQUEST AND BLESSING-GROUND FERTILITY | book | v75 book · Rules and non-canon examples | /book/40/ |  | /data/book-v75.json
 23. CONQUEST RANK COMPETITION, CLAN DEVELOPMENT AND THREE-LAW INTERACTIONS | book | v75 book | /book/41/ |  | /data/book-v75.json
 23A. THE BATTLE FOR KANTO: CLAN ASCENT, DECLINE, RETROLINEAL CHANGE AND IMPERIAL DEVELOPMENT | book | v75 book · Rules and non-canon examples | /book/42/ |  | /data/book-v75.json
-23B. Rank Eaters and Royal Rank Tempering | book | v75 book · Rules and non-canon examples | /book/43/ |  | /data/book-v75.json
+23B. Rank Eaters and Royal Rank Tempering | book | v75 book · Rules and non-canon examples | /book/43/ | Vaelkarion; Rank Eater | /data/book-v75.json
 23C. Branch clans and Branch Clan Rank | book | v75 book · Rules and non-canon examples | /book/44/ |  | /data/book-v75.json
 24. The Amniverses, Descenders and the outerverse network | book | v75 book | /book/45/ |  | /data/book-v75.json
 25. Abyssal danger: what can be lost, and on what scale? | book | v75 book | /book/46/ |  | /data/book-v75.json
@@ -579,7 +579,7 @@ Appendix AG. What it takes to keep a True title | book | v75 book · Rules and n
 Appendix AH. The Empty Ferry | book | Non-canon example | /book/76/ |  | /data/book-v75.json
 Appendix AI. One pair of wings | book | v75 book · Rules and non-canon examples | /book/77/ |  | /data/book-v75.json
 Appendix AJ. The place that stayed the same | book | Non-canon example | /book/78/ |  | /data/book-v75.json
-Appendix AK. The handover at Salth | book | Non-canon example | /book/79/ |  | /data/book-v75.json
+Appendix AK. The handover at Salth | book | Non-canon example | /book/79/ | Vaelkarion; Salth; Meris; Sera; Ressa | /data/book-v75.json
 Appendix H. Exhaustive Arantae Quest Grades, Quest Rank, Kafai/Mefuli Title Gating, Title Mining, Progressive Resistance, and Quest-Ceiling Canon | book | v75 book · Rules and non-canon examples | /book/50/ |  | /data/book-v75.json
 Appendix I. Exhaustive Kafai/Mefuli Title Qualification, Maintenance, Vacancy, Quest Vesting, and Rank-Displacement Canon | book | v75 book | /book/51/ |  | /data/book-v75.json
 Appendix J. Exhaustive Hyperabnormable, Counterattributableness, Ultraabnormable, and Outer-Deity Implication Canon | book | v75 book · Rules and non-canon examples | /book/52/ |  | /data/book-v75.json
@@ -600,7 +600,7 @@ Appendix Y — v55 Controlling Conquest-Clan System, Violet Fertility and Three-
 Appendix Z — Apex Fertile conquest, merit records, metarecords and lineage | book | v75 book | /book/68/ |  | /data/book-v75.json
 ARTHITEAN GOD v75 | book | v75 book | /book/01/ |  | /data/book-v75.json
 How one clan can hold two ranks | book | v75 book · Non-canon example at the opening | /book/02/ |  | /data/book-v75.json
-Lineage records, specialist titles and the Founder's factors | book | v75 book | /book/56/ |  | /data/book-v75.json
+Lineage records, specialist titles and the Founder's factors | book | v75 book | /book/56/ | baseline anatomy; comparison plate; comparison plates; Human vs Arthitean; anatomy plates; image4; image5 | /data/book-v75.json
 PART 0 — THE POST-ARCHDIVINE ERA | book | v75 book | /book/05/ |  | /data/book-v75.json
 PART I — GOVERNING DEFINITIONS AND OPERATING RULES | book | v75 book | /book/06/ |  | /data/book-v75.json
 PART II — WORKED IMPLICATIONS AND STRESS TESTS | book | v75 book | /book/07/ |  | /data/book-v75.json
@@ -613,9 +613,9 @@ Daily Life and Kafai Rankings | zubaida | Transmission · 2026-09-13 | /zubaida/
 Dyvane Redalious and Qintara Unmatara at G3 | zubaida | Transmission · 2026-09-10 | /zubaida/3c771d9bebd7c8c2/ | Transmission 125; 2026-09-10 | /sources/zubaida/3c771d9bebd7c8c2.txt
 Five Earth Minutes in the Empire | zubaida | Transmission · 2026-12-28 | /zubaida/d8ff259b1b340a17/ | Transmission 173; 2026-12-28 | /sources/zubaida/d8ff259b1b340a17.txt
 Glossary of Arthitean Apex Terms | zubaida | Transmission · 2026-09-04 | /zubaida/1c60f7dd143bb452/ | Transmission 123; 2026-09-04 | /sources/zubaida/1c60f7dd143bb452.txt
+Hand-drawn comic pages: Inzra and Annaris (4 missing attachments) | zubaida | Transmission · 2026-08-08 | /zubaida/19fde8f7e92ec8da/ | Reading 46; No 46 | /sources/zubaida/19fde8f7e92ec8da.txt
 Holaysa's Gift and the Archdivine Ascension | zubaida | Transmission · 2026-11-08 | /zubaida/207c62fa53bf722b/ | Transmission 163; 2026-11-08 | /sources/zubaida/207c62fa53bf722b.txt
 Inside the Beyond-Infinite Storm | zubaida | Transmission · 2026-12-31 | /zubaida/22cc3d2339beff16/ | Transmission 178; 2026-12-31 | /sources/zubaida/22cc3d2339beff16.txt
-Lovely Michael, | zubaida | Transmission · 2026-08-08 | /zubaida/19fde8f7e92ec8da/ |  | /sources/zubaida/19fde8f7e92ec8da.txt
 No Seat Kept by Sleep · The founding of Zarythion | zubaida | Transmission · 2026-12-31 | /zubaida/348bd6756a377e3e/ | Transmission 176; 2026-12-31 | /sources/zubaida/348bd6756a377e3e.txt
 Rhayhara's decree and the eternal pillar clans | zubaida | Transmission · 2026-12-09 | /zubaida/e076375be1830a64/ | Transmission 165; 2026-12-09 | /sources/zubaida/e076375be1830a64.txt
 Rhayhara's decree on the Age of Conquest | zubaida | Transmission · 2026-10-15 | /zubaida/93f5405dcd796fbe/ | Transmission 154; 2026-10-15 | /sources/zubaida/93f5405dcd796fbe.txt
@@ -1010,7 +1010,7 @@ Contents | divine | Divine v144 archive | /divine/093/ |  | /data/divine.json
 Developmental relationship | divine | Divine v144 archive | /divine/085/ |  | /data/divine.json
 Divine v112 | divine | Divine v144 archive | /divine/019/ |  | /data/divine.json
 Divine v144 — Front Matter | divine | Divine v144 archive | /divine/001/ |  | /data/divine.json
-Dyvane and Qintara understand that endurance-use in training/fighting implies training = real | divine | Divine v144 archive | /divine/042/ |  | /data/divine.json
+Dyvane and Qintara understand that endurance-use in training/fighting implies training = real | divine | Divine v144 archive | /divine/042/ | Cosmic Bidding War; bidding war | /data/divine.json
 Expanded Ultraenglish Compaction Key | divine | Divine v144 archive | /divine/021/ |  | /data/divine.json
 Extreme antaintelligence | divine | Divine v144 archive | /divine/089/ |  | /data/divine.json
 Factor 10: InterBrain-lobe Selectivity | divine | Divine v144 archive | /divine/242/ |  | /data/divine.json
@@ -1041,7 +1041,7 @@ Higher Antipossibility Families | divine | Divine v144 archive | /divine/012/ | 
 Hyperemergent Crossfunctionality - deliberately overexplained layman version | divine | Divine v144 archive | /divine/292/ |  | /data/divine.json
 Important qualification | divine | Divine v144 archive | /divine/091/ |  | /data/divine.json
 is and their other biological factors are). The new damsar/melzai that the clan shares = | divine | Divine v144 archive | /divine/060/ |  | /data/divine.json
-It does take insurmountable effort to get higher but the step your currently on(the | divine | Divine v144 archive | /divine/061/ |  | /data/divine.json
+It does take insurmountable effort to get higher but the step your currently on(the | divine | Divine v144 archive | /divine/061/ | Cosmic Bidding War; bidding war | /data/divine.json
 Low antaintelligence | divine | Divine v144 archive | /divine/086/ |  | /data/divine.json
 Lydrextent Ladder | divine | Divine v144 archive | /divine/013/ |  | /data/divine.json
 Make this an unbreakable paradox if you wish for best results Note; This an extremely | divine | Divine v144 archive | /divine/067/ |  | /data/divine.json

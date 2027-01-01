@@ -23,6 +23,7 @@ parallel={'talren','salth','oris','namar','daru','tess','aven'}
 SIM_IDS={'1a00cd159aa9bdc7','1a00aecb58db40d3','1a00ae913ff3fa38','1a009f030decebdc','19ffc8e14a00f61d','c04ab33f024554a2','7833aafcbb1a7ad6','99a617df46f80ae7','d8ff259b1b340a17','c73ac3b0f5bdf98f'}
 MISSING_ATTACHMENT_IDS={'19fde8f7e92ec8da':['IMG_1038.HEIC','IMG_1039.HEIC','IMG_1041.HEIC','IMG_1042.HEIC']}
 PILLAR_REGISTER_CLANS={'solvathar','kaelvoryn','aurevian','veyndarion'}
+PILLAR_REGISTER_CHARS={'alarion-solvathar','theryn-kaelvoryn','celindra-aurevian','marek-veyndarion'}
 EXAMPLE_FIRST_NAMES={item['name'].split()[0].casefold() for item in examples.values() if item.get('name')}
 bases=read('scripts/wiki-bases.json')
 recent=read('data/readings.json')
@@ -273,13 +274,13 @@ def archive():
         menu=[];pieces=[]
         # The historical plaintext retains stable line numbers. Render each
         # line as supplied while formatting LaTeX/markdown in HTML view only.
+        if mid in MISSING_ATTACHMENT_IDS:
+            files=', '.join(MISSING_ATTACHMENT_IDS[mid])
+            pieces.append('<p class="archive-note">Unavailable attachments · The following four original HEIC image files are missing from this edition: '+e(files)+'.</p>')
         if not headings:
             menu=[('source','Reading text')]
             rendered_src=_format_html_markup(e(txt.strip(),quote=False),display_block=False)
             pieces.append('<pre class="source" id="source">'+rendered_src+'</pre>')
-        if mid in MISSING_ATTACHMENT_IDS:
-            files=', '.join(MISSING_ATTACHMENT_IDS[mid])
-            pieces.append('<p class="archive-note">Unavailable attachments · The following four original HEIC image files are missing from this edition: '+e(files)+'.</p>')
         if x.get('note'):pieces.append('<p class="archive-note">'+e(x['note'])+'</p>')
         def prose(t):
             out=[]
@@ -352,6 +353,8 @@ def archive():
             prefix=re.match(r'^<p>(?:<strong>)?(?:Session|SESSION)\s+(?:\d+|[A-Za-z]+)\b',first)
             if prefix:
                 first=first.replace('<p>','<p class="session-opener">',1)
+            if mid=='d8ff259b1b340a17' and ident=='session-4':
+                first='<p class="archive-note">Non-canon simulation · Outcomes in Session 4 apply only to this exercise, not imperial history.</p>'+first
             pieces.append(f'<section class="dispatch" id="{ident}" aria-label="Session {h["num"]}">'+first+'</section>')
         nav=link('/canon/editorial-boundaries/','Current vs legacy rules')+link('/sources/zubaida/'+mid+'.txt','Plain text')+link('/#transmission:'+mid,'Classic reader')
         if k+1<len(ordered):nav+=link('/zubaida/'+ordered[k+1]['id']+'/','Older reading →')
@@ -420,6 +423,8 @@ def profile(w,body):
         notices.append('<aside class="scope-note">Disambiguation · This dated transmission profile is distinct from any non-canon teaching example sharing a similar name in Arthitean God v75.</aside>')
     if clan and w['slug'] in PILLAR_REGISTER_CLANS:
         notices.append('<aside class="scope-note">Source note · Leader names from the Zarythion register (Alarion, Theryn, Celindra, Marek) come from dated transmissions, not Arthitean God v75.</aside>')
+    if not clan and w['slug'] in PILLAR_REGISTER_CHARS:
+        notices.append('<aside class="scope-note">Source note · Zarythion register — dated transmission (Reading 178 · 31 Dec 2026), not Arthitean God v75.</aside>')
     if notices:
         body=''.join(notices)+body
     body+=backlink(incoming[u])

@@ -12,11 +12,11 @@ def snippet(s,n=200):
 def tokens(s):
     return re.findall(r"[\w’'-]+", unicodedata.normalize('NFKC',s).lower())
 def keyword_terms(*parts, limit=30):
-    stop={'the','and','for','with','from','that','this','into','their','they','are','was','were','have','has','had','not','but','all','its','his','her','our','you','your','within','through','while','where','which','when','what','than','then','been','being','also','each','every','only','more','most','can','could','would','should','will','may','might','does','did','such','any','one','two','three','four','page','section','source','canon'}
+    stop={'the','and','for','with','from','that','this','into','their','they','are','was','were','have','has','had','not','but','all','its','his','her','our','you','your','within','through','while','where','which','when','what','than','then','been','being','also','each','every','only','more','most','can','could','would','should','will','may','might','does','did','such','any','one','two','three','four','page','section','source','canon','how','who','she','him','even','about','gives','far','take','per','same','both','becomes','past','others','other','there','these','those','them','over','under','after','before','between','because','without','still','very','just','make','made','makes','gets','get'}
     c=collections.Counter()
     for p in parts:
       for t in tokens(norm(p)):
-       if len(t)>=3 and t not in stop and not t.isdigit(): c[t]+=1
+       if (len(t)>=3 or re.fullmatch(r'(?:tt|tff|pf|h|z|ag|ah|aj|ak)[0-9]{1,2}', t)) and t not in stop and not t.isdigit(): c[t]+=1
     return [w for w,_ in c.most_common(limit)]
 def html_text(raw):
     raw=re.sub(r'(?is)<(script|style)\b.*?</\1>',' ',raw)
@@ -51,7 +51,8 @@ for s in load('divine.json')['sections']:
        for row in b.get('rows',[]):
         for cell in row: text.append(cell.get('t','') if isinstance(cell,dict) else str(cell))
     full=' '.join(text)
-    add(id='divine:'+s['id'], type='divine', title=s['title'], aliases=[], route=f"/divine/{s['order']+1:03d}/", source_id=s['id'], source_path='/data/divine.json', snippet=full, keywords=keyword_terms(s['title'],full))
+    div_aliases=['Cosmic Bidding War','bidding war'] if s['order']+1 in (42,61) else []
+    add(id='divine:'+s['id'], type='divine', title=s['title'], aliases=div_aliases, route=f"/divine/{s['order']+1:03d}/", source_id=s['id'], source_path='/data/divine.json', snippet=full, keywords=keyword_terms(s['title'],full,limit=60)+[x.lower() for x in div_aliases])
 
 for pg in load('hgl-pages.json')['pages']:
     text=pg['text']; lines=[norm(x) for x in text.splitlines() if norm(x)]
@@ -69,7 +70,12 @@ for pos,id_ in enumerate(source_ids,1):
     if heading.startswith('From:'): heading=next((x for x in lines if x.lower().startswith('session')), f'Zubaida transmission {pos}')
     item=zi.get('recent',{}).get(id_,{})
     heading=item.get('title',heading)
-    add(id='zubaida:'+id_, type='zubaida', title=heading[:240], aliases=[f'Transmission {pos}',item.get('date','')] if item else [], route=f"/zubaida/{id_}/", source_id=id_, source_path=f"/sources/zubaida/{id_}.txt", snippet=raw, keywords=keyword_terms(heading,raw,limit=35), canon_status='primary-canonical-evidence')
+    if id_=='19fde8f7e92ec8da':
+        heading='Hand-drawn comic pages: Inzra and Annaris (4 missing attachments)'
+        extra_kw=['reading 46','missing attachments','img_1038.heic','img_1039.heic','img_1041.heic','img_1042.heic','heic']
+    else:
+        extra_kw=[]
+    add(id='zubaida:'+id_, type='zubaida', title=heading[:240], aliases=[f'Transmission {pos}',item.get('date','')] if item else ([f'Reading 46', '№ 46'] if id_=='19fde8f7e92ec8da' else []), route=f"/zubaida/{id_}/", source_id=id_, source_path=f"/sources/zubaida/{id_}.txt", snippet=raw, keywords=keyword_terms(heading,raw,limit=40)+extra_kw, canon_status='primary-canonical-evidence')
 
 for s in load('new-canon.json').get('sections',[]):
     body=' '.join(s.get('body',[])); route={'negative-rewrite':'/#negative-rewrite','arthitean-states':'/#arthiteans','metagovernance':'/#scaling'}.get(s['id'],'/#scaling')
@@ -77,14 +83,29 @@ for s in load('new-canon.json').get('sections',[]):
         route='/canon/rhayhara/'
     add(id='living:'+s['id'], type='living-canon', title=s['title'], aliases=[], route=route, source_id=s['id'], source_path='/data/new-canon.json', snippet=body, keywords=keyword_terms(s['title'],s.get('kicker',''),body), canon_status='governing-canon')
 
+EXTRA_ALIASES = {
+    'imperial-time': ['whole-verse dilation', 'time dilation', 'superseded dilation rule', 'empire time law'],
+    'branch-clan-rank': ['zero', 'last place', 'no branches', 'unranked clan', 'BCR'],
+    'rank-eaters': ["Qai'lyth", 'Qailyth', 'Royal ancestry', 'Mid-Ranked floor', 'inherit'],
+    'outer-deities': ['TT1', 'TT2', 'TT3', 'TT4', 'TT5', 'TT6', 'outer-deityhood'],
+    'arthiteans': ['baseline anatomy', 'comparison plates', 'Human vs Arthitean', 'anatomy plates'],
+}
 for s in load('canon-v75.json')['sections']:
     body=' '.join(x['heading']+' '+' '.join(x['paragraphs']) for x in s['sections'])
-    add(id='v75:'+s['id'], type='living-canon', title=s['title'], aliases=s['aliases']+[s['category']], route=s['route'], source_id=s['id'], source_path='/data/canon-v75.json', snippet=s['summary'], keywords=keyword_terms(s['title'],body), canon_status='governing-canon')
+    aliases=s['aliases']+[s['category']]+EXTRA_ALIASES.get(s['slug'],[])
+    add(id='v75:'+s['id'], type='living-canon', title=s['title'], aliases=aliases, route=s['route'], source_id=s['id'], source_path='/data/canon-v75.json', snippet=s['summary'], keywords=keyword_terms(s['title'],' '.join(aliases),body,limit=80), canon_status='governing-canon')
 
 # All chapters and clan dossiers have stable static URLs.
+BOOK_EXTRA = {
+    27: ['Orven', 'TT1', 'TT2', 'TT3', 'TT4', 'TT5', 'TT6'],
+    43: ['Vaelkarion', 'Rank Eater'],
+    56: ['baseline anatomy', 'comparison plate', 'comparison plates', 'Human vs Arthitean', 'anatomy plates', 'image4', 'image5'],
+    79: ['Vaelkarion', 'Salth', 'Meris', 'Sera', 'Ressa'],
+}
 for i, chapter in enumerate(load('book-v75.json')['chapters'], 1):
     heads = [''.join(run[0] for run in b[2]) for b in chapter['blocks'] if b[1] in ('Heading2','Heading3')]
-    add(id=f'book:{i}',type='book',title=chapter['title'],aliases=[],route=f'/book/{i:02}/',source_id=str(i),source_path='/data/book-v75.json',snippet=' · '.join(heads) or chapter['title'],keywords=keyword_terms(*heads,limit=75),canon_status='Arthitean God v75')
+    extra_b = BOOK_EXTRA.get(i, [])
+    add(id=f'book:{i}',type='book',title=chapter['title'],aliases=extra_b,route=f'/book/{i:02}/',source_id=str(i),source_path='/data/book-v75.json',snippet=' · '.join(heads) or chapter['title'],keywords=keyword_terms(*heads,*extra_b,limit=80)+[x.lower() for x in extra_b],canon_status='Arthitean God v75')
 for dataset in ('clans.json','clans-supplemental.json'):
     for c in load(dataset)['clans']:
         add(id='clan:'+c['id'],type='clan',title=c['name'],route='/clans/'+c['id']+'/',aliases=[],source_id=c['id'],source_path='/data/'+dataset,snippet=' '.join(c.get('doctrine') or []) if isinstance(c.get('doctrine'),list) else c.get('doctrine') or c['name'],keywords=keyword_terms(json.dumps(c,ensure_ascii=False)),canon_status='clan dossier')

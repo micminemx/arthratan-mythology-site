@@ -253,7 +253,8 @@ def book_pages():
         notice=('<small>Non-canon example · </small>' if i in NONCANON_CHAPTERS
                 else '<small>Rules &amp; non-canon examples · </small>' if i in MIXED_CHAPTERS
                 else '')
-        body+=f'<a class="chapter" href="{book_url(i)}"><small>{i:02}</small><span>{notice}{e(c["title"])}</span><b aria-hidden="true">→</b></a>'
+        suffix=' <small>(includes baseline anatomy comparison plates)</small>' if i==56 else ''
+        body+=f'<a class="chapter" href="{book_url(i)}"><small>{i:02}</small><span>{notice}{e(c["title"])}{suffix}</span><b aria-hidden="true">→</b></a>'
     emit('/book/','Arthitean God v75','Complete book with 79 chapters, tables, illustrations and cross-references.',body+'</div></main>','Book','archive-scholars')
     # A compact heading list powers suggestions without loading the Word manuscript.
     dump('data/book-headings.json',focus)
@@ -272,6 +273,8 @@ def special(slug):
         return '<p><a href="/canon/arthiteans/">Arthiteans</a> have one to seven pairs of retractable black-phoenix wings. The wings reveal a person’s stage of deityhood. To find out who gives orders in the Empire, start with the clans.</p>'
     if slug=='branch-clans':
         return '<div class="pairs">'+row(route('clan-rank'),'Clan Rank','How well does the clan perform overall?')+row(route('branch-clan-rank'),'Branch Clan Rank','How well does it govern the branches beneath it?')+'</div>'
+    if slug=='arthiteans':
+        return '<p class="plate-link"><a href="/book/56/#p4556">View the two baseline anatomy comparison plates →</a></p>'
     if slug=='rank-eaters':
         return '<div class="three">'+''.join(row(route(s),n,'',tag) for tag,n,s in [('H1','Personal advancement','kafai'),('H2','Clan Rank','clan-rank'),('H3','Branch Clan Rank','branch-clan-rank')])+'</div>'
     return ''
