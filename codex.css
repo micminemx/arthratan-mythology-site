@@ -77,6 +77,4 @@ html:not(.js) .reading-tools,html:not(.js) .menu75{display:none}
 .record[data-status*="Legacy"] small,.record[data-status*="archive"] small,.record[data-status*="Historical"] small,.record[data-status*="Earlier"] small{border-color:#514957;background:#1d1a22;color:#c7becd}
 .record[data-status*="Non-canon"] small,.record[data-status*="NONCANON"] small,.record[data-status*="noncanon"] small,.record[data-status*="NON_CANON"] small{border-color:#7a3e48;background:#2b171b;color:#f0b2bc}
 .divine-body .formula{margin:16px 0;padding:12px 16px;border-left:2px solid var(--gold);background:#1a1721;font:17px/1.55 var(--serif);color:var(--ink)}
-.hgl-list{columns:2;column-gap:36px;padding-left:24px}
-.hgl-list li{break-inside:avoid;margin:.3em 0}
-@media(max-width:730px){.hgl-list{columns:1}}
+@media(max-width:730px){

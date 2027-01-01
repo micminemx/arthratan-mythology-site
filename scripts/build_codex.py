@@ -383,7 +383,7 @@ def home(items):
     body+='<div class="feature"><img loading="lazy" src="'+art('procession')+'''" alt=""><div><span class="kicker">Inside the Empire</span><h2>How can a branch outrank its parent?</h2><p>A branch can answer to another clan and still perform better overall. Clan Rank measures that performance. Branch Clan Rank measures how well a clan governs the branches beneath it.</p><a href="/canon/branch-clans/">Explore the two rankings →</a></div></div>'''
     body+=heading('Reading paths','/book/','Full text')
     body+='<div class="paths">'+''.join(row(route(s),items[s]['title'],items[s]['summary'],tag) for s,tag in [('rank-eaters','Competition'),('rhayhara','Royal family'),('five-endowments','Bloodlines')])+'</div>'
-    body+='<div class="archivebar">'+link('/zubaida/','Zubaida transmissions  ↗')+link('/divine/','Divine v144  ↗')+link('/hgl/','Hypergendered Logic  ↗')+link('/library/','All collections  →')+'</div></div></main>'
+    body+='<div class="archivebar">'+link('/zubaida/','Zubaida transmissions  ↗')+link('/divine/','Divine v144  ↗')+link('/library/','All collections  →')+'</div></div></main>'
     emit('/','Arthratan Mythology · The Arthitean Codex','Explore the people, clans and worlds of Arthratan Mythology, with the complete text of Arthitean God v75.',body,'Home')
 
 
@@ -391,7 +391,7 @@ def library():
     series=[
         ('Read the book',[('/book/','Arthitean God v75','All chapters, tables and worked examples.'),('/canon/','Guides by subject','Short introductions linked to the passages behind them.'),('/canon/branch-clans/','Branch clans','How authority passes from one clan to another.'),('/canon/editorial-boundaries/','How to read the records','Which edition governs a disputed rule?')]),
         ('Explore the world',[('/characters/','Characters','The imperial family, allies, rivals and adversaries.'),('/clans/','Clans','The branches, houses and officers of the Empire.'),('/myths/','Myths','Narrative accounts of trials and encounters.'),('/#atlas','Visual atlas','Explore the illustrated collections.')]),
-        ('Source archives',[('/#stories','Zubaida transmissions','Open the original session and thread reader.'),('/zubaida/','Zubaida source archive','Browse all 179 source-bearing transmissions by ID.'),('/divine/','Divine v144','317 sections of the earlier edition.'),('/hgl/','Hypergendered Logic','293 pages in the original collection.')]),
+        ('Source archives',[('/#stories','Zubaida transmissions','Open the original session and thread reader.'),('/zubaida/','Zubaida source archive','Browse all 179 source-bearing transmissions by ID.'),('/divine/','Divine v144','317 sections of the earlier edition.')]),
         ('Research',[('/#index','A–Z site index','Look up a name, title or alternate spelling.'),('/masterpages/','Masterpages','Thematic articles and formal explanations.'),('/concepts/','Concepts','Terms and their uses across the collection.'),('/#ontology','Causal ontology','Examine causal relations and their definitions.'),('/crossscaling/','Crossscaling','Noncanonical comparisons, kept separate from the stories.'),('/chronology/','Chronology','How earlier interpretations changed.'),('/provenance/','Provenance','Source records and editorial layers.'),('/crawl/','Data and text indexes','Machine-readable records and plain text.')])]
     body='<main id="content">'+hero('All collections','Library','Find a story, open a source record or read the book from the beginning.','archive-scholars')+'<div class="wide room">'
     for title,listing in series:

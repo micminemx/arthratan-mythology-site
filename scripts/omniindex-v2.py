@@ -645,7 +645,7 @@ def main():
             end=route_to_rel(dest.path)
             raw=(root/src).read_text('utf8')
             if (not url.startswith(('/characters/','/clans/')) or src not in nodes_before
-                or not target.startswith(('/book/','/hgl/')) or end not in pages
+                or not target.startswith(('/book/','/canon/')) or end not in pages
                 or (dest.fragment and dest.fragment not in pages[end].ids)
                 or '<meta name="robots" content="noindex,follow">' not in raw
                 or f'http-equiv="refresh" content="0;url={target}"' not in raw

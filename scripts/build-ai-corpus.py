@@ -20,10 +20,9 @@ BASE_EXPECTED = {
     "character": 43,
     "zubaida": 179,
     "divine": 317,
-    "hgl": 293,
     "living-canon": 91,
-    "concept": 27,
-    "provenance": 4,
+    "concept": 14,
+    "provenance": 3,
 }
 PUBLICATION_TYPES = ("myth", "crossscaling")
 
@@ -136,12 +135,7 @@ divine_sections = divine_doc["sections"]
 for s in divine_sections:
     add(id="divine:" + s["id"], type="divine", title=s["title"], route=f"/divine/{s['order'] + 1:03d}/", source_locator="/data/divine.json#" + s["id"], full_text=compact(s))
 
-hgl_doc = load("hgl-pages.json")
-for pg in hgl_doc["pages"]:
-    page = int(pg["page"])
-    static_path = ROOT / "hgl" / f"{page:03d}" / "index.html"
-    route = f"/hgl/{page:03d}/" if static_path.exists() else "/hgl/"
-    add(id=f"hgl:{page}", type="hgl", title=f"Hypergendered Logic — page {page}", route=route, source_locator=f"/data/hgl-pages.json#page-{page}", full_text=pg["text"])
+# HGL pages removed from public AI corpus.
 
 new_canon_doc = load("new-canon.json")
 for s in new_canon_doc.get("sections", []):
@@ -186,16 +180,12 @@ for c in causal_doc.get("concepts", []):
     cid = c["id"]
     add(id="concept:" + cid, type="concept", title=(c.get("title") or c.get("name") or cid.replace("-", " ").title()), route="/#negative-rewrite" if "rewrite" in cid else "/#scaling", source_locator="/data/causal-ontology.json#" + cid, full_text=compact(c))
 
-hgl_glossary_doc = load("hgl-glossary.json")
-for e in hgl_glossary_doc.get("entries", []):
-    eid = e["id"]
-    add(id="hgl-glossary:" + eid, type="concept", title=f"{e.get('term', '')} — {e.get('label', 'HGL glossary')}", route="/hgl/", source_locator="/data/hgl-glossary.json#" + eid, aliases=[e.get("term", "")], full_text=compact(e))
+# HGL glossary removed from public AI corpus.
 
 provenance = [
     ("sources:zubaida", "Zubaida source archive", "/zubaida/", "/data/zubaida-index.json",
      {"readings":[{"number":ds.numbers[sid],"date":ds.dates[sid],"route":f"/zubaida/{sid}/"} for sid in source_ids]}),
     ("sources:divine", "Divine v144 source archive", "/divine/", "/data/divine.json", {k: v for k, v in divine_doc.items() if k != "sections"}),
-    ("sources:hgl", "Hypergendered Logic source archive", "/hgl/", "/data/hgl-pages.json", {k: v for k, v in hgl_doc.items() if k != "pages"}),
     ("sources:characters", "Character encyclopedia", "/characters/", "/data/characters.json", {k: v for k, v in characters_doc.items() if k != "characters"}),
 ]
 for rid, title, route, locator, payload in provenance:
@@ -237,7 +227,7 @@ for r in records:
     assert r["text_sha256"] == sha256_text(r["full_text"])
 assert all("NONCANON" in r["full_text"] for r in records if r["type"] == "crossscaling")
 
-order = {"character": 0, "zubaida": 1, "divine": 2, "hgl": 3, "living-canon": 4, "myth": 5, "concept": 6, "provenance": 7, "crossscaling": 8, "wiki": 9}
+order = {"character": 0, "zubaida": 1, "divine": 2, "living-canon": 4, "myth": 5, "concept": 6, "provenance": 7, "crossscaling": 8, "wiki": 9}
 order['book']=-1
 records.sort(key=lambda r: (order[r["type"]], r["id"]))
 

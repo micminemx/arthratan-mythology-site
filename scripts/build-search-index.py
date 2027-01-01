@@ -54,11 +54,7 @@ for s in load('divine.json')['sections']:
     div_aliases=['Cosmic Bidding War','bidding war'] if s['order']+1 in (42,61) else []
     add(id='divine:'+s['id'], type='divine', title=s['title'], aliases=div_aliases, route=f"/divine/{s['order']+1:03d}/", source_id=s['id'], source_path='/data/divine.json', snippet=full, keywords=keyword_terms(s['title'],full,limit=60)+[x.lower() for x in div_aliases])
 
-for pg in load('hgl-pages.json')['pages']:
-    text=pg['text']; lines=[norm(x) for x in text.splitlines() if norm(x)]
-    hgl_static=ROOT/'hgl'/f"{pg['page']:03d}"/'index.html'
-    hgl_route=f"/hgl/{pg['page']:03d}/" if hgl_static.exists() else '/hgl/'
-    add(id=f"hgl:{pg['page']}", type='hgl', title=f"Hypergendered Logic — page {pg['page']}", aliases=[], route=hgl_route, source_id=str(pg['page']), source_path='/data/hgl-pages.json', snippet=' '.join(lines[:8]), keywords=keyword_terms(text))
+# HGL collection removed from public site and search index.
 
 zi=load('zubaida-index.json'); srcdir=ROOT/'sources'/'zubaida'; existing={p.stem for p in srcdir.glob('*.txt')}; source_ids=[x for x in zi['ids'] if x in existing]
 assert set(source_ids)==existing and len(source_ids)==179, len(source_ids)
@@ -145,10 +141,7 @@ else:
         route = '/#negative-rewrite' if 'rewrite' in c['id'] else '/#scaling'
         add(id='concept:'+c['id'], type='concept', title=title, aliases=c.get('aliases', []), route=route, source_id=c['id'], source_path='/data/causal-ontology.json', snippet=c.get('summary') or body, keywords=keyword_terms(title, body), canon_status='governing-canon-or-formalization')
 
-hg=load('hgl-glossary.json')
-for e in hg.get('entries',[]):
-    body=' '.join([e.get('term',''),e.get('label',''),e.get('signature',''),e.get('definition','')]+e.get('typed_forms',[]))
-    add(id='hgl-glossary:'+e['id'], type='concept', title=f"{e['term']} — {e.get('label','HGL glossary')}", aliases=[e.get('term','')], route='/hgl/', source_id=e['id'], source_path='/data/hgl-glossary.json', snippet=e.get('definition',''), keywords=keyword_terms(body), canon_status='canonical-glossary')
+# HGL glossary removed from public search index.
 
 # Published narrative + analytical layers. These are discovered from the filesystem so
 # concurrent/new Myths and Crossscales do not require a registry edit. Search remains a
@@ -173,7 +166,7 @@ for dirname,typ in [('myths','myth'),('crossscaling','crossscaling')]:
             status='noncanon-analytical'
         add(id=f'{typ}:{key}',type=typ,title=title,aliases=[],route=route,source_id=key,source_path='/'+p.relative_to(ROOT).as_posix(),snippet=boundary+' '+body,keywords=keyword_terms(title,boundary,body,limit=40),canon_status=status)
 
-for id_,title,route,path,snip in [('sources:zubaida','Zubaida source archive','/zubaida/','/data/zubaida-index.json','179 source-bearing Zubaida transmissions, each preserved once with exact source text and provenance.'),('sources:divine','Divine v144 source archive','/divine/','/data/divine.json','317 preserved Divine v144 structured source sections, including all source tables.'),('sources:hgl','Hypergendered Logic source archive','/hgl/','/data/hgl-pages.json','293 preserved HGL source pages with a separate structured TOC and explanatory layers.'),('sources:characters','Character encyclopedia','/characters/','/data/characters.json','Structured Arthratan mythology character encyclopedia with aliases, titles, abilities, relationships and source threads.')]:
+for id_,title,route,path,snip in [('sources:zubaida','Zubaida source archive','/zubaida/','/data/zubaida-index.json','179 source-bearing Zubaida transmissions, each preserved once with exact source text and provenance.'),('sources:divine','Divine v144 source archive','/divine/','/data/divine.json','317 preserved Divine v144 structured source sections, including all source tables.'),('sources:characters','Character encyclopedia','/characters/','/data/characters.json','Structured Arthratan mythology character encyclopedia with aliases, titles, abilities, relationships and source threads.')]:
     add(id=id_,type='provenance',title=title,aliases=[],route=route,source_id=id_,source_path=path,snippet=snip,keywords=keyword_terms(title,snip),canon_status='provenance-discovery')
 
 priority={'character':100,'clan':96,'book':76,'concept':90,'living-canon':110,'zubaida':70,'myth':65,'divine':60,'hgl':50,'provenance':40,'crossscaling':35}
@@ -189,8 +182,8 @@ for r in records:
         r['rank_priority']=55
 records.sort(key=lambda r:(-r['rank_priority'],r['title'].lower(),r['id']))
 counts=collections.Counter(r['type'] for r in records)
-meta={'version':3,'task':'SEARCH-003','generated_from_commit':SOURCE_COMMIT,'source_rule':'Discovery index only. Arthitean God v75 governs conflicts. Archives retain historical wording. Myth records are canonical narrative realizations; Crossscaling records are explicitly noncanon analytical surfaces. canon_status is mandatory so retrieval clients can preserve that boundary. Follow route/source_path and linked primary evidence for proof.','normalization':'Unicode NFKC; whitespace collapsed; keywords lowercase token-frequency ranking.','records':len(records),'counts':dict(sorted(counts.items())),'coverage':{'characters':counts['character'],'clans':counts['clan'],'zubaida_source_transmissions':len(source_ids),'divine_sections':len(load('divine.json')['sections']),'hgl_pages':len(load('hgl-pages.json')['pages']),'living_canon_sections':len(load('new-canon.json').get('sections',[]))+len(load('canon-v75.json')['sections']),'causal_concepts':len(load('causal-ontology.json').get('concepts',[])),'hgl_glossary_entries':len(hg.get('entries',[])),'myth_routes':publication_counts.get('myth',0),'crossscaling_routes':publication_counts.get('crossscaling',0)},'validation':{'unique_ids':len({r['id'] for r in records})==len(records),'routes_present':all(r['route'] for r in records),'source_paths_present':all(r['source_path'] for r in records),'source_files_modified':False,'canon_status_present':all(r.get('canon_status') for r in records),'myths_canonical_narrative':all(r.get('canon_status')=='canonical-narrative' for r in records if r['type']=='myth'),'crossscaling_noncanon_boundary':all(r.get('canon_status')=='noncanon-analytical' for r in records if r['type']=='crossscaling')}}
-shard_specs=[('characters',{'character'}),('zubaida',{'zubaida'}),('divine',{'divine'}),('hgl',{'hgl'}),('concepts-living',{'concept','living-canon','provenance','clan','book'}),('publications',{'myth','crossscaling'})]
+meta={'version':3,'task':'SEARCH-003','generated_from_commit':SOURCE_COMMIT,'source_rule':'Discovery index only. Arthitean God v75 governs conflicts. Archives retain historical wording. Myth records are canonical narrative realizations; Crossscaling records are explicitly noncanon analytical surfaces. canon_status is mandatory so retrieval clients can preserve that boundary. Follow route/source_path and linked primary evidence for proof.','normalization':'Unicode NFKC; whitespace collapsed; keywords lowercase token-frequency ranking.','records':len(records),'counts':dict(sorted(counts.items())),'coverage':{'characters':counts['character'],'clans':counts['clan'],'zubaida_source_transmissions':len(source_ids),'divine_sections':len(load('divine.json')['sections']),'hgl_pages':0,'living_canon_sections':len(load('new-canon.json').get('sections',[]))+len(load('canon-v75.json')['sections']),'causal_concepts':len(load('causal-ontology.json').get('concepts',[])),'hgl_glossary_entries':0,'myth_routes':publication_counts.get('myth',0),'crossscaling_routes':publication_counts.get('crossscaling',0)},'validation':{'unique_ids':len({r['id'] for r in records})==len(records),'routes_present':all(r['route'] for r in records),'source_paths_present':all(r['source_path'] for r in records),'source_files_modified':False,'canon_status_present':all(r.get('canon_status') for r in records),'myths_canonical_narrative':all(r.get('canon_status')=='canonical-narrative' for r in records if r['type']=='myth'),'crossscaling_noncanon_boundary':all(r.get('canon_status')=='noncanon-analytical' for r in records if r['type']=='crossscaling')}}
+shard_specs=[('characters',{'character'}),('zubaida',{'zubaida'}),('divine',{'divine'}),('concepts-living',{'concept','living-canon','provenance','clan','book'}),('publications',{'myth','crossscaling'})]
 shards=[]
 for name,types in shard_specs:
     rs=[r for r in records if r['type'] in types]; path=f'data/search-index-{name}.json'

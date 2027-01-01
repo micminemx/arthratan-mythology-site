@@ -1,7 +1,7 @@
 {
   "generated": "2027-01-01T00:00:00Z",
   "origin": "https://arthratanmythology.com",
-  "count": 1415,
+  "count": 1242,
   "routes": [
     {
       "kind": "hub",
@@ -3951,14 +3951,6 @@
     },
     {
       "kind": "concept",
-      "key": "hypergendered-logic-hgl",
-      "url": "/concepts/hypergendered-logic-hgl/",
-      "source": "data/global-concept-inventory.json",
-      "title": "Hypergendered Logic (HGL)",
-      "canon_status": "Reference entry"
-    },
-    {
-      "kind": "concept",
       "key": "imperial-golden-solar-sceptre",
       "url": "/concepts/imperial-golden-solar-sceptre/",
       "source": "data/global-concept-inventory.json",
@@ -6684,78 +6676,6 @@
       "canon_status": "Divine v144 archive"
     },
     {
-      "kind": "hub",
-      "key": "hgl",
-      "url": "/hgl/",
-      "title": "Hypergendered Logic source archive",
-      "source": "hgl/index.html",
-      "canon_status": "Reference entry"
-    },
-    {
-      "kind": "hgl",
-      "key": "001",
-      "url": "/hgl/001/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 1",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "002",
-      "url": "/hgl/002/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 2",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "003",
-      "url": "/hgl/003/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 3",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "004",
-      "url": "/hgl/004/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 4",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "005",
-      "url": "/hgl/005/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 5",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "006",
-      "url": "/hgl/006/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 6",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "007",
-      "url": "/hgl/007/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 7",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "008",
-      "url": "/hgl/008/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 8",
-      "canon_status": "HGL archive"
-    },
-    {
       "kind": "hgl",
       "key": "009",
       "url": "/hgl/009/",
@@ -6773,26 +6693,10 @@
     },
     {
       "kind": "hgl",
-      "key": "011",
-      "url": "/hgl/011/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 11",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "012",
       "url": "/hgl/012/",
       "source": "data/hgl-pages.json",
       "title": "Hypergendered Logic — Page 12",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "013",
-      "url": "/hgl/013/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 13",
       "canon_status": "HGL archive"
     },
     {
@@ -6805,106 +6709,10 @@
     },
     {
       "kind": "hgl",
-      "key": "015",
-      "url": "/hgl/015/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 15",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "016",
       "url": "/hgl/016/",
       "source": "data/hgl-pages.json",
       "title": "Hypergendered Logic — Page 16",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "017",
-      "url": "/hgl/017/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 17",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "018",
-      "url": "/hgl/018/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 18",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "019",
-      "url": "/hgl/019/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 19",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "020",
-      "url": "/hgl/020/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 20",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "021",
-      "url": "/hgl/021/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 21",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "022",
-      "url": "/hgl/022/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 22",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "023",
-      "url": "/hgl/023/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 23",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "024",
-      "url": "/hgl/024/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 24",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "025",
-      "url": "/hgl/025/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 25",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "026",
-      "url": "/hgl/026/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 26",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "027",
-      "url": "/hgl/027/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 27",
       "canon_status": "HGL archive"
     },
     {
@@ -6917,34 +6725,10 @@
     },
     {
       "kind": "hgl",
-      "key": "029",
-      "url": "/hgl/029/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 29",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "030",
-      "url": "/hgl/030/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 30",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "031",
       "url": "/hgl/031/",
       "source": "data/hgl-pages.json",
       "title": "Hypergendered Logic — Page 31",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "032",
-      "url": "/hgl/032/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 32",
       "canon_status": "HGL archive"
     },
     {
@@ -6957,14 +6741,6 @@
     },
     {
       "kind": "hgl",
-      "key": "034",
-      "url": "/hgl/034/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 34",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "035",
       "url": "/hgl/035/",
       "source": "data/hgl-pages.json",
@@ -6973,106 +6749,10 @@
     },
     {
       "kind": "hgl",
-      "key": "036",
-      "url": "/hgl/036/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 36",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "037",
       "url": "/hgl/037/",
       "source": "data/hgl-pages.json",
       "title": "Hypergendered Logic — Page 37",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "038",
-      "url": "/hgl/038/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 38",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "039",
-      "url": "/hgl/039/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 39",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "040",
-      "url": "/hgl/040/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 40",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "041",
-      "url": "/hgl/041/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 41",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "042",
-      "url": "/hgl/042/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 42",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "043",
-      "url": "/hgl/043/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 43",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "044",
-      "url": "/hgl/044/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 44",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "045",
-      "url": "/hgl/045/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 45",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "046",
-      "url": "/hgl/046/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 46",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "047",
-      "url": "/hgl/047/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 47",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "048",
-      "url": "/hgl/048/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 48",
       "canon_status": "HGL archive"
     },
     {
@@ -7093,26 +6773,10 @@
     },
     {
       "kind": "hgl",
-      "key": "051",
-      "url": "/hgl/051/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 51",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "052",
       "url": "/hgl/052/",
       "source": "data/hgl-pages.json",
       "title": "Hypergendered Logic — Page 52",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "053",
-      "url": "/hgl/053/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 53",
       "canon_status": "HGL archive"
     },
     {
@@ -7125,42 +6789,10 @@
     },
     {
       "kind": "hgl",
-      "key": "055",
-      "url": "/hgl/055/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 55",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "056",
       "url": "/hgl/056/",
       "source": "data/hgl-pages.json",
       "title": "Hypergendered Logic — Page 56",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "057",
-      "url": "/hgl/057/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 57",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "058",
-      "url": "/hgl/058/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 58",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "059",
-      "url": "/hgl/059/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 59",
       "canon_status": "HGL archive"
     },
     {
@@ -7173,26 +6805,10 @@
     },
     {
       "kind": "hgl",
-      "key": "061",
-      "url": "/hgl/061/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 61",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "062",
       "url": "/hgl/062/",
       "source": "data/hgl-pages.json",
       "title": "Hypergendered Logic — Page 62",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "063",
-      "url": "/hgl/063/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 63",
       "canon_status": "HGL archive"
     },
     {
@@ -7205,194 +6821,10 @@
     },
     {
       "kind": "hgl",
-      "key": "065",
-      "url": "/hgl/065/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 65",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "066",
       "url": "/hgl/066/",
       "source": "data/hgl-pages.json",
       "title": "Hypergendered Logic — Page 66",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "067",
-      "url": "/hgl/067/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 67",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "068",
-      "url": "/hgl/068/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 68",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "069",
-      "url": "/hgl/069/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 69",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "070",
-      "url": "/hgl/070/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 70",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "071",
-      "url": "/hgl/071/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 71",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "072",
-      "url": "/hgl/072/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 72",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "073",
-      "url": "/hgl/073/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 73",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "074",
-      "url": "/hgl/074/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 74",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "075",
-      "url": "/hgl/075/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 75",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "076",
-      "url": "/hgl/076/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 76",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "077",
-      "url": "/hgl/077/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 77",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "078",
-      "url": "/hgl/078/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 78",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "079",
-      "url": "/hgl/079/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 79",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "080",
-      "url": "/hgl/080/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 80",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "081",
-      "url": "/hgl/081/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 81",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "082",
-      "url": "/hgl/082/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 82",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "083",
-      "url": "/hgl/083/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 83",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "084",
-      "url": "/hgl/084/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 84",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "085",
-      "url": "/hgl/085/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 85",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "086",
-      "url": "/hgl/086/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 86",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "087",
-      "url": "/hgl/087/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 87",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "088",
-      "url": "/hgl/088/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 88",
       "canon_status": "HGL archive"
     },
     {
@@ -7413,42 +6845,10 @@
     },
     {
       "kind": "hgl",
-      "key": "091",
-      "url": "/hgl/091/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 91",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "092",
-      "url": "/hgl/092/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 92",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "093",
-      "url": "/hgl/093/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 93",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "094",
       "url": "/hgl/094/",
       "source": "data/hgl-pages.json",
       "title": "Hypergendered Logic — Page 94",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "095",
-      "url": "/hgl/095/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 95",
       "canon_status": "HGL archive"
     },
     {
@@ -7461,50 +6861,10 @@
     },
     {
       "kind": "hgl",
-      "key": "097",
-      "url": "/hgl/097/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 97",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "098",
-      "url": "/hgl/098/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 98",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "099",
-      "url": "/hgl/099/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 99",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "100",
-      "url": "/hgl/100/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 100",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "101",
       "url": "/hgl/101/",
       "source": "data/hgl-pages.json",
       "title": "Hypergendered Logic — Page 101",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "102",
-      "url": "/hgl/102/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 102",
       "canon_status": "HGL archive"
     },
     {
@@ -7517,14 +6877,6 @@
     },
     {
       "kind": "hgl",
-      "key": "104",
-      "url": "/hgl/104/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 104",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "105",
       "url": "/hgl/105/",
       "source": "data/hgl-pages.json",
@@ -7533,106 +6885,10 @@
     },
     {
       "kind": "hgl",
-      "key": "106",
-      "url": "/hgl/106/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 106",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "107",
       "url": "/hgl/107/",
       "source": "data/hgl-pages.json",
       "title": "Hypergendered Logic — Page 107",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "108",
-      "url": "/hgl/108/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 108",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "109",
-      "url": "/hgl/109/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 109",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "110",
-      "url": "/hgl/110/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 110",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "111",
-      "url": "/hgl/111/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 111",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "112",
-      "url": "/hgl/112/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 112",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "113",
-      "url": "/hgl/113/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 113",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "114",
-      "url": "/hgl/114/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 114",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "115",
-      "url": "/hgl/115/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 115",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "116",
-      "url": "/hgl/116/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 116",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "117",
-      "url": "/hgl/117/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 117",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "118",
-      "url": "/hgl/118/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 118",
       "canon_status": "HGL archive"
     },
     {
@@ -7653,26 +6909,10 @@
     },
     {
       "kind": "hgl",
-      "key": "121",
-      "url": "/hgl/121/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 121",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "122",
       "url": "/hgl/122/",
       "source": "data/hgl-pages.json",
       "title": "Hypergendered Logic — Page 122",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "123",
-      "url": "/hgl/123/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 123",
       "canon_status": "HGL archive"
     },
     {
@@ -7685,26 +6925,10 @@
     },
     {
       "kind": "hgl",
-      "key": "125",
-      "url": "/hgl/125/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 125",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "126",
       "url": "/hgl/126/",
       "source": "data/hgl-pages.json",
       "title": "Hypergendered Logic — Page 126",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "127",
-      "url": "/hgl/127/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 127",
       "canon_status": "HGL archive"
     },
     {
@@ -7717,26 +6941,10 @@
     },
     {
       "kind": "hgl",
-      "key": "129",
-      "url": "/hgl/129/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 129",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "130",
       "url": "/hgl/130/",
       "source": "data/hgl-pages.json",
       "title": "Hypergendered Logic — Page 130",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "131",
-      "url": "/hgl/131/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 131",
       "canon_status": "HGL archive"
     },
     {
@@ -7749,26 +6957,10 @@
     },
     {
       "kind": "hgl",
-      "key": "133",
-      "url": "/hgl/133/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 133",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "134",
       "url": "/hgl/134/",
       "source": "data/hgl-pages.json",
       "title": "Hypergendered Logic — Page 134",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "135",
-      "url": "/hgl/135/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 135",
       "canon_status": "HGL archive"
     },
     {
@@ -7781,34 +6973,10 @@
     },
     {
       "kind": "hgl",
-      "key": "137",
-      "url": "/hgl/137/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 137",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "138",
       "url": "/hgl/138/",
       "source": "data/hgl-pages.json",
       "title": "Hypergendered Logic — Page 138",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "139",
-      "url": "/hgl/139/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 139",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "140",
-      "url": "/hgl/140/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 140",
       "canon_status": "HGL archive"
     },
     {
@@ -7821,26 +6989,10 @@
     },
     {
       "kind": "hgl",
-      "key": "142",
-      "url": "/hgl/142/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 142",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "143",
       "url": "/hgl/143/",
       "source": "data/hgl-pages.json",
       "title": "Hypergendered Logic — Page 143",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "144",
-      "url": "/hgl/144/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 144",
       "canon_status": "HGL archive"
     },
     {
@@ -7853,26 +7005,10 @@
     },
     {
       "kind": "hgl",
-      "key": "146",
-      "url": "/hgl/146/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 146",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "147",
       "url": "/hgl/147/",
       "source": "data/hgl-pages.json",
       "title": "Hypergendered Logic — Page 147",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "148",
-      "url": "/hgl/148/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 148",
       "canon_status": "HGL archive"
     },
     {
@@ -7885,26 +7021,10 @@
     },
     {
       "kind": "hgl",
-      "key": "150",
-      "url": "/hgl/150/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 150",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "151",
       "url": "/hgl/151/",
       "source": "data/hgl-pages.json",
       "title": "Hypergendered Logic — Page 151",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "152",
-      "url": "/hgl/152/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 152",
       "canon_status": "HGL archive"
     },
     {
@@ -7917,26 +7037,10 @@
     },
     {
       "kind": "hgl",
-      "key": "154",
-      "url": "/hgl/154/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 154",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "155",
       "url": "/hgl/155/",
       "source": "data/hgl-pages.json",
       "title": "Hypergendered Logic — Page 155",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "156",
-      "url": "/hgl/156/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 156",
       "canon_status": "HGL archive"
     },
     {
@@ -7989,26 +7093,10 @@
     },
     {
       "kind": "hgl",
-      "key": "163",
-      "url": "/hgl/163/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 163",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "164",
       "url": "/hgl/164/",
       "source": "data/hgl-pages.json",
       "title": "Hypergendered Logic — Page 164",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "165",
-      "url": "/hgl/165/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 165",
       "canon_status": "HGL archive"
     },
     {
@@ -8021,26 +7109,10 @@
     },
     {
       "kind": "hgl",
-      "key": "167",
-      "url": "/hgl/167/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 167",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "168",
       "url": "/hgl/168/",
       "source": "data/hgl-pages.json",
       "title": "Hypergendered Logic — Page 168",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "169",
-      "url": "/hgl/169/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 169",
       "canon_status": "HGL archive"
     },
     {
@@ -8053,26 +7125,10 @@
     },
     {
       "kind": "hgl",
-      "key": "171",
-      "url": "/hgl/171/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 171",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "172",
       "url": "/hgl/172/",
       "source": "data/hgl-pages.json",
       "title": "Hypergendered Logic — Page 172",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "173",
-      "url": "/hgl/173/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 173",
       "canon_status": "HGL archive"
     },
     {
@@ -8085,26 +7141,10 @@
     },
     {
       "kind": "hgl",
-      "key": "175",
-      "url": "/hgl/175/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 175",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "176",
       "url": "/hgl/176/",
       "source": "data/hgl-pages.json",
       "title": "Hypergendered Logic — Page 176",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "177",
-      "url": "/hgl/177/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 177",
       "canon_status": "HGL archive"
     },
     {
@@ -8117,34 +7157,10 @@
     },
     {
       "kind": "hgl",
-      "key": "179",
-      "url": "/hgl/179/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 179",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "180",
-      "url": "/hgl/180/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 180",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "181",
       "url": "/hgl/181/",
       "source": "data/hgl-pages.json",
       "title": "Hypergendered Logic — Page 181",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "182",
-      "url": "/hgl/182/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 182",
       "canon_status": "HGL archive"
     },
     {
@@ -8157,14 +7173,6 @@
     },
     {
       "kind": "hgl",
-      "key": "184",
-      "url": "/hgl/184/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 184",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "185",
       "url": "/hgl/185/",
       "source": "data/hgl-pages.json",
@@ -8173,26 +7181,10 @@
     },
     {
       "kind": "hgl",
-      "key": "186",
-      "url": "/hgl/186/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 186",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "187",
       "url": "/hgl/187/",
       "source": "data/hgl-pages.json",
       "title": "Hypergendered Logic — Page 187",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "188",
-      "url": "/hgl/188/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 188",
       "canon_status": "HGL archive"
     },
     {
@@ -8209,14 +7201,6 @@
       "url": "/hgl/190/",
       "source": "data/hgl-pages.json",
       "title": "Hypergendered Logic — Page 190",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "191",
-      "url": "/hgl/191/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 191",
       "canon_status": "HGL archive"
     },
     {
@@ -8245,26 +7229,10 @@
     },
     {
       "kind": "hgl",
-      "key": "195",
-      "url": "/hgl/195/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 195",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "196",
       "url": "/hgl/196/",
       "source": "data/hgl-pages.json",
       "title": "Hypergendered Logic — Page 196",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "197",
-      "url": "/hgl/197/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 197",
       "canon_status": "HGL archive"
     },
     {
@@ -8277,34 +7245,10 @@
     },
     {
       "kind": "hgl",
-      "key": "199",
-      "url": "/hgl/199/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 199",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "200",
-      "url": "/hgl/200/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 200",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "201",
       "url": "/hgl/201/",
       "source": "data/hgl-pages.json",
       "title": "Hypergendered Logic — Page 201",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "202",
-      "url": "/hgl/202/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 202",
       "canon_status": "HGL archive"
     },
     {
@@ -8317,14 +7261,6 @@
     },
     {
       "kind": "hgl",
-      "key": "204",
-      "url": "/hgl/204/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 204",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "205",
       "url": "/hgl/205/",
       "source": "data/hgl-pages.json",
@@ -8333,26 +7269,10 @@
     },
     {
       "kind": "hgl",
-      "key": "206",
-      "url": "/hgl/206/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 206",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "207",
       "url": "/hgl/207/",
       "source": "data/hgl-pages.json",
       "title": "Hypergendered Logic — Page 207",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "208",
-      "url": "/hgl/208/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 208",
       "canon_status": "HGL archive"
     },
     {
@@ -8373,26 +7293,10 @@
     },
     {
       "kind": "hgl",
-      "key": "211",
-      "url": "/hgl/211/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 211",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "212",
       "url": "/hgl/212/",
       "source": "data/hgl-pages.json",
       "title": "Hypergendered Logic — Page 212",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "213",
-      "url": "/hgl/213/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 213",
       "canon_status": "HGL archive"
     },
     {
@@ -8421,26 +7325,10 @@
     },
     {
       "kind": "hgl",
-      "key": "217",
-      "url": "/hgl/217/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 217",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "218",
       "url": "/hgl/218/",
       "source": "data/hgl-pages.json",
       "title": "Hypergendered Logic — Page 218",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "219",
-      "url": "/hgl/219/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 219",
       "canon_status": "HGL archive"
     },
     {
@@ -8453,26 +7341,10 @@
     },
     {
       "kind": "hgl",
-      "key": "221",
-      "url": "/hgl/221/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 221",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "222",
       "url": "/hgl/222/",
       "source": "data/hgl-pages.json",
       "title": "Hypergendered Logic — Page 222",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "223",
-      "url": "/hgl/223/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 223",
       "canon_status": "HGL archive"
     },
     {
@@ -8485,26 +7357,10 @@
     },
     {
       "kind": "hgl",
-      "key": "225",
-      "url": "/hgl/225/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 225",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "226",
       "url": "/hgl/226/",
       "source": "data/hgl-pages.json",
       "title": "Hypergendered Logic — Page 226",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "227",
-      "url": "/hgl/227/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 227",
       "canon_status": "HGL archive"
     },
     {
@@ -8525,26 +7381,10 @@
     },
     {
       "kind": "hgl",
-      "key": "230",
-      "url": "/hgl/230/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 230",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "231",
       "url": "/hgl/231/",
       "source": "data/hgl-pages.json",
       "title": "Hypergendered Logic — Page 231",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "232",
-      "url": "/hgl/232/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 232",
       "canon_status": "HGL archive"
     },
     {
@@ -8557,26 +7397,10 @@
     },
     {
       "kind": "hgl",
-      "key": "234",
-      "url": "/hgl/234/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 234",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "235",
       "url": "/hgl/235/",
       "source": "data/hgl-pages.json",
       "title": "Hypergendered Logic — Page 235",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "236",
-      "url": "/hgl/236/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 236",
       "canon_status": "HGL archive"
     },
     {
@@ -8589,26 +7413,10 @@
     },
     {
       "kind": "hgl",
-      "key": "238",
-      "url": "/hgl/238/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 238",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "239",
       "url": "/hgl/239/",
       "source": "data/hgl-pages.json",
       "title": "Hypergendered Logic — Page 239",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "240",
-      "url": "/hgl/240/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 240",
       "canon_status": "HGL archive"
     },
     {
@@ -8621,26 +7429,10 @@
     },
     {
       "kind": "hgl",
-      "key": "242",
-      "url": "/hgl/242/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 242",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "243",
       "url": "/hgl/243/",
       "source": "data/hgl-pages.json",
       "title": "Hypergendered Logic — Page 243",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "244",
-      "url": "/hgl/244/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 244",
       "canon_status": "HGL archive"
     },
     {
@@ -8653,26 +7445,10 @@
     },
     {
       "kind": "hgl",
-      "key": "246",
-      "url": "/hgl/246/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 246",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "247",
       "url": "/hgl/247/",
       "source": "data/hgl-pages.json",
       "title": "Hypergendered Logic — Page 247",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "248",
-      "url": "/hgl/248/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 248",
       "canon_status": "HGL archive"
     },
     {
@@ -8693,14 +7469,6 @@
     },
     {
       "kind": "hgl",
-      "key": "251",
-      "url": "/hgl/251/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 251",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "252",
       "url": "/hgl/252/",
       "source": "data/hgl-pages.json",
@@ -8709,26 +7477,10 @@
     },
     {
       "kind": "hgl",
-      "key": "253",
-      "url": "/hgl/253/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 253",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "254",
       "url": "/hgl/254/",
       "source": "data/hgl-pages.json",
       "title": "Hypergendered Logic — Page 254",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "255",
-      "url": "/hgl/255/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 255",
       "canon_status": "HGL archive"
     },
     {
@@ -8757,26 +7509,10 @@
     },
     {
       "kind": "hgl",
-      "key": "259",
-      "url": "/hgl/259/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 259",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "260",
       "url": "/hgl/260/",
       "source": "data/hgl-pages.json",
       "title": "Hypergendered Logic — Page 260",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "261",
-      "url": "/hgl/261/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 261",
       "canon_status": "HGL archive"
     },
     {
@@ -8789,26 +7525,10 @@
     },
     {
       "kind": "hgl",
-      "key": "263",
-      "url": "/hgl/263/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 263",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "264",
       "url": "/hgl/264/",
       "source": "data/hgl-pages.json",
       "title": "Hypergendered Logic — Page 264",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "265",
-      "url": "/hgl/265/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 265",
       "canon_status": "HGL archive"
     },
     {
@@ -8821,34 +7541,10 @@
     },
     {
       "kind": "hgl",
-      "key": "267",
-      "url": "/hgl/267/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 267",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "268",
       "url": "/hgl/268/",
       "source": "data/hgl-pages.json",
       "title": "Hypergendered Logic — Page 268",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "269",
-      "url": "/hgl/269/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 269",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "270",
-      "url": "/hgl/270/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 270",
       "canon_status": "HGL archive"
     },
     {
@@ -8861,26 +7557,10 @@
     },
     {
       "kind": "hgl",
-      "key": "272",
-      "url": "/hgl/272/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 272",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "273",
       "url": "/hgl/273/",
       "source": "data/hgl-pages.json",
       "title": "Hypergendered Logic — Page 273",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "274",
-      "url": "/hgl/274/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 274",
       "canon_status": "HGL archive"
     },
     {
@@ -8893,26 +7573,10 @@
     },
     {
       "kind": "hgl",
-      "key": "276",
-      "url": "/hgl/276/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 276",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "277",
       "url": "/hgl/277/",
       "source": "data/hgl-pages.json",
       "title": "Hypergendered Logic — Page 277",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "278",
-      "url": "/hgl/278/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 278",
       "canon_status": "HGL archive"
     },
     {
@@ -8929,14 +7593,6 @@
       "url": "/hgl/280/",
       "source": "data/hgl-pages.json",
       "title": "Hypergendered Logic — Page 280",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "281",
-      "url": "/hgl/281/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 281",
       "canon_status": "HGL archive"
     },
     {
@@ -8965,26 +7621,10 @@
     },
     {
       "kind": "hgl",
-      "key": "285",
-      "url": "/hgl/285/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 285",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "286",
       "url": "/hgl/286/",
       "source": "data/hgl-pages.json",
       "title": "Hypergendered Logic — Page 286",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "287",
-      "url": "/hgl/287/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 287",
       "canon_status": "HGL archive"
     },
     {
@@ -8997,14 +7637,6 @@
     },
     {
       "kind": "hgl",
-      "key": "289",
-      "url": "/hgl/289/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 289",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "290",
       "url": "/hgl/290/",
       "source": "data/hgl-pages.json",
@@ -9013,26 +7645,10 @@
     },
     {
       "kind": "hgl",
-      "key": "291",
-      "url": "/hgl/291/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 291",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
       "key": "292",
       "url": "/hgl/292/",
       "source": "data/hgl-pages.json",
       "title": "Hypergendered Logic — Page 292",
-      "canon_status": "HGL archive"
-    },
-    {
-      "kind": "hgl",
-      "key": "293",
-      "url": "/hgl/293/",
-      "source": "data/hgl-pages.json",
-      "title": "Hypergendered Logic — Page 293",
       "canon_status": "HGL archive"
     },
     {

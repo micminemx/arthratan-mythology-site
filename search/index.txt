@@ -1,5 +1,5 @@
 # Arthitean Codex unified search index
-# 1424 records; JavaScript not required
+# 1116 records; JavaScript not required
 # Format: title | type | canon_status | route | aliases | source/data path
 # Canonical site: https://arthratanmythology.com/ · Arthitean God v75 governs conflicting accounts. Worked examples and simulations illustrate rules. Do not report their outcomes as historical events. Cite a transmission by date and attribute standings to its own register. Profiles and guides are summaries. Use the book for the underlying rule. Crossscaling is noncanon analysis. The openings of chapters 2 and 3 are invented. Chapters 10, 14, 27, 34, 35, 38, 40, 42, 43, 44, 50, 52, 60, 65, 66, 74, 75 and 77 mix rules and examples. Chapters 76, 78 and 79 are non-canon examples.
 
@@ -420,7 +420,6 @@ Arthitean Phenotypic Baseline | concept | CANON | /concepts/arthitean-phenotypic
 Axiomatter | concept | Reference guide | /masterpages/axiomatter/ |  | /data/masterpages.json
 Benzshin and branch leadership | concept | Reference guide | /masterpages/benzshin-oaths/ |  | /data/masterpages.json
 Bloodline Blessings | concept | Reference guide | /masterpages/bloodline-blessings/ |  | /data/masterpages.json
-BSIH — Bounded Superinheritance | concept | HGL archive | /hgl/ | BSIH | /data/hgl-glossary.json
 Clan Rank and Branch Clan Rank | concept | Reference guide | /masterpages/clan-system/ |  | /data/masterpages.json
 Clan Redalious Warlord Mastery | concept | CANON | /concepts/clan-redalious-warlord-mastery/ | The Legion Lineage; Redalious Bloodline | /data/global-concept-inventory.json
 Clan Unmatara Vanguard Tenacity | concept | CANON | /concepts/clan-unmatara-vanguard-tenacity/ | The Spear Lineage; Unmatara Bloodline | /data/global-concept-inventory.json
@@ -435,7 +434,6 @@ Crosspattern Recognition & Metacrosspatterns | concept | Reference guide | /mast
 Crosspattern Synthesis | concept | SYSTEMIC_RULE | /concepts/crosspattern-synthesis/ | Relational Multi-Trait Invariant Network; Metacrosspattern Mapping | /data/global-concept-inventory.json
 Degree Q and ancestry | concept | Reference guide | /masterpages/degree-q/ |  | /data/masterpages.json
 Deity Paraage Factors | concept | Reference guide | /masterpages/arthitean-deity-factors/ |  | /data/masterpages.json
-FD — Flaw predicate | concept | HGL archive | /hgl/ | FD | /data/hgl-glossary.json
 Gamma Realization Map Operator (Γ) | concept | Reference guide | /masterpages/operator-gamma/ |  | /data/masterpages.json
 Grand Reincarnation Architecture | concept | Reference guide | /masterpages/grand-reincarnation/ |  | /data/masterpages.json
 HGL Anti-Collapse Rules | concept | Reference guide | /masterpages/anti-collapse-rules/ |  | /data/masterpages.json
@@ -445,13 +443,11 @@ Holeisa | concept | Reference guide | /masterpages/holeisa/ |  | /data/masterpag
 Hyperacausality | concept | Reference guide | /masterpages/hyperacausality/ |  | /data/masterpages.json
 Hyperarsayne | concept | Reference guide | /masterpages/hyperarsayne/ |  | /data/masterpages.json
 Hyperclan 1 & 2 (Varvadeil Clan) | concept | Reference guide | /masterpages/hyperclans/ |  | /data/masterpages.json
-Hypergendered Logic (HGL) | concept | CANON | /concepts/hypergendered-logic-hgl/ | Ontological Polarity Calculus; Dual-Morphology Equilibrium | /data/global-concept-inventory.json
 Hypergenetics | concept | Reference guide | /masterpages/hypergenetics/ |  | /data/masterpages.json
 Hyperinferring & Hyperdeducing | concept | Reference guide | /masterpages/hyperinferring-deducing/ |  | /data/masterpages.json
 Hyperlearning | concept | Reference guide | /masterpages/hyperlearning/ |  | /data/masterpages.json
 Hypernegative Rewrite | concept | Reference guide | /masterpages/hypernegative-rewrite/ |  | /data/masterpages.json
 Hyperverity | concept | Reference guide | /masterpages/hyperverity/ |  | /data/masterpages.json
-IH — Inheritance / provenance | concept | HGL archive | /hgl/ | IH | /data/hgl-glossary.json
 Imperial Golden Solar Sceptre | concept | CANON | /concepts/imperial-golden-solar-sceptre/ | Sceptre of Empress Rhayhara; Solar Ring Staff | /data/global-concept-inventory.json
 Impossibility-Governance | concept | Reference guide | /masterpages/impossibility-governance/ |  | /data/masterpages.json
 Infracausality & Infracause | concept | Reference guide | /masterpages/infracausality/ |  | /data/masterpages.json
@@ -461,7 +457,6 @@ Ke'enmon Martial Discipline | concept | Reference guide | /masterpages/keenmon-d
 Learning | concept | Reference guide | /masterpages/learning/ |  | /data/masterpages.json
 Lifra & Error-Cause Mechanics | concept | Reference guide | /masterpages/lifra/ |  | /data/masterpages.json
 Living Concepts | concept | Reference guide | /masterpages/living-concepts/ |  | /data/masterpages.json
-LSCC — Limit-State Closure Constructor | concept | HGL archive | /hgl/ | LSCC | /data/hgl-glossary.json
 Lydrextent Ladder | concept | Reference guide | /masterpages/lydrextent/ |  | /data/masterpages.json
 Medonites | concept | Reference guide | /masterpages/medonites/ |  | /data/masterpages.json
 Metagovernance Depth | concept | Reference guide | /masterpages/metagovernance-depth/ |  | /data/masterpages.json
@@ -482,17 +477,14 @@ Ordinary Arthitean | concept | Reference guide | /masterpages/arthitean-base/ | 
 Orotus the Sunborn Phoenix | concept | CANON | /concepts/orotus-the-sunborn-phoenix/ | Orotus; Kafai; Mefuli | /data/global-concept-inventory.json
 Orotus, the jet-black phoenix | concept | Reference guide | /masterpages/orotus/ |  | /data/masterpages.json
 Outercausality Stage 1 | concept | Reference guide | /masterpages/outercausality-stage-1/ |  | /data/masterpages.json
-PA — Developmental causal mode | concept | HGL archive | /hgl/ | PA | /data/hgl-glossary.json
 Parahistory | concept | Reference guide | /masterpages/parahistory/ |  | /data/masterpages.json
 Parahistory Stabilizer | concept | CANON | /concepts/parahistory-stabilizer/ | Causal Anchor; Timeline Lattice; Parahistoric Horizon | /data/global-concept-inventory.json
 Paratime | concept | Reference guide | /masterpages/paratime/ |  | /data/masterpages.json
 Parse, Cogniparse & Technocogniparse | concept | Reference guide | /masterpages/technocogniparse/ |  | /data/masterpages.json
-PH — Irreducible phenotype-profile possession | concept | HGL archive | /hgl/ | PH | /data/hgl-glossary.json
 Phenotype-Possession Operator (PH) | concept | Reference guide | /masterpages/operator-ph/ |  | /data/masterpages.json
 Polarity Availability Operator (PA) | concept | Reference guide | /masterpages/operator-pa/ |  | /data/masterpages.json
 Pressurised Hyperenlightenment | concept | Reference guide | /masterpages/pressurised-hyperenlightenment/ |  | /data/masterpages.json
 Pressurised-Enlightenment | concept | Reference guide | /masterpages/pressurised-enlightenment/ |  | /data/masterpages.json
-PSIH — Prefix Superinheritance | concept | HGL archive | /hgl/ | PSIH | /data/hgl-glossary.json
 Rank and the lineal guarantee | concept | Reference guide | /masterpages/ontoinheritance-law/ |  | /data/masterpages.json
 Rank Stratification Protocol | concept | CANON | /concepts/rank-stratification-protocol/ | Personal standings; Clan standings | /data/global-concept-inventory.json
 Recursive Metarules (Metarulesn) | concept | Reference guide | /masterpages/recursive-metarules/ |  | /data/masterpages.json
@@ -506,7 +498,6 @@ Seal Factor Four (Negative Retroincrease) | concept | Reference guide | /masterp
 Seal Factor One (Restored Strength) | concept | Reference guide | /masterpages/seal-factor-one/ |  | /data/masterpages.json
 Seal Factor Three (Interseal Metadifferential) | concept | Reference guide | /masterpages/seal-factor-three/ |  | /data/masterpages.json
 Seal Factor Two (Restoration Acceleration) | concept | Reference guide | /masterpages/seal-factor-two/ |  | /data/masterpages.json
-SIH — Superinheritance | concept | HGL archive | /hgl/ | SIH | /data/hgl-glossary.json
 Solar Bio-Resonance | concept | NON_CANONICAL_EXPLANATORY_CONJECTURE | /concepts/solar-bio-resonance/ | Photonic Cellular Infusion; Solar Hearth Metabolism | /data/global-concept-inventory.json
 Supraarsayne | concept | Reference guide | /masterpages/supraarsayne/ |  | /data/masterpages.json
 Supracause & Asupracausal | concept | Reference guide | /masterpages/supracause-asupracausal/ |  | /data/masterpages.json
@@ -521,13 +512,8 @@ Toren and the comparison of extents | concept | Reference guide | /masterpages/t
 Transavatars | concept | Reference guide | /masterpages/transavatars/ |  | /data/masterpages.json
 Transboundless | concept | Reference guide | /masterpages/transboundless/ |  | /data/masterpages.json
 Transrecursive Hypercausality | concept | Reference guide | /masterpages/transrecursive-hypercausality/ |  | /data/masterpages.json
-UD — Unflaw predicate | concept | HGL archive | /hgl/ | UD | /data/hgl-glossary.json
 Ultraarsayne | concept | Reference guide | /masterpages/ultraarsayne/ |  | /data/masterpages.json
 Ultralearning | concept | Reference guide | /masterpages/ultralearning/ |  | /data/masterpages.json
-Γ — Archstage global meta-phenotype | concept | HGL archive | /hgl/ | Γ | /data/hgl-glossary.json
-Ω_H / Hyperomega — Minor-hypercategory saturation bound | concept | HGL archive | /hgl/ | Ω_H / Hyperomega | /data/hgl-glossary.json
-□ — Stage-relative biological necessity | concept | HGL archive | /hgl/ | □ | /data/hgl-glossary.json
-◇ — Stage-relative biological possibility | concept | HGL archive | /hgl/ | ◇ | /data/hgl-glossary.json
 1. Global canon and the two Time Flow Factors | book | v75 book · Rules and non-canon examples | /book/10/ |  | /data/book-v75.json
 10. Greater Arthitean Deityhood: recursion in nature-quality | book | v75 book | /book/19/ |  | /data/book-v75.json
 11. Strength and nature-quality: how the two recursions interact | book | v75 book | /book/20/ |  | /data/book-v75.json
@@ -1121,302 +1107,8 @@ Negative Rewrite | living-canon | Earlier explanation | /#negative-rewrite |  | 
 Rhayhara's changing purpose | living-canon | Earlier explanation | /canon/rhayhara/ |  | /data/new-canon.json
 Rhayhara's four Seal Factors | living-canon | Earlier explanation | /canon/rhayhara/ |  | /data/new-canon.json
 Rules, Metarules & Impossibility-Governance | living-canon | Earlier explanation | /#scaling |  | /data/new-canon.json
-Hypergendered Logic — page 1 | hgl | HGL archive | /hgl/001/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 10 | hgl | HGL archive | /hgl/010/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 100 | hgl | HGL archive | /hgl/100/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 101 | hgl | HGL archive | /hgl/101/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 102 | hgl | HGL archive | /hgl/102/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 103 | hgl | HGL archive | /hgl/103/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 104 | hgl | HGL archive | /hgl/104/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 105 | hgl | HGL archive | /hgl/105/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 106 | hgl | HGL archive | /hgl/106/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 107 | hgl | HGL archive | /hgl/107/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 108 | hgl | HGL archive | /hgl/108/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 109 | hgl | HGL archive | /hgl/109/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 11 | hgl | HGL archive | /hgl/011/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 110 | hgl | HGL archive | /hgl/110/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 111 | hgl | HGL archive | /hgl/111/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 112 | hgl | HGL archive | /hgl/112/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 113 | hgl | HGL archive | /hgl/113/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 114 | hgl | HGL archive | /hgl/114/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 115 | hgl | HGL archive | /hgl/115/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 116 | hgl | HGL archive | /hgl/116/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 117 | hgl | HGL archive | /hgl/117/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 118 | hgl | HGL archive | /hgl/118/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 119 | hgl | HGL archive | /hgl/119/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 12 | hgl | HGL archive | /hgl/012/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 120 | hgl | HGL archive | /hgl/120/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 121 | hgl | HGL archive | /hgl/121/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 122 | hgl | HGL archive | /hgl/122/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 123 | hgl | HGL archive | /hgl/123/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 124 | hgl | HGL archive | /hgl/124/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 125 | hgl | HGL archive | /hgl/125/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 126 | hgl | HGL archive | /hgl/126/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 127 | hgl | HGL archive | /hgl/127/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 128 | hgl | HGL archive | /hgl/128/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 129 | hgl | HGL archive | /hgl/129/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 13 | hgl | HGL archive | /hgl/013/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 130 | hgl | HGL archive | /hgl/130/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 131 | hgl | HGL archive | /hgl/131/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 132 | hgl | HGL archive | /hgl/132/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 133 | hgl | HGL archive | /hgl/133/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 134 | hgl | HGL archive | /hgl/134/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 135 | hgl | HGL archive | /hgl/135/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 136 | hgl | HGL archive | /hgl/136/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 137 | hgl | HGL archive | /hgl/137/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 138 | hgl | HGL archive | /hgl/138/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 139 | hgl | HGL archive | /hgl/139/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 14 | hgl | HGL archive | /hgl/014/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 140 | hgl | HGL archive | /hgl/140/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 141 | hgl | HGL archive | /hgl/141/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 142 | hgl | HGL archive | /hgl/142/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 143 | hgl | HGL archive | /hgl/143/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 144 | hgl | HGL archive | /hgl/144/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 145 | hgl | HGL archive | /hgl/145/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 146 | hgl | HGL archive | /hgl/146/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 147 | hgl | HGL archive | /hgl/147/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 148 | hgl | HGL archive | /hgl/148/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 149 | hgl | HGL archive | /hgl/149/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 15 | hgl | HGL archive | /hgl/015/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 150 | hgl | HGL archive | /hgl/150/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 151 | hgl | HGL archive | /hgl/151/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 152 | hgl | HGL archive | /hgl/152/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 153 | hgl | HGL archive | /hgl/153/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 154 | hgl | HGL archive | /hgl/154/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 155 | hgl | HGL archive | /hgl/155/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 156 | hgl | HGL archive | /hgl/156/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 157 | hgl | HGL archive | /hgl/157/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 158 | hgl | HGL archive | /hgl/158/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 159 | hgl | HGL archive | /hgl/159/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 16 | hgl | HGL archive | /hgl/016/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 160 | hgl | HGL archive | /hgl/160/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 161 | hgl | HGL archive | /hgl/161/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 162 | hgl | HGL archive | /hgl/162/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 163 | hgl | HGL archive | /hgl/163/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 164 | hgl | HGL archive | /hgl/164/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 165 | hgl | HGL archive | /hgl/165/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 166 | hgl | HGL archive | /hgl/166/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 167 | hgl | HGL archive | /hgl/167/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 168 | hgl | HGL archive | /hgl/168/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 169 | hgl | HGL archive | /hgl/169/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 17 | hgl | HGL archive | /hgl/017/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 170 | hgl | HGL archive | /hgl/170/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 171 | hgl | HGL archive | /hgl/171/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 172 | hgl | HGL archive | /hgl/172/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 173 | hgl | HGL archive | /hgl/173/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 174 | hgl | HGL archive | /hgl/174/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 175 | hgl | HGL archive | /hgl/175/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 176 | hgl | HGL archive | /hgl/176/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 177 | hgl | HGL archive | /hgl/177/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 178 | hgl | HGL archive | /hgl/178/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 179 | hgl | HGL archive | /hgl/179/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 18 | hgl | HGL archive | /hgl/018/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 180 | hgl | HGL archive | /hgl/180/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 181 | hgl | HGL archive | /hgl/181/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 182 | hgl | HGL archive | /hgl/182/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 183 | hgl | HGL archive | /hgl/183/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 184 | hgl | HGL archive | /hgl/184/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 185 | hgl | HGL archive | /hgl/185/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 186 | hgl | HGL archive | /hgl/186/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 187 | hgl | HGL archive | /hgl/187/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 188 | hgl | HGL archive | /hgl/188/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 189 | hgl | HGL archive | /hgl/189/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 19 | hgl | HGL archive | /hgl/019/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 190 | hgl | HGL archive | /hgl/190/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 191 | hgl | HGL archive | /hgl/191/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 192 | hgl | HGL archive | /hgl/192/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 193 | hgl | HGL archive | /hgl/193/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 194 | hgl | HGL archive | /hgl/194/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 195 | hgl | HGL archive | /hgl/195/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 196 | hgl | HGL archive | /hgl/196/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 197 | hgl | HGL archive | /hgl/197/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 198 | hgl | HGL archive | /hgl/198/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 199 | hgl | HGL archive | /hgl/199/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 2 | hgl | HGL archive | /hgl/002/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 20 | hgl | HGL archive | /hgl/020/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 200 | hgl | HGL archive | /hgl/200/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 201 | hgl | HGL archive | /hgl/201/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 202 | hgl | HGL archive | /hgl/202/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 203 | hgl | HGL archive | /hgl/203/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 204 | hgl | HGL archive | /hgl/204/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 205 | hgl | HGL archive | /hgl/205/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 206 | hgl | HGL archive | /hgl/206/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 207 | hgl | HGL archive | /hgl/207/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 208 | hgl | HGL archive | /hgl/208/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 209 | hgl | HGL archive | /hgl/209/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 21 | hgl | HGL archive | /hgl/021/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 210 | hgl | HGL archive | /hgl/210/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 211 | hgl | HGL archive | /hgl/211/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 212 | hgl | HGL archive | /hgl/212/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 213 | hgl | HGL archive | /hgl/213/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 214 | hgl | HGL archive | /hgl/214/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 215 | hgl | HGL archive | /hgl/215/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 216 | hgl | HGL archive | /hgl/216/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 217 | hgl | HGL archive | /hgl/217/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 218 | hgl | HGL archive | /hgl/218/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 219 | hgl | HGL archive | /hgl/219/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 22 | hgl | HGL archive | /hgl/022/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 220 | hgl | HGL archive | /hgl/220/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 221 | hgl | HGL archive | /hgl/221/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 222 | hgl | HGL archive | /hgl/222/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 223 | hgl | HGL archive | /hgl/223/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 224 | hgl | HGL archive | /hgl/224/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 225 | hgl | HGL archive | /hgl/225/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 226 | hgl | HGL archive | /hgl/226/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 227 | hgl | HGL archive | /hgl/227/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 228 | hgl | HGL archive | /hgl/228/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 229 | hgl | HGL archive | /hgl/229/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 23 | hgl | HGL archive | /hgl/023/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 230 | hgl | HGL archive | /hgl/230/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 231 | hgl | HGL archive | /hgl/231/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 232 | hgl | HGL archive | /hgl/232/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 233 | hgl | HGL archive | /hgl/233/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 234 | hgl | HGL archive | /hgl/234/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 235 | hgl | HGL archive | /hgl/235/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 236 | hgl | HGL archive | /hgl/236/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 237 | hgl | HGL archive | /hgl/237/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 238 | hgl | HGL archive | /hgl/238/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 239 | hgl | HGL archive | /hgl/239/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 24 | hgl | HGL archive | /hgl/024/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 240 | hgl | HGL archive | /hgl/240/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 241 | hgl | HGL archive | /hgl/241/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 242 | hgl | HGL archive | /hgl/242/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 243 | hgl | HGL archive | /hgl/243/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 244 | hgl | HGL archive | /hgl/244/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 245 | hgl | HGL archive | /hgl/245/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 246 | hgl | HGL archive | /hgl/246/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 247 | hgl | HGL archive | /hgl/247/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 248 | hgl | HGL archive | /hgl/248/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 249 | hgl | HGL archive | /hgl/249/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 25 | hgl | HGL archive | /hgl/025/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 250 | hgl | HGL archive | /hgl/250/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 251 | hgl | HGL archive | /hgl/251/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 252 | hgl | HGL archive | /hgl/252/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 253 | hgl | HGL archive | /hgl/253/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 254 | hgl | HGL archive | /hgl/254/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 255 | hgl | HGL archive | /hgl/255/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 256 | hgl | HGL archive | /hgl/256/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 257 | hgl | HGL archive | /hgl/257/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 258 | hgl | HGL archive | /hgl/258/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 259 | hgl | HGL archive | /hgl/259/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 26 | hgl | HGL archive | /hgl/026/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 260 | hgl | HGL archive | /hgl/260/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 261 | hgl | HGL archive | /hgl/261/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 262 | hgl | HGL archive | /hgl/262/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 263 | hgl | HGL archive | /hgl/263/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 264 | hgl | HGL archive | /hgl/264/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 265 | hgl | HGL archive | /hgl/265/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 266 | hgl | HGL archive | /hgl/266/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 267 | hgl | HGL archive | /hgl/267/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 268 | hgl | HGL archive | /hgl/268/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 269 | hgl | HGL archive | /hgl/269/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 27 | hgl | HGL archive | /hgl/027/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 270 | hgl | HGL archive | /hgl/270/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 271 | hgl | HGL archive | /hgl/271/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 272 | hgl | HGL archive | /hgl/272/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 273 | hgl | HGL archive | /hgl/273/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 274 | hgl | HGL archive | /hgl/274/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 275 | hgl | HGL archive | /hgl/275/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 276 | hgl | HGL archive | /hgl/276/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 277 | hgl | HGL archive | /hgl/277/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 278 | hgl | HGL archive | /hgl/278/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 279 | hgl | HGL archive | /hgl/279/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 28 | hgl | HGL archive | /hgl/028/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 280 | hgl | HGL archive | /hgl/280/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 281 | hgl | HGL archive | /hgl/281/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 282 | hgl | HGL archive | /hgl/282/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 283 | hgl | HGL archive | /hgl/283/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 284 | hgl | HGL archive | /hgl/284/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 285 | hgl | HGL archive | /hgl/285/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 286 | hgl | HGL archive | /hgl/286/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 287 | hgl | HGL archive | /hgl/287/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 288 | hgl | HGL archive | /hgl/288/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 289 | hgl | HGL archive | /hgl/289/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 29 | hgl | HGL archive | /hgl/029/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 290 | hgl | HGL archive | /hgl/290/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 291 | hgl | HGL archive | /hgl/291/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 292 | hgl | HGL archive | /hgl/292/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 293 | hgl | HGL archive | /hgl/293/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 3 | hgl | HGL archive | /hgl/003/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 30 | hgl | HGL archive | /hgl/030/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 31 | hgl | HGL archive | /hgl/031/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 32 | hgl | HGL archive | /hgl/032/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 33 | hgl | HGL archive | /hgl/033/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 34 | hgl | HGL archive | /hgl/034/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 35 | hgl | HGL archive | /hgl/035/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 36 | hgl | HGL archive | /hgl/036/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 37 | hgl | HGL archive | /hgl/037/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 38 | hgl | HGL archive | /hgl/038/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 39 | hgl | HGL archive | /hgl/039/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 4 | hgl | HGL archive | /hgl/004/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 40 | hgl | HGL archive | /hgl/040/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 41 | hgl | HGL archive | /hgl/041/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 42 | hgl | HGL archive | /hgl/042/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 43 | hgl | HGL archive | /hgl/043/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 44 | hgl | HGL archive | /hgl/044/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 45 | hgl | HGL archive | /hgl/045/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 46 | hgl | HGL archive | /hgl/046/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 47 | hgl | HGL archive | /hgl/047/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 48 | hgl | HGL archive | /hgl/048/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 49 | hgl | HGL archive | /hgl/049/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 5 | hgl | HGL archive | /hgl/005/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 50 | hgl | HGL archive | /hgl/050/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 51 | hgl | HGL archive | /hgl/051/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 52 | hgl | HGL archive | /hgl/052/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 53 | hgl | HGL archive | /hgl/053/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 54 | hgl | HGL archive | /hgl/054/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 55 | hgl | HGL archive | /hgl/055/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 56 | hgl | HGL archive | /hgl/056/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 57 | hgl | HGL archive | /hgl/057/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 58 | hgl | HGL archive | /hgl/058/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 59 | hgl | HGL archive | /hgl/059/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 6 | hgl | HGL archive | /hgl/006/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 60 | hgl | HGL archive | /hgl/060/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 61 | hgl | HGL archive | /hgl/061/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 62 | hgl | HGL archive | /hgl/062/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 63 | hgl | HGL archive | /hgl/063/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 64 | hgl | HGL archive | /hgl/064/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 65 | hgl | HGL archive | /hgl/065/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 66 | hgl | HGL archive | /hgl/066/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 67 | hgl | HGL archive | /hgl/067/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 68 | hgl | HGL archive | /hgl/068/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 69 | hgl | HGL archive | /hgl/069/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 7 | hgl | HGL archive | /hgl/007/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 70 | hgl | HGL archive | /hgl/070/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 71 | hgl | HGL archive | /hgl/071/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 72 | hgl | HGL archive | /hgl/072/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 73 | hgl | HGL archive | /hgl/073/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 74 | hgl | HGL archive | /hgl/074/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 75 | hgl | HGL archive | /hgl/075/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 76 | hgl | HGL archive | /hgl/076/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 77 | hgl | HGL archive | /hgl/077/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 78 | hgl | HGL archive | /hgl/078/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 79 | hgl | HGL archive | /hgl/079/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 8 | hgl | HGL archive | /hgl/008/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 80 | hgl | HGL archive | /hgl/080/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 81 | hgl | HGL archive | /hgl/081/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 82 | hgl | HGL archive | /hgl/082/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 83 | hgl | HGL archive | /hgl/083/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 84 | hgl | HGL archive | /hgl/084/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 85 | hgl | HGL archive | /hgl/085/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 86 | hgl | HGL archive | /hgl/086/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 87 | hgl | HGL archive | /hgl/087/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 88 | hgl | HGL archive | /hgl/088/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 89 | hgl | HGL archive | /hgl/089/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 9 | hgl | HGL archive | /hgl/009/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 90 | hgl | HGL archive | /hgl/090/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 91 | hgl | HGL archive | /hgl/091/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 92 | hgl | HGL archive | /hgl/092/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 93 | hgl | HGL archive | /hgl/093/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 94 | hgl | HGL archive | /hgl/094/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 95 | hgl | HGL archive | /hgl/095/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 96 | hgl | HGL archive | /hgl/096/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 97 | hgl | HGL archive | /hgl/097/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 98 | hgl | HGL archive | /hgl/098/ |  | /data/hgl-pages.json
-Hypergendered Logic — page 99 | hgl | HGL archive | /hgl/099/ |  | /data/hgl-pages.json
 Character encyclopedia | provenance | provenance-discovery | /characters/ |  | /data/characters.json
 Divine v144 source archive | provenance | provenance-discovery | /divine/ |  | /data/divine.json
-Hypergendered Logic source archive | provenance | provenance-discovery | /hgl/ |  | /data/hgl-pages.json
 Zubaida source archive | provenance | provenance-discovery | /zubaida/ |  | /data/zubaida-index.json
 Dyvane–Xael-Gath Resolution | crossscaling | noncanon-analytical | /crossscaling/dyvane-xael-gath-resolution/ |  | /crossscaling/dyvane-xael-gath-resolution/index.html
 Halatayo — Projected-Future Threat Interception | crossscaling | noncanon-analytical | /crossscaling/halatayo-projected-future-threat-interception/ |  | /crossscaling/halatayo-projected-future-threat-interception/index.html

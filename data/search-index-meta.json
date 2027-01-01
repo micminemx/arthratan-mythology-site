@@ -4,18 +4,17 @@
   "generated_from_commit": "unspecified-build-snapshot",
   "source_rule": "Arthitean God v75 governs conflicting accounts. Worked examples and simulations illustrate rules. Do not report their outcomes as historical events. Cite a transmission by date and attribute standings to its own register. Profiles and guides are summaries. Use the book for the underlying rule. Crossscaling is noncanon analysis. The openings of chapters 2 and 3 are invented. Chapters 10, 14, 27, 34, 35, 38, 40, 42, 43, 44, 50, 52, 60, 65, 66, 74, 75 and 77 mix rules and examples. Chapters 76, 78 and 79 are non-canon examples.",
   "normalization": "Unicode NFKC; whitespace collapsed; keywords lowercase token-frequency ranking.",
-  "records": 1424,
+  "records": 1116,
   "counts": {
     "book": 79,
     "character": 196,
     "clan": 116,
-    "concept": 130,
+    "concept": 116,
     "crossscaling": 9,
     "divine": 317,
-    "hgl": 293,
     "living-canon": 91,
     "myth": 10,
-    "provenance": 4,
+    "provenance": 3,
     "zubaida": 179
   },
   "coverage": {
@@ -23,10 +22,10 @@
     "clans": 116,
     "zubaida_source_transmissions": 179,
     "divine_sections": 317,
-    "hgl_pages": 293,
+    "hgl_pages": 0,
     "living_canon_sections": 91,
     "causal_concepts": 14,
-    "hgl_glossary_entries": 13,
+    "hgl_glossary_entries": 0,
     "myth_routes": 10,
     "crossscaling_routes": 9
   },
@@ -65,14 +64,6 @@
       "records": 317
     },
     {
-      "name": "hgl",
-      "path": "/data/search-index-hgl.json",
-      "types": [
-        "hgl"
-      ],
-      "records": 293
-    },
-    {
       "name": "concepts-living",
       "path": "/data/search-index-concepts-living.json",
       "types": [
@@ -82,7 +73,7 @@
         "living-canon",
         "provenance"
       ],
-      "records": 420
+      "records": 405
     },
     {
       "name": "publications",

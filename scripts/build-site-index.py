@@ -65,6 +65,8 @@ alias_map = {}
 def add_entry(entry_id, label, domain, category, aliases, provenance, target_url, description, status="CANONICAL"):
     # Normalize clean label
     clean_label = ds.clean(label).strip()
+    if entry_id.lower().startswith('concept-hypergendered-logic') or entry_id.lower().startswith('hgl-part-'):
+        return
     clean_url = target_url.strip()
     if clean_url in ds.wiki:
         item = ds.wiki[clean_url]
@@ -222,28 +224,7 @@ for sec in div_sections:
         status="CANONICAL"
     )
 
-# E. Ingest Hypergendered Logic (HGL) Parts & Operators
-for p in hgl_parts:
-    p_num = p.get("part") or p.get("id")
-    p_title = p.get("title") or f"HGL Part {p_num}"
-    p_id = f"hgl-part-{p_num}"
-    url = f"/#hgl-part:{p_num}"
-    summary = p.get("summary") or f"Hypergendered Logic Part {p_num}: {p_title}."
-    aliases = [f"Part {p_num}", f"HGL Part {p_num}"]
-    if p.get("operators"):
-        aliases.extend(p["operators"])
-        
-    add_entry(
-        entry_id=p_id,
-        label=f"HGL Part {p_num}: {p_title}",
-        domain="Hypergendered Logic (HGL)",
-        category="Formal Logical Framework",
-        aliases=aliases,
-        provenance=f"data/hgl-toc.json [Part {p_num}]",
-        target_url=url,
-        description=summary,
-        status="CANONICAL"
-    )
+# E. Hypergendered Logic (HGL) removed from public site index.
 
 # F. Ingest World, Clans & Warfare Institutions (Corrected Generator)
 # Ingest all confirmed clans from clans.json and clans-supplemental.json

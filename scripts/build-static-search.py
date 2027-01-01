@@ -37,7 +37,7 @@ from build_codex import page as layout, hero
 # Regular anchors keep every destination visible in the static publication.
 names = {'living-canon':'Canon guides', 'book':'Book chapters', 'character':'Characters',
          'clan':'Clans', 'concept':'Concepts', 'zubaida':'Zubaida transmissions',
-         'divine':'Divine v144', 'hgl':'Hypergendered Logic', 'myth':'Myths',
+         'divine':'Divine v144', 'myth':'Myths',
          'crossscaling':'Crossscaling', 'provenance':'Source indexes'}
 options=['<option value="">All collections</option>', '<option value="passages">Full book text</option>']
 options += [f'<option value="{key}">{name} ({counts[key]})</option>' for key,name in names.items()]

@@ -7,30 +7,29 @@
     "structured": "/data/book-v75.json"
   },
   "corpus": {
-    "bytes": 8883748,
+    "bytes": 7724118,
     "path": "/ai/corpus.jsonl",
-    "sha256": "4256a756d481b9c836aae90ce999b1237e275f1197cadb4e4add42e133c0b083"
+    "sha256": "cbe1462a0f9d8bdc90a214e4fb94fac17ed7174748ab864251ec3086d22d4d71"
   },
   "counts": {
     "book": 79,
     "character": 43,
-    "concept": 27,
+    "concept": 14,
     "crossscaling": 9,
     "divine": 317,
-    "hgl": 293,
     "living-canon": 91,
     "myth": 10,
-    "provenance": 4,
+    "provenance": 3,
     "wiki": 312,
     "zubaida": 179
   },
   "entities": [
     {
-      "bytes": 86086,
+      "bytes": 20403,
       "name": "Aliza",
       "path": "/ai/entities/aliza.json",
-      "records": 23,
-      "sha256": "be5b3f57580d2b89df94cf8d37b09d3d316c326b387ee776ae1f288eb54d7820",
+      "records": 3,
+      "sha256": "ce3998ea97534b3197cdff2c39bd5759872a14c47600270b55f25ee26df2e5e0",
       "slug": "aliza"
     },
     {
@@ -66,11 +65,11 @@
       "slug": "dalroemar"
     },
     {
-      "bytes": 50820,
+      "bytes": 47810,
       "name": "Daren",
       "path": "/ai/entities/daren.json",
-      "records": 6,
-      "sha256": "697af336b5af236fecbab16959b44ec171b43659ec97df7992b251ca6f73f730",
+      "records": 5,
+      "sha256": "1f0828d092e4bdc4e22d13e67ff3b6dc3743cc154788bf4cf69485666a23a864",
       "slug": "daren"
     },
     {
@@ -106,11 +105,11 @@
       "slug": "grayus-venakan"
     },
     {
-      "bytes": 793834,
+      "bytes": 789442,
       "name": "Halatayo",
       "path": "/ai/entities/halatayo.json",
-      "records": 67,
-      "sha256": "a88301d16fdd8df7e22ce0b9a5612be85b0ef807ef3b83ebc4725c0b4b6e888f",
+      "records": 66,
+      "sha256": "5eb2cdc568627c244f27f2ed2272a4e41c48179500edf9daeb0362e55bce7da0",
       "slug": "halatayo"
     },
     {
@@ -170,11 +169,11 @@
       "slug": "lady-vaelia"
     },
     {
-      "bytes": 1068147,
+      "bytes": 1023943,
       "name": "Lay",
       "path": "/ai/entities/lay.json",
-      "records": 78,
-      "sha256": "f5174a7df3d3cc318f7b5207ca4bf3fb210d73a8e69fd51903c979ad3e0b1578",
+      "records": 66,
+      "sha256": "e751fd03b8ab52259bb05cf5e4c013467e52514916fb5b9d69e4326a0834ee32",
       "slug": "lay"
     },
     {
@@ -234,11 +233,11 @@
       "slug": "qintara-unmatara"
     },
     {
-      "bytes": 3521765,
+      "bytes": 3513197,
       "name": "Rhayhara",
       "path": "/ai/entities/rhayhara.json",
-      "records": 241,
-      "sha256": "fb3f227786fe0a7f3d3d509dba1103ec81be1d263b08ad7c49ac474528f8f944",
+      "records": 239,
+      "sha256": "edb2879923de9767121a8bcb8bde09687eb9902e354f7a48c70fc1f500bc0093",
       "slug": "rhayhara"
     },
     {
@@ -377,7 +376,7 @@
     "paragraph_route",
     "illustrations"
   ],
-  "record_count": 1364,
+  "record_count": 1057,
   "record_schema": [
     "id",
     "type",
@@ -420,13 +419,6 @@
       "type": "divine"
     },
     {
-      "bytes": 1138042,
-      "path": "/ai/shards/hgl.jsonl",
-      "records": 293,
-      "sha256": "bb0e4586569bb2cd0c1391595ebec68492ec1bfdbe40eeb8b8e56e5f7e9f410a",
-      "type": "hgl"
-    },
-    {
       "bytes": 280658,
       "path": "/ai/shards/living_canon.jsonl",
       "records": 91,
@@ -441,17 +433,17 @@
       "type": "myth"
     },
     {
-      "bytes": 56667,
+      "bytes": 36155,
       "path": "/ai/shards/concept.jsonl",
-      "records": 27,
-      "sha256": "9a9e7b12f25305bc40aa4095fe20d12a6ea9742ad4dd620540f5224279a5c211",
+      "records": 14,
+      "sha256": "d03bb540a78173ee2556a3d2c296a2547cf0b26c395941c3dc7df3167f0190b4",
       "type": "concept"
     },
     {
-      "bytes": 20777,
+      "bytes": 19701,
       "path": "/ai/shards/provenance.jsonl",
-      "records": 4,
-      "sha256": "427fa18fb78d9409cf97e32776b872f6a0359a6ad4a43042475489427114ed8f",
+      "records": 3,
+      "sha256": "7848f67a3a529379a0b4054cd971f0ba410579e4616c89ede14187e54019c79d",
       "type": "provenance"
     },
     {
@@ -482,11 +474,10 @@
     "base_expected_counts": {
       "book": 79,
       "character": 43,
-      "concept": 27,
+      "concept": 14,
       "divine": 317,
-      "hgl": 293,
       "living-canon": 91,
-      "provenance": 4,
+      "provenance": 3,
       "wiki": 312,
       "zubaida": 179
     },
@@ -504,13 +495,12 @@
     "expected_counts": {
       "book": 79,
       "character": 43,
-      "concept": 27,
+      "concept": 14,
       "crossscaling": 9,
       "divine": 317,
-      "hgl": 293,
       "living-canon": 91,
       "myth": 10,
-      "provenance": 4,
+      "provenance": 3,
       "wiki": 312,
       "zubaida": 179
     },
