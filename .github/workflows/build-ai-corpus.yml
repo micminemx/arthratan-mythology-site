@@ -7,6 +7,7 @@ on:
     paths:
       - 'scripts/build-ai-corpus.py'
       - 'data/characters.json'
+      - 'data/wiki.json'
       - 'data/zubaida-index.json'
       - 'sources/zubaida/**'
       - 'data/divine.json'
@@ -68,7 +69,7 @@ jobs:
           import json, pathlib
           root=pathlib.Path('ai')
           m=json.loads((root/'index.json').read_text(encoding='utf-8'))
-          base={'character':43,'concept':27,'divine':317,'hgl':293,'living-canon':91,'provenance':4,'zubaida':118}
+          base={'character':43,'concept':27,'divine':317,'hgl':293,'living-canon':91,'provenance':4,'zubaida':179,'wiki':len(json.loads(pathlib.Path('data/wiki.json').read_text(encoding='utf-8')))}
           assert m['validation']['base_expected_counts']==base
           assert m['record_count']==sum(m['counts'].values())
           assert m['counts'].get('myth',0)>=1

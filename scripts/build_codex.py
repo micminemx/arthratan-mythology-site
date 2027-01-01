@@ -62,7 +62,7 @@ def nav(current=''):
 
 
 FOOT = '''<footer class="foot75"><div class="wide"><a class="brand75" href="/"><img width="40" height="38" src="/crest.svg" alt="">Arthitean Codex</a>
-<nav aria-label="More places"><a href="/search/">Search</a><a href="/book/">The book</a><a href="/#index">A–Z index</a><a href="/#stories">Zubaida transmissions</a><a href="/crawl/">Source index</a><a href="#top">Back to top ↑</a></nav></div></footer>'''
+<nav aria-label="More places"><a href="/search/">Search</a><a href="/book/">The book</a><a href="/#index">A–Z index</a><a href="/zubaida/">Zubaida transmissions</a><a href="/crawl/">Source index</a><a href="#top">Back to top ↑</a></nav></div></footer>'''
 
 
 def page(url, title, desc, body, current='', scene='twilight-citadel', extra='', target='content'):
@@ -74,7 +74,7 @@ def page(url, title, desc, body, current='', scene='twilight-citadel', extra='',
     if home:
         # Keep the original transmission reader independent of the new layout.
         original=(ROOT/'scripts/reader-shell.inc').read_text('utf8')
-        shell=f'''<template id="classic" data-scripts="app.js archive.js source-provenance.js readability-components.js" data-css="styles.css archive.css publication-layers.css readability-components.css">{original}</template>'''
+        shell=f'''<template id="classic" data-scripts="app.js archive.js?b=20270101 source-provenance.js readability-components.js" data-css="styles.css archive.css publication-layers.css readability-components.css">{original}</template>'''
     head=f'''<!doctype html>
 <html lang="en" id="top"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title}</title><meta name="description" content="{desc}"><meta name="theme-color" content="#100f15">
@@ -310,7 +310,7 @@ def home(items):
     body+='<div class="feature"><img loading="lazy" src="'+art('procession')+'''" alt=""><div><span class="kicker">Featured reading</span><h2>The rise of a branch clan</h2><p>Salth answers to Talren. Oris answers to Salth. When Oris opens a passage, the herald asks where Salth stands. The keeper of the register has two answers.</p><a href="/canon/branch-clans/">Follow the branch →</a></div></div>'''
     body+=heading('Reading paths','/book/','Full text')
     body+='<div class="paths">'+''.join(row(route(s),items[s]['title'],items[s]['summary'],tag) for s,tag in [('rank-eaters','Competition'),('rhayhara','Royal family'),('five-endowments','Bloodlines')])+'</div>'
-    body+='<div class="archivebar">'+link('/#stories','Zubaida transmissions  ↗')+link('/divine/','Divine v144  ↗')+link('/hgl/','Hypergendered Logic  ↗')+link('/library/','All collections  →')+'</div></div></main>'
+    body+='<div class="archivebar">'+link('/zubaida/','Zubaida transmissions  ↗')+link('/divine/','Divine v144  ↗')+link('/hgl/','Hypergendered Logic  ↗')+link('/library/','All collections  →')+'</div></div></main>'
     emit('/','Arthratan Mythology · The Arthitean Codex','Explore the people, clans and worlds of Arthratan Mythology, with the complete text of Arthitean God v75.',body,'Home')
 
 
@@ -318,7 +318,7 @@ def library():
     series=[
         ('Read the book',[('/book/','Arthitean God v75','All chapters, tables and worked examples.'),('/canon/','Guides by subject','Short introductions linked to the passages behind them.'),('/canon/salth/','The handover at Salth','A worked case in branch governance.'),('/canon/editorial-boundaries/','How to read the records','Which edition governs a disputed rule?')]),
         ('Explore the world',[('/characters/','Characters','The imperial family, allies, rivals and adversaries.'),('/clans/','Clans','The branches, houses and officers of the Empire.'),('/myths/','Myths','Narrative accounts of trials and encounters.'),('/#atlas','Visual atlas','Explore the illustrated collections.')]),
-        ('Source archives',[('/#stories','Zubaida transmissions','Open the original session and thread reader.'),('/zubaida/','Zubaida source archive','Browse all 118 source-bearing transmissions by ID.'),('/divine/','Divine v144','317 sections of the earlier edition.'),('/hgl/','Hypergendered Logic','293 pages in the original collection.')]),
+        ('Source archives',[('/#stories','Zubaida transmissions','Open the original session and thread reader.'),('/zubaida/','Zubaida source archive','Browse all 179 source-bearing transmissions by ID.'),('/divine/','Divine v144','317 sections of the earlier edition.'),('/hgl/','Hypergendered Logic','293 pages in the original collection.')]),
         ('Research',[('/#index','A–Z site index','Look up a name, title or alternate spelling.'),('/masterpages/','Masterpages','Thematic articles and formal explanations.'),('/concepts/','Concepts','Terms and their uses across the collection.'),('/#ontology','Causal ontology','Examine causal relations and their definitions.'),('/crossscaling/','Crossscaling','Noncanonical comparisons, kept separate from the stories.'),('/chronology/','Chronology','How earlier interpretations changed.'),('/provenance/','Provenance','Source records and editorial layers.'),('/crawl/','Data and text indexes','Machine-readable records and plain text.')])]
     body='<main id="content">'+hero('All collections','Library','Find a story, open a source record or read the book from the beginning.','archive-scholars')+'<div class="wide room">'
     for title,listing in series:

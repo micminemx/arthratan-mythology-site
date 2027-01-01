@@ -4,11 +4,11 @@
   "generated_from_commit": "unspecified-build-snapshot",
   "source_rule": "Discovery index only. Arthitean God v75 governs conflicts. Archives retain historical wording. Myth records are canonical narrative realizations; Crossscaling records are explicitly noncanon analytical surfaces. canon_status is mandatory so retrieval clients can preserve that boundary. Follow route/source_path and linked primary evidence for proof.",
   "normalization": "Unicode NFKC; whitespace collapsed; keywords lowercase token-frequency ranking.",
-  "records": 1112,
+  "records": 1495,
   "counts": {
     "book": 79,
-    "character": 43,
-    "clan": 18,
+    "character": 258,
+    "clan": 125,
     "concept": 130,
     "crossscaling": 9,
     "divine": 317,
@@ -16,11 +16,12 @@
     "living-canon": 91,
     "myth": 10,
     "provenance": 4,
-    "zubaida": 118
+    "zubaida": 179
   },
   "coverage": {
-    "characters": 43,
-    "zubaida_source_transmissions": 118,
+    "characters": 258,
+    "clans": 125,
+    "zubaida_source_transmissions": 179,
     "divine_sections": 317,
     "hgl_pages": 293,
     "living_canon_sections": 91,
@@ -45,7 +46,7 @@
       "types": [
         "character"
       ],
-      "records": 43
+      "records": 258
     },
     {
       "name": "zubaida",
@@ -53,7 +54,7 @@
       "types": [
         "zubaida"
       ],
-      "records": 118
+      "records": 179
     },
     {
       "name": "divine",
@@ -81,7 +82,7 @@
         "living-canon",
         "provenance"
       ],
-      "records": 322
+      "records": 429
     },
     {
       "name": "publications",

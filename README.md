@@ -8,10 +8,13 @@ On Windows, double-click **Open Arthratan.cmd**. It runs a Python standard-libra
 
 Edit the guides in `data/canon-v75.json`. The separate `data/book-v75.json` contains the author's text in reading order with Word bookmarks. Paragraph IDs count nonempty paragraphs including cells. Only reimport after reviewing an updated source and retesting every citation. The import command for this edition is `python scripts/import_v75.py path/to/edition.docx`.
 
-Rebuild the home page, library, book and guides with Python 3.10 or later. Character, clan and other collection pages are checked-in HTML. Edit the HTML and corresponding data together. From the project root run these commands in order.
+Edit profiles and their explicit citations in `data/wiki.json`. The retained dossier sections and short addresses live in `scripts/wiki-bases.json`. The wiki build renders these profiles, generates the two directories and the transmission archive, and links names in the book and guides. The link rules in `scripts/build_wiki.py` distinguish examples, named houses, ambiguous titles and historical rosters.
+
+Rebuild with Python 3.10 or later. From the project root run these commands in order.
 
 ```
 python scripts/build_codex.py
+python scripts/build_wiki.py
 python scripts/build-search-index.py
 python scripts/build-static-search.py
 python scripts/build-site-index.py
@@ -20,7 +23,9 @@ python scripts/generate-comprehensive-sitemap.py
 python scripts/build-ai-corpus.py
 ```
 
-The legacy hash reader uses `scripts/reader-shell.inc`, `app.js` and the original archive assets. The archive content and its dedicated indexes are preserved. Search and AI workflows check that the transmission shards match. The scope check pins the six explicitly migrated datasets to this single v75 change. Historical source editions retain their wording. Do not regenerate this edition with the older general-purpose site compiler.
+The dated archive at `/zubaida/` and classic reader at `/#stories` share 179 texts. Readings 119–179 have content-derived IDs and dated section offsets in `data/readings.json`. Preserve the order of IDs in the classic registry and append new entries. Order controls existing session deep links. Only the display order runs newest first. The four old HEIC attachment gaps are documented in `data/zubaida-integrity-audit.json`. Reading 164 marks one unavailable value in the source.
+
+The classic reader uses `scripts/reader-shell.inc`, `app.js` and `archive.js`. The scope gate pins the six migrated datasets and the January archive additions. Historical texts and original attachments must remain unchanged. The older general compiler and static-route generator predate the wiki and must not be used to rebuild this edition.
 
 ## Source of truth and release direction
 

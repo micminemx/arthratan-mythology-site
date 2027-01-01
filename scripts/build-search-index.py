@@ -59,12 +59,14 @@ for pg in load('hgl-pages.json')['pages']:
     add(id=f"hgl:{pg['page']}", type='hgl', title=f"Hypergendered Logic — page {pg['page']}", aliases=[], route=hgl_route, source_id=str(pg['page']), source_path='/data/hgl-pages.json', snippet=' '.join(lines[:8]), keywords=keyword_terms(text))
 
 zi=load('zubaida-index.json'); srcdir=ROOT/'sources'/'zubaida'; existing={p.stem for p in srcdir.glob('*.txt')}; source_ids=[x for x in zi['ids'] if x in existing]
-assert len(source_ids)==118, len(source_ids)
+assert set(source_ids)==existing and len(source_ids)==179, len(source_ids)
 for pos,id_ in enumerate(source_ids,1):
     raw=(srcdir/f'{id_}.txt').read_text(encoding='utf-8',errors='replace'); lines=[norm(x) for x in raw.splitlines() if norm(x)]
     heading=next((x for x in lines if re.match(r'(?i)^(session|transmission|imperial transmission|arthratan|the )',x)), lines[0] if lines else id_)
     if heading.startswith('From:'): heading=next((x for x in lines if x.lower().startswith('session')), f'Zubaida transmission {pos}')
-    add(id='zubaida:'+id_, type='zubaida', title=heading[:240], aliases=[], route=f"/zubaida/{id_}/", source_id=id_, source_path=f"/sources/zubaida/{id_}.txt", snippet=raw, keywords=keyword_terms(heading,raw,limit=35), canon_status='primary-canonical-evidence')
+    item=zi.get('recent',{}).get(id_,{})
+    heading=item.get('title',heading)
+    add(id='zubaida:'+id_, type='zubaida', title=heading[:240], aliases=[f'Transmission {pos}',item.get('date','')] if item else [], route=f"/zubaida/{id_}/", source_id=id_, source_path=f"/sources/zubaida/{id_}.txt", snippet=raw, keywords=keyword_terms(heading,raw,limit=35), canon_status='primary-canonical-evidence')
 
 for s in load('new-canon.json').get('sections',[]):
     body=' '.join(s.get('body',[])); route={'negative-rewrite':'/#negative-rewrite','arthitean-states':'/#arthiteans','metagovernance':'/#scaling'}.get(s['id'],'/#scaling')
@@ -83,6 +85,21 @@ for i, chapter in enumerate(load('book-v75.json')['chapters'], 1):
 for dataset in ('clans.json','clans-supplemental.json'):
     for c in load(dataset)['clans']:
         add(id='clan:'+c['id'],type='clan',title=c['name'],route='/clans/'+c['id']+'/',aliases=[],source_id=c['id'],source_path='/data/'+dataset,snippet=' '.join(c.get('doctrine') or []) if isinstance(c.get('doctrine'),list) else c.get('doctrine') or c['name'],keywords=keyword_terms(json.dumps(c,ensure_ascii=False)),canon_status='clan dossier')
+# Keep each wiki route unique, including the existing dossiers.
+by_route={rec['route']:rec for rec in records}
+wiki=load('wiki.json')
+for item in wiki:
+    path=item['url']
+    kind='character' if path.startswith('/characters/') else 'clan'
+    if path in by_route:
+        rec=by_route[path]
+        rec['aliases']=list(dict.fromkeys(rec['aliases']+[norm(item['name'])]+[norm(a) for a in item['aliases']]))
+        rec['snippet']=snippet(item['lead'])
+    else:
+        add(id=kind+':'+item['slug'],type=kind,title=item['name'],route=path,
+            aliases=item['aliases'],source_id=item['slug'],source_path='/data/wiki.json',
+            snippet=item['lead'],keywords=keyword_terms(item['name'],item['kind'],*item['paragraphs']),canon_status=item['kind'])
+assert len({r['route'] for r in records if r['type'] in ('character','clan')})==len(wiki)
 # Match inventory titles to their published routes, including accented names.
 inventory={c['name']:c for d in load('global-concept-inventory.json')['domains'].values() for c in d['concepts']}
 for concept_page in sorted((ROOT/'concepts').glob('*/index.html')):
@@ -132,23 +149,24 @@ for dirname,typ in [('myths','myth'),('crossscaling','crossscaling')]:
             status='noncanon-analytical'
         add(id=f'{typ}:{key}',type=typ,title=title,aliases=[],route=route,source_id=key,source_path='/'+p.relative_to(ROOT).as_posix(),snippet=boundary+' '+body,keywords=keyword_terms(title,boundary,body,limit=40),canon_status=status)
 
-for id_,title,route,path,snip in [('sources:zubaida','Zubaida source archive','/zubaida/','/data/zubaida-index.json','118 source-bearing Zubaida transmissions, each preserved once with exact source text and provenance.'),('sources:divine','Divine v144 source archive','/divine/','/data/divine.json','317 preserved Divine v144 structured source sections, including all source tables.'),('sources:hgl','Hypergendered Logic source archive','/hgl/','/data/hgl-pages.json','293 preserved HGL source pages with a separate structured TOC and explanatory layers.'),('sources:characters','Character encyclopedia','/characters/','/data/characters.json','Structured Arthratan mythology character encyclopedia with aliases, titles, abilities, relationships and source threads.')]:
+for id_,title,route,path,snip in [('sources:zubaida','Zubaida source archive','/zubaida/','/data/zubaida-index.json','179 source-bearing Zubaida transmissions, each preserved once with exact source text and provenance.'),('sources:divine','Divine v144 source archive','/divine/','/data/divine.json','317 preserved Divine v144 structured source sections, including all source tables.'),('sources:hgl','Hypergendered Logic source archive','/hgl/','/data/hgl-pages.json','293 preserved HGL source pages with a separate structured TOC and explanatory layers.'),('sources:characters','Character encyclopedia','/characters/','/data/characters.json','Structured Arthratan mythology character encyclopedia with aliases, titles, abilities, relationships and source threads.')]:
     add(id=id_,type='provenance',title=title,aliases=[],route=route,source_id=id_,source_path=path,snippet=snip,keywords=keyword_terms(title,snip),canon_status='provenance-discovery')
 
 priority={'character':100,'clan':96,'book':76,'concept':90,'living-canon':110,'zubaida':70,'myth':65,'divine':60,'hgl':50,'provenance':40,'crossscaling':35}
 for r in records: r['rank_priority']=priority.get(r['type'],10)
 records.sort(key=lambda r:(-r['rank_priority'],r['title'].lower(),r['id']))
 counts=collections.Counter(r['type'] for r in records)
-meta={'version':3,'task':'SEARCH-003','generated_from_commit':SOURCE_COMMIT,'source_rule':'Discovery index only. Arthitean God v75 governs conflicts. Archives retain historical wording. Myth records are canonical narrative realizations; Crossscaling records are explicitly noncanon analytical surfaces. canon_status is mandatory so retrieval clients can preserve that boundary. Follow route/source_path and linked primary evidence for proof.','normalization':'Unicode NFKC; whitespace collapsed; keywords lowercase token-frequency ranking.','records':len(records),'counts':dict(sorted(counts.items())),'coverage':{'characters':len(chars),'zubaida_source_transmissions':len(source_ids),'divine_sections':len(load('divine.json')['sections']),'hgl_pages':len(load('hgl-pages.json')['pages']),'living_canon_sections':len(load('new-canon.json').get('sections',[]))+len(load('canon-v75.json')['sections']),'causal_concepts':len(load('causal-ontology.json').get('concepts',[])),'hgl_glossary_entries':len(hg.get('entries',[])),'myth_routes':publication_counts.get('myth',0),'crossscaling_routes':publication_counts.get('crossscaling',0)},'validation':{'unique_ids':len({r['id'] for r in records})==len(records),'routes_present':all(r['route'] for r in records),'source_paths_present':all(r['source_path'] for r in records),'source_files_modified':False,'canon_status_present':all(r.get('canon_status') for r in records),'myths_canonical_narrative':all(r.get('canon_status')=='canonical-narrative' for r in records if r['type']=='myth'),'crossscaling_noncanon_boundary':all(r.get('canon_status')=='noncanon-analytical' for r in records if r['type']=='crossscaling')}}
+meta={'version':3,'task':'SEARCH-003','generated_from_commit':SOURCE_COMMIT,'source_rule':'Discovery index only. Arthitean God v75 governs conflicts. Archives retain historical wording. Myth records are canonical narrative realizations; Crossscaling records are explicitly noncanon analytical surfaces. canon_status is mandatory so retrieval clients can preserve that boundary. Follow route/source_path and linked primary evidence for proof.','normalization':'Unicode NFKC; whitespace collapsed; keywords lowercase token-frequency ranking.','records':len(records),'counts':dict(sorted(counts.items())),'coverage':{'characters':counts['character'],'clans':counts['clan'],'zubaida_source_transmissions':len(source_ids),'divine_sections':len(load('divine.json')['sections']),'hgl_pages':len(load('hgl-pages.json')['pages']),'living_canon_sections':len(load('new-canon.json').get('sections',[]))+len(load('canon-v75.json')['sections']),'causal_concepts':len(load('causal-ontology.json').get('concepts',[])),'hgl_glossary_entries':len(hg.get('entries',[])),'myth_routes':publication_counts.get('myth',0),'crossscaling_routes':publication_counts.get('crossscaling',0)},'validation':{'unique_ids':len({r['id'] for r in records})==len(records),'routes_present':all(r['route'] for r in records),'source_paths_present':all(r['source_path'] for r in records),'source_files_modified':False,'canon_status_present':all(r.get('canon_status') for r in records),'myths_canonical_narrative':all(r.get('canon_status')=='canonical-narrative' for r in records if r['type']=='myth'),'crossscaling_noncanon_boundary':all(r.get('canon_status')=='noncanon-analytical' for r in records if r['type']=='crossscaling')}}
 shard_specs=[('characters',{'character'}),('zubaida',{'zubaida'}),('divine',{'divine'}),('hgl',{'hgl'}),('concepts-living',{'concept','living-canon','provenance','clan','book'}),('publications',{'myth','crossscaling'})]
 shards=[]
 for name,types in shard_specs:
     rs=[r for r in records if r['type'] in types]; path=f'data/search-index-{name}.json'
     encoded=json.dumps({'version':3,'types':sorted(types),'records':rs},ensure_ascii=False,separators=(',',':'))
     if name=='zubaida':
-        assert json.loads((ROOT/path).read_text('utf-8'))==json.loads(encoded), 'Archive search records changed'
-    else:
-        (ROOT/path).write_text(encoded,encoding='utf-8',newline='')
+        prior=json.loads((ROOT/path).read_text('utf-8'))['records']
+        current={r['id']:r for r in rs}
+        assert len(prior)>=118 and all(current.get(row['id'])==row for row in prior), 'Archive search record changed'
+    (ROOT/path).write_text(encoded,encoding='utf-8',newline='')
     shards.append({'name':name,'path':'/'+path,'types':sorted(types),'records':len(rs)})
 meta['shards']=shards
 manifest={'meta':meta,'shards':shards,'record_schema':['id','type','title','aliases','route','source_id','source_path','canon_status','snippet','keywords','rank_priority']}

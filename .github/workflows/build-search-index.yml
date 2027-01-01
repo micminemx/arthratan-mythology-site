@@ -55,8 +55,10 @@ jobs:
           manifest=json.load(open(root/'data/search-index.json', encoding='utf-8'))
           meta=manifest['meta']
           assert meta['records'] == sum(s['records'] for s in manifest['shards'])
-          assert meta['coverage']['characters'] == 43
-          assert meta['coverage']['zubaida_source_transmissions'] == 118
+          wiki=json.loads((root/'data/wiki.json').read_text(encoding='utf-8'))
+          assert meta['coverage']['characters'] == sum(w['url'].startswith('/characters/') for w in wiki)
+          assert meta['coverage']['clans'] == sum(w['url'].startswith('/clans/') for w in wiki)
+          assert meta['coverage']['zubaida_source_transmissions'] == 179
           assert meta['coverage']['divine_sections'] == 317
           assert meta['coverage']['hgl_pages'] == 293
 

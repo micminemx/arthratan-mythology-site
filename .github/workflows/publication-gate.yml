@@ -95,8 +95,8 @@ jobs:
           const rows = non.non_source_records || non.ids || [];
           const excluded = new Set(rows.map((r) => r.id));
           const source = index.ids.filter((id) => !excluded.has(id));
-          if (index.ids.length !== 128) throw new Error(`Expected 128 sender messages, got ${index.ids.length}`);
-          if (source.length !== 118) throw new Error(`Expected 118 source-bearing transmissions, got ${source.length}`);
+          if (index.ids.length !== 189) throw new Error(`Expected 189 indexed records, got ${index.ids.length}`);
+          if (source.length !== 179) throw new Error(`Expected 179 source-bearing transmissions, got ${source.length}`);
           if (rows.length !== 10) throw new Error(`Expected 10 non-source/admin records, got ${rows.length}`);
           const missing = source.filter((id) => !fs.existsSync(path.join('sources/zubaida', `${id}.txt`)));
           if (missing.length) throw new Error(`Missing preserved source files: ${missing.join(', ')}`);
@@ -110,7 +110,7 @@ jobs:
             }
           }
           if (attachmentCount < 49 || attachmentCount > 53) throw new Error(`Attachment binary count ${attachmentCount} is outside truthful preservation range 49..53`);
-          console.log(`Zubaida preservation gate: 128 indexed / 118 source / 10 non-source / ${attachmentCount} attachment binaries.`);
+          console.log(`Zubaida preservation gate: 189 indexed / 179 source / 10 non-source / ${attachmentCount} attachment binaries.`);
           NODE
 
       - name: Archive route and required-asset gate
@@ -118,7 +118,7 @@ jobs:
         run: |
           node <<'NODE'
           const fs = require('node:fs');
-          for (const f of ['index.html','archive.js','archive.css','data/zubaida-index.json','data/zubaida-nonsource.json']) {
+          for (const f of ['index.html','archive.js','archive.css','data/zubaida-index.json','data/zubaida-nonsource.json','data/readings.json']) {
             if (!fs.existsSync(f) || fs.statSync(f).size === 0) throw new Error(`Missing required publication asset: ${f}`);
           }
           const html = fs.readFileSync('index.html','utf8');
@@ -148,10 +148,15 @@ jobs:
             await page.goto('http://127.0.0.1:4173/#stories', { waitUntil: 'networkidle' });
             await page.waitForSelector('.transmission-card h3');
             const stats = await page.locator('.transmission-stat b').allTextContents();
-            if (JSON.stringify(stats.slice(0,3)) !== JSON.stringify(['128','118','10'])) throw new Error(`Archive stats mismatch: ${stats}`);
-            await page.locator('.transmission-card').first().click();
+            if (JSON.stringify(stats.slice(0,3)) !== JSON.stringify(['189','179','10'])) throw new Error(`Archive stats mismatch: ${stats}`);
+            const newest = require('./data/readings.json').at(-1).id;
+            const card = page.locator('.transmission-card').first();
+            if (await card.getAttribute('data-id') !== newest) throw new Error(`Expected newest reading first: ${newest}`);
+            await card.click();
             await page.waitForSelector('.tx-source');
-            if (!(await page.locator('.tx-source').textContent())?.trim()) throw new Error('First transmission source panel is empty');
+            if (!page.url().endsWith('#transmission:' + newest)) throw new Error('Newest reading navigation failed');
+            const source = require('node:fs').readFileSync(`sources/zubaida/${newest}.txt`, 'utf8');
+            if (!source.trim() || await page.locator('.tx-source').textContent() !== source) throw new Error('Newest reading differs from preserved text');
             const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
             if (overflow > 2) throw new Error(`Mobile horizontal overflow: ${overflow}px`);
             if (errors.length) throw new Error(`Browser page errors: ${errors.join(' | ')}`);

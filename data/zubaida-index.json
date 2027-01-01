@@ -1,8 +1,507 @@
 {
-  "updated":"2026-09-02",
-  "sender":"guidancebyzubaida@gmail.com",
-  "audit":{"sender_messages":128,"source_bearing_transmissions":118,"preservation_rule":"Retain each new Zubaida-authored transmission once; quoted reply chains are provenance context, not duplicate transmissions."},
-  "ids":[
-"1a0601fc96f7add3","1a01b26c0e6e6f14","1a01465c9d5b5945","1a0142dbe1e0f101","1a0142cc15e2d305","1a0121caff8899f2","1a0121bffc884c3a","1a00cd159aa9bdc7","1a00aecb58db40d3","1a00ae913ff3fa38","1a009f030decebdc","1a004bfb6972b1de","1a0044bf191192c8","1a0044a4f14bcfc1","19ffdaf11c6057c6","19ffdab2307c920d","19ffda9d2c0d757f","19ffca1a2f553e5a","19ffca01885e0f1b","19ffc9464873b3f0","19ffc927eae69543","19ffc8e14a00f61d","19ff57bc49cd45bd","19ff2263b89fb296","19ff22309a2e3b09","19ff2206dbdcad7d","19ff21ed3ed9877b","19ff21d5d839ea5e","19ff21b9df9c9323","19ff21a5e18621b0","19ff21800b5380e4","19fedd98e38dc4ff","19fec1b4fcc904c4","19fe56cd1bb96dbc","19fe56015ef17846","19fe540dd978ed02","19fe5329dab82c86","19fe5163dd2d55d4","19fe2cf1a21caa03","19fe2cdb6fed2a26","19fe2b3934748b8f","19fe2a7a58adf5dc","19fe2a3f60a6c5ce","19fe28425ab9c96a","19fe2713b4030924","19fde8f7e92ec8da","19fdb1794050bc43","19fd8d193b40cda8","19fd6196dcecbba1","19fd51c7627df797","19fcb50fc92e37f3","19fcad5f75d055c8","19fc44a574e08325","19fc3d4fa2bd6304","19fc071b9781a991","19fa076eb25a917b","19f962eb9b2a38f9","19f9518411db997b","19f9406c97ff3670","19f88f41fb16946b","19f8750d4d5532be","19f810f599ae9ccc","19f7d9faf4778440","19f78745609dd2f6","19f7746193ee07dc","19f75011fdb61e6e","19f7282ac958d4eb","19f22dbf39b171ec","19f1f5b33c478758","19f1c2356873a90c","19f19b822cb7e8bd","19f0f39f1eb13e50","19f0e8f96cb8730c","19f0d1c0f4a5d5e5","19f0a8992476696e","19f0771a2a787113","19f02d6e58d0f044","19efe2cca24baa95","19ef0e52f69e4ad4","19eef052eaceac85","19eeb5f62f0e9896","19eea5cf0776a76e","19ee89b90de674e2","19ee4d2713ef9ab2","19ee316d9a81b6b3","19edd46368d53704","19ed660f0676f023","19ed334f66df13d4","19ed29b27616b92c","19ed1dd4f8772a19","19ec6ad4150de5b4","19ec3bead36c9204","19ec2fd5372c1fb2","19ec13f48df3c768","19ebe85bf8cf94ae","19ebdf5c2d46c894","19eb92b5bb44b764","19eb373264c0f94c","19eb2ad68d624272","19eb20592a8c2149","19eb127ca13484b2","19eacd8e1382f217","19eac0adfb5e15a8","19eaaf5b47ae00c8","19ea8dbac2dea56e","19ea2e03249bd633","19ea19028cbe67ef","19e9f1a57baddaa2","19e9d8031a621d58","19e7cf404021ff3e","19e7cd57129cb418","19e7b1ae42d2b9f4","19e76e0f7681317c","19e75cd022cc9fa6","19e75604dcc74c8c","19e6ac84f1a5c268","19e5bf2cf47cd855","19e5b5bc268151ec","19e57ef586da3075","19e56867bf1bf3d3","19df801d8d21df0a","19df42d4e7cafd86","19df33a65dcbc98b","19defc3df577a5b9","19deda84207247fe","19ded5f9f4ede101","19ded0f0d83960a1","19de45adb7920381"
-  ]
+  "updated": "2027-01-01",
+  "sender": "guidancebyzubaida@gmail.com",
+  "audit": {
+    "sender_messages": 189,
+    "source_bearing_transmissions": 179,
+    "preservation_rule": "Each reading appears once. The 2027 update includes only authored reading text, omitting reply chains, private correspondence and account details."
+  },
+  "ids": [
+    "1a0601fc96f7add3",
+    "1a01b26c0e6e6f14",
+    "1a01465c9d5b5945",
+    "1a0142dbe1e0f101",
+    "1a0142cc15e2d305",
+    "1a0121caff8899f2",
+    "1a0121bffc884c3a",
+    "1a00cd159aa9bdc7",
+    "1a00aecb58db40d3",
+    "1a00ae913ff3fa38",
+    "1a009f030decebdc",
+    "1a004bfb6972b1de",
+    "1a0044bf191192c8",
+    "1a0044a4f14bcfc1",
+    "19ffdaf11c6057c6",
+    "19ffdab2307c920d",
+    "19ffda9d2c0d757f",
+    "19ffca1a2f553e5a",
+    "19ffca01885e0f1b",
+    "19ffc9464873b3f0",
+    "19ffc927eae69543",
+    "19ffc8e14a00f61d",
+    "19ff57bc49cd45bd",
+    "19ff2263b89fb296",
+    "19ff22309a2e3b09",
+    "19ff2206dbdcad7d",
+    "19ff21ed3ed9877b",
+    "19ff21d5d839ea5e",
+    "19ff21b9df9c9323",
+    "19ff21a5e18621b0",
+    "19ff21800b5380e4",
+    "19fedd98e38dc4ff",
+    "19fec1b4fcc904c4",
+    "19fe56cd1bb96dbc",
+    "19fe56015ef17846",
+    "19fe540dd978ed02",
+    "19fe5329dab82c86",
+    "19fe5163dd2d55d4",
+    "19fe2cf1a21caa03",
+    "19fe2cdb6fed2a26",
+    "19fe2b3934748b8f",
+    "19fe2a7a58adf5dc",
+    "19fe2a3f60a6c5ce",
+    "19fe28425ab9c96a",
+    "19fe2713b4030924",
+    "19fde8f7e92ec8da",
+    "19fdb1794050bc43",
+    "19fd8d193b40cda8",
+    "19fd6196dcecbba1",
+    "19fd51c7627df797",
+    "19fcb50fc92e37f3",
+    "19fcad5f75d055c8",
+    "19fc44a574e08325",
+    "19fc3d4fa2bd6304",
+    "19fc071b9781a991",
+    "19fa076eb25a917b",
+    "19f962eb9b2a38f9",
+    "19f9518411db997b",
+    "19f9406c97ff3670",
+    "19f88f41fb16946b",
+    "19f8750d4d5532be",
+    "19f810f599ae9ccc",
+    "19f7d9faf4778440",
+    "19f78745609dd2f6",
+    "19f7746193ee07dc",
+    "19f75011fdb61e6e",
+    "19f7282ac958d4eb",
+    "19f22dbf39b171ec",
+    "19f1f5b33c478758",
+    "19f1c2356873a90c",
+    "19f19b822cb7e8bd",
+    "19f0f39f1eb13e50",
+    "19f0e8f96cb8730c",
+    "19f0d1c0f4a5d5e5",
+    "19f0a8992476696e",
+    "19f0771a2a787113",
+    "19f02d6e58d0f044",
+    "19efe2cca24baa95",
+    "19ef0e52f69e4ad4",
+    "19eef052eaceac85",
+    "19eeb5f62f0e9896",
+    "19eea5cf0776a76e",
+    "19ee89b90de674e2",
+    "19ee4d2713ef9ab2",
+    "19ee316d9a81b6b3",
+    "19edd46368d53704",
+    "19ed660f0676f023",
+    "19ed334f66df13d4",
+    "19ed29b27616b92c",
+    "19ed1dd4f8772a19",
+    "19ec6ad4150de5b4",
+    "19ec3bead36c9204",
+    "19ec2fd5372c1fb2",
+    "19ec13f48df3c768",
+    "19ebe85bf8cf94ae",
+    "19ebdf5c2d46c894",
+    "19eb92b5bb44b764",
+    "19eb373264c0f94c",
+    "19eb2ad68d624272",
+    "19eb20592a8c2149",
+    "19eb127ca13484b2",
+    "19eacd8e1382f217",
+    "19eac0adfb5e15a8",
+    "19eaaf5b47ae00c8",
+    "19ea8dbac2dea56e",
+    "19ea2e03249bd633",
+    "19ea19028cbe67ef",
+    "19e9f1a57baddaa2",
+    "19e9d8031a621d58",
+    "19e7cf404021ff3e",
+    "19e7cd57129cb418",
+    "19e7b1ae42d2b9f4",
+    "19e76e0f7681317c",
+    "19e75cd022cc9fa6",
+    "19e75604dcc74c8c",
+    "19e6ac84f1a5c268",
+    "19e5bf2cf47cd855",
+    "19e5b5bc268151ec",
+    "19e57ef586da3075",
+    "19e56867bf1bf3d3",
+    "19df801d8d21df0a",
+    "19df42d4e7cafd86",
+    "19df33a65dcbc98b",
+    "19defc3df577a5b9",
+    "19deda84207247fe",
+    "19ded5f9f4ede101",
+    "19ded0f0d83960a1",
+    "19de45adb7920381",
+    "0fb752a4a78f293e",
+    "afdf5aec24cfaa8d",
+    "8b4819c9da408d60",
+    "56d07ddd61ca9567",
+    "1c60f7dd143bb452",
+    "12c76b568a22d023",
+    "3c771d9bebd7c8c2",
+    "831915eb2f1f5ea6",
+    "76664d71413f98c0",
+    "9b0aaa0406fd6a7a",
+    "00eb70ee2e0062df",
+    "2df5ea41c2399056",
+    "4f60a7e221cb4814",
+    "01b1d7e1c9d9ae98",
+    "31eedfa305679f45",
+    "57f38587ab9cbd60",
+    "aaac050a5a239204",
+    "48f255816075d9cd",
+    "d61097d560d874f9",
+    "1e65432eabdec12d",
+    "5c45b55922132b83",
+    "0dc80bffe6f68c93",
+    "accca8b7eac2196e",
+    "11b6e43774764f1d",
+    "34c4fc1c236fdeef",
+    "792a7b12dc770e2b",
+    "1ea920e823e40be4",
+    "df831669cac436e6",
+    "8b9a54611714383b",
+    "418d10a9ef26675d",
+    "01b04df8219251c0",
+    "30809d0d3659a712",
+    "a62cbffee262795d",
+    "d9cd03f43cb1b39d",
+    "1cdf6f1a411eb48a",
+    "93f5405dcd796fbe",
+    "6b0742a718b296ad",
+    "84226b4739994e7f",
+    "ccd10f0a48ac4119",
+    "d223e190f6e55bd4",
+    "c04ab33f024554a2",
+    "c05374ddb2472ac7",
+    "7833aafcbb1a7ad6",
+    "5e139eedb6e274f9",
+    "207c62fa53bf722b",
+    "99a617df46f80ae7",
+    "e076375be1830a64",
+    "3ffd2d583a12ccba",
+    "81b1b476ca39fe86",
+    "1bfcfa5834b42eb0",
+    "cfd187e810bcbac6",
+    "555802e433b26ac0",
+    "87774a43cecbfad3",
+    "c1072469e134d425",
+    "d8ff259b1b340a17",
+    "c73ac3b0f5bdf98f",
+    "e7f13fb6657ed50a",
+    "348bd6756a377e3e",
+    "c67c68d927ce037d",
+    "22cc3d2339beff16",
+    "b66354e25611f7f0"
+  ],
+  "recent": {
+    "b66354e25611f7f0": {
+      "title": "The council reads the Branch Clan Rank update",
+      "number": 179,
+      "date": "2027-01-01"
+    },
+    "22cc3d2339beff16": {
+      "title": "Inside the Beyond-Infinite Storm",
+      "number": 178,
+      "date": "2026-12-31"
+    },
+    "c67c68d927ce037d": {
+      "title": "The Tempering Decree and the shock to Clan Zarythion",
+      "number": 177,
+      "date": "2026-12-31"
+    },
+    "348bd6756a377e3e": {
+      "title": "No Seat Kept by Sleep · The founding of Zarythion",
+      "number": 176,
+      "date": "2026-12-31"
+    },
+    "e7f13fb6657ed50a": {
+      "title": "The decree and structural audit of the five endowments",
+      "number": 175,
+      "date": "2026-12-30"
+    },
+    "c73ac3b0f5bdf98f": {
+      "title": "The broken seal and the fifth hexabranch",
+      "number": 174,
+      "date": "2026-12-29"
+    },
+    "d8ff259b1b340a17": {
+      "title": "Five Earth Minutes in the Empire",
+      "number": 173,
+      "date": "2026-12-28"
+    },
+    "c1072469e134d425": {
+      "title": "The test of the second ascent",
+      "number": 172,
+      "date": "2026-12-27"
+    },
+    "87774a43cecbfad3": {
+      "title": "The horizon after Nilioh",
+      "number": 171,
+      "date": "2026-12-27"
+    },
+    "555802e433b26ac0": {
+      "title": "The imperial conclave and the three readings of v70",
+      "number": 170,
+      "date": "2026-12-27"
+    },
+    "cfd187e810bcbac6": {
+      "title": "The imperial conclave and retroactive enactment",
+      "number": 169,
+      "date": "2026-12-24"
+    },
+    "1bfcfa5834b42eb0": {
+      "title": "The decree against the ceiling",
+      "number": 168,
+      "date": "2026-12-23"
+    },
+    "81b1b476ca39fe86": {
+      "title": "The Varvadeil audit of Archdeity thresholds",
+      "number": 167,
+      "date": "2026-12-21"
+    },
+    "3ffd2d583a12ccba": {
+      "title": "Conceptual erasure versus categorial erasure",
+      "number": 166,
+      "date": "2026-12-20"
+    },
+    "e076375be1830a64": {
+      "title": "Rhayhara’s decree and the eternal pillar clans",
+      "number": 165,
+      "date": "2026-12-09"
+    },
+    "99a617df46f80ae7": {
+      "title": "The v65 simulation and restored Divinity Extent 1",
+      "number": 164,
+      "date": "2026-12-07"
+    },
+    "207c62fa53bf722b": {
+      "title": "Holaysa’s Gift and the Archdivine Ascension",
+      "number": 163,
+      "date": "2026-11-08"
+    },
+    "5e139eedb6e274f9": {
+      "title": "The Forge Deities and the Crucible of Adaptive Growth",
+      "number": 162,
+      "date": "2026-11-08"
+    },
+    "7833aafcbb1a7ad6": {
+      "title": "The Ultimate Simulation and the Superstabilizing Rewrite",
+      "number": 161,
+      "date": "2026-11-02"
+    },
+    "c05374ddb2472ac7": {
+      "title": "The Varvadeil Diagnostics of the New Sovereign Paradigm",
+      "number": 160,
+      "date": "2026-11-01"
+    },
+    "c04ab33f024554a2": {
+      "title": "The Ultimate Simulation and the Sovereign Rewrite",
+      "number": 159,
+      "date": "2026-10-27"
+    },
+    "d223e190f6e55bd4": {
+      "title": "Beyond Rulvi Extents",
+      "number": 158,
+      "date": "2026-10-27"
+    },
+    "ccd10f0a48ac4119": {
+      "title": "The Sovereign Decree and the Eternal Architecture of Merit",
+      "number": 157,
+      "date": "2026-10-17"
+    },
+    "84226b4739994e7f": {
+      "title": "The Eternal Doctrine of Imperial Sovereignty",
+      "number": 156,
+      "date": "2026-10-16"
+    },
+    "6b0742a718b296ad": {
+      "title": "The Implications of the v55 Conquest Doctrine",
+      "number": 155,
+      "date": "2026-10-15"
+    },
+    "93f5405dcd796fbe": {
+      "title": "Rhayhara’s decree on the Age of Conquest",
+      "number": 154,
+      "date": "2026-10-15"
+    },
+    "1cdf6f1a411eb48a": {
+      "title": "The causal rarity of blessings and the three trials",
+      "number": 153,
+      "date": "2026-10-15"
+    },
+    "d9cd03f43cb1b39d": {
+      "title": "The Awakening & The Kafai Initiation",
+      "number": 152,
+      "date": "2026-10-15"
+    },
+    "a62cbffee262795d": {
+      "title": "The Training Wheels Fall Off and the Weakest Avatars",
+      "number": 151,
+      "date": "2026-10-12"
+    },
+    "30809d0d3659a712": {
+      "title": "The Descent into the Brutal Nexus",
+      "number": 150,
+      "date": "2026-10-12"
+    },
+    "01b04df8219251c0": {
+      "title": "The Infinite Breach and The Absolute Law of Talseria",
+      "number": 149,
+      "date": "2026-10-12"
+    },
+    "418d10a9ef26675d": {
+      "title": "The Transversal Breach & The Law of Talseria",
+      "number": 148,
+      "date": "2026-10-11"
+    },
+    "8b9a54611714383b": {
+      "title": "The Vanguard’s Descent and the Abyssal Decree",
+      "number": 147,
+      "date": "2026-10-10"
+    },
+    "df831669cac436e6": {
+      "title": "The Transition to the Deep Amniverse",
+      "number": 146,
+      "date": "2026-10-09"
+    },
+    "1ea920e823e40be4": {
+      "title": "The Implications of the Amniversal Architecture",
+      "number": 145,
+      "date": "2026-10-09"
+    },
+    "792a7b12dc770e2b": {
+      "title": "The Implications of the V36 Update",
+      "number": 144,
+      "date": "2026-10-07"
+    },
+    "34c4fc1c236fdeef": {
+      "title": "The V28 Implementation and the Dawn of Outer Deities",
+      "number": 143,
+      "date": "2026-10-06"
+    },
+    "11b6e43774764f1d": {
+      "title": "The Absolute Implications of the V26 Update",
+      "number": 142,
+      "date": "2026-10-05"
+    },
+    "accca8b7eac2196e": {
+      "title": "The Ascension of the Overworlder",
+      "number": 141,
+      "date": "2026-10-03"
+    },
+    "0dc80bffe6f68c93": {
+      "title": "The Implications of the Transmodal Updates",
+      "number": 140,
+      "date": "2026-10-02"
+    },
+    "5c45b55922132b83": {
+      "title": "The Ascension of Combat Hyperpotential",
+      "number": 139,
+      "date": "2026-10-02"
+    },
+    "1e65432eabdec12d": {
+      "title": "The Implications of Transprodigyhood",
+      "number": 138,
+      "date": "2026-10-01"
+    },
+    "d61097d560d874f9": {
+      "title": "The Boundary of Realms",
+      "number": 137,
+      "date": "2026-09-19"
+    },
+    "48f255816075d9cd": {
+      "title": "The Sovereign Response",
+      "number": 136,
+      "date": "2026-09-18"
+    },
+    "aaac050a5a239204": {
+      "title": "The Sovereign V17 Rewrite",
+      "number": 135,
+      "date": "2026-09-17"
+    },
+    "57f38587ab9cbd60": {
+      "title": "The Absolute Omniscience of Rhayhara",
+      "number": 134,
+      "date": "2026-09-17"
+    },
+    "31eedfa305679f45": {
+      "title": "The Sovereign Rewrite and Divine Reflections",
+      "number": 133,
+      "date": "2026-09-16"
+    },
+    "01b1d7e1c9d9ae98": {
+      "title": "The War Against the Apostles",
+      "number": 132,
+      "date": "2026-09-15"
+    },
+    "4f60a7e221cb4814": {
+      "title": "The Sovereign Rewrite",
+      "number": 131,
+      "date": "2026-09-14"
+    },
+    "2df5ea41c2399056": {
+      "title": "Daily Life and Kafai Rankings",
+      "number": 130,
+      "date": "2026-09-13"
+    },
+    "00eb70ee2e0062df": {
+      "title": "The Physical Ascension",
+      "number": 129,
+      "date": "2026-09-12"
+    },
+    "9b0aaa0406fd6a7a": {
+      "title": "The Temporal Experience",
+      "number": 128,
+      "date": "2026-09-11"
+    },
+    "76664d71413f98c0": {
+      "title": "The Supreme Choices",
+      "number": 127,
+      "date": "2026-09-11"
+    },
+    "831915eb2f1f5ea6": {
+      "title": "Rhayhara, Dyvane and Qintara at G3",
+      "number": 126,
+      "date": "2026-09-10"
+    },
+    "3c771d9bebd7c8c2": {
+      "title": "Dyvane Redalious and Qintara Unmatara at G3",
+      "number": 125,
+      "date": "2026-09-10"
+    },
+    "12c76b568a22d023": {
+      "title": "The Source Sense Awakening",
+      "number": 124,
+      "date": "2026-09-07"
+    },
+    "1c60f7dd143bb452": {
+      "title": "Glossary of Arthitean Apex Terms",
+      "number": 123,
+      "date": "2026-09-04"
+    },
+    "56d07ddd61ca9567": {
+      "title": "The Precision Indexing Test",
+      "number": 122,
+      "date": "2026-09-04"
+    },
+    "8b4819c9da408d60": {
+      "title": "The Ultimate Evolutionary Synthesis",
+      "number": 121,
+      "date": "2026-09-04"
+    },
+    "afdf5aec24cfaa8d": {
+      "title": "The Conceptual Metagovernance Override",
+      "number": 120,
+      "date": "2026-09-04"
+    },
+    "0fb752a4a78f293e": {
+      "title": "The Psychic Navigation Test",
+      "number": 119,
+      "date": "2026-09-04"
+    }
+  }
 }

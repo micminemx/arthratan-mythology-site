@@ -145,6 +145,28 @@
       setTimeout(()=>copy.textContent='Copy link',1800);
     };
   }
+  const list=one('#filter-list');
+  if (list) {
+    const pick=one('#filter-kind'), count=one('#filter-total');
+    const clean=v=>v.normalize('NFKD').toLowerCase().replace(/['‘’\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+    const cards=all('.index-card').map(node=>({
+      node, hay:clean([...node.children].map(x=>x.textContent).join(' ')+' '+node.dataset.also)
+    }));
+    const apply=()=>{
+      const terms=clean(list.value).split(' ');
+      let visible=0;
+      for (const {node,hay} of cards) {
+        node.hidden=!!(pick.value && node.dataset.group!==pick.value) || !terms.every(t=>hay.includes(t));
+        if (!node.hidden) visible++;
+      }
+      count.textContent=visible+' of '+cards.length;
+      one('#empty-wiki').hidden=visible!==0;
+    };
+    list.addEventListener('input',apply);
+    pick.addEventListener('change',apply);
+    window.addEventListener('pageshow',apply);
+    apply();
+  }
   const search=one('#q');
   if (!search) return;
   const filter=one('#kind'), count=one('#result-count'), next=one('.more'), out=one('#records');

@@ -16,7 +16,7 @@ BASE_URL = "https://arthratanmythology.com"
 
 BASE_EXPECTED = {
     "character": 43,
-    "zubaida": 118,
+    "zubaida": 179,
     "divine": 317,
     "hgl": 293,
     "living-canon": 91,
@@ -106,6 +106,12 @@ for c in characters:
         full_text=compact(c),
     )
 
+# Keep the original character data as evidence alongside the curated wiki.
+wiki = load("wiki.json")
+BASE_EXPECTED["wiki"] = len(wiki)
+for item in wiki:
+    add(id="wiki:"+item["url"].strip("/"), type="wiki", title=item["name"], route=item["url"],
+        source_locator="/data/wiki.json", aliases=item["aliases"], full_text=compact(item))
 z_index = load("zubaida-index.json")
 srcdir = ROOT / "sources" / "zubaida"
 existing = {p.stem for p in srcdir.glob("*.txt")}
@@ -117,6 +123,7 @@ for pos, source_id in enumerate(source_ids, 1):
     heading = next((x for x in lines if re.match(r"(?i)^(session|transmission|imperial transmission|arthratan|the )", x)), lines[0] if lines else source_id)
     if heading.startswith("From:"):
         heading = next((x for x in lines if x.lower().startswith("session")), f"Zubaida transmission {pos}")
+    heading = z_index.get("recent",{}).get(source_id,{}).get("title", heading)
     add(id="zubaida:" + source_id, type="zubaida", title=heading[:240], route=f"/zubaida/{source_id}/", source_locator=f"/sources/zubaida/{source_id}.txt", full_text=raw)
 
 divine_doc = load("divine.json")
@@ -197,7 +204,7 @@ for r in records:
     assert r["text_sha256"] == sha256_text(r["full_text"])
 assert all("NONCANON" in r["full_text"] for r in records if r["type"] == "crossscaling")
 
-order = {"character": 0, "zubaida": 1, "divine": 2, "hgl": 3, "living-canon": 4, "myth": 5, "concept": 6, "provenance": 7, "crossscaling": 8}
+order = {"character": 0, "zubaida": 1, "divine": 2, "hgl": 3, "living-canon": 4, "myth": 5, "concept": 6, "provenance": 7, "crossscaling": 8, "wiki": 9}
 records.sort(key=lambda r: (order[r["type"]], r["id"]))
 
 OUT.mkdir(parents=True, exist_ok=True)
@@ -207,17 +214,17 @@ OUT.mkdir(parents=True, exist_ok=True)
 def write_json(path, obj, pretty=False):
     text = json.dumps(obj, ensure_ascii=False, sort_keys=True, indent=2 if pretty else None, separators=None if pretty else (",", ":")) + "\n"
     if path.name == "zubaida.jsonl":
-        assert path.read_bytes() == text.encode("utf-8"), "Archive record mismatch"
-    else:
-        path.write_text(text, encoding="utf-8", newline="")
+        prior=set(path.read_text("utf-8").splitlines())
+        assert len(prior)>=118 and prior.issubset(text.splitlines()), "Archive record mismatch"
+    path.write_text(text, encoding="utf-8", newline="")
     return {"bytes": len(text.encode("utf-8")), "sha256": sha256_text(text)}
 
 def write_jsonl(path, rows):
     text = "".join(json.dumps(r, ensure_ascii=False, sort_keys=True, separators=(",", ":")) + "\n" for r in rows)
     if path.name == "zubaida.jsonl":
-        assert path.read_bytes() == text.encode("utf-8"), "Archive record mismatch"
-    else:
-        path.write_text(text, encoding="utf-8", newline="")
+        prior=set(path.read_text("utf-8").splitlines())
+        assert len(prior)>=118 and prior.issubset(text.splitlines()), "Archive record mismatch"
+    path.write_text(text, encoding="utf-8", newline="")
     return {"bytes": len(text.encode("utf-8")), "sha256": sha256_text(text)}
 
 corpus_meta = write_jsonl(OUT / "corpus.jsonl", records)

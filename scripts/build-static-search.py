@@ -26,6 +26,14 @@ for shard in manifest['shards']:
     records.extend(payload['records'])
 
 records.sort(key=lambda r: (-int(r.get('rank_priority', 0)), r.get('title', '').casefold(), r.get('id', '')))
+for r in records:
+    # The historical data shards remain unchanged. Display the reading
+    # itself in search results instead of the original mail envelope.
+    if r['type']=='zubaida' and r['snippet'].startswith('From:'):
+        raw=(ROOT/r['source_path'].lstrip('/')).read_text('utf8')
+        body=raw.split('[NON-QUOTED ZUBAIDA TRANSMISSION]')[-1].strip()
+        r['snippet']=' '.join(body.split())[:200].rsplit(' ',1)[0]+'…'
+        assert '@' not in r['snippet']
 counts = Counter(r['type'] for r in records)
 assert len(records) == manifest['meta']['records']
 assert len({r['id'] for r in records}) == len(records)

@@ -1,0 +1,303 @@
+"""Build the character and clan wiki and the dated transmission reader.
+
+Run after build_codex and before the three index builders. Everything needed
+for the build is in this checkout. There is no email access or network I/O.
+The original archive pages and plaintext files are never rewritten here.
+"""
+from collections import defaultdict,Counter
+from datetime import date
+from html import escape as e,unescape
+import re,hashlib
+from build_codex import (ROOT,read,write,emit,hero,reader_layout,reader_menu,
+                         link,heading,section_label,book_url,route)
+
+records=read('data/wiki.json')
+by_url={w['url']:w for w in records}
+assert len(records)==len(by_url)
+bases=read('scripts/wiki-bases.json')
+recent=read('data/readings.json')
+books=read('data/book-v75.json')['chapters']
+guides=read('data/canon-v75.json')['sections']
+index=read('data/zubaida-index.json')
+source_dir=ROOT/'sources/zubaida'
+sessions=read('data/zubaida-sessions.json')
+dates=sessions['codec']['dates']
+date_table={row.split('\t')[0]:dates[int(row.split('\t')[1],36)] for row in sessions['t'].splitlines()}
+first_lines={row.split('\t')[0]:int(row.split('\t')[2],36) for row in sessions['t'].splitlines()}
+places={x['id']:x for x in recent}
+sources={mid:(source_dir/(mid+'.txt')).read_text('utf8') for mid in date_table}
+assert len(sources)==index['audit']['source_bearing_transmissions']
+assert set(sources)=={p.stem for p in source_dir.glob('*.txt')}
+for mid,x in places.items():
+    assert hashlib.sha256(sources[mid].encode()).hexdigest()==x['sha256']
+for i,(mid,day) in enumerate(date_table.items(),1):
+    if mid in places:
+        assert places[mid]['number']==i and places[mid]['date']==day
+        continue
+    # Historical H1s sometimes contain the envelope. Resolve the verified
+    # body line, as in the classic reader, before generating any backlinks.
+    title=section_label(sources[mid].splitlines()[first_lines[mid]-1].strip(' *'))
+    assert '@' not in title
+    places[mid]=dict(id=mid,title=title,number=i,date=day,sessions=[])
+
+def stamp(x):
+    d=date.fromisoformat(x['date'])
+    return f'{d.day} {d:%b %Y}'
+
+def target(p):
+    i=next(i for i,c in reversed(list(enumerate(books,1))) if c['start']<=p)
+    return book_url(i)+'#p'+str(p)
+
+def label(x):
+    return x.replace('’',"'").replace('‘',"'").replace('‑','-').strip()
+
+# Only proper names. Short or generic aliases and titles (the soldier, etc.)
+# are unsafe. Longer full names take priority over embedded family names.
+names=defaultdict(set)
+for w in records:
+    u=w['url']
+    forms={w['name'],*w['aliases']}
+    if u.startswith('/clans/'):
+        forms.add(re.sub(r'^Clan | Clan$','',w['name']))
+    for s in forms:
+        if not s or len(s)<3 or s.lower().startswith(('the ','a ','an ')):continue
+        if s.lower() in {'clan','soldier','tactician','rank eater','royal','mother','father','princess','empress','vanguard','elders','creator','zubaida','chief officer','overworlder','royal line','officer','general','emperor','the empire','archer','unknown','family','empire','crown','witness','gate','shadow','lord','lady','rank','merit','leader','imperial family','training','red','ashen','rest','iron','silver','gold','fire','light','dawn','dark','north','house','fighter','teacher','heir','elder'}:continue
+        names[label(s)].add(u)
+# A high title, the medical Lord Kaelen and Kaelen Redalious have separate
+# records. The older archive also has an individual and a house called Vaeloria.
+for s in ['Kaelen','Valerius','Vaeloria','Lay','Akesi','Nay\'ruon','Sehexi']:
+    names.pop(s,None)
+names['Zubaida']={'/characters/zubaida/'}
+for s,u in [('High Lord Kaelen','/characters/high-lord-kaelen-vanguard/'),('Lady Vaelia','/characters/lady-vaelia/'),('High Commander Vaeloria','/characters/vaeloria/'),('Vaeloria Clan','/clans/vaeloria/'),('Clan Vaeloria','/clans/vaeloria/')]:
+    if u in by_url:names[s]={u}
+lookup={s:next(iter(us)) for s,us in names.items() if len(us)==1}
+for k in ('Rhayhara','Qai\'lyth','Halatayo','Dyvane','Qintara'):assert k in lookup,k
+def spell(s):
+    return re.escape(s).replace("'", "['’‘]").replace(r'\-',r'[-‑]').replace(r'\ ',r'\s+')
+pat=re.compile(r'(?<![\w-])(?:'+'|'.join(spell(n) for n in sorted(lookup,key=lambda n:(-len(n),n)))+r')(?![\w-])')
+def resolve(m):
+    return lookup[label(' '.join(m[0].split()))]
+def allowed(u,url):
+    # A first name used for a book exercise may also occur in dated rosters.
+    # Only link that exercise in the book, its guides and the relevant examples.
+    if url=='/zubaida/d8ff259b1b340a17/' and u in ('/characters/vaelia/','/characters/talyra/'):return True
+    if url=='/zubaida/c73ac3b0f5bdf98f/' and u in ('/characters/sela/','/characters/orven/'):return True
+    if by_url[u]['group']=='Examples' and not (url.startswith(('/book/','/canon/')) or
+            by_url.get(url,{}).get('group') in ('Characters','Examples') or
+            by_url.get(url,{}).get('kind','').startswith('Illustrative')):return False
+    if u=='/characters/zubaida/' and (url.startswith(('/book/','/canon/')) or
+        (url.startswith('/zubaida/') and url.split('/')[2] not in persona)):return False
+    return True
+persona={x['id'] for x in recent if x['number']>=176}
+stats=Counter()
+incoming=defaultdict(dict)
+def annotate(text,url,seen=None):
+    # Keep markup intact and avoid repeated links to the same destination
+    # in a single paragraph. No links inside links, headings, code or scripts.
+    hit=set() if seen is None else seen
+    def decorate(m):
+        u=resolve(m)
+        if u==url or u in hit or not allowed(u,url):return m[0]
+        hit.add(u)
+        stats[url.split('/')[1]]+=1
+        return '<a class="wiki-name" href="'+u+'">'+m[0]+'</a>'
+    return pat.sub(decorate,text)
+def linked_body(body,url):
+    # The only accepted input is the site's generated HTML. Preserve anchors
+    # to primary sources, numbered Word paragraphs and original type styling.
+    body=re.sub(r'<a class="wiki-name" href="[^"]+">([^<]+)</a>',r'\1',body)
+    tokens=re.split(r'(<a\b[^>]*>.*?</a>|<(?:script|style|pre|code|h[1-6]|nav)\b[^>]*>.*?</(?:script|style|pre|code|h[1-6]|nav)>|<[^>]*>)',body,flags=re.S)
+    hit=set()
+    for i,s in enumerate(tokens):
+        if s.startswith('<'):
+            if re.match(r'<(?:p|li|td|dd|blockquote|figcaption|div|span)\b',s):hit.clear()
+            continue
+        tokens[i]=annotate(s,url,hit)
+    return ''.join(tokens)
+
+def directory(title,tag,desc,scene,url,rows,groups,nav,shortcuts):
+    options=''.join(f'<option>{e(g)}</option>' for g in groups)
+    intro=hero(tag,title,desc,scene)
+    cards=[]
+    for u,name,kind,facets,extra,description in rows:
+        cards.append(f'<a class="index-card" href="{e(u)}" data-group="{e(facets)}" data-also="{e(extra)}"><small>{e(kind)}</small><strong>{e(name)}</strong><span>{e(description)}</span></a>')
+    body=f'''<main id="content">{intro}<div class="wide room"><div class="shortcuts">{shortcuts}</div>
+<div class="wiki-find"><input type="search" id="filter-list" placeholder="Find a name or phrase" aria-label="Filter {e(title)}">
+<select id="filter-kind" aria-label="Show a collection"><option value="">All collections</option>{options}</select>
+<output aria-live="polite" id="filter-total">{len(cards)} entries</output></div>
+<div class="index-grid">{''.join(cards)}</div><p id="empty-wiki" hidden>No matches. Try a shorter name or clear the collection filter.</p></div></main>'''
+    if url=='/characters/':
+        short=[link(path,path.split('/')[2].replace('-',' ').title())
+               for path,data in bases.items() if path!=data['canonical'] or path=='/characters/high-lord-kaelen/']
+        older='<details class="mentions"><summary>Earlier character addresses</summary><div class="shortcuts">'+''.join(short)+'</div></details>'
+        body=body.replace('</div></main>',older+'</div></main>')
+    if url=='/zubaida/':
+        # Preserve the old transposed ID as a route, never as a second entry.
+        prior=link('/zubaida/19fd8d193b40dca8/','Earlier address')
+        corrected=link('/zubaida/19fd8d193b40cda8/','Corrected address')
+        note='<details class="mentions"><summary>About an earlier bookmark</summary><p>One address had two letters reversed. Both links open the same reading.</p><div class="shortcuts">'+prior+corrected+'</div></details>'
+        body=body.replace('</div></main>',note+'</div></main>')
+    emit(url,title,desc,body,nav,scene)
+
+def catalogue(clan):
+    title='Clans' if clan else 'Characters'
+    url='/'+title.lower()+'/'
+    rows=[]
+    def sortname(r):return re.sub('^Clan ','',r['name']).casefold()
+    for w in sorted(records,key=sortname):
+        if not w['url'].startswith(url):continue
+        group=w['group']
+        if clan:
+            group=('Worked examples' if re.search('example|illustrat|hypoth',w['kind'],re.I) else
+                   'Book and guides' if w['refs'] else 'Transmission accounts')
+        rows.append((w['url'],w['name'],w['kind'],group,' '.join(w['aliases']),w['lead']))
+    shortcuts=(link('/canon/branch-clans/','How branches work')+link('/canon/clan-rank/','Clan Rank')+link('/characters/','All characters →') if clan else
+               link('/characters/rhayhara/','Rhayhara')+link('/characters/qailyth/','Qai’lyth')+link('/characters/halatayo/','Halatayo')+link('/clans/','All clans →'))
+    directory(title,'Houses & branches' if clan else 'People of the Empire',
+              'Trace the houses, their leaders and the branches that answer to them.' if clan else
+              'Follow family ties, rivalries and alliances across the book and the transmissions.',
+              'throne-guardians' if clan else 'memory-empress',url,rows,sorted({r[3] for r in rows}),title,shortcuts)
+
+def archive():
+    rows=[]
+    ordered=sorted(places.values(),key=lambda x:(x['date'], x['number'] if x['number']>118 else -x['number']),reverse=True)
+    for k,x in enumerate(ordered):
+        mid=x['id']
+        url='/zubaida/'+mid+'/'
+        day=stamp(x)
+        tag=f'{day}  ·  № {x["number"]}'
+        headings=x['sessions']
+        txt=sources[mid].split('[NON-QUOTED ZUBAIDA TRANSMISSION]')[-1]
+        heading_words=' '.join(h['title'] for h in headings)
+        display=' '.join(t.strip('* ') for t in txt.splitlines() if t.strip() and not t.startswith(('From:','Subject:','Message-ID:','Source:','Thread-ID:','[NON-QUOTED')))
+        preview=display
+        if headings:
+            preview=' '.join(txt.split('\n\n',1)[-1].replace('*','').split())
+        elif display.startswith(x['title']):preview=display[len(x['title']):].strip()
+        if len(preview)>170:preview=preview[:165].rsplit(' ',1)[0]+'…'
+        rows.append((url,x['title'],tag,date.fromisoformat(x['date']).strftime('%B %Y'),heading_words,preview))
+        # Track links to actual mentions. Authored text stays the authority.
+        observed=set()
+        for m in pat.finditer(txt):
+            dest=resolve(m)
+            if dest not in observed and allowed(dest,url):
+                seen_head=next((h for h in reversed(headings) if h['offset']<=m.start()),None)
+                suffix='#session-'+str(seen_head['num']) if seen_head else ''
+                incoming[dest][url+suffix]=f'{day} · {x["title"]}'
+                observed.add(dest)
+        if not headings:continue
+        menu=[];pieces=[]
+        if x.get('note'):pieces.append('<p class="archive-note">'+e(x['note'])+'</p>')
+        def prose(t):
+            out=[]
+            for block in re.split(r'\n *\n+',t):
+                escaped=e(' '.join(block.split()),quote=False)
+                if not escaped:continue
+                # Plain MIME uses paired asterisks for emphasis. Preserve all
+                # characters in the adjacent plain-text edition.
+                marked=re.sub(r'(?<!\w)\*([^*\n]{1,340})\*(?!\w)',r'<strong>\1</strong>',escaped)
+                out.append('<p>'+annotate(marked,url)+'</p>')
+            return ''.join(out)
+        pieces.append(prose(txt[:headings[0]['offset']]))
+        for j,h in enumerate(headings):
+            end=headings[j+1]['offset'] if j+1<len(headings) else len(txt)
+            ident='session-'+str(h['num'])
+            menu.append((ident,f'{h["num"]} · '+section_label(h['title']) if h['title'] else f'Session {h["num"]}'))
+            # Keep the original session heading in the text only once, even
+            # when Gmail starts a paragraph on the same line as the heading.
+            chunk=txt[h['offset']:end]
+            first=prose(chunk)
+            prefix=re.match(r'^<p>(?:<strong>)?(?:Session|SESSION)\s+(?:\d+|[A-Za-z]+)\b',first)
+            if prefix:
+                first=first.replace('<p>','<p class="session-opener">',1)
+            pieces.append(f'<section class="dispatch" id="{ident}" aria-label="Session {h["num"]}">'+first+'</section>')
+        nav=link('/sources/zubaida/'+mid+'.txt','Original text')+link('/#transmission:'+mid,'Classic reader')
+        if k+1<len(ordered):nav+=link('/zubaida/'+ordered[k+1]['id']+'/','Older reading →')
+        if k>0:nav+=link('/zubaida/'+ordered[k-1]['id']+'/','Newer reading →')
+        header=hero('Zubaida  ·  '+tag,x['title'],'','archive-scholars',link('/zubaida/','← Transmissions','back'))
+        article='<div class="shortcuts">'+nav+'</div>'+''.join(pieces)+'<div class="shortcuts">'+nav+'</div>'
+        emit(url,x['title'],preview,reader_layout(header,reader_menu(menu,'/zubaida/','All transmissions'),article),'Library','archive-scholars')
+    directory('Zubaida transmissions','The correspondence',f'{len(rows)} readings, newest first. Each account reflects the events and standings described on its own date.',
+              'archive-scholars','/zubaida/',rows,list(dict.fromkeys(r[3] for r in rows)),'Library',
+              link(rows[0][0],'Latest reading →')+link('/#stories','Search full texts')+link('/characters/','Characters')+link('/clans/','Clans'))
+
+def core(w):
+    u=w['url']
+    orig=bases.get(u,{}).get('body','')
+    if orig:
+        # Retain legacy sections and fragment IDs. Put reviewed prose first.
+        if w['paragraphs']:
+            orig=re.sub(r'^<p(?: class="lead")?>.*?</p>\s*','',orig,count=1,flags=re.S)
+        elif orig.startswith('<p class="lead">'):
+            orig=orig.split('</p>',1)[1]
+        elif orig.startswith('<p>'):orig=orig.split('</p>',1)[1]
+    body='<p class="wiki-lead">'+e(w['lead'],quote=False)+'</p>'
+    body+=''.join('<p>'+e(p,quote=False)+'</p>' for p in w['paragraphs'])
+    evidence=[link(target(p),'¶'+str(p)) for p in dict.fromkeys(w['refs'])]
+    external=[link(x['href'],x['title']) for x in w.get('links',[]) if x['href']!=u]
+    if evidence or external:
+        body+='<div class="proofs" id="references"><small>Sources</small>'
+        if evidence:body+='<div>Arthitean God v75 &nbsp; '+' '.join(evidence)+'</div>'
+        if external:body+='<div>'+' · '.join(external)+'</div>'
+        body+='</div>'
+    if orig:body+=orig
+    body=linked_body(body,u)
+    # Similar names are paths for exploration, never a claim of identity.
+    first=w['name'].split()[0]
+    similar=[link(i['url'],i['name']+' · '+i['kind']) for i in records
+        if i['url']!=u and i['url'].startswith('/characters/') and i['name'].split()[0]==first]
+    if similar and u.startswith('/characters/') and first not in ('Lady','Lord','Commander','High','The','Supreme'):
+        body+='<div class="proofs"><small>Similar names</small><div>'+' · '.join(similar)+'</div></div>'
+    return body
+def backlink(ws):
+    blocks=[]
+    for prefix,label_text in [('characters','Character pages'),('clans','Clan pages'),('canon','Canon guides'),('book','Book chapters'),('zubaida','Transmissions')]:
+        paths=[(p,title)for p,title in ws.items() if p.startswith('/'+prefix+'/')]
+        if not paths:continue
+        blocks.append(f'<details class="mentions"'+(' open' if len(paths)<=5 and prefix in ('characters','clans') else '')+f'><summary>{label_text} <span>{len(paths)}</span></summary><ul>'+''.join('<li>'+link(p,t)+'</li>' for p,t in paths)+'</ul></details>')
+    return '<h2 id="mentions">Pages that mention this name</h2>'+''.join(blocks) if blocks else ''
+
+def profile(w,body):
+    u=w['url']
+    clan=u.startswith('/clans/')
+    group='Clans' if clan else 'Characters'
+    scene='throne-guardians' if clan else 'memory-empress'
+    back='/'+group.lower()+'/'
+    body+=backlink(incoming[u])
+    # Build a table of contents from headings, preserving deep-link targets.
+    menu=[('overview','Overview')]
+    if 'id="references"' in body:menu.append(('references','Sources'))
+    menu.extend((ident,unescape(name)) for ident,name in re.findall(r'<h2 id="([^"]+)">([^<]+)</h2>',body))
+    header=hero(w['kind'],w['name'],'',scene,link(back,'← '+group,'back'))
+    front='<div class="wiki-text" id="overview">'+body+'</div>'
+    doc=reader_layout(header,reader_menu(menu,back,group),front)
+    emit(u,w['name'],w['lead'][:260],doc,group,scene)
+    # Historic short URLs each have the same canonical page, text and IDs.
+    for alias,item in bases.items():
+        if item['canonical']==u and alias!=u:
+            write(alias.strip('/')+'/index.html',(ROOT/u.strip('/')/'index.html').read_text('utf8'))
+
+def main():
+    for group in [True,False]:catalogue(group)
+    archive()
+    # Inline links in the book must preserve every character, including
+    # spaces inside Word runs. Avoid links in the reader controls and TOC.
+    pages=[(route(g['slug']),g['title']) for g in guides]
+    pages+=[(book_url(i),c['title']) for i,c in enumerate(books,1)]
+    for u,title in pages:
+        path=u.strip('/')+'/index.html'
+        text=(ROOT/path).read_text('utf8')
+        start,part=text.split('<article class="reading">',1)
+        article,end=part.split('</article>',1)
+        linked=linked_body(article,u)
+        for dest in set(re.findall('<a class="wiki-name" href="([^"]+)"',linked)):
+            incoming[dest][u]=title
+        write(path,start+'<article class="reading">'+linked+'</article>'+end)
+    bodies={w['url']:core(w) for w in records}
+    for u,body in bodies.items():
+        for dest in set(re.findall('<a class="wiki-name" href="([^"]+)"',body)):
+            incoming[dest][u]=by_url[u]['name']
+    for w in records:profile(w,bodies[w['url']])
+    print('Wiki pages',len(records),'transmissions',len(places),'annotated mentions',dict(stats))
+    print('Ambiguous short forms suppressed:',[k for k,v in names.items() if len(v)>1])
+if __name__=='__main__':main()

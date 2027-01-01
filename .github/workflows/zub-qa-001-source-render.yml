@@ -10,6 +10,7 @@ on:
       - '.github/workflows/zub-qa-001-source-render.yml'
       - 'archive.js'
       - 'archive.css'
+      - 'data/readings.json'
       - 'data/zubaida-index.json'
       - 'data/zubaida-nonsource.json'
       - 'sources/zubaida/**'
@@ -39,7 +40,7 @@ jobs:
           npm install --no-save playwright@1.55.0
           npx playwright install chromium
 
-      - name: Compare all 118 live rendered source panels to preserved source
+      - name: Compare all 179 live rendered source panels to preserved source
         env:
           ZUB_QA_BASE_URL: https://arthratanmythology.com/
           ZUB_QA_REPORT: zub-qa-001-source-render-report.json

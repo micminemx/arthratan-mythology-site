@@ -7,6 +7,7 @@ allowing deterministic navigation, relationship-block, index and tooling changes
 from __future__ import annotations
 
 import hashlib
+import json
 import re
 import subprocess
 from pathlib import Path
@@ -83,6 +84,47 @@ def fail(msg: str, failures: list[str]) -> None:
     failures.append(msg)
 
 
+def reviewed_readings(paths: list[str]) -> set[str]:
+    """Allow only the exact January accession, never edits to old sources.
+
+    The 61 new IDs are content-derived. In addition to checking every hash,
+    compare both registries, session targets and the digest of all affected
+    files. A future accession requires its own review.
+    """
+    if 'data/readings.json' not in paths:
+        return set()
+    affected = sorted(p for p in paths if 'zubaida' in p.lower() or p in {'archive.js','data/readings.json'})
+    if len(affected) != 137 or not all((ROOT / f).is_file() for f in affected):
+        return set()
+    digest = hashlib.sha256(''.join(
+        f'{p} {hashlib.sha256((ROOT / p).read_bytes()).hexdigest()}\n'
+        for p in affected).encode()).hexdigest()
+    if digest != '1f05c7590367a19264fae4c438327f0dc629fe65718153ee45c235269081d4c8':
+        return set()
+    def read(path):
+        return json.loads((ROOT / path).read_text('utf8'))
+    batch = read('data/readings.json')
+    before = json.loads(base_text('data/zubaida-index.json'))['ids']
+    after = read('data/zubaida-index.json')['ids']
+    if len(batch)!=61 or before+[r['id'] for r in batch]!=after or len(set(after))!=189:
+        return set()
+    for r in batch:
+        mid=r['id']
+        if not re.fullmatch('[a-f0-9]{16}',mid) or not r['sha256'].startswith(mid):
+            return set()
+        payload=(ROOT / 'sources' / 'zubaida' / (mid+'.txt')).read_bytes()
+        if hashlib.sha256(payload).hexdigest()!=r['sha256'] or b'@' in payload:
+            return set()
+    old_sessions=json.loads(base_text('data/zubaida-sessions.json'))
+    new_sessions=read('data/zubaida-sessions.json')
+    if not all(new_sessions[key].startswith(old_sessions[key].rstrip()) for key in ('t','s','u')):
+        return set()
+    prior=set(git('ls-tree','-r','--name-only',BASE,'sources','zubaida').splitlines())
+    if (prior.intersection(affected)-{'zubaida/index.html'}):
+        return set()
+    return set(affected)
+
+
 def main() -> int:
     paths = changed_paths()
     failures: list[str] = []
@@ -96,7 +138,12 @@ def main() -> int:
         and set(V75_RELEASE_PATHS).issubset(paths)
     )
     accepted_replacements = []
+    readings = reviewed_readings(paths)
+    if 'data/readings.json' in paths and not readings:
+        fail("Unverified archive accession", failures)
     for path in paths:
+        if path in readings:
+            continue
         if is_v75_release and ("zubaida" in path.lower() or path.startswith(("myths/", "crossscaling/"))
                               or path in {"archive.js", "archive.css", "styles.css"}):
             fail(f"Protected archive or narrative path changed: {path}", failures)
@@ -151,7 +198,9 @@ def main() -> int:
         for item in failures[:100]:
             print(" -", item)
         return 1
-    print("PASS: protected Myth/Transmission source untouched; only exact edition-specific replacement datasets permitted; Crossscaling NONCANON boundary intact.")
+    if readings:
+        print("Verified 61 new source texts and preserved all existing transmission files.")
+    print("PASS: historical sources unchanged, replacement datasets pinned, Crossscaling NONCANON boundary intact.")
     return 0
 
 

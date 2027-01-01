@@ -19,3 +19,31 @@ html:not(.js) .reading-tools,html:not(.js) .menu75{display:none}
 @media(max-width:960px){html:not(.js) .bar{height:auto;padding:12px 0;flex-wrap:wrap}html:not(.js) .bar nav{display:flex;position:static;width:100%;order:4;background:transparent;padding:0;gap:10px 20px;border:0}}
 .legacy .lead{font:23px/1.56 var(--serif);color:#e6dac9}.legacy .dossier dd{margin-bottom:12px}
 @media(min-width:760px){.legacy .dossier dl{display:grid;grid-template-columns:190px 1fr;padding:18px 0;border-block:1px solid var(--faint)}}
+
+/* The register, profile pages and dated readings share the book's type scale. */
+.wiki-find{display:flex;align-items:center;flex-wrap:wrap;gap:14px;margin:28px 0 32px;padding:17px 0;border-block:1px solid var(--faint)}
+.wiki-find input,.wiki-find select{font:16px var(--sans);min-width:0;width:auto;max-width:100%;padding:13px 14px;border-radius:5px;border:1px solid #504959;background:#1d1923;color:var(--ink)}
+.wiki-find input{flex:1 1 280px}.wiki-find output{font-size:15px;color:var(--muted);min-width:88px;text-align:right}
+.index-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 44px}
+.index-card{padding:24px 2px 30px;border-bottom:1px solid var(--faint);font:16px/1.5 var(--sans)}
+.index-card strong{display:block;font:27px/1.17 var(--serif);color:var(--ink);margin:10px 0 12px}
+.index-card span{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;color:var(--muted)}
+.index-card:hover{background:#eacb9908;text-decoration:none}.index-card:hover strong{color:var(--gold)}
+.wiki-name{color:#eec888;text-decoration:underline;text-decoration-color:#eec88852;text-underline-offset:.19em;text-decoration-thickness:1px}
+.wiki-name:hover{color:#fff3d7;text-decoration-color:currentColor}
+.wiki-text .wiki-lead{font:1.25em/1.54 var(--serif);color:var(--ink);margin:.55em 0 1em}
+.wiki-text .notice,.archive-note{background:#1c1922;border-left:2px solid #c39b5b;padding:17px 22px;font:16px/1.6 var(--sans);margin:30px 0}
+.wiki-text dl{display:grid;grid-template-columns:minmax(70px,1fr) minmax(0,3fr);font:16px/1.55 var(--sans);padding:12px 0}
+.wiki-text dl>*{margin:0;border-top:1px solid var(--faint);padding:12px 0}
+.wiki-text dt{color:var(--muted);padding-right:10px}.wiki-text ul,.wiki-text ol{padding-left:1.25em}
+.wiki-text .dossier-jumps{display:none}.proofs{border-block:1px solid var(--faint);padding:15px 0;margin:23px 0;font:15px/1.6 var(--sans);color:var(--muted)}
+.proofs div{margin:8px 0}.proofs a{display:inline-block;margin-right:7px}.mentions{border-bottom:1px solid var(--faint)}
+.mentions summary{cursor:pointer;padding:12px 0;color:var(--gold);font:17px var(--sans)}.mentions summary span{float:right;color:var(--muted)}
+.mentions ul{font:16px/1.6 var(--sans);margin-bottom:12px}.mentions li{margin:.45em 0}.dispatch p{white-space:normal}.reading .shortcuts{font:15px/1.6 var(--sans)}
+.banner p:empty{display:none}.side nav a{overflow-wrap:anywhere}
+@media(max-width:1000px){.index-grid{grid-template-columns:1fr 1fr;gap:0 28px}}
+@media(max-width:640px){.index-grid{grid-template-columns:1fr}.wiki-find select{flex:1 1 165px}.wiki-find output{min-width:unset}.index-card strong{font-size:25px}.index-card{padding-block:20px}.wiki-text dl{grid-template-columns:1fr}.wiki-text dt{padding-bottom:3px;color:var(--gold)}.wiki-text dd{border:0;padding:0 0 10px}}
+
+.reading p a.wiki-name{display:inline;margin:0;text-underline-offset:.17em;text-decoration-color:#eec88860}
+.reading .dispatch{margin-top:2em;border-top:1px solid var(--faint);padding-top:1.25em}
+.reading .dispatch .session-opener::first-line{color:var(--gold);font-size:1.18em}

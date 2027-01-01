@@ -298,8 +298,18 @@ for inst in culture_ontology.get("institutions", []):
         status="CANONICAL"
     )
 
-# G. Ingest Zubaida Transmissions (1 to 118)
-for t_idx in range(1, 119):
+# Wikis extend the older static registries without duplicating their pages.
+with open(os.path.join(data_dir,'wiki.json'),encoding='utf8') as f:
+    wiki=json.load(f)
+for w in wiki:
+    if w['original']:continue
+    clan=w['url'].startswith('/clans/')
+    add_entry(('clan-' if clan else 'char-')+w['slug'],w['name'],
+              'World, Clans & Warfare Institutions' if clan else 'Characters & Entities',
+              w['kind'],w['aliases'],'data/wiki.json',w['url'],w['lead'],status=w['kind'])
+with open(os.path.join(data_dir,'zubaida-index.json'),encoding='utf8') as f:
+    zindex=json.load(f)
+for t_idx in range(1,zindex['audit']['source_bearing_transmissions']+1):
     t_id = f"zub-trans-{t_idx:03d}"
     add_entry(
         entry_id=t_id,
