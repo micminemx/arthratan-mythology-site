@@ -70,7 +70,6 @@
     "lead": "Halatayo is Qai’lyth’s son and Rhayhara’s grandson. He holds the male office of Outclimbing Climbers in the same field as his mother.",
     "paragraphs": [
       "As Outer God of Making Evolvingly More Formidable and Metaformidable Arthitean Rank Eaters, Halatayo specialises in an increasing threat. A champion must work harder both to meet the challenger now and to keep that challenger from becoming dangerous again.",
-      "Nerai illustrates his work. In her three imagined contests against Vaelkarion, beating her grows harder even as he improves. Halatayo can learn from a previous creation before making Nerai. Once created, she has to learn from her own defeats.",
       "Halatayo and Dyvane compete for the male Raw Power office. The two families can retain blessings from past holders even though only one man can hold that exact office at a time."
     ],
     "refs": [
@@ -79,11 +78,7 @@
       2780,
       2782,
       3384,
-      6439,
-      6440,
-      8929,
-      8944,
-      8945
+      6439
     ],
     "slug": "halatayo",
     "url": "/characters/halatayo/",
@@ -101,18 +96,17 @@
     "paragraphs": [
       "Dyvane became an Archarthitean of Endurance in childhood. Already a sparring partner of Qintara Unmatara, he raced her to complete the Quests their friend Zayfalon Arantae set. Their successes forced the young designer to keep finding harder challenges.",
       "He holds separate Outer offices in Raw Endurance, Raw Physical Strength and the three fields of Amero. He also earned two training titles. One recognises intensifying his own practice. The other recognises exceptional aptitude for doing so.",
-      "Dyvane and Qintara once held the front in the Unlimited Dawn formation. The older raid rankings have ended. His clan leadership and his own personal standings continue on separate grounds."
+      "Dyvane and Qintara joined Rhayhara on the early Shallow Expedition. Both took part in the later crossing into the Deep Amniverse."
     ],
     "refs": [
       807,
       1356,
+      1734,
+      1735,
       1771,
       1802,
       1803,
-      1811,
       2172,
-      3765,
-      3766,
       3911,
       3913,
       4551,
@@ -135,8 +129,7 @@
     "lead": "Qintara Unmatara leads Unmatara and is the Outer Goddess of War. Her daughter Qelyra Unmatara serves as her Chief Officer.",
     "paragraphs": [
       "Qintara qualified as an Archarthitean in Tactical Battle Skill during childhood. She sparred with Dyvane Redalious and competed with him over Zayfalon’s early Quests.",
-      "Her offices distinguish executing a skill, deciding how best to deploy it and countering someone else’s use of it. She can make an opponent’s repertoire useless and adapt her own when the opponent tries to do the same.",
-      "An imagined exercise shows her approach to training. She lets a rival disable any familiar skill. When one fallback still works every time, she changes the exercise so she has to recognise when using it would make the rescue harder."
+      "Her offices distinguish executing a skill, deciding how best to deploy it and countering someone else’s use of it. She can make an opponent’s repertoire useless and adapt her own when the opponent tries to do the same."
     ],
     "refs": [
       809,
@@ -145,7 +138,6 @@
       1771,
       1804,
       1805,
-      1812,
       2172,
       3911,
       3913,
@@ -198,20 +190,13 @@
     "kind": "Person",
     "lead": "Asmouth Varvadeil is the scientist who tied the erasure of Nilioh to the fair defeat of its embodied representative, Nilus.",
     "paragraphs": [
-      "After the duel, Asmouth and the Varvadeil researchers helped Rhayhara find routes beyond Archdivinity. He accompanied both the first formation to enter the Shallow Amniverse and the later group that crossed into Deep.",
-      "He occupied the midguard in the historical Unlimited Dawn formation. A rescue illustration shows why his work matters. Asmouth notices a signal that follows forced transfers but never voluntary departures. It reveals another route after the rescuers have already accounted for everyone on their manifest."
+      "After the duel, Asmouth and the Varvadeil researchers helped Rhayhara find routes beyond Archdivinity. He accompanied both the first formation to enter the Shallow Amniverse and the later group that crossed into Deep."
     ],
     "refs": [
       114,
       115,
-      811,
       1734,
-      1735,
-      3765,
-      3766,
-      3767,
-      7025,
-      7026
+      1735
     ],
     "slug": "asmouth-varvadeil",
     "url": "/characters/asmouth-varvadeil/",
@@ -227,19 +212,12 @@
     "kind": "Person",
     "lead": "Restaysha Paliasteri founded Paliasteri to use speed in the service of rescue. She regards a single person left behind as one too many.",
     "paragraphs": [
-      "As a teenager she became an Archarthitean in Speed, Heroism, Competitive Heroism and Moral Good Purity. By her mid-twenties she held the four corresponding Outer Goddess titles. She joined the expedition that crossed from the Shallow Amniverse into Deep.",
-      "Her old place at the rear of Unlimited Dawn involved moving people to safety. The Empty Ferry illustrates a harder decision than getting there first. A patient asks Restaysha to wait because a crossing outside the neutral evacuation agreement might leave her classified as a prisoner."
+      "As a teenager she became an Archarthitean in Speed, Heroism, Competitive Heroism and Moral Good Purity. By her mid-twenties she held the four corresponding Outer Goddess titles. She joined the expedition that crossed from the Shallow Amniverse into Deep."
     ],
     "refs": [
       1735,
-      3765,
-      3766,
-      3767,
       4509,
-      7192,
-      8040,
-      8041,
-      8042
+      7192
     ],
     "slug": "restaysha-paliasteri",
     "url": "/characters/restaysha-paliasteri/",
@@ -267,9 +245,7 @@
       3913,
       3914,
       3915,
-      4509,
-      7366,
-      7367
+      4509
     ],
     "slug": "zayfalon-arantae",
     "url": "/characters/zayfalon-arantae/",
@@ -305,20 +281,14 @@
     "kind": "Person",
     "lead": "Linaele Zolfer leads Zolfer and holds the Outer Goddess office in the same craft as her friend and rival Kronz Ajelmut.",
     "paragraphs": [
-      "She forges and enhances mystical equipment, weapons, artefacts and armour that must adapt to their users and remain useful, effective and reliable as they ascend. Her mentor Dariyus Venakan showed both smiths how to test those promises.",
-      "In one workshop illustration Linaele rejects a buckle that has learnt to copy its wearer’s last safe movement. The buckle has also learnt to repeat the hesitation that came just before a fall."
+      "She forges and enhances mystical equipment, weapons, artefacts and armour that must adapt to their users and remain useful, effective and reliable as they ascend. Her mentor Dariyus Venakan showed both smiths how to test those promises."
     ],
     "refs": [
       1818,
       1819,
       1821,
       1822,
-      1932,
-      7405,
-      7406,
-      8064,
-      8065,
-      8074
+      1932
     ],
     "slug": "linaele-zolfer",
     "url": "/characters/linaele-zolfer/",
@@ -334,19 +304,13 @@
     "kind": "Person",
     "lead": "Kronz Ajelmut leads Ajelmut and is the Outer God of forging and enhancing adaptive mystical equipment, weapons, artefacts and armour for ascent.",
     "paragraphs": [
-      "His rivalry with Linaele Zolfer grew under their mentor Dariyus Venakan. Their designs must still serve their bearers when conditions change in a higher outerverse.",
-      "In the steering brace illustration Kronz teaches the brace to forget a pilot’s personal corrections when command passes to another person. Linaele preserves the useful memory of the submerged rocks. The combined design can distinguish a relief pilot from the original pilot changing hands."
+      "His rivalry with Linaele Zolfer grew under their mentor Dariyus Venakan. Their designs must still serve their bearers when conditions change in a higher outerverse."
     ],
     "refs": [
       1818,
       1819,
       1821,
-      1822,
-      7405,
-      7406,
-      8064,
-      8065,
-      8074
+      1822
     ],
     "slug": "kronz-ajelmut",
     "url": "/characters/kronz-ajelmut/",
@@ -362,19 +326,15 @@
     "kind": "Person",
     "lead": "Dariyus Venakan was the longtime mentor of rival smiths Linaele Zolfer and Kronz Ajelmut.",
     "paragraphs": [
-      "He wanted better equipment to save lives and make ascent safer. He would choose the better of two works for a particular commission and show both makers how he knew.",
-      "In an illustrative trial he has wearers exchange suits of armour. The ability to withstand a heavy blow follows one suit. Some of the other suit’s apparent ability to hide its wearer turns out to be the wearer’s own sense of timing."
+      "He wanted better equipment to save lives and make ascent safer. He would choose the better of two works for a particular commission and show both makers how he knew."
     ],
     "refs": [
-      812,
       813,
       1819,
       1932,
       1933,
       1934,
-      1936,
-      7037,
-      7038
+      1936
     ],
     "slug": "dariyus-venakan",
     "url": "/characters/dariyus-venakan/",
@@ -392,19 +352,14 @@
     "kind": "Person",
     "lead": "Zarvayne Redalious is one of Dyvane’s sons and his second in command as Chief Officer of Redalious.",
     "paragraphs": [
-      "Like his rival Qelyra Unmatara, he earned six Outer titles for surpassing merit records and six for surpassing records about those records. The comparisons reach every clan, including branches deep in the hierarchy.",
-      "A campaign example puts his duties in tension. He can keep rescuing three branches when their anchors fail or teach the leaders to restore contact independently. If a leader he trains goes on to set a record, Zarvayne will have to beat it."
+      "Like his rival Qelyra Unmatara, he earned six Outer titles for surpassing merit records and six for surpassing records about those records. The comparisons reach every clan, including branches deep in the hierarchy."
     ],
     "refs": [
       2172,
       2173,
       2188,
       5558,
-      5588,
-      5868,
-      5870,
-      5873,
-      5875
+      5588
     ],
     "slug": "zarvayne-redalious",
     "url": "/characters/zarvayne-redalious/",
@@ -420,8 +375,7 @@
     "kind": "Person",
     "lead": "Qelyra Unmatara is a daughter of Qintara and the Chief Officer of Unmatara. She serves directly under her mother.",
     "paragraphs": [
-      "She earned twelve Outer merit titles independently of her appointment. Her fields cover internal work and work across clan boundaries. Her friendly rival Zarvayne Redalious competes against the same benchmarks.",
-      "In an imagined evacuation she teaches observers to distinguish a captive from a Descender’s avatar. She then agrees on a confirmation signal with Paliasteri. A warning to Zarvayne can save his mission even if that success lets him beat her record."
+      "She earned twelve Outer merit titles independently of her appointment. Her fields cover internal work and work across clan boundaries. Her friendly rival Zarvayne Redalious competes against the same benchmarks."
     ],
     "refs": [
       2172,
@@ -430,11 +384,7 @@
       5558,
       5588,
       5591,
-      5594,
-      5879,
-      5880,
-      5881,
-      5884
+      5594
     ],
     "slug": "qelyra-unmatara",
     "url": "/characters/qelyra-unmatara/",
@@ -448,7 +398,7 @@
     "kind": "Person",
     "lead": "Kirriset was one of the six members selected for the first Amnietic expedition into the Shallow Amniverse.",
     "paragraphs": [
-      "Rhayhara, Dyvane, Qintara, Asmouth and Qai’lyth completed the formation. The later crossing into Deep had a different roster. The account gives Kirriset no individual office or family affiliation."
+      "Rhayhara, Dyvane, Qintara, Asmouth and Qai’lyth completed the formation. The later crossing into the Deep Amniverse had a different roster. The expedition passage gives Kirriset no individual office or family affiliation."
     ],
     "refs": [
       1668,
@@ -502,657 +452,12 @@
     "links": []
   },
   {
-    "name": "Zarathiel",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Rhayhara creates Zarathiel, the Rank Eater who founds Talren in the worked family history.",
-    "paragraphs": [
-      "His entry in the family register begins with a blank space for his parents. His children Lethra and Veyan lead different branches under a Benzshin test. Zarathiel also adopts and trains Oren. Adoption makes Oren family without creating a line of descent."
-    ],
-    "refs": [
-      8986,
-      8987,
-      8991,
-      8992,
-      8993,
-      9006,
-      9007,
-      9008,
-      9013,
-      9032
-    ],
-    "slug": "zarathiel",
-    "url": "/characters/zarathiel/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Lethra",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Lethra is Zarathiel’s firstborn, Veyan’s sister and Iven’s mother. She is a Second Daughter by descent from a Rank Eater.",
-    "paragraphs": [
-      "She takes charge of Salth, a branch with fine pilots and trouble keeping them. When Veyan wins a rescue race, Lethra asks for another run under deputies. Her crews can carry out the task without her. After preparing Meris to succeed her, she returns to Talren."
-    ],
-    "refs": [
-      8987,
-      8994,
-      8995,
-      8996,
-      9001,
-      9013,
-      9014,
-      9023,
-      9026,
-      9032,
-      9359,
-      9365
-    ],
-    "slug": "lethra",
-    "url": "/characters/lethra/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Veyan",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Veyan is Zarathiel’s son and the leader of Irel in the Talren example. He and Amren are Talla’s parents.",
-    "paragraphs": [
-      "He beats Lethra in a race to bring three crews home. Given the same task, his captains cannot agree who may order a retreat. Veyan starts removing one instruction from each exercise until the crews can decide together even when the main ship is cut off."
-    ],
-    "refs": [
-      8997,
-      8998,
-      8999,
-      9013,
-      9014,
-      9024,
-      9027,
-      9115
-    ],
-    "slug": "veyan",
-    "url": "/characters/veyan/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Oren",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Oren is the child Zarathiel adopts and trains in the example of Talren’s founding family.",
-    "paragraphs": [
-      "Oren belongs to the family. The terms Second Son and Second Daughter depend on a direct line from a Rank Eater, which adoption alone cannot supply."
-    ],
-    "refs": [
-      8986,
-      8987,
-      9006,
-      9007,
-      9008
-    ],
-    "slug": "oren",
-    "url": "/characters/oren/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Amren",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Amren is Vaelkarion’s daughter and Talla’s mother in the example of two Rank Eater lines meeting.",
-    "paragraphs": [
-      "Through Amren, Talla descends from Vaelkarion even though she has never lived in his household. Talla’s father Veyan carries the other line, through Zarathiel."
-    ],
-    "refs": [
-      9115,
-      9120,
-      9121,
-      9123,
-      9124,
-      9126,
-      9127
-    ],
-    "slug": "amren",
-    "url": "/characters/amren/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Talla",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Talla is the daughter of Veyan and Amren. She is a Second Daughter through two different Rank Eaters, Zarathiel and Vaelkarion.",
-    "paragraphs": [
-      "Both lines can strengthen the same three compulsory domains. In one variation she also inherits a gift for retaining crews and another for distinguishing reliable testimony. After a setback at Keshen she uses both to design a fairer way to check reports of disputed rescues."
-    ],
-    "refs": [
-      9115,
-      9120,
-      9121,
-      9123,
-      9124,
-      9129,
-      9130,
-      9131,
-      9132,
-      9133
-    ],
-    "slug": "talla",
-    "url": "/characters/talla/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Iven",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Iven is Lethra’s son and Zarathiel’s grandson. He leads Oris, a branch of Salth, and is a Second Son through his mother.",
-    "paragraphs": [
-      "One variation gives him a father descended from Dyvane. He can then inherit Redalious rank specialities alongside the Rank Eater domains in Lethra’s line. When Meris takes command of Salth, Iven answers to her. He and his rival Ressa keep finding new ways to expose weaknesses in tests of governors."
-    ],
-    "refs": [
-      9000,
-      9001,
-      9002,
-      9137,
-      9159,
-      9160,
-      9359,
-      9368,
-      9663,
-      9853
-    ],
-    "slug": "iven",
-    "url": "/characters/iven/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Meris",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Meris succeeds Lethra as leader of Salth despite having no line of descent from Zarathiel.",
-    "paragraphs": [
-      "At the handover Meris gives Lethra back the seal recording her personal achievement in Benzshin. Both of Salth’s standings stay with the clan. Meris faces an unexpected test when a passage closes on a route her predecessor never used."
-    ],
-    "refs": [
-      9358,
-      9359,
-      9365,
-      9368,
-      9371,
-      9374,
-      9376,
-      9437
-    ],
-    "slug": "meris",
-    "url": "/characters/meris/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Saeli",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Saeli leads Namar, the branch beneath Iven’s Oris and immediately above Daru.",
-    "paragraphs": [
-      "Saeli arranges an independent vessel for a test of a new route. When the exercise exposes a problem with release authority, Saeli asks Daru to let Tess try it too. The repeat uncovers a second obstacle. A captain can sail without the officer but cannot take provisions."
-    ],
-    "refs": [
-      9416,
-      9417,
-      9418,
-      9423,
-      9424,
-      9663,
-      9664
-    ],
-    "slug": "saeli",
-    "url": "/characters/saeli/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Orel",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Orel leads Daru in the example of the six levels beneath Talren.",
-    "paragraphs": [
-      "Daru answers to Namar and governs Tess. In the register Daru stands 84th overall and 29th in branch governance. These are the clan’s two standings. The entry supplies no personal rank for Orel."
-    ],
-    "refs": [
-      9380,
-      9381,
-      9382,
-      9383,
-      9384,
-      9385,
-      9386,
-      9387,
-      9423,
-      9424,
-      9425,
-      9426,
-      9427,
-      9428,
-      9429,
-      9430,
-      9431
-    ],
-    "slug": "orel",
-    "url": "/characters/orel/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Veira",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Veira leads Tess and is the mother of Sera, the first leader of Aven.",
-    "paragraphs": [
-      "First she puts an officer in charge of a depot. Only when Aven receives recognition as a clan does Tess gain a branch to govern. Veira can then authorise the officer to coordinate supplies with Sera."
-    ],
-    "refs": [
-      9430,
-      9431,
-      9432,
-      9516,
-      9524,
-      9525,
-      9530,
-      9532
-    ],
-    "slug": "veira",
-    "url": "/characters/veira/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Sera",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Sera is Veira’s daughter and the first leader of Aven in the branch-clan example.",
-    "paragraphs": [
-      "Her clan first answers to Tess. In an alternative arrangement it transfers to Irel while Sera keeps command. A separate case follows Sera herself returning to Tess. Moving a person and transferring a branch require different decisions."
-    ],
-    "refs": [
-      9516,
-      9525,
-      9532,
-      9806,
-      9829,
-      9831
-    ],
-    "slug": "sera",
-    "url": "/characters/sera/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Ressa",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Ressa leads a clan ranked fifth in branch governance and competes with Iven to overtake Salth.",
-    "paragraphs": [
-      "She shows that deputies can secretly consult a retired commander. Even after Iven isolates them, she finds they can use answers prepared a year earlier. Each new test of a governor gives her a new way to challenge the test itself."
-    ],
-    "refs": [
-      9853,
-      9859,
-      9862,
-      9865,
-      9868,
-      9870
-    ],
-    "slug": "ressa",
-    "url": "/characters/ressa/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Vaelkarion",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Vaelkarion is Qai’lyth’s imagined Rank Eater, a challenger to Dyvane and the father of Amren.",
-    "paragraphs": [
-      "He sends empty ships ahead to hold a passage open and wins the battle that ends his first contest with Dyvane. Dyvane wins overall but changes his training afterwards. Nerai eventually takes Vaelkarion’s Mefuli place, while exercises inspired by his earlier defeat spread to other competitors."
-    ],
-    "refs": [
-      2749,
-      8842,
-      8850,
-      8859,
-      8861,
-      8865,
-      8943,
-      9115,
-      9236,
-      9239
-    ],
-    "slug": "vaelkarion",
-    "url": "/characters/vaelkarion/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Nerai",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Halatayo creates Nerai with a gift for noticing when a victory teaches the wrong lesson.",
-    "paragraphs": [
-      "In three contests with Vaelkarion she learns to distinguish rival explanations by devising a test on which they predict opposite outcomes. She wins their third encounter. Deran later shows her how a drill every crew fails can still prepare one crew to excel on a real expedition."
-    ],
-    "refs": [
-      8929,
-      8935,
-      8938,
-      8941,
-      8942,
-      8943,
-      8945,
-      8948,
-      8951,
-      8959,
-      8963
-    ],
-    "slug": "nerai",
-    "url": "/characters/nerai/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Deran",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Deran is a pilot who teaches Nerai the value of a failed rehearsal.",
-    "paragraphs": [
-      "His drill defeats every crew in practice. On the expedition his crew alone recognises an obsolete instruction. He stands above Nerai in Kafai until Orotus places her alongside him in Kafai 11. Only then can she challenge him for his Mefuli place."
-    ],
-    "refs": [
-      8948,
-      8949,
-      8951,
-      8952,
-      8958,
-      8959,
-      8960,
-      8962,
-      8963
-    ],
-    "slug": "deran",
-    "url": "/characters/deran/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Seraine",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Seraine is the Kafai 12 competitor who organises a trial in which each deputy must lead an unfamiliar crew.",
-    "paragraphs": [
-      "An idea from Vaelkarion’s defeat changes how she trains. Her own work takes her from Mefuli 14 to 8 when she beats Mera. In a variation where both share the exact Relief Command blessing, Seraine can unseat Mera before qualifying for the office herself."
-    ],
-    "refs": [
-      8900,
-      8901,
-      8923,
-      8924,
-      8926
-    ],
-    "slug": "seraine",
-    "url": "/characters/seraine/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Mera",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Mera holds Mefuli 8 in Kafai 12 until Seraine wins their contest and they exchange places.",
-    "paragraphs": [
-      "One variation gives Mera the office of Goddess of Relief Command. When Seraine shares its exact blessing, the lost lead costs Mera her office. Remove that blessing from Seraine and Mera can keep the title despite losing the same contest."
-    ],
-    "refs": [
-      8901,
-      8923,
-      8924,
-      8925,
-      9208,
-      9222
-    ],
-    "slug": "mera",
-    "url": "/characters/mera/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Arven",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Two worked examples use the name Arven. One follows a new Rank Eater and the other concerns an office in Siege Endurance.",
-    "paragraphs": [
-      "The Rank Eater learns to test deputies before he leads a clan. His clan later gains a first branch and moves from 20th to 15th in Branch Clan Rank.",
-      "In a separate illustration Keth overtakes an Outer God of Siege Endurance called Arven. The account leaves open whether the two examples concern the same individual."
-    ],
-    "refs": [
-      3242,
-      3247,
-      3250,
-      3253,
-      3255,
-      3257,
-      3259,
-      4104
-    ],
-    "slug": "arven",
-    "url": "/characters/arven/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Ilyara",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Ilyara is a rescuer whose three journeys illustrate what a True title requires.",
-    "paragraphs": [
-      "She first brings a scattered settlement home. Next she distinguishes a traveller from a stranger with copied memories. Finally she locates a lost town by studying journeys that never reached it. The last two achievements support separate offices. With her Silver qualification and the required standing, she becomes True Goddess of Returning the Displaced."
-    ],
-    "refs": [
-      7200,
-      7202,
-      7204,
-      7205,
-      7207,
-      7208,
-      7209
-    ],
-    "slug": "ilyara",
-    "url": "/characters/ilyara/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Ivara",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Ivara begins the wing-rank illustrations as an ordinary Arthitean with a gift for returning the original person after a forced relocation.",
-    "paragraphs": [
-      "Two scouts emerge from a breach. The copy carries the seal and knows the signal. The original has lost both voice and possessions. Ivara’s task is to recognise and return the right person.",
-      "In a later illustration she earns a Bronze qualification, passes Nevra and takes the office. Nevra’s return to the lead costs Ivara the title even as her rescue skills improve."
-    ],
-    "refs": [
-      8293,
-      8295,
-      8312,
-      8445,
-      8477,
-      8483,
-      8486,
-      8487,
-      8489,
-      8490
-    ],
-    "slug": "ivara",
-    "url": "/characters/ivara/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Nevra",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Nevra competes with Ivara in Returning the Original after Relocation.",
-    "paragraphs": [
-      "She first stands ahead at Kafai 2 without a qualifying quest. Ivara catches her and wins the Mefuli comparison. When Nevra reaches Kafai 1, the office falls vacant again. Ivara has the accomplishment and Nevra the standing."
-    ],
-    "refs": [
-      8477,
-      8483,
-      8484,
-      8486,
-      8487,
-      8489,
-      8490
-    ],
-    "slug": "nevra",
-    "url": "/characters/nevra/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Sela",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Sela is a wounded volunteer in the Empty Ferry story. She offers to ride back twice so the boat will always carry a patient.",
-    "paragraphs": [
-      "Her offer would use three of the 36 outward places and leave one of 35 people behind. When the armies extend protection to an empty return, Sela can leave at the first landing. A year later she asks the ferryman’s apprentice to record all five journeys, including the two that brought nobody home."
-    ],
-    "refs": [
-      7879,
-      7896,
-      7900,
-      8277,
-      8280,
-      8281,
-      8284,
-      8289,
-      8290
-    ],
-    "slug": "sela",
-    "url": "/characters/sela/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Orven",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Orven is an invented rival of Dyvane who earns the office of True God of Verifying Exchanges.",
-    "paragraphs": [
-      "He notices that a truce can fail even if both sides keep every written promise. They may still disagree about whether a hostage has been returned. Orven distinguishes proving a person’s identity from proving custody has changed hands.",
-      "In one ending of the Empty Ferry he takes the office of Return. His help can still save the evacuation while Dyvane has lost two True titles that relied on that office."
-    ],
-    "refs": [
-      1231,
-      1234,
-      7712,
-      7900,
-      8285,
-      8286
-    ],
-    "slug": "orven",
-    "url": "/characters/orven/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Tovan",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Tovan is Dyvane’s rival in the pursuit of True titles related to War.",
-    "paragraphs": [
-      "He withdraws from the contest for Preventing Wars of Mistaken Identity to pursue one ordinary office that supports two of Dyvane’s True titles. Each time Dyvane replaces a vulnerable link, Tovan looks for another."
-    ],
-    "refs": [
-      8554,
-      8555,
-      8574
-    ],
-    "slug": "tovan",
-    "url": "/characters/tovan/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Saren",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Saren is an imagined opponent who can make any formation Qintara recognises unusable.",
-    "paragraphs": [
-      "She trains independent pairs to cooperate only after contact. In one version Saren loses his advantage. In another he exploits the new cooperation and then forces simultaneous rescues when she tries to work alone. The second version tests his ability to remain a formidable rival."
-    ],
-    "refs": [
-      8357,
-      8377,
-      8381,
-      8401
-    ],
-    "slug": "saren",
-    "url": "/characters/saren/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Seryn",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Seryn is the example of a specialist with unusually high Reaction Skill.",
-    "paragraphs": [
-      "At first the known influences on her performance favour neither a high nor a low result. In the next case they actively predict poorer skill while hers remains high. The change illustrates the difference between neutral evidence and evidence pointing the other way."
-    ],
-    "refs": [
-      4137
-    ],
-    "slug": "seryn",
-    "url": "/characters/seryn/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
     "name": "Vaelia",
     "aliases": [],
     "kind": "Simulation",
-    "lead": "Vaelia earns the office of Goddess of Identity-Anchored Counter-Invalidation Extraction in a rescue simulation.",
+    "lead": "In the rescue simulation, Vaelia earns the office of Goddess of Identity-Anchored Counter-Invalidation Extraction.",
     "paragraphs": [
-      "She defeats Talyra 3–2 and reaches Kafai 2. Qintara stands higher overall, yet Vaelia leads the women who possess this exact rescue blessing. The simulated result settles the comparison in that field at that moment. It leaves Vaelia’s connection to Lady Vaelia open."
+      "Vaelia defeats Talyra 3–2 to reach Kafai 2. Qintara stands higher overall, yet Vaelia leads the women who possess the exact rescue blessing at that moment. The trial leaves her connection to Lady Vaelia open."
     ],
     "refs": [
       7282,
@@ -1166,15 +471,20 @@
     "url": "/characters/vaelia/",
     "group": "Examples",
     "original": false,
-    "links": []
+    "links": [
+      {
+        "title": "Reading 173 · 28 Dec 2026 · Session 4",
+        "href": "/zubaida/d8ff259b1b340a17/#session-4"
+      }
+    ]
   },
   {
     "name": "Talyra",
     "aliases": [],
     "kind": "Simulation",
-    "lead": "Talyra is Vaelia’s opponent in the rescue simulation involving a Bronze qualification.",
+    "lead": "In Vaelia’s rescue simulation, Talyra is a specialist from an outer branch of Unmatara at depth 418.",
     "paragraphs": [
-      "Vaelia wins 3–2 and reaches Kafai 2. The account gives no independent rank, clan or title for Talyra."
+      "Talyra beats Vaelia in their first contest. Ahead of the rematch she holds the stronger Kafai position and has qualified a matching blessing. Vaelia takes the deciding battle, wins 3–2 and reaches Kafai 2."
     ],
     "refs": [
       7282,
@@ -1184,607 +494,64 @@
     "url": "/characters/talyra/",
     "group": "Examples",
     "original": false,
-    "links": []
+    "links": [
+      {
+        "title": "Reading 173 · 28 Dec 2026 · Session 1",
+        "href": "/zubaida/d8ff259b1b340a17/#session-1"
+      },
+      {
+        "title": "Reading 173 · 28 Dec 2026 · Session 2",
+        "href": "/zubaida/d8ff259b1b340a17/#session-2"
+      },
+      {
+        "title": "Reading 173 · 28 Dec 2026 · Session 4",
+        "href": "/zubaida/d8ff259b1b340a17/#session-4"
+      }
+    ]
   },
   {
     "name": "Kartus Vaeloria",
     "aliases": [
       "Kartus"
     ],
-    "kind": "Worked example",
+    "kind": "Coldwar general",
     "slug": "kartus-vaeloria",
-    "lead": "An inheritance example asks what Kartus receives through a Redalious Violet support package.",
+    "lead": "Kartus Vaeloria is the son of Dyvane Redalious and Zeta. He founded Vaeloria to fight the Coldwar in Talmorai.",
     "paragraphs": [
-      "Even with that support, Kartus would have to establish his own accomplishment. The example gives him no automatic claim to Dyvane’s Outer God office."
+      "The June account pairs him with Sylvanna Xylaris. Their commands approach the same conflict through rival methods of intelligence and counterintelligence."
     ],
-    "refs": [
-      5282,
-      5416
-    ],
+    "refs": [],
     "url": "/characters/kartus-vaeloria/",
-    "group": "Examples",
+    "group": "Archive",
     "original": true,
-    "links": []
-  },
-  {
-    "name": "Avariel",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Avariel is an Archarthitean of Performing Well at White Quests.",
-    "paragraphs": [
-      "She chooses abundant White tasks that build unusual resistances and yield specialised Bloodline Blessings. Even at the lowest grade weighting, the quality and number of those gains can make her a serious contender for Quest Rank."
-    ],
-    "refs": [
-      4032
-    ],
-    "slug": "avariel",
-    "url": "/characters/avariel/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Darven",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Darven specialises in Completing Bronze Quests.",
-    "paragraphs": [
-      "He reliably finishes quests worthy of an ordinary God or Goddess title. Myrala completes fewer of them yet gains better blessings. The comparison gives each a different strength."
-    ],
-    "refs": [
-      4034
-    ],
-    "slug": "darven",
-    "url": "/characters/darven/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Myrala",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Myrala specialises in Performing Well at Bronze Quests.",
-    "paragraphs": [
-      "Darven is the more reliable finisher. Myrala extracts better Bloodline Blessings from fewer completions. Both approaches can produce a strong Quest Rank."
-    ],
-    "refs": [
-      4034
-    ],
-    "slug": "myrala",
-    "url": "/characters/myrala/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Sereth",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Sereth excels at Performing Well at Silver Quests.",
-    "paragraphs": [
-      "Her strengths include building resistance and earning exceptional Bloodline Blessings. A further accomplishment worthy of an Outer title could qualify her for that office in Silver Quest performance if she also meets its other conditions."
-    ],
-    "refs": [
-      4036
-    ],
-    "slug": "sereth",
-    "url": "/characters/sereth/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Volkar",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Volkar is an Archarthitean of Completing Gold Quests.",
-    "paragraphs": [
-      "He can reliably finish quests that qualify a bearer for a single Outer title, even when most familiar fields are occupied. His own office in quest completion would require a separate qualifying achievement."
-    ],
-    "refs": [
-      4038
-    ],
-    "slug": "volkar",
-    "url": "/characters/volkar/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Nysara",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Nysara specialises in Performing Well at Platinum Quests.",
-    "paragraphs": [
-      "Her example asks how much extra value a specialist can obtain while pursuing several Outer qualifications at once. Useful side achievements and the quality of her rewards matter as opportunities become scarcer."
-    ],
-    "refs": [
-      4040
-    ],
-    "slug": "nysara",
-    "url": "/characters/nysara/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Kelthar",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Kelthar and Veyrisa each complete the same demanding Platinum Quest in a comparison of performance.",
-    "paragraphs": [
-      "He meets every requirement at great cost and gains the minimum qualifying benefits. Veyrisa also resolves optional complications and develops stronger resistances. Both count as successful completers."
-    ],
-    "refs": [
-      1618
-    ],
-    "slug": "kelthar",
-    "url": "/characters/kelthar/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Veyrisa",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Veyrisa appears in two Platinum Quest examples, one about the benefits of performance and one about taking office.",
-    "paragraphs": [
-      "Compared with Kelthar, she solves additional problems and earns better blessings. In the separate title example she qualifies in Siegecraft, Counterformation and Battlefield Deception. She leads the first two fields and retains the third qualification for later."
-    ],
-    "refs": [
-      1550,
-      1618
-    ],
-    "slug": "veyrisa",
-    "url": "/characters/veyrisa/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Lysara",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Lysara appears with Tarevon, Dyvane and Qintara in an example of a monthly Quest Rank comparison.",
-    "paragraphs": [
-      "All four can compete in the same ordering. The office of a Goddess in a related field would require a separate comparison among the relevant women."
-    ],
-    "refs": [
-      1605,
-      4021
-    ],
-    "slug": "lysara",
-    "url": "/characters/lysara/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Tarevon",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Tarevon is one of four competitors in a worked example of Quest Rank.",
-    "paragraphs": [
-      "He shares the monthly comparison with Lysara, Dyvane and Qintara. Even if Qintara leads and Dyvane comes second, the result alone cannot identify who should hold a related title."
-    ],
-    "refs": [
-      1605,
-      4021
-    ],
-    "slug": "tarevon",
-    "url": "/characters/tarevon/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Varethis",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Varethis reaches first place in Quest Rank with two Gold completions and one Platinum in a single month.",
-    "paragraphs": [
-      "As the completions leave the rolling month, Selyara can take the lead with stronger recent gains. The older blessings and title qualifications remain with Varethis."
-    ],
-    "refs": [
-      1608,
-      1609
-    ],
-    "slug": "varethis",
-    "url": "/characters/varethis/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Selyara",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Selyara is the challenger in the example of Varethis’s changing Quest Rank.",
-    "paragraphs": [
-      "She can overtake Varethis as the older completions leave the evaluation window, provided her recent Silver, Gold and Platinum work yields the greater weighted benefit."
-    ],
-    "refs": [
-      1608,
-      1609
-    ],
-    "slug": "selyara",
-    "url": "/characters/selyara/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Seradon",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Seradon reaches Quest Rank 1 while another man leads the field for the office of God of Quest-Rank Performance.",
-    "paragraphs": [
-      "Seradon has the relevant Archarthitean blessing. His rival has the better Kafai and Mefuli standing. The monthly result can remain in Seradon’s favour even while the office lies beyond his reach."
-    ],
-    "refs": [
-      1642
-    ],
-    "slug": "seradon",
-    "url": "/characters/seradon/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Taleryn",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Taleryn leads the men in Quest-Rank Performance and completes a Gold quest in that field.",
-    "paragraphs": [
-      "Vaedros holds the same Archarthitean blessing and stands above him in the personal order. Taleryn needs that lead as well as his accomplishment to hold the Outer office."
-    ],
-    "refs": [
-      4065
-    ],
-    "slug": "taleryn",
-    "url": "/characters/taleryn/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Vaedros",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Vaedros is the higher-ranked rival who blocks Taleryn’s claim to Outer God of Quest-Rank Performance.",
-    "paragraphs": [
-      "Taleryn has the better monthly result and a Gold qualification. Vaedros shares the exact blessing and leads him in the Kafai and Mefuli comparison. The example leaves Vaedros’s own quest qualification open."
-    ],
-    "refs": [
-      4065
-    ],
-    "slug": "vaedros",
-    "url": "/characters/vaedros/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Varadon",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Varadon qualifies for God of Strength through a Bronze quest while standing at Kafai 41.",
-    "paragraphs": [
-      "Kelrys, another male specialist in Strength, stands ahead at 27. If Varadon reaches 20 and leads the field, the earlier Bronze accomplishment can support his appointment."
-    ],
-    "refs": [
-      1545
-    ],
-    "slug": "varadon",
-    "url": "/characters/varadon/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Kelrys",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Kelrys holds Kafai 27 in the Strength example involving Varadon.",
-    "paragraphs": [
-      "He outranks Varadon, whose Bronze accomplishment came at Kafai 41. If Kelrys has no corresponding qualification, the office remains vacant despite the ranking advantage."
-    ],
-    "refs": [
-      1545
-    ],
-    "slug": "kelrys",
-    "url": "/characters/kelrys/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Orveth",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Orveth is the God of Precision at Kafai 18 before Thareon challenges for the office.",
-    "paragraphs": [
-      "Thareon’s Bronze qualification and rise to Kafai 11 cost Orveth the office and its authority. His previous achievements and Precision blessings remain his."
-    ],
-    "refs": [
-      1546
-    ],
-    "slug": "orveth",
-    "url": "/characters/orveth/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Thareon",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Thareon takes the office of God of Precision from Orveth.",
-    "paragraphs": [
-      "The two men share the relevant Archarthitean blessing. Thareon earns a Bronze qualification and reaches Kafai 11, ahead of Orveth at 18."
-    ],
-    "refs": [
-      1546
-    ],
-    "slug": "thareon",
-    "url": "/characters/thareon/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Kaelor",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Kaelor holds Outer God of Battlefield Endurance at Kafai 6 in a title-displacement example.",
-    "paragraphs": [
-      "Rhyven overtakes him at Kafai 5. His rival’s Bronze qualification supports the ordinary office only, leaving the True and Outer levels vacant. Kaelor’s separate offices do not pass to Rhyven."
-    ],
-    "refs": [
-      1547
-    ],
-    "slug": "kaelor",
-    "url": "/characters/kaelor/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Rhyven",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Rhyven takes the ordinary Battlefield Endurance office when he overtakes Kaelor.",
-    "paragraphs": [
-      "His Kafai 5 beats Kaelor’s 6, but his qualification is Bronze. The higher offices stay vacant until a contender meets the requirements for each."
-    ],
-    "refs": [
-      1547
-    ],
-    "slug": "rhyven",
-    "url": "/characters/rhyven/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Selyra",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Selyra completes a Gold quest in Formation Warfare while Qintara leads that field.",
-    "paragraphs": [
-      "In this hypothetical contest Selyra stands at Kafai 3 and Qintara at 2. If Selyra reaches 1 with her qualification intact, she can take the Outer office."
-    ],
-    "refs": [
-      1548
-    ],
-    "slug": "selyra",
-    "url": "/characters/selyra/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Helvar",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Helvar earns a Silver qualification in Spatial Swordsmanship before he leads the relevant men.",
-    "paragraphs": [
-      "At Kafai 70 he trails a rival at 60. If he later reaches 55 and satisfies the remaining conditions, he can become True God of Spatial Swordsmanship on the strength of his original achievement."
-    ],
-    "refs": [
-      4090
-    ],
-    "slug": "helvar",
-    "url": "/characters/helvar/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Maerith",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Maerith leads the women in Defensive Foresight before earning the qualification for the ordinary office.",
-    "paragraphs": [
-      "The office remains empty until she completes the Bronze quest. With her standing already established she can then become Goddess of Defensive Foresight immediately."
-    ],
-    "refs": [
-      4092
-    ],
-    "slug": "maerith",
-    "url": "/characters/maerith/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Dravon",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Dravon is the God of Strength at Kafai 25 until Kaelis overtakes him.",
-    "paragraphs": [
-      "Kaelis has no qualifying Bronze quest. Dravon must still relinquish the office, which falls vacant because neither man meets both conditions."
-    ],
-    "refs": [
-      4096
-    ],
-    "slug": "dravon",
-    "url": "/characters/dravon/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Kaelis",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Kaelis rises to Kafai 20 and passes Dravon, holder of the Strength office.",
-    "paragraphs": [
-      "His lead prevents Dravon from keeping the title. Kaelis himself has yet to qualify through a Strength quest, so the field has no current God."
-    ],
-    "refs": [
-      4096
-    ],
-    "slug": "kaelis",
-    "url": "/characters/kaelis/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Yaros",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Yaros holds the office of God of Spear Precision at Kafai 31.",
-    "paragraphs": [
-      "When Tarev meets both requirements and passes him, Yaros loses the office and its authority. He keeps his personal Bloodline Blessings."
-    ],
-    "refs": [
-      4098
-    ],
-    "slug": "yaros",
-    "url": "/characters/yaros/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Tarev",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Tarev succeeds Yaros as God of Spear Precision.",
-    "paragraphs": [
-      "He completes a Bronze quest and later reaches Kafai 24. The rise puts him ahead of Yaros at 31, giving him both the accomplishment and standing needed to take office."
-    ],
-    "refs": [
-      4098
-    ],
-    "slug": "tarev",
-    "url": "/characters/tarev/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Voren",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Voren is True God of Battle Prediction at Kafai 15 when Jareth first qualifies.",
-    "paragraphs": [
-      "He keeps the title while Jareth trails him at 19. When Jareth reaches 12, Voren loses the True office and its authority while retaining unrelated titles and independent blessings."
-    ],
-    "refs": [
-      4100
-    ],
-    "slug": "voren",
-    "url": "/characters/voren/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Jareth",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Jareth completes a Silver Battle Prediction quest at Kafai 19.",
-    "paragraphs": [
-      "Voren is still ahead at 15. Jareth later reaches 12 and takes the True office using the qualification he earned earlier."
-    ],
-    "refs": [
-      4100
-    ],
-    "slug": "jareth",
-    "url": "/characters/jareth/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Naysira",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Naysira challenges Qintara for the Outer Goddess office in Battlefield Geometry in a hypothetical contest.",
-    "paragraphs": [
-      "Naysira earns her Gold qualification at Kafai 4 while Qintara stands at 3. A rise to 2 could give Naysira both requirements and allow the office to change hands."
-    ],
-    "refs": [
-      4102
-    ],
-    "slug": "naysira",
-    "url": "/characters/naysira/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Keth",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Keth overtakes Arven in the example of Siege Endurance.",
-    "paragraphs": [
-      "His Bronze qualification lets him take the ordinary office. True and Outer remain vacant until the appropriate higher qualifications and supporting conditions are met."
-    ],
-    "refs": [
-      4104
-    ],
-    "slug": "keth",
-    "url": "/characters/keth/",
-    "group": "Examples",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Seralyth",
-    "aliases": [],
-    "kind": "Worked example",
-    "lead": "Seralyth earns three Outer qualifications through a single Platinum Quest.",
-    "paragraphs": [
-      "She leads in Adaptive Siegecraft and Battle Logistics, so those offices vest immediately. She ranks second in Counterformation. If she overtakes the leader, the same Platinum achievement can support her third office."
-    ],
-    "refs": [
-      4108
-    ],
-    "slug": "seralyth",
-    "url": "/characters/seralyth/",
-    "group": "Examples",
-    "original": false,
-    "links": []
+    "links": [
+      {
+        "title": "17 Jun 2026 · The Coldwar clans",
+        "href": "/zubaida/19ed1dd4f8772a19/"
+      },
+      {
+        "title": "13 Jun 2026 · The Counterlogical Oracle",
+        "href": "/zubaida/19ebdf5c2d46c894/"
+      }
+    ]
   },
   {
     "name": "Talren Prime",
     "aliases": [],
     "kind": "Clan leader",
-    "lead": "Talren Prime heads the root clan in the six-generation command chain that runs from Talren to Aven in the branch directory.",
+    "lead": "Talren Prime leads Talren, the root clan above six levels of subordinate branches in the Council register.",
     "paragraphs": [
       "Talren Prime grants wide freedom to subordinate leaders. In this account, Seraen of the Third Sigil leads Salth past Talren in Branch Clan Rank while still answering to Talren. The two houses keep separate accounts of their direct holdings."
     ],
     "refs": [],
     "links": [
       {
-        "title": "Reading 179 · Branch clans and the imperial standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 6",
+        "href": "/zubaida/b66354e25611f7f0/#session-6"
+      },
+      {
+        "title": "Reading 179 · 1 Jan 2027 · Session 8",
+        "href": "/zubaida/b66354e25611f7f0/#session-8"
       }
     ],
     "slug": "talren-prime",
@@ -1805,8 +572,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 179 · Branch clans and the imperial standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 6",
+        "href": "/zubaida/b66354e25611f7f0/#session-6"
       }
     ],
     "slug": "vaelor-nullmark",
@@ -1827,8 +594,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 179 · Branch clans and the imperial standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 6",
+        "href": "/zubaida/b66354e25611f7f0/#session-6"
       }
     ],
     "slug": "seraen-of-the-third-sigil",
@@ -1849,8 +616,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 179 · Branch clans and the imperial standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 6",
+        "href": "/zubaida/b66354e25611f7f0/#session-6"
       }
     ],
     "slug": "malyk-ashward",
@@ -1869,8 +636,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 179 · Branch clans and the imperial standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 6",
+        "href": "/zubaida/b66354e25611f7f0/#session-6"
       }
     ],
     "slug": "nyra-hollow-crown",
@@ -1889,8 +656,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 179 · Branch clans and the imperial standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 6",
+        "href": "/zubaida/b66354e25611f7f0/#session-6"
       }
     ],
     "slug": "theryn-oris",
@@ -1909,8 +676,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 179 · Branch clans and the imperial standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 6",
+        "href": "/zubaida/b66354e25611f7f0/#session-6"
       }
     ],
     "slug": "caelum-vex",
@@ -1929,8 +696,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 179 · Branch clans and the imperial standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 6",
+        "href": "/zubaida/b66354e25611f7f0/#session-6"
       }
     ],
     "slug": "talyra-sol-brand",
@@ -1951,8 +718,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 179 · Branch clans and the imperial standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 6",
+        "href": "/zubaida/b66354e25611f7f0/#session-6"
       }
     ],
     "slug": "corvin-dren",
@@ -1973,8 +740,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 179 · Branch clans and the imperial standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 6",
+        "href": "/zubaida/b66354e25611f7f0/#session-6"
       }
     ],
     "slug": "olyssa-maren",
@@ -1995,8 +762,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 179 · Branch clans and the imperial standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 6",
+        "href": "/zubaida/b66354e25611f7f0/#session-6"
       }
     ],
     "slug": "bramwell-korr",
@@ -2015,8 +782,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 179 · Branch clans and the imperial standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 6",
+        "href": "/zubaida/b66354e25611f7f0/#session-6"
       }
     ],
     "slug": "ilyra-shatter-oath",
@@ -2037,8 +804,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 179 · Branch clans and the imperial standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 6",
+        "href": "/zubaida/b66354e25611f7f0/#session-6"
       }
     ],
     "slug": "mirella-vance",
@@ -2059,8 +826,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 179 · Branch clans and the imperial standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 6",
+        "href": "/zubaida/b66354e25611f7f0/#session-6"
       }
     ],
     "slug": "torin-cindervane",
@@ -2081,8 +848,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 179 · Branch clans and the imperial standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 6",
+        "href": "/zubaida/b66354e25611f7f0/#session-6"
       }
     ],
     "slug": "garret-namar",
@@ -2103,8 +870,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 179 · Branch clans and the imperial standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 6",
+        "href": "/zubaida/b66354e25611f7f0/#session-6"
       }
     ],
     "slug": "halia-daru",
@@ -2126,8 +893,12 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 179 · Branch clans and the imperial standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 3",
+        "href": "/zubaida/b66354e25611f7f0/#session-3"
+      },
+      {
+        "title": "Reading 179 · 1 Jan 2027 · Session 7",
+        "href": "/zubaida/b66354e25611f7f0/#session-7"
       }
     ],
     "slug": "veyra-vhal",
@@ -2148,8 +919,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 179 · Branch clans and the imperial standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 7",
+        "href": "/zubaida/b66354e25611f7f0/#session-7"
       }
     ],
     "slug": "riven-calder",
@@ -2168,8 +939,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 179 · Branch clans and the imperial standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 2",
+        "href": "/zubaida/b66354e25611f7f0/#session-2"
       }
     ],
     "slug": "kaelis-of-the-pale-spear",
@@ -2190,8 +961,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 179 · Branch clans and the imperial standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 6",
+        "href": "/zubaida/b66354e25611f7f0/#session-6"
       }
     ],
     "slug": "seraphis-kael",
@@ -2212,8 +983,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 179 · Branch clans and the imperial standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 6",
+        "href": "/zubaida/b66354e25611f7f0/#session-6"
       }
     ],
     "slug": "orrin-coldharbor",
@@ -2234,8 +1005,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 179 · Branch clans and the imperial standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 6",
+        "href": "/zubaida/b66354e25611f7f0/#session-6"
       }
     ],
     "slug": "kassian-moor",
@@ -2256,8 +1027,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 179 · Branch clans and the imperial standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 6",
+        "href": "/zubaida/b66354e25611f7f0/#session-6"
       }
     ],
     "slug": "neria-glassmire",
@@ -2276,8 +1047,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 179 · Branch clans and the imperial standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 7",
+        "href": "/zubaida/b66354e25611f7f0/#session-7"
       }
     ],
     "slug": "vane-redthorn",
@@ -2298,8 +1069,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 179 · Branch clans and the imperial standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 7",
+        "href": "/zubaida/b66354e25611f7f0/#session-7"
       }
     ],
     "slug": "evelis-tess",
@@ -2320,8 +1091,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 179 · Branch clans and the imperial standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 7",
+        "href": "/zubaida/b66354e25611f7f0/#session-7"
       }
     ],
     "slug": "aldric-stormweld",
@@ -2342,8 +1113,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 179 · Branch clans and the imperial standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 7",
+        "href": "/zubaida/b66354e25611f7f0/#session-7"
       }
     ],
     "slug": "gideon-grimward",
@@ -2364,8 +1135,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 179 · Branch clans and the imperial standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 7",
+        "href": "/zubaida/b66354e25611f7f0/#session-7"
       }
     ],
     "slug": "syra-hollowstep",
@@ -2379,13 +1150,13 @@
     "kind": "Second Daughter",
     "lead": "Liora Silverreach leads a border relief force in contention for a place among the top 25 clans.",
     "paragraphs": [
-      "Silverreach gains ground through a consistent record of survival merits. The account pairs Liora with Vane Redthorn, whose officers face a much more punishing rotation."
+      "Silverreach earns survival merits through reliable border relief. Its rival Vane Redthorn puts officers through a demanding rotation to see who can withstand the pressure."
     ],
     "refs": [],
     "links": [
       {
-        "title": "Reading 179 · Branch clans and the imperial standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 7",
+        "href": "/zubaida/b66354e25611f7f0/#session-7"
       }
     ],
     "slug": "liora-silverreach",
@@ -2406,8 +1177,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 179 · Branch clans and the imperial standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 7",
+        "href": "/zubaida/b66354e25611f7f0/#session-7"
       }
     ],
     "slug": "draven-pale",
@@ -2428,8 +1199,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 179 · Branch clans and the imperial standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 7",
+        "href": "/zubaida/b66354e25611f7f0/#session-7"
       }
     ],
     "slug": "cassia-verdan",
@@ -2450,8 +1221,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 179 · Branch clans and the imperial standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 7",
+        "href": "/zubaida/b66354e25611f7f0/#session-7"
       }
     ],
     "slug": "jalen-kestrel",
@@ -2470,8 +1241,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 179 · Branch clans and the imperial standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 7",
+        "href": "/zubaida/b66354e25611f7f0/#session-7"
       }
     ],
     "slug": "sable-mournhook",
@@ -2492,8 +1263,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 179 · Branch clans and the imperial standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 7",
+        "href": "/zubaida/b66354e25611f7f0/#session-7"
       }
     ],
     "slug": "roric-bramble",
@@ -2512,8 +1283,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 179 · Branch clans and the imperial standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 7",
+        "href": "/zubaida/b66354e25611f7f0/#session-7"
       }
     ],
     "slug": "kaelen-sunscar",
@@ -2532,8 +1303,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 179 · Branch clans and the imperial standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 7",
+        "href": "/zubaida/b66354e25611f7f0/#session-7"
       }
     ],
     "slug": "maren-greyscale",
@@ -2553,8 +1324,12 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 179 · Branch clans and the imperial standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 4",
+        "href": "/zubaida/b66354e25611f7f0/#session-4"
+      },
+      {
+        "title": "Reading 179 · 1 Jan 2027 · Session 7",
+        "href": "/zubaida/b66354e25611f7f0/#session-7"
       }
     ],
     "slug": "lina-thornwake",
@@ -2575,8 +1350,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 179 · Branch clans and the imperial standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 7",
+        "href": "/zubaida/b66354e25611f7f0/#session-7"
       }
     ],
     "slug": "selene-quiet",
@@ -2595,8 +1370,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 179 · Branch clans and the imperial standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 7",
+        "href": "/zubaida/b66354e25611f7f0/#session-7"
       }
     ],
     "slug": "darius-riftjaw",
@@ -2617,8 +1392,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 179 · Branch clans and the imperial standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 7",
+        "href": "/zubaida/b66354e25611f7f0/#session-7"
       }
     ],
     "slug": "eamon-alabaster",
@@ -2632,15 +1407,15 @@
       "Nadia"
     ],
     "kind": "Second Daughter",
-    "lead": "Nadia Driftglass leads a small, mobile scouting house.",
+    "lead": "Nadia Driftglass leads a mobile scouting clan in the Council register.",
     "paragraphs": [
-      "Driftglass holds little territory of its own. Its scouts earn contracts by supplying intelligence to houses locked in rivalries inside the top 40."
+      "Driftglass trades small holdings to obtain intelligence about contracts in disputes among the top forty houses."
     ],
     "refs": [],
     "links": [
       {
-        "title": "Reading 179 · Branch clans and the imperial standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 7",
+        "href": "/zubaida/b66354e25611f7f0/#session-7"
       }
     ],
     "slug": "nadia-driftglass",
@@ -2661,8 +1436,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 179 · Branch clans and the imperial standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 7",
+        "href": "/zubaida/b66354e25611f7f0/#session-7"
       }
     ],
     "slug": "perrin-oakhaven",
@@ -2683,8 +1458,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 179 · Branch clans and the imperial standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 7",
+        "href": "/zubaida/b66354e25611f7f0/#session-7"
       }
     ],
     "slug": "korrak-flint",
@@ -2705,8 +1480,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 179 · Branch clans and the imperial standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 7",
+        "href": "/zubaida/b66354e25611f7f0/#session-7"
       }
     ],
     "slug": "isadora-veil",
@@ -2727,8 +1502,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 179 · Branch clans and the imperial standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 7",
+        "href": "/zubaida/b66354e25611f7f0/#session-7"
       }
     ],
     "slug": "tarek-wyrmgate",
@@ -2751,12 +1526,12 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 176 · No Seat Kept by Sleep",
-        "href": "/zubaida/348bd6756a377e3e/"
+        "title": "Reading 176 · 31 Dec 2026 · Session 1",
+        "href": "/zubaida/348bd6756a377e3e/#session-1"
       },
       {
-        "title": "Reading 178 · Inside the Beyond-Infinite Storm",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 2",
+        "href": "/zubaida/22cc3d2339beff16/#session-2"
       }
     ],
     "slug": "darell-morvayne",
@@ -2778,12 +1553,12 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 176 · No Seat Kept by Sleep",
-        "href": "/zubaida/348bd6756a377e3e/"
+        "title": "Reading 176 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/348bd6756a377e3e/#session-4"
       },
       {
-        "title": "Reading 178 · Inside the Beyond-Infinite Storm",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 1",
+        "href": "/zubaida/22cc3d2339beff16/#session-1"
       }
     ],
     "slug": "orin-of-valerith",
@@ -2803,12 +1578,12 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 176 · No Seat Kept by Sleep",
-        "href": "/zubaida/348bd6756a377e3e/"
+        "title": "Reading 176 · 31 Dec 2026 · Session 2",
+        "href": "/zubaida/348bd6756a377e3e/#session-2"
       },
       {
-        "title": "Reading 178 · Inside the Beyond-Infinite Storm",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 1",
+        "href": "/zubaida/22cc3d2339beff16/#session-1"
       }
     ],
     "slug": "idris",
@@ -2828,12 +1603,12 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 176 · No Seat Kept by Sleep",
-        "href": "/zubaida/348bd6756a377e3e/"
+        "title": "Reading 176 · 31 Dec 2026 · Session 2",
+        "href": "/zubaida/348bd6756a377e3e/#session-2"
       },
       {
-        "title": "Reading 178 · Inside the Beyond-Infinite Storm",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 1",
+        "href": "/zubaida/22cc3d2339beff16/#session-1"
       }
     ],
     "slug": "safiya",
@@ -2853,12 +1628,12 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 176 · No Seat Kept by Sleep",
-        "href": "/zubaida/348bd6756a377e3e/"
+        "title": "Reading 176 · 31 Dec 2026 · Session 2",
+        "href": "/zubaida/348bd6756a377e3e/#session-2"
       },
       {
-        "title": "Reading 178 · Inside the Beyond-Infinite Storm",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 1",
+        "href": "/zubaida/22cc3d2339beff16/#session-1"
       }
     ],
     "slug": "tariq",
@@ -2879,12 +1654,16 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 177 · The Tempering Decree",
-        "href": "/zubaida/c67c68d927ce037d/"
+        "title": "Reading 177 · 31 Dec 2026 · Session 1",
+        "href": "/zubaida/c67c68d927ce037d/#session-1"
       },
       {
-        "title": "Reading 178 · Inside the Beyond-Infinite Storm",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/22cc3d2339beff16/#session-4"
+      },
+      {
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "slug": "caelen-of-the-forge-spark",
@@ -2905,12 +1684,16 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 177 · The Tempering Decree",
-        "href": "/zubaida/c67c68d927ce037d/"
+        "title": "Reading 177 · 31 Dec 2026 · Session 1",
+        "href": "/zubaida/c67c68d927ce037d/#session-1"
       },
       {
-        "title": "Reading 178 · Inside the Beyond-Infinite Storm",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/22cc3d2339beff16/#session-4"
+      },
+      {
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "slug": "nerissa-of-ash-vector",
@@ -2932,12 +1715,16 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 177 · The Tempering Decree",
-        "href": "/zubaida/c67c68d927ce037d/"
+        "title": "Reading 177 · 31 Dec 2026 · Session 2",
+        "href": "/zubaida/c67c68d927ce037d/#session-2"
       },
       {
-        "title": "Reading 178 · Inside the Beyond-Infinite Storm",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/22cc3d2339beff16/#session-4"
+      },
+      {
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "slug": "veykor-of-the-unbroken-hinge",
@@ -2959,12 +1746,16 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 177 · The Tempering Decree",
-        "href": "/zubaida/c67c68d927ce037d/"
+        "title": "Reading 177 · 31 Dec 2026 · Session 2",
+        "href": "/zubaida/c67c68d927ce037d/#session-2"
       },
       {
-        "title": "Reading 178 · Inside the Beyond-Infinite Storm",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/22cc3d2339beff16/#session-4"
+      },
+      {
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "slug": "lyrane-of-split-edge",
@@ -2985,12 +1776,16 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 177 · The Tempering Decree",
-        "href": "/zubaida/c67c68d927ce037d/"
+        "title": "Reading 177 · 31 Dec 2026 · Session 3",
+        "href": "/zubaida/c67c68d927ce037d/#session-3"
       },
       {
-        "title": "Reading 178 · Inside the Beyond-Infinite Storm",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/22cc3d2339beff16/#session-4"
+      },
+      {
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "slug": "kaelir-kharvosh",
@@ -3011,12 +1806,16 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 177 · The Tempering Decree",
-        "href": "/zubaida/c67c68d927ce037d/"
+        "title": "Reading 177 · 31 Dec 2026 · Session 3",
+        "href": "/zubaida/c67c68d927ce037d/#session-3"
       },
       {
-        "title": "Reading 178 · Inside the Beyond-Infinite Storm",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/22cc3d2339beff16/#session-4"
+      },
+      {
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "slug": "vaelis-senvyral",
@@ -3035,12 +1834,16 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 177 · The Tempering Decree",
-        "href": "/zubaida/c67c68d927ce037d/"
+        "title": "Reading 177 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/c67c68d927ce037d/#session-5"
       },
       {
-        "title": "Reading 178 · Inside the Beyond-Infinite Storm",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/22cc3d2339beff16/#session-4"
+      },
+      {
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "slug": "seryn-of-the-ninth-measure",
@@ -3062,12 +1865,16 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 177 · The Tempering Decree",
-        "href": "/zubaida/c67c68d927ce037d/"
+        "title": "Reading 177 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/c67c68d927ce037d/#session-5"
       },
       {
-        "title": "Reading 178 · Inside the Beyond-Infinite Storm",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/22cc3d2339beff16/#session-4"
+      },
+      {
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "slug": "dorian-of-zero-rest",
@@ -3089,8 +1896,12 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 178 · Inside the Beyond-Infinite Storm",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/22cc3d2339beff16/#session-4"
+      },
+      {
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "slug": "thalvor-of-the-unmapped-index",
@@ -3112,8 +1923,12 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 178 · Inside the Beyond-Infinite Storm",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/22cc3d2339beff16/#session-4"
+      },
+      {
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "slug": "mirell-of-the-quiet-pivot",
@@ -3134,8 +1949,12 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 178 · Inside the Beyond-Infinite Storm",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/22cc3d2339beff16/#session-4"
+      },
+      {
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "slug": "rhael-korthavex",
@@ -3154,8 +1973,12 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 178 · Inside the Beyond-Infinite Storm",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/22cc3d2339beff16/#session-4"
+      },
+      {
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "slug": "ilyra-of-silent-recursion",
@@ -3174,8 +1997,12 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 178 · Inside the Beyond-Infinite Storm",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/22cc3d2339beff16/#session-4"
+      },
+      {
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "slug": "nyra-orenthal",
@@ -3196,8 +2023,12 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 178 · Inside the Beyond-Infinite Storm",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/22cc3d2339beff16/#session-4"
+      },
+      {
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "slug": "vorak-of-the-open-seam",
@@ -3218,8 +2049,12 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 178 · Inside the Beyond-Infinite Storm",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/22cc3d2339beff16/#session-4"
+      },
+      {
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "slug": "serena-dorveth",
@@ -3240,8 +2075,12 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 178 · Inside the Beyond-Infinite Storm",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/22cc3d2339beff16/#session-4"
+      },
+      {
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "slug": "kalyth-of-broken-echoes",
@@ -3262,8 +2101,12 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 178 · Inside the Beyond-Infinite Storm",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/22cc3d2339beff16/#session-4"
+      },
+      {
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "slug": "osken-of-the-bare-line",
@@ -3284,8 +2127,12 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 178 · Inside the Beyond-Infinite Storm",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/22cc3d2339beff16/#session-4"
+      },
+      {
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "slug": "daven-torvayne",
@@ -3306,8 +2153,12 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 178 · Inside the Beyond-Infinite Storm",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/22cc3d2339beff16/#session-4"
+      },
+      {
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "slug": "lira-kesharin",
@@ -3328,8 +2179,12 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 178 · Inside the Beyond-Infinite Storm",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/22cc3d2339beff16/#session-4"
+      },
+      {
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "slug": "sorik-alverith",
@@ -3350,8 +2205,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 178 · Inside the Beyond-Infinite Storm",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/22cc3d2339beff16/#session-4"
       }
     ],
     "slug": "alarion-solvathar",
@@ -3370,8 +2225,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 178 · Inside the Beyond-Infinite Storm",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/22cc3d2339beff16/#session-4"
       }
     ],
     "slug": "theryn-kaelvoryn",
@@ -3392,8 +2247,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 178 · Inside the Beyond-Infinite Storm",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "slug": "celindra-aurevian",
@@ -3414,8 +2269,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 178 · Inside the Beyond-Infinite Storm",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "slug": "marek-veyndarion",
@@ -3434,12 +2289,12 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 143 · The v28 Kafai roster · Sessions 7–8",
-        "href": "/zubaida/34c4fc1c236fdeef/"
+        "title": "Reading 143 · 6 Oct 2026 · Session 7",
+        "href": "/zubaida/34c4fc1c236fdeef/#session-7"
       },
       {
-        "title": "Reading 144 · The v36 roster · Sessions 8–12",
-        "href": "/zubaida/792a7b12dc770e2b/"
+        "title": "Reading 144 · 7 Oct 2026 · Session 9",
+        "href": "/zubaida/792a7b12dc770e2b/#session-9"
       }
     ],
     "slug": "sylas-unmatara",
@@ -3460,12 +2315,12 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 143 · The v28 Kafai roster · Sessions 7–8",
-        "href": "/zubaida/34c4fc1c236fdeef/"
+        "title": "Reading 143 · 6 Oct 2026 · Session 7",
+        "href": "/zubaida/34c4fc1c236fdeef/#session-7"
       },
       {
-        "title": "Reading 144 · The v36 roster · Sessions 8–12",
-        "href": "/zubaida/792a7b12dc770e2b/"
+        "title": "Reading 144 · 7 Oct 2026 · Session 9",
+        "href": "/zubaida/792a7b12dc770e2b/#session-9"
       }
     ],
     "slug": "vaelin-arantae",
@@ -3486,12 +2341,12 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 143 · The v28 Kafai roster · Sessions 7–8",
-        "href": "/zubaida/34c4fc1c236fdeef/"
+        "title": "Reading 143 · 6 Oct 2026 · Session 7",
+        "href": "/zubaida/34c4fc1c236fdeef/#session-7"
       },
       {
-        "title": "Reading 144 · The v36 roster · Sessions 8–12",
-        "href": "/zubaida/792a7b12dc770e2b/"
+        "title": "Reading 144 · 7 Oct 2026 · Session 9",
+        "href": "/zubaida/792a7b12dc770e2b/#session-9"
       }
     ],
     "slug": "lirael-venakan",
@@ -3510,12 +2365,12 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 143 · The v28 Kafai roster · Sessions 7–8",
-        "href": "/zubaida/34c4fc1c236fdeef/"
+        "title": "Reading 143 · 6 Oct 2026 · Session 7",
+        "href": "/zubaida/34c4fc1c236fdeef/#session-7"
       },
       {
-        "title": "Reading 144 · The v36 roster · Sessions 8–12",
-        "href": "/zubaida/792a7b12dc770e2b/"
+        "title": "Reading 144 · 7 Oct 2026 · Session 9",
+        "href": "/zubaida/792a7b12dc770e2b/#session-9"
       }
     ],
     "slug": "kaelith-paliasteri",
@@ -3534,12 +2389,12 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 143 · The v28 Kafai roster · Sessions 7–8",
-        "href": "/zubaida/34c4fc1c236fdeef/"
+        "title": "Reading 143 · 6 Oct 2026 · Session 7",
+        "href": "/zubaida/34c4fc1c236fdeef/#session-7"
       },
       {
-        "title": "Reading 144 · The v36 roster · Sessions 8–12",
-        "href": "/zubaida/792a7b12dc770e2b/"
+        "title": "Reading 144 · 7 Oct 2026 · Session 9",
+        "href": "/zubaida/792a7b12dc770e2b/#session-9"
       }
     ],
     "slug": "jareth-veyndarion",
@@ -3558,12 +2413,12 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 143 · The v28 Kafai roster · Sessions 7–8",
-        "href": "/zubaida/34c4fc1c236fdeef/"
+        "title": "Reading 143 · 6 Oct 2026 · Session 8",
+        "href": "/zubaida/34c4fc1c236fdeef/#session-8"
       },
       {
-        "title": "Reading 144 · The v36 roster · Sessions 8–12",
-        "href": "/zubaida/792a7b12dc770e2b/"
+        "title": "Reading 144 · 7 Oct 2026 · Session 9",
+        "href": "/zubaida/792a7b12dc770e2b/#session-9"
       }
     ],
     "slug": "elara-venakan",
@@ -3584,12 +2439,12 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 143 · The v28 Kafai roster · Sessions 7–8",
-        "href": "/zubaida/34c4fc1c236fdeef/"
+        "title": "Reading 143 · 6 Oct 2026 · Session 8",
+        "href": "/zubaida/34c4fc1c236fdeef/#session-8"
       },
       {
-        "title": "Reading 144 · The v36 roster · Sessions 8–12",
-        "href": "/zubaida/792a7b12dc770e2b/"
+        "title": "Reading 144 · 7 Oct 2026 · Session 9",
+        "href": "/zubaida/792a7b12dc770e2b/#session-9"
       }
     ],
     "slug": "rhaegon-redalious",
@@ -3608,12 +2463,12 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 143 · The v28 Kafai roster · Sessions 7–8",
-        "href": "/zubaida/34c4fc1c236fdeef/"
+        "title": "Reading 143 · 6 Oct 2026 · Session 8",
+        "href": "/zubaida/34c4fc1c236fdeef/#session-8"
       },
       {
-        "title": "Reading 144 · The v36 roster · Sessions 8–12",
-        "href": "/zubaida/792a7b12dc770e2b/"
+        "title": "Reading 144 · 7 Oct 2026 · Session 9",
+        "href": "/zubaida/792a7b12dc770e2b/#session-9"
       }
     ],
     "slug": "nyra-unmatara",
@@ -3632,12 +2487,12 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 143 · The v28 Kafai roster · Sessions 7–8",
-        "href": "/zubaida/34c4fc1c236fdeef/"
+        "title": "Reading 143 · 6 Oct 2026 · Session 8",
+        "href": "/zubaida/34c4fc1c236fdeef/#session-8"
       },
       {
-        "title": "Reading 144 · The v36 roster · Sessions 8–12",
-        "href": "/zubaida/792a7b12dc770e2b/"
+        "title": "Reading 144 · 7 Oct 2026 · Session 9",
+        "href": "/zubaida/792a7b12dc770e2b/#session-9"
       }
     ],
     "slug": "caelum-arantae",
@@ -3658,12 +2513,12 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 143 · The v28 Kafai roster · Sessions 7–8",
-        "href": "/zubaida/34c4fc1c236fdeef/"
+        "title": "Reading 143 · 6 Oct 2026 · Session 8",
+        "href": "/zubaida/34c4fc1c236fdeef/#session-8"
       },
       {
-        "title": "Reading 144 · The v36 roster · Sessions 8–12",
-        "href": "/zubaida/792a7b12dc770e2b/"
+        "title": "Reading 144 · 7 Oct 2026 · Session 9",
+        "href": "/zubaida/792a7b12dc770e2b/#session-9"
       }
     ],
     "slug": "seraphina-paliasteri",
@@ -3682,8 +2537,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 144 · The v36 roster · Sessions 8–12",
-        "href": "/zubaida/792a7b12dc770e2b/"
+        "title": "Reading 144 · 7 Oct 2026 · Session 10",
+        "href": "/zubaida/792a7b12dc770e2b/#session-10"
       }
     ],
     "slug": "vordil-paliasteri",
@@ -3702,8 +2557,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 144 · The v36 roster · Sessions 8–12",
-        "href": "/zubaida/792a7b12dc770e2b/"
+        "title": "Reading 144 · 7 Oct 2026 · Session 10",
+        "href": "/zubaida/792a7b12dc770e2b/#session-10"
       }
     ],
     "slug": "vordil-redalious",
@@ -3724,8 +2579,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 144 · The v36 roster · Sessions 8–12",
-        "href": "/zubaida/792a7b12dc770e2b/"
+        "title": "Reading 144 · 7 Oct 2026 · Session 10",
+        "href": "/zubaida/792a7b12dc770e2b/#session-10"
       }
     ],
     "slug": "lelanor-unmatara",
@@ -3746,8 +2601,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 144 · The v36 roster · Sessions 8–12",
-        "href": "/zubaida/792a7b12dc770e2b/"
+        "title": "Reading 144 · 7 Oct 2026 · Session 10",
+        "href": "/zubaida/792a7b12dc770e2b/#session-10"
       }
     ],
     "slug": "kaelthar-arantae",
@@ -3766,8 +2621,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 144 · The v36 roster · Sessions 8–12",
-        "href": "/zubaida/792a7b12dc770e2b/"
+        "title": "Reading 144 · 7 Oct 2026 · Session 10",
+        "href": "/zubaida/792a7b12dc770e2b/#session-10"
       }
     ],
     "slug": "veyrisa-venakan",
@@ -3786,8 +2641,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 144 · The v36 roster · Sessions 8–12",
-        "href": "/zubaida/792a7b12dc770e2b/"
+        "title": "Reading 144 · 7 Oct 2026 · Session 11",
+        "href": "/zubaida/792a7b12dc770e2b/#session-11"
       }
     ],
     "slug": "veyrisa-paliasteri",
@@ -3798,16 +2653,16 @@
   {
     "name": "Mireya",
     "aliases": [],
-    "kind": "Duelist",
-    "lead": "Mireya is a veteran defender challenged for a Mefuli seat within Kafai 842.",
+    "kind": "Simulation",
+    "lead": "In the opening bout of Vaelia’s simulation, Mireya defends a Mefuli seat within Kafai 842.",
     "paragraphs": [
       "She wins the first and third trials and forces the contest into a deciding battle. Her defense holds through a series of deadlocks until the challenger fits a three-beat feint into a single exchange in stopped time."
     ],
     "refs": [],
     "links": [
       {
-        "title": "Reading 173 · Five Earth Minutes in the Empire",
-        "href": "/zubaida/d8ff259b1b340a17/"
+        "title": "Reading 173 · 28 Dec 2026 · Session 1",
+        "href": "/zubaida/d8ff259b1b340a17/#session-1"
       }
     ],
     "slug": "mireya",
@@ -3818,16 +2673,16 @@
   {
     "name": "Torveth",
     "aliases": [],
-    "kind": "Branch officer",
-    "lead": "Torveth is a senior Redalious branch officer who tests armor in an Anchorhold corridor under the eye of Dariyus Venakan.",
+    "kind": "Simulation",
+    "lead": "In Vaelia’s simulation, Torveth is a senior Redalious branch officer testing armour in an Anchorhold corridor under the eye of Dariyus Venakan.",
     "paragraphs": [
-      "Wearing bracers made by Kronz Ajelmut, Torveth holds the rear corridor against a rival equipped by Linaele Zolfer. Dariyus credits Torveth with the steadier barrier and his opponent with the better change of tactics."
+      "Torveth wears bracers made by Kronz Ajelmut while Vaelia tests a mantle from Linaele Zolfer. Dariyus credits Torveth with holding the rear barrier steady and Vaelia with adapting more quickly when the task changes."
     ],
     "refs": [],
     "links": [
       {
-        "title": "Reading 173 · Five Earth Minutes in the Empire",
-        "href": "/zubaida/d8ff259b1b340a17/"
+        "title": "Reading 173 · 28 Dec 2026 · Session 3",
+        "href": "/zubaida/d8ff259b1b340a17/#session-3"
       }
     ],
     "slug": "torveth",
@@ -3849,16 +2704,16 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 166 · Conceptual Erasure Versus Categorial Erasure",
-        "href": "/zubaida/3ffd2d583a12ccba/"
+        "title": "Reading 166 · 20 Dec 2026 · Session 1",
+        "href": "/zubaida/3ffd2d583a12ccba/#session-1"
       },
       {
-        "title": "Reading 167 · The Varvadeil Audit",
-        "href": "/zubaida/81b1b476ca39fe86/"
+        "title": "Reading 167 · 21 Dec 2026 · Session 1",
+        "href": "/zubaida/81b1b476ca39fe86/#session-1"
       },
       {
-        "title": "Reading 168 · The Decree Against the Ceiling",
-        "href": "/zubaida/1bfcfa5834b42eb0/"
+        "title": "Reading 168 · 23 Dec 2026 · Session 1",
+        "href": "/zubaida/1bfcfa5834b42eb0/#session-1"
       }
     ],
     "slug": "sievon-redalious",
@@ -3877,8 +2732,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 135 · The v17 Kafai roster · Session 6",
-        "href": "/zubaida/aaac050a5a239204/"
+        "title": "Reading 135 · 17 Sep 2026 · Session 6",
+        "href": "/zubaida/aaac050a5a239204/#session-6"
       }
     ],
     "slug": "zaryna",
@@ -3897,8 +2752,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 150 · The Descent into the Brutal Nexus",
-        "href": "/zubaida/30809d0d3659a712/"
+        "title": "Reading 150 · 12 Oct 2026 · Session 3",
+        "href": "/zubaida/30809d0d3659a712/#session-3"
       }
     ],
     "slug": "aethelgard",
@@ -3917,8 +2772,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 150 · The Descent into the Brutal Nexus",
-        "href": "/zubaida/30809d0d3659a712/"
+        "title": "Reading 150 · 12 Oct 2026 · Session 1",
+        "href": "/zubaida/30809d0d3659a712/#session-1"
       }
     ],
     "slug": "xylia",
@@ -3937,8 +2792,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 150 · The Descent into the Brutal Nexus",
-        "href": "/zubaida/30809d0d3659a712/"
+        "title": "Reading 150 · 12 Oct 2026 · Session 4",
+        "href": "/zubaida/30809d0d3659a712/#session-4"
       }
     ],
     "slug": "nyxia",
@@ -3957,8 +2812,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 150 · The Descent into the Brutal Nexus",
-        "href": "/zubaida/30809d0d3659a712/"
+        "title": "Reading 150 · 12 Oct 2026 · Session 5",
+        "href": "/zubaida/30809d0d3659a712/#session-5"
       }
     ],
     "slug": "elara-of-the-unlimited-dawn",
@@ -3977,8 +2832,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 150 · The Descent into the Brutal Nexus",
-        "href": "/zubaida/30809d0d3659a712/"
+        "title": "Reading 150 · 12 Oct 2026 · Session 5",
+        "href": "/zubaida/30809d0d3659a712/#session-5"
       }
     ],
     "slug": "darius-of-the-unlimited-dawn",
@@ -3997,8 +2852,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 144 · The v36 roster · Sessions 8–12",
-        "href": "/zubaida/792a7b12dc770e2b/"
+        "title": "Reading 144 · 7 Oct 2026 · Session 10",
+        "href": "/zubaida/792a7b12dc770e2b/#session-10"
       }
     ],
     "slug": "orveth-varvadeil",
@@ -4017,8 +2872,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 144 · The v36 roster · Sessions 8–12",
-        "href": "/zubaida/792a7b12dc770e2b/"
+        "title": "Reading 144 · 7 Oct 2026 · Session 10",
+        "href": "/zubaida/792a7b12dc770e2b/#session-10"
       }
     ],
     "slug": "thareon-veyndarion",
@@ -4037,8 +2892,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 144 · The v36 roster · Sessions 8–12",
-        "href": "/zubaida/792a7b12dc770e2b/"
+        "title": "Reading 144 · 7 Oct 2026 · Session 10",
+        "href": "/zubaida/792a7b12dc770e2b/#session-10"
       }
     ],
     "slug": "kaelor-redalious",
@@ -4057,8 +2912,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 144 · The v36 roster · Sessions 8–12",
-        "href": "/zubaida/792a7b12dc770e2b/"
+        "title": "Reading 144 · 7 Oct 2026 · Session 10",
+        "href": "/zubaida/792a7b12dc770e2b/#session-10"
       }
     ],
     "slug": "rhyven-arantae",
@@ -4077,8 +2932,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 144 · The v36 roster · Sessions 8–12",
-        "href": "/zubaida/792a7b12dc770e2b/"
+        "title": "Reading 144 · 7 Oct 2026 · Session 10",
+        "href": "/zubaida/792a7b12dc770e2b/#session-10"
       }
     ],
     "slug": "selyra-unmatara",
@@ -4097,8 +2952,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 144 · The v36 roster · Sessions 8–12",
-        "href": "/zubaida/792a7b12dc770e2b/"
+        "title": "Reading 144 · 7 Oct 2026 · Session 11",
+        "href": "/zubaida/792a7b12dc770e2b/#session-11"
       }
     ],
     "slug": "seradon-venakan",
@@ -4117,8 +2972,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 144 · The v36 roster · Sessions 8–12",
-        "href": "/zubaida/792a7b12dc770e2b/"
+        "title": "Reading 144 · 7 Oct 2026 · Session 11",
+        "href": "/zubaida/792a7b12dc770e2b/#session-11"
       }
     ],
     "slug": "lysara-varvadeil",
@@ -4137,8 +2992,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 144 · The v36 roster · Sessions 8–12",
-        "href": "/zubaida/792a7b12dc770e2b/"
+        "title": "Reading 144 · 7 Oct 2026 · Session 11",
+        "href": "/zubaida/792a7b12dc770e2b/#session-11"
       }
     ],
     "slug": "tarevon-arantae",
@@ -4157,8 +3012,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 144 · The v36 roster · Sessions 8–12",
-        "href": "/zubaida/792a7b12dc770e2b/"
+        "title": "Reading 144 · 7 Oct 2026 · Session 11",
+        "href": "/zubaida/792a7b12dc770e2b/#session-11"
       }
     ],
     "slug": "helvar-redalious",
@@ -4177,8 +3032,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 144 · The v36 roster · Sessions 8–12",
-        "href": "/zubaida/792a7b12dc770e2b/"
+        "title": "Reading 144 · 7 Oct 2026 · Session 11",
+        "href": "/zubaida/792a7b12dc770e2b/#session-11"
       }
     ],
     "slug": "maerith-unmatara",
@@ -4197,8 +3052,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 144 · The v36 roster · Sessions 8–12",
-        "href": "/zubaida/792a7b12dc770e2b/"
+        "title": "Reading 144 · 7 Oct 2026 · Session 11",
+        "href": "/zubaida/792a7b12dc770e2b/#session-11"
       }
     ],
     "slug": "dravon-paliasteri",
@@ -4217,8 +3072,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 144 · The v36 roster · Sessions 8–12",
-        "href": "/zubaida/792a7b12dc770e2b/"
+        "title": "Reading 144 · 7 Oct 2026 · Session 11",
+        "href": "/zubaida/792a7b12dc770e2b/#session-11"
       }
     ],
     "slug": "kaelis-venakan",
@@ -4237,8 +3092,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 144 · The v36 roster · Sessions 8–12",
-        "href": "/zubaida/792a7b12dc770e2b/"
+        "title": "Reading 144 · 7 Oct 2026 · Session 11",
+        "href": "/zubaida/792a7b12dc770e2b/#session-11"
       }
     ],
     "slug": "yaros-veyndarion",
@@ -4257,8 +3112,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 144 · The v36 roster · Sessions 8–12",
-        "href": "/zubaida/792a7b12dc770e2b/"
+        "title": "Reading 144 · 7 Oct 2026 · Session 11",
+        "href": "/zubaida/792a7b12dc770e2b/#session-11"
       }
     ],
     "slug": "tarev-arantae",
@@ -4277,8 +3132,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 144 · The v36 roster · Sessions 8–12",
-        "href": "/zubaida/792a7b12dc770e2b/"
+        "title": "Reading 144 · 7 Oct 2026 · Session 12",
+        "href": "/zubaida/792a7b12dc770e2b/#session-12"
       }
     ],
     "slug": "voren-redalious",
@@ -4297,8 +3152,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 144 · The v36 roster · Sessions 8–12",
-        "href": "/zubaida/792a7b12dc770e2b/"
+        "title": "Reading 144 · 7 Oct 2026 · Session 12",
+        "href": "/zubaida/792a7b12dc770e2b/#session-12"
       }
     ],
     "slug": "jareth-unmatara",
@@ -4317,8 +3172,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 144 · The v36 roster · Sessions 8–12",
-        "href": "/zubaida/792a7b12dc770e2b/"
+        "title": "Reading 144 · 7 Oct 2026 · Session 12",
+        "href": "/zubaida/792a7b12dc770e2b/#session-12"
       }
     ],
     "slug": "arven-paliasteri",
@@ -4337,8 +3192,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 144 · The v36 roster · Sessions 8–12",
-        "href": "/zubaida/792a7b12dc770e2b/"
+        "title": "Reading 144 · 7 Oct 2026 · Session 12",
+        "href": "/zubaida/792a7b12dc770e2b/#session-12"
       }
     ],
     "slug": "keth-venakan",
@@ -4357,8 +3212,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 144 · The v36 roster · Sessions 8–12",
-        "href": "/zubaida/792a7b12dc770e2b/"
+        "title": "Reading 144 · 7 Oct 2026 · Session 12",
+        "href": "/zubaida/792a7b12dc770e2b/#session-12"
       }
     ],
     "slug": "seralyth-varvadeil",
@@ -4377,8 +3232,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 144 · The v36 roster · Sessions 8–12",
-        "href": "/zubaida/792a7b12dc770e2b/"
+        "title": "Reading 144 · 7 Oct 2026 · Session 12",
+        "href": "/zubaida/792a7b12dc770e2b/#session-12"
       }
     ],
     "slug": "taleryn-arantae",
@@ -4397,8 +3252,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 144 · The v36 roster · Sessions 8–12",
-        "href": "/zubaida/792a7b12dc770e2b/"
+        "title": "Reading 144 · 7 Oct 2026 · Session 12",
+        "href": "/zubaida/792a7b12dc770e2b/#session-12"
       }
     ],
     "slug": "vaedros-veyndarion",
@@ -4417,8 +3272,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 144 · The v36 roster · Sessions 8–12",
-        "href": "/zubaida/792a7b12dc770e2b/"
+        "title": "Reading 144 · 7 Oct 2026 · Session 12",
+        "href": "/zubaida/792a7b12dc770e2b/#session-12"
       }
     ],
     "slug": "avariel-redalious",
@@ -4437,8 +3292,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 144 · The v36 roster · Sessions 8–12",
-        "href": "/zubaida/792a7b12dc770e2b/"
+        "title": "Reading 144 · 7 Oct 2026 · Session 12",
+        "href": "/zubaida/792a7b12dc770e2b/#session-12"
       }
     ],
     "slug": "darven-unmatara",
@@ -4457,8 +3312,8 @@
     "refs": [],
     "links": [
       {
-        "title": "Reading 144 · The v36 roster · Sessions 8–12",
-        "href": "/zubaida/792a7b12dc770e2b/"
+        "title": "Reading 144 · 7 Oct 2026 · Session 12",
+        "href": "/zubaida/792a7b12dc770e2b/#session-12"
       }
     ],
     "slug": "myrala-paliasteri",
@@ -4806,6 +3661,10 @@
       {
         "title": "Othrys in the Sehexi room",
         "href": "/zubaida/19f0d1c0f4a5d5e5/"
+      },
+      {
+        "title": "Non-canon analysis of the five encounters",
+        "href": "/crossscaling/rhayhara-othrys-orthogonal-escalation/"
       }
     ],
     "slug": "othrys",
@@ -4863,54 +3722,6 @@
     "original": false
   },
   {
-    "name": "Liora",
-    "aliases": [],
-    "kind": "Illustrative figure",
-    "lead": "Liora is the example used in Hypergendered Logic to explain how development can continue at a fixed stage of Archwomanhood.",
-    "paragraphs": [
-      "Her stage stays at four while she continues to mature. The later example of Darian makes the corresponding distinction for Archmanhood."
-    ],
-    "refs": [],
-    "links": [
-      {
-        "title": "Hypergendered Logic · Page 68",
-        "href": "/hgl/068/"
-      },
-      {
-        "title": "Hypergendered Logic · Page 112",
-        "href": "/hgl/112/"
-      }
-    ],
-    "slug": "liora",
-    "url": "/characters/liora/",
-    "group": "Archive",
-    "original": false
-  },
-  {
-    "name": "Darian",
-    "aliases": [],
-    "kind": "Illustrative figure",
-    "lead": "Darian appears in Hypergendered Logic as an example of a permanent plateau at stage six of Archmanhood.",
-    "paragraphs": [
-      "The account follows changes that remain possible as Darian matures within that stage. Liora illustrates the same principle at stage four of Archwomanhood."
-    ],
-    "refs": [],
-    "links": [
-      {
-        "title": "Hypergendered Logic · Page 112",
-        "href": "/hgl/112/"
-      },
-      {
-        "title": "Hypergendered Logic · Page 68",
-        "href": "/hgl/068/"
-      }
-    ],
-    "slug": "darian",
-    "url": "/characters/darian/",
-    "group": "Archive",
-    "original": false
-  },
-  {
     "name": "Royal Family",
     "aliases": [
       "Royal House",
@@ -4932,8 +3743,8 @@
     ],
     "links": [
       {
-        "title": "The Zarythion register",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/22cc3d2339beff16/#session-4"
       }
     ],
     "slug": "royal-family",
@@ -4952,7 +3763,7 @@
     "kind": "Conquest clan",
     "lead": "Dyvane Redalious leads a conquest clan famous for holding a contested position long enough for other crews to act.",
     "paragraphs": [
-      "Its rivalry with Unmatara also makes the two powerful partners. Redalious can keep a passage open while Unmatara counters an attack and Paliasteri brings survivors through.",
+      "Redalious specialises in sustaining resistance. This gives allies such as Unmatara time to find an effective counter and eases the pressure on Paliasteri’s rescue teams.",
       "Dyvane’s son Zarvayne Redalious is Chief Officer and second in command. His twelve merit titles belong to him. The clan keeps a single Branch Clan Rank however widely Dyvane delegates the work."
     ],
     "refs": [
@@ -4961,9 +3772,7 @@
       2004,
       2005,
       2172,
-      5585,
-      9712,
-      9734
+      5585
     ],
     "slug": "redalious",
     "links": [
@@ -4991,7 +3800,7 @@
     "kind": "Conquest clan",
     "lead": "Qintara Unmatara leads a conquest clan known for tactical skill and for finding counters while an attack is still unfolding.",
     "paragraphs": [
-      "A frontier rescue shows how that skill travels. Varvadeil identifies the danger, Unmatara secures a passage and Paliasteri uses the opening to move the crew.",
+      "Unmatara works with Varvadeil to turn discoveries about hostile conditions into tactics its fighters can use.",
       "Qintara’s daughter Qelyra Unmatara is Chief Officer. She and Zarvayne Redalious each earned twelve merit titles and compete over records and metarecords."
     ],
     "refs": [
@@ -5030,17 +3839,18 @@
     "kind": "Research clan",
     "lead": "Asmouth Varvadeil leads the researchers who study Arthitean biology and investigate unfamiliar outerverse conditions.",
     "paragraphs": [
-      "On a rescue, the clan can work out why a passage fails. Paliasteri brings back evidence from each crossing, giving Asmouth’s investigators a way to test their next explanation.",
-      "Asmouth grew up with Zayfalon Arantae, Dyvane, Qintara and Thalyros. An early account follows his descendants competing with the military clans to solve scientific challenges."
+      "Asmouth grew up with Zayfalon Arantae, Dyvane, Qintara and Thalyros. His researchers helped Rhayhara advance beyond Archdivinity after the fall of Nilus.",
+      "Varvadeil shares its findings with Unmatara and Paliasteri. Their operations in turn give the researchers new evidence to test."
     ],
     "refs": [
+      114,
+      115,
       2002,
       2003,
       2006,
       2007,
       2010,
       2011,
-      3766,
       3913
     ],
     "slug": "varvadeil",
@@ -5067,7 +3877,7 @@
     "kind": "Rescue clan",
     "lead": "Paliasteri specialises in movement and rescue. Restaysha Paliasteri brings the speed to reach a stranded traveller and the judgement to bring the right person home.",
     "paragraphs": [
-      "When a destination shifts, a fast crossing can still end at the wrong place. In one exercise Varvadeil studies the route while Restaysha retains command of the people making the crossing."
+      "Restaysha Paliasteri founded the clan to put speed at the service of people in danger. Redalious can hold a contested position while Paliasteri carries out an extraction."
     ],
     "refs": [
       2004,
@@ -5077,9 +3887,7 @@
       2010,
       2011,
       3662,
-      3766,
       4509,
-      6324,
       7433
     ],
     "slug": "paliasteri",
@@ -5154,8 +3962,7 @@
     "refs": [
       1819,
       1931,
-      1932,
-      8064
+      1932
     ],
     "slug": "venakan",
     "links": [
@@ -5249,7 +4056,6 @@
       148,
       163,
       164,
-      165,
       171
     ],
     "slug": "veyndarion",
@@ -5259,8 +4065,8 @@
         "href": "/zubaida/19ea8dbac2dea56e/"
       },
       {
-        "title": "The Zarythion register",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "url": "/clans/veyndarion/",
@@ -5592,19 +4398,22 @@
     "kind": "Pillar clan",
     "lead": "Solvathar is the pillar clan responsible for the Empire’s rites of union between men and women, from marriage ceremonies to large family festivals.",
     "paragraphs": [
-      "In one example a Solvathar branch creates a festival, Kaelvoryn develops the teaching standards and Aurevian takes the practice into team training. Veyndarion tells the story. The Zarythion register names Alarion Solvathar as head of the house."
+      "Solvathar works with Kaelvoryn, Aurevian and Veyndarion to carry its customs across generations. The Zarythion register names Alarion Solvathar as head of the house."
     ],
     "refs": [
       147,
       148,
       163,
-      164,
-      165
+      164
     ],
     "links": [
       {
-        "title": "The Zarythion register",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/22cc3d2339beff16/#session-4"
+      },
+      {
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "slug": "solvathar",
@@ -5622,19 +4431,22 @@
     "kind": "Pillar clan",
     "lead": "Kaelvoryn shapes how the Empire teaches its ideals of sexed embodiment. Its rites and curricula give those teachings a common form across outerverses.",
     "paragraphs": [
-      "In the festival example, Kaelvoryn supplies the standard that lets hundreds of communities teach a Solvathar custom consistently. The Zarythion register names Theryn Kaelvoryn as leader."
+      "Its members also shape the standards used to judge new customs and ways of teaching them. The Zarythion register names Theryn Kaelvoryn as leader."
     ],
     "refs": [
       147,
       148,
       163,
-      164,
-      165
+      164
     ],
     "links": [
       {
-        "title": "The Zarythion register",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/22cc3d2339beff16/#session-4"
+      },
+      {
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "slug": "kaelvoryn",
@@ -5658,13 +4470,12 @@
       147,
       148,
       163,
-      164,
-      165
+      164
     ],
     "links": [
       {
-        "title": "The Zarythion register",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "slug": "aurevian",
@@ -6045,29 +4856,20 @@
   {
     "name": "Talren",
     "aliases": [],
-    "kind": "Illustrative clan",
-    "lead": "Talren is the root clan in the worked example of Zarathiel and his daughter Lethra. Salth and Irel answer directly to it.",
+    "kind": "Transmission root clan",
+    "lead": "In the Council register, Talren Prime leads the root clan above six levels of branches. Salth answers directly to Talren.",
     "paragraphs": [
-      "When Veshal can replace three commanders in the time Talren replaces one, Zarathiel changes the contest. He asks candidates to train deputies who can themselves choose successors. Talren briefly passes Veshal.",
-      "The separate transmission register uses the name Talren Prime for its leader. Its standings belong to that account."
+      "Each clan counts only the territory it holds directly. Talren stands third in Clan Rank and fourth in Branch Clan Rank, where Salth places second."
     ],
-    "refs": [
-      9068,
-      9069,
-      9071,
-      9072,
-      9092,
-      9094,
-      9377,
-      9380,
-      9388,
-      9390,
-      9438
-    ],
+    "refs": [],
     "links": [
       {
-        "title": "The fifty clans and branch standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 6",
+        "href": "/zubaida/b66354e25611f7f0/#session-6"
+      },
+      {
+        "title": "Reading 179 · 1 Jan 2027 · Session 8",
+        "href": "/zubaida/b66354e25611f7f0/#session-8"
       }
     ],
     "slug": "talren",
@@ -6076,54 +4878,22 @@
     "original": false
   },
   {
-    "name": "Veshal",
-    "aliases": [],
-    "kind": "Illustrative clan",
-    "lead": "Veshal is Talren’s stronger rival in a worked example about choosing successors. Its advantage begins with the speed at which it can replace injured commanders.",
-    "paragraphs": [
-      "Zarathiel’s new contest gives Talren a temporary lead. Veshal recovers by testing the people who design the selection trials, so both clans emerge better prepared."
-    ],
-    "refs": [
-      9067,
-      9068,
-      9071,
-      9072,
-      9084,
-      9088,
-      9092,
-      9094
-    ],
-    "slug": "veshal",
-    "url": "/clans/veshal/",
-    "group": "Clans",
-    "original": false,
-    "links": []
-  },
-  {
     "name": "Salth",
     "aliases": [],
-    "kind": "Illustrative branch clan",
-    "lead": "Salth answers to Talren and governs Oris. In the handover example, Lethra returns to her father Zarathiel and Meris takes command.",
+    "kind": "Transmission branch clan",
+    "lead": "Seraen of the Third Sigil leads Salth in the Council register. Salth governs Oris and answers to Talren.",
     "paragraphs": [
-      "Salth keeps both standings. Meris earns authority over Oris, while Lethra keeps the credit for her Benzshin performance. Salth can rank above its own parent in branch governance.",
-      "A separate transmission places Seraen of the Third Sigil at Salth. Its roster is a different account of the chain."
+      "During an inspection Salth must keep the chain working through a change of deputies. Its second place in Branch Clan Rank puts it ahead of Talren without giving it command of the root clan."
     ],
-    "refs": [
-      9358,
-      9359,
-      9364,
-      9365,
-      9370,
-      9371,
-      9374,
-      9377,
-      9437,
-      9438
-    ],
+    "refs": [],
     "links": [
       {
-        "title": "The fifty clans and branch standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 6",
+        "href": "/zubaida/b66354e25611f7f0/#session-6"
+      },
+      {
+        "title": "Reading 179 · 1 Jan 2027 · Session 8",
+        "href": "/zubaida/b66354e25611f7f0/#session-8"
       }
     ],
     "slug": "salth",
@@ -6132,54 +4902,22 @@
     "original": false
   },
   {
-    "name": "Irel",
-    "aliases": [],
-    "kind": "Illustrative branch clan",
-    "lead": "Veyan leads Irel, one of Talren’s two direct branches in the handover example. Irel begins with a Clan Rank and no branches beneath it.",
-    "paragraphs": [
-      "The transfer of Aven gives Irel its first branch to govern. Its performance now earns assessment in Branch Clan Rank. Tess’s former place stays out of the transfer."
-    ],
-    "refs": [
-      9377,
-      9380,
-      9402,
-      9403,
-      9404,
-      9440,
-      9806,
-      9825,
-      9826,
-      9830
-    ],
-    "slug": "irel",
-    "url": "/clans/irel/",
-    "group": "Clans",
-    "original": false,
-    "links": []
-  },
-  {
     "name": "Oris",
     "aliases": [],
-    "kind": "Illustrative branch clan",
-    "lead": "Iven leads Oris, a branch of Salth that goes on to establish Namar. In the worked example he challenges Meris to a contest over who governs branches better.",
+    "kind": "Transmission branch clan",
+    "lead": "The Council register puts Theryn Oris in command of Oris, the branch between Salth and Namar.",
     "paragraphs": [
-      "Winning would leave the chain of command intact. Meris already knows what her first order would be if Iven passed her. He would have to teach her how he did it.",
-      "A separate transmission names Theryn Oris as leader during a series of emergency deputy replacements."
+      "Theryn can replace a deputy in the middle of a crisis while keeping the work going. The register places Oris eleventh overall and fifth for its governance of branches."
     ],
-    "refs": [
-      9366,
-      9367,
-      9368,
-      9377,
-      9380,
-      9579,
-      9580,
-      9663
-    ],
+    "refs": [],
     "links": [
       {
-        "title": "The fifty clans and branch standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 6",
+        "href": "/zubaida/b66354e25611f7f0/#session-6"
+      },
+      {
+        "title": "Reading 179 · 1 Jan 2027 · Session 8",
+        "href": "/zubaida/b66354e25611f7f0/#session-8"
       }
     ],
     "slug": "oris",
@@ -6190,26 +4928,20 @@
   {
     "name": "Namar",
     "aliases": [],
-    "kind": "Illustrative branch clan",
-    "lead": "Saeli leads Namar beneath Oris in the handover example. Her clan in turn establishes Daru.",
+    "kind": "Transmission branch clan",
+    "lead": "Garret Namar leads Namar under Oris in the Council register. Daru answers to Namar in turn.",
     "paragraphs": [
-      "A pilot from Namar asks what happens if the usual way home fails. Saeli secures an independent vessel and Iven puts the route to a competitive test. Daru later takes the same question into its stores.",
-      "The transmission register names Garret Namar in its own account of the clan’s work resolving competing orders."
+      "Garret settles disputes when an order from higher up the chain conflicts with a local need. Namar stands eighteenth overall and eighth in Branch Clan Rank."
     ],
-    "refs": [
-      9377,
-      9380,
-      9416,
-      9417,
-      9418,
-      9663,
-      9664,
-      9665
-    ],
+    "refs": [],
     "links": [
       {
-        "title": "The fifty clans and branch standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 6",
+        "href": "/zubaida/b66354e25611f7f0/#session-6"
+      },
+      {
+        "title": "Reading 179 · 1 Jan 2027 · Session 8",
+        "href": "/zubaida/b66354e25611f7f0/#session-8"
       }
     ],
     "slug": "namar",
@@ -6220,26 +4952,20 @@
   {
     "name": "Daru",
     "aliases": [],
-    "kind": "Illustrative branch clan",
-    "lead": "Daru is Orel’s clan in the worked example. It answers to Namar and governs Tess, four levels below Talren.",
+    "kind": "Transmission branch clan",
+    "lead": "The Council register places Daru four levels below Talren. Halia Daru takes orders from Garret Namar and commands Tess.",
     "paragraphs": [
-      "A test from Saeli uncovers an overlooked dependency. A captain authorised to sail without the release officer still needs that officer’s permission to take provisions.",
-      "The separate transmission roster places Halia Daru in command. Both accounts put Daru between Namar and Tess."
+      "Halia belongs to neither the Rank Eaters nor their descendants. Her appointment puts her between a Second Son at Namar and a Second Daughter at Tess."
     ],
-    "refs": [
-      9377,
-      9380,
-      9423,
-      9424,
-      9425,
-      9663,
-      9664,
-      9665
-    ],
+    "refs": [],
     "links": [
       {
-        "title": "The fifty clans and branch standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 6",
+        "href": "/zubaida/b66354e25611f7f0/#session-6"
+      },
+      {
+        "title": "Reading 179 · 1 Jan 2027 · Session 8",
+        "href": "/zubaida/b66354e25611f7f0/#session-8"
       }
     ],
     "slug": "daru",
@@ -6250,29 +4976,20 @@
   {
     "name": "Tess",
     "aliases": [],
-    "kind": "Illustrative branch clan",
-    "lead": "Veira leads Tess beneath Daru in the handover example. Its first distant depot remains part of Tess until Aven receives recognition as a separate clan.",
+    "kind": "Transmission branch clan",
+    "lead": "Evelis Tess commands the branch directly above Aven in the Council register. Tess itself answers to Daru.",
     "paragraphs": [
-      "Aven’s recognition makes Tess eligible for Branch Clan Rank. When Aven later transfers to Irel, Tess loses its last branch and keeps its own Clan Rank.",
-      "The transmission register shows Evelis Tess leading Tess at a point when Aven still answers to it."
+      "Evelis records Aven’s holdings separately from those of Tess. Even when Aven rises above its parent in Clan Rank, Tess retains command."
     ],
-    "refs": [
-      9377,
-      9380,
-      9430,
-      9431,
-      9432,
-      9516,
-      9521,
-      9523,
-      9524,
-      9806,
-      9825
-    ],
+    "refs": [],
     "links": [
       {
-        "title": "The fifty clans and branch standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 7",
+        "href": "/zubaida/b66354e25611f7f0/#session-7"
+      },
+      {
+        "title": "Reading 179 · 1 Jan 2027 · Session 8",
+        "href": "/zubaida/b66354e25611f7f0/#session-8"
       }
     ],
     "slug": "tess",
@@ -6283,27 +5000,20 @@
   {
     "name": "Aven",
     "aliases": [],
-    "kind": "Illustrative branch clan",
-    "lead": "Aven begins as a depot of Tess in a worked example. Sera, daughter of Veira, becomes its first leader when the depot gains recognition as a clan.",
+    "kind": "Transmission branch clan",
+    "lead": "In the Council register, Aven lies six levels below Talren. Olyssa Maren leads it under Evelis Tess.",
     "paragraphs": [
-      "Aven moves from depth six under Tess to depth two under Irel. Sera can return home without moving the clan back with her.",
-      "In the separate transmission register, Olyssa Maren leads Aven under Tess. Aven outranks both Tess and Daru there while still answering to them."
+      "Aven reaches seventeenth in Clan Rank, ahead of both Tess and Daru. With no subordinate branch of its own, Aven has no Branch Clan Rank."
     ],
-    "refs": [
-      9377,
-      9516,
-      9521,
-      9525,
-      9806,
-      9812,
-      9825,
-      9830,
-      9831
-    ],
+    "refs": [],
     "links": [
       {
-        "title": "The fifty clans and branch standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 6",
+        "href": "/zubaida/b66354e25611f7f0/#session-6"
+      },
+      {
+        "title": "Reading 179 · 1 Jan 2027 · Session 8",
+        "href": "/zubaida/b66354e25611f7f0/#session-8"
       }
     ],
     "slug": "aven",
@@ -6312,166 +5022,13 @@
     "original": false
   },
   {
-    "name": "Iravel Branch",
-    "aliases": [
-      "Iravel"
-    ],
-    "kind": "Illustrative branch clan",
-    "lead": "Iravel is the invented branch in a Battle for Kanto example. Its administrators have long kept settlements safe but have little success winning contested territory.",
-    "paragraphs": [
-      "A young descendant recognises rescue as a strength worth developing. When Iravel saves inhabitants and gains lawful governance of an Apex outerverse, the branch earns a Conquest Point. Rivals soon learn to intercept its campaigns."
-    ],
-    "refs": [
-      2127,
-      2128,
-      2129,
-      2130,
-      2131,
-      2132,
-      2135
-    ],
-    "slug": "iravel-branch",
-    "url": "/clans/iravel-branch/",
-    "group": "Clans",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "Unmatara–North",
-    "aliases": [
-      "Unmatara-North"
-    ],
-    "kind": "Illustrative branch clan",
-    "lead": "Unmatara–North is an invented branch used to show how a conquest total changes at several levels at once.",
-    "paragraphs": [
-      "It holds one qualifying outerverse directly and another three through North–A. When one of those three loses its qualifying fertility, the branch total falls from four to three."
-    ],
-    "refs": [
-      2078,
-      2079
-    ],
-    "slug": "unmatara-north",
-    "url": "/clans/unmatara-north/",
-    "group": "Clans",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "North–A",
-    "aliases": [
-      "North-A"
-    ],
-    "kind": "Illustrative branch clan",
-    "lead": "North–A is the child of Unmatara–North in a worked example of nested holdings.",
-    "paragraphs": [
-      "Three qualifying outerverses become two when one degrades. The same loss appears once in each ancestor’s total, bringing Unmatara from six to five."
-    ],
-    "refs": [
-      2078,
-      2079
-    ],
-    "slug": "north-a",
-    "url": "/clans/north-a/",
-    "group": "Clans",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "North Branch",
-    "aliases": [],
-    "kind": "Illustrative branch",
-    "lead": "North is the branch that brings its crews home independently in the example of four silent routes.",
-    "paragraphs": [
-      "The arrival lists match every departure. A deputy’s logs identify the alternate passage used on all six crossings, giving the fleet a way to verify the result."
-    ],
-    "refs": [
-      9783,
-      9784,
-      9788,
-      9789,
-      9790,
-      9800
-    ],
-    "slug": "north-branch",
-    "url": "/clans/north-branch/",
-    "group": "Clans",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "East Branch",
-    "aliases": [],
-    "kind": "Illustrative branch",
-    "lead": "East is the unresolved case in the example of four branches that stop calling the reserve fleet.",
-    "paragraphs": [
-      "A broken relay silences the branch before its first scheduled crossing. Neither arrival lists nor independent witnesses establish what happened next."
-    ],
-    "refs": [
-      9783,
-      9784,
-      9791,
-      9792,
-      9793,
-      9800
-    ],
-    "slug": "east-branch",
-    "url": "/clans/east-branch/",
-    "group": "Clans",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "South Branch",
-    "aliases": [],
-    "kind": "Illustrative branch",
-    "lead": "South is the branch that finds a different source of help in the example of four silent routes.",
-    "paragraphs": [
-      "The fleet receives no distress calls. Six supply entries reveal that a neighbouring branch sent a vessel on every occasion."
-    ],
-    "refs": [
-      9783,
-      9784,
-      9794,
-      9795,
-      9796,
-      9800
-    ],
-    "slug": "south-branch",
-    "url": "/clans/south-branch/",
-    "group": "Clans",
-    "original": false,
-    "links": []
-  },
-  {
-    "name": "West Branch",
-    "aliases": [],
-    "kind": "Illustrative branch",
-    "lead": "West is the branch whose quiet record comes from cancelling every departure in the example of four silent routes.",
-    "paragraphs": [
-      "No passengers travelled. The six missing calls therefore tell the fleet nothing about the branch’s ability to bring a crew home."
-    ],
-    "refs": [
-      9783,
-      9784,
-      9797,
-      9798,
-      9799,
-      9800
-    ],
-    "slug": "west-branch",
-    "url": "/clans/west-branch/",
-    "group": "Clans",
-    "original": false,
-    "links": []
-  },
-  {
     "name": "Zarythion",
     "aliases": [
       "Clan Zarythion",
       "Zarythion Clan"
     ],
     "kind": "Transmission clan",
-    "lead": "Zubaida Begum founded Zarythion on a windswept limestone ridge. Eleven recruits helped her mend the roof before they raised an iron-and-blue banner bearing the motto “No Seat Kept by Sleep.”",
+    "lead": "Zubaida founded Zarythion on a windswept limestone ridge. She and her first recruits mended the roof before raising the iron-and-blue banner. Eleven recruits joined her at the first oath table.",
     "paragraphs": [
       "The founders measure a victory by the good it does for the Empire. Even an opponent who defeats them can benefit from having to earn a place again. Their earliest rivals include Darell Morvayne and Orin of Valerith.",
       "Later transmissions follow Idris, Safiya and Tariq through the arrival of successive generations of Rank Eaters. One register records Zarythion’s recovery from twenty-eighth to fourteenth. Clan Zubaida appears under a different name in a separate register, with no recorded change of name connecting the two."
@@ -6479,16 +5036,24 @@
     "refs": [],
     "links": [
       {
-        "title": "The founding of Zarythion",
-        "href": "/zubaida/348bd6756a377e3e/"
+        "title": "Reading 176 · 31 Dec 2026 · Session 1",
+        "href": "/zubaida/348bd6756a377e3e/#session-1"
       },
       {
-        "title": "The first Rank Eater waves",
-        "href": "/zubaida/c67c68d927ce037d/"
+        "title": "Reading 177 · 31 Dec 2026 · Session 1",
+        "href": "/zubaida/c67c68d927ce037d/#session-1"
       },
       {
-        "title": "The Zarythion register",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 1",
+        "href": "/zubaida/22cc3d2339beff16/#session-1"
+      },
+      {
+        "title": "Reading 178 · 31 Dec 2026 · Session 3",
+        "href": "/zubaida/22cc3d2339beff16/#session-3"
+      },
+      {
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "slug": "zarythion",
@@ -6509,12 +5074,16 @@
     "refs": [],
     "links": [
       {
-        "title": "The founding of Zarythion",
-        "href": "/zubaida/348bd6756a377e3e/"
+        "title": "Reading 176 · 31 Dec 2026 · Session 1",
+        "href": "/zubaida/348bd6756a377e3e/#session-1"
       },
       {
-        "title": "The Zarythion register",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/22cc3d2339beff16/#session-4"
+      },
+      {
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "slug": "morvayne",
@@ -6535,12 +5104,16 @@
     "refs": [],
     "links": [
       {
-        "title": "The founding of Zarythion",
-        "href": "/zubaida/348bd6756a377e3e/"
+        "title": "Reading 176 · 31 Dec 2026 · Session 3",
+        "href": "/zubaida/348bd6756a377e3e/#session-3"
       },
       {
-        "title": "The Zarythion register",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/22cc3d2339beff16/#session-4"
+      },
+      {
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "slug": "valerith",
@@ -6565,8 +5138,12 @@
     ],
     "links": [
       {
-        "title": "The Zarythion register",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/22cc3d2339beff16/#session-4"
+      },
+      {
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "slug": "redalious-command",
@@ -6591,8 +5168,12 @@
     ],
     "links": [
       {
-        "title": "The Zarythion register",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/22cc3d2339beff16/#session-4"
+      },
+      {
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "slug": "unmatara-command",
@@ -6613,12 +5194,16 @@
     "refs": [],
     "links": [
       {
-        "title": "The first Rank Eater waves",
-        "href": "/zubaida/c67c68d927ce037d/"
+        "title": "Reading 177 · 31 Dec 2026 · Session 1",
+        "href": "/zubaida/c67c68d927ce037d/#session-1"
       },
       {
-        "title": "The Zarythion register",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/22cc3d2339beff16/#session-4"
+      },
+      {
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "slug": "kharvosh",
@@ -6639,12 +5224,16 @@
     "refs": [],
     "links": [
       {
-        "title": "The first Rank Eater waves",
-        "href": "/zubaida/c67c68d927ce037d/"
+        "title": "Reading 177 · 31 Dec 2026 · Session 1",
+        "href": "/zubaida/c67c68d927ce037d/#session-1"
       },
       {
-        "title": "The Zarythion register",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/22cc3d2339beff16/#session-4"
+      },
+      {
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "slug": "senvyral",
@@ -6665,12 +5254,16 @@
     "refs": [],
     "links": [
       {
-        "title": "The first Rank Eater waves",
-        "href": "/zubaida/c67c68d927ce037d/"
+        "title": "Reading 177 · 31 Dec 2026 · Session 2",
+        "href": "/zubaida/c67c68d927ce037d/#session-2"
       },
       {
-        "title": "The Zarythion register",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/22cc3d2339beff16/#session-4"
+      },
+      {
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "slug": "dorveth",
@@ -6691,12 +5284,16 @@
     "refs": [],
     "links": [
       {
-        "title": "The first Rank Eater waves",
-        "href": "/zubaida/c67c68d927ce037d/"
+        "title": "Reading 177 · 31 Dec 2026 · Session 2",
+        "href": "/zubaida/c67c68d927ce037d/#session-2"
       },
       {
-        "title": "The Zarythion register",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/22cc3d2339beff16/#session-4"
+      },
+      {
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "slug": "torvayne",
@@ -6717,12 +5314,16 @@
     "refs": [],
     "links": [
       {
-        "title": "The first Rank Eater waves",
-        "href": "/zubaida/c67c68d927ce037d/"
+        "title": "Reading 177 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/c67c68d927ce037d/#session-5"
       },
       {
-        "title": "The Zarythion register",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/22cc3d2339beff16/#session-4"
+      },
+      {
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "slug": "alverith",
@@ -6743,12 +5344,16 @@
     "refs": [],
     "links": [
       {
-        "title": "The first Rank Eater waves",
-        "href": "/zubaida/c67c68d927ce037d/"
+        "title": "Reading 177 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/c67c68d927ce037d/#session-5"
       },
       {
-        "title": "The Zarythion register",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/22cc3d2339beff16/#session-4"
+      },
+      {
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "slug": "kesharin",
@@ -6769,8 +5374,12 @@
     "refs": [],
     "links": [
       {
-        "title": "The Zarythion register",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/22cc3d2339beff16/#session-4"
+      },
+      {
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "slug": "korthavex",
@@ -6791,8 +5400,12 @@
     "refs": [],
     "links": [
       {
-        "title": "The Zarythion register",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/22cc3d2339beff16/#session-4"
+      },
+      {
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "slug": "zetharyn",
@@ -6813,8 +5426,12 @@
     "refs": [],
     "links": [
       {
-        "title": "The Zarythion register",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/22cc3d2339beff16/#session-4"
+      },
+      {
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "slug": "orenthal",
@@ -6828,15 +5445,19 @@
       "Clan Breyvalen"
     ],
     "kind": "Rank Eater clan",
-    "lead": "Vorak of the Open Seam leads Breyvalen in the Zarythion register. The clan applies pressure on several fronts at once.",
+    "lead": "Under Vorak of the Open Seam, Breyvalen presses a rival on several fronts at once.",
     "paragraphs": [
       "Its raiders exploit the strain of managing tariffs while commanders are already tired. Vorak appears among the Rank Eaters created by Halatayo."
     ],
     "refs": [],
     "links": [
       {
-        "title": "The Zarythion register",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/22cc3d2339beff16/#session-4"
+      },
+      {
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "slug": "breyvalen",
@@ -6850,15 +5471,19 @@
       "Clan Vorysk"
     ],
     "kind": "Rank Eater clan",
-    "lead": "Kalyth of Broken Echoes leads Vorysk, a clan that looks for habits inherited by long-established houses and devises ways to break them.",
+    "lead": "Vorysk studies fighting habits passed down through established houses. Kalyth of Broken Echoes leads its efforts to break them.",
     "paragraphs": [
       "The Zarythion account records Vorysk among the houses Zubaida’s clan passes during its recovery. Kalyth is one of Halatayo’s Rank Eaters."
     ],
     "refs": [],
     "links": [
       {
-        "title": "The Zarythion register",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/22cc3d2339beff16/#session-4"
+      },
+      {
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "slug": "vorysk",
@@ -6879,8 +5504,12 @@
     "refs": [],
     "links": [
       {
-        "title": "The Zarythion register",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/22cc3d2339beff16/#session-4"
+      },
+      {
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "slug": "tavrynd",
@@ -6894,15 +5523,19 @@
       "Clan Rhaelion"
     ],
     "kind": "Transmission clan",
-    "lead": "Rhael Korthavex leads Rhaelion, combining sustained pressure in war with the precise movement of supplies.",
+    "lead": "Warriors in Rhaelion rely on a precise flow of supplies to maintain pressure in the field. Rhael Korthavex commands them.",
     "paragraphs": [
       "His parents, Thalvor of the Unmapped Index and Mirell of the Quiet Pivot, lead Korthavex and Zetharyn. Zarythion’s account shows Rhael and Kaelir Kharvosh competing for the confidence of border guilds."
     ],
     "refs": [],
     "links": [
       {
-        "title": "The Zarythion register",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/22cc3d2339beff16/#session-4"
+      },
+      {
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "slug": "rhaelion",
@@ -6923,8 +5556,12 @@
     "refs": [],
     "links": [
       {
-        "title": "The Zarythion register",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/22cc3d2339beff16/#session-4"
+      },
+      {
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "slug": "nyreth",
@@ -6938,15 +5575,19 @@
       "Clan Velkarya"
     ],
     "kind": "Transmission clan",
-    "lead": "Serena Dorveth leads Velkarya, known in the Zarythion account for its endurance schools and extended Benzshin contests.",
+    "lead": "In the Zarythion account, Serena Dorveth’s house trains fighters for long Benzshin contests in its endurance schools.",
     "paragraphs": [
       "Serena’s father Veykor leads Dorveth. One register puts Velkarya a place ahead of Dorveth, even as both continue to train for long contests."
     ],
     "refs": [],
     "links": [
       {
-        "title": "The Zarythion register",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/22cc3d2339beff16/#session-4"
+      },
+      {
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "slug": "velkarya",
@@ -6961,15 +5602,19 @@
       "Senvyral Crest"
     ],
     "kind": "Transmission clan",
-    "lead": "Vaelis Senvyral leads Senvyral-Crest, a house known for precision in Gilokanto.",
+    "lead": "Precision in Gilokanto distinguishes Senvyral-Crest under Vaelis Senvyral.",
     "paragraphs": [
       "The Zarythion register places Vaelis’s clan ahead of Senvyral, the house of her mother Nerissa of Ash-Vector. Their kinship connects two separate entries."
     ],
     "refs": [],
     "links": [
       {
-        "title": "The Zarythion register",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/22cc3d2339beff16/#session-4"
+      },
+      {
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "slug": "senvyral-crest",
@@ -6983,15 +5628,19 @@
       "Clan Dornveil"
     ],
     "kind": "Transmission clan",
-    "lead": "Daven Torvayne leads Dornveil in the Zarythion register. Its fighters change pace as they move between contests in different Kafai brackets.",
+    "lead": "Fighters under Daven Torvayne change pace as they move between contests in different Kafai brackets.",
     "paragraphs": [
       "Daven is the son of Lyrane of Split-Edge, founder of Torvayne. His surname preserves that connection while Dornveil competes under its own name."
     ],
     "refs": [],
     "links": [
       {
-        "title": "The Zarythion register",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/22cc3d2339beff16/#session-4"
+      },
+      {
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "slug": "dornveil",
@@ -7006,15 +5655,19 @@
       "Kharvosh Ascendant"
     ],
     "kind": "Transmission clan",
-    "lead": "Kaelir Kharvosh leads Kharvosh-Ascendant. The Zarythion account gives the house a reputation for transparent civic government and trustworthy smithing.",
+    "lead": "In the Zarythion account, Kaelir Kharvosh’s house earns its reputation through trustworthy smiths and open civic government.",
     "paragraphs": [
       "Kaelir is the son of Caelen of the Forge-Spark. He and Rhael Korthavex challenge Zarythion for the business of border guilds by offering rapid deliveries."
     ],
     "refs": [],
     "links": [
       {
-        "title": "The Zarythion register",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/22cc3d2339beff16/#session-4"
+      },
+      {
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "slug": "kharvosh-ascendant",
@@ -7028,15 +5681,19 @@
       "Clan Solmaris"
     ],
     "kind": "Transmission clan",
-    "lead": "Sorik Alverith leads Solmaris, a rising clan whose fighters pay close attention to tiny changes of rhythm.",
+    "lead": "A tiny change in an opponent’s rhythm matters to the fighters Sorik Alverith trains at Solmaris.",
     "paragraphs": [
       "The Zarythion register names Sorik as the son of Seryn of the Ninth Measure, founder of Alverith. The two houses appear separately in the same standings."
     ],
     "refs": [],
     "links": [
       {
-        "title": "The Zarythion register",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/22cc3d2339beff16/#session-4"
+      },
+      {
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "slug": "solmaris",
@@ -7057,8 +5714,12 @@
     "refs": [],
     "links": [
       {
-        "title": "The Zarythion register",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/22cc3d2339beff16/#session-4"
+      },
+      {
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
       }
     ],
     "slug": "liraen",
@@ -7072,15 +5733,15 @@
       "Clan Solvayne"
     ],
     "kind": "Transmission root clan",
-    "lead": "The Council register places Restaysha at the head of Solvayne, a fortress clan whose officers check the evidence behind claims of achievement.",
+    "lead": "Solvayne is a fortress clan where officers check the evidence behind claims of achievement. The Council register names its leader as Restaysha.",
     "paragraphs": [
       "Two small branches carry out audits beyond the fifty listed clans. The account gives Solvayne its own name and leaves any relationship to Paliasteri open."
     ],
     "refs": [],
     "links": [
       {
-        "title": "The fifty clans and branch standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 6",
+        "href": "/zubaida/b66354e25611f7f0/#session-6"
       }
     ],
     "slug": "solvayne",
@@ -7104,8 +5765,8 @@
     ],
     "links": [
       {
-        "title": "The fifty clans and branch standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 6",
+        "href": "/zubaida/b66354e25611f7f0/#session-6"
       }
     ],
     "slug": "caelith",
@@ -7119,7 +5780,7 @@
       "Clan Vornath"
     ],
     "kind": "Transmission root clan",
-    "lead": "The Council register places Kronz at Vornath, a siege clan that keeps several supporting offices ready in case one fails.",
+    "lead": "The siege forces of Vornath keep several supporting offices ready in case one fails. The Council register names Kronz as their leader.",
     "paragraphs": [
       "Its members fight long campaigns without delegating to branches. The forge chapters identify Kronz Ajelmut as leader of Ajelmut. The two accounts give no shared genealogy for these clans."
     ],
@@ -7129,8 +5790,8 @@
     ],
     "links": [
       {
-        "title": "The fifty clans and branch standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 6",
+        "href": "/zubaida/b66354e25611f7f0/#session-6"
       }
     ],
     "slug": "vornath",
@@ -7151,8 +5812,8 @@
     "refs": [],
     "links": [
       {
-        "title": "The fifty clans and branch standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 6",
+        "href": "/zubaida/b66354e25611f7f0/#session-6"
       }
     ],
     "slug": "nullmark",
@@ -7166,15 +5827,15 @@
       "Clan Ashward"
     ],
     "kind": "Transmission root clan",
-    "lead": "Malyk Ashward leads a frontier clan that reaches contested territory before slower rivals finish deploying.",
+    "lead": "Speed gives Ashward its advantage on the frontier. Malyk Ashward reaches contested ground while slower forces are still deploying.",
     "paragraphs": [
       "The Council register follows Malyk, a Rank Eater created by Rhayhara, as he gives small branches freedom to act against strict deadlines. The branches operate beyond the listed fifty."
     ],
     "refs": [],
     "links": [
       {
-        "title": "The fifty clans and branch standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 6",
+        "href": "/zubaida/b66354e25611f7f0/#session-6"
       }
     ],
     "slug": "ashward",
@@ -7188,15 +5849,15 @@
       "Clan Ironveil"
     ],
     "kind": "Transmission root clan",
-    "lead": "Nyra Hollow-Crown commands Ironveil, a siege clan that looks for a supporting office shared by several of an opponent’s titles.",
+    "lead": "During a siege, Nyra Hollow-Crown’s fighters look for a single office that supports several of an opponent’s titles.",
     "paragraphs": [
       "One successful challenge can then threaten several positions at once. The Council register also describes how Nyra keeps Ironveil’s own branches from claiming a single result twice."
     ],
     "refs": [],
     "links": [
       {
-        "title": "The fifty clans and branch standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 6",
+        "href": "/zubaida/b66354e25611f7f0/#session-6"
       }
     ],
     "slug": "ironveil",
@@ -7210,15 +5871,15 @@
       "Clan Vexspire"
     ],
     "kind": "Transmission root clan",
-    "lead": "Caelum Vex leads the scouts of Vexspire. Their work in Parafuture lets the clan investigate ambushes before a force commits to an advance.",
+    "lead": "Before committing a force to an advance, Caelum Vex sends scouts into Parafuture to look for ambushes.",
     "paragraphs": [
       "The Council register identifies Caelum as a Second Son and credits his scouts with keeping ambush losses exceptionally low."
     ],
     "refs": [],
     "links": [
       {
-        "title": "The fifty clans and branch standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 6",
+        "href": "/zubaida/b66354e25611f7f0/#session-6"
       }
     ],
     "slug": "vexspire",
@@ -7232,15 +5893,15 @@
       "Clan Dawnbreaker"
     ],
     "kind": "Transmission root clan",
-    "lead": "Talyra Sol-Brand leads Dawnbreaker, a clan that tries to preserve the fertility of outerverses when neighbouring holdings begin to decline.",
+    "lead": "Under Talyra Sol-Brand, Dawnbreaker tries to preserve the fertility of outerverses while neighbouring holdings decline.",
     "paragraphs": [
       "The Council register places Kestrel Fold under Dawnbreaker. While regional teams work to stop the decline, Jalen Kestrel’s branch can move people out quickly."
     ],
     "refs": [],
     "links": [
       {
-        "title": "The fifty clans and branch standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 6",
+        "href": "/zubaida/b66354e25611f7f0/#session-6"
       }
     ],
     "slug": "dawnbreaker",
@@ -7254,15 +5915,15 @@
       "Clan Drenwatch"
     ],
     "kind": "Transmission root clan",
-    "lead": "Corvin Dren commands Drenwatch, a border clan hired for narrowly targeted defensive operations.",
+    "lead": "A border house under Corvin Dren, Drenwatch takes contracts for narrowly targeted defensive operations.",
     "paragraphs": [
       "The Council register credits its steady returns to contracts that place little strain on its resources. Corvin is one of Halatayo’s Rank Eaters."
     ],
     "refs": [],
     "links": [
       {
-        "title": "The fifty clans and branch standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 6",
+        "href": "/zubaida/b66354e25611f7f0/#session-6"
       }
     ],
     "slug": "drenwatch",
@@ -7276,15 +5937,15 @@
       "Clan Korr Bastion"
     ],
     "kind": "Transmission root clan",
-    "lead": "Bramwell Korr leads a fortress clan that prepares several replacements for each supporting office before committing to a siege.",
+    "lead": "Before a siege, Bramwell Korr prepares several replacements for every supporting office in his fortress clan.",
     "paragraphs": [
       "The Council register follows the same principle through the garrisons. Korr Bastion rotates its officers and checks every handover, while Roric Bramble’s branch holds a vulnerable approach."
     ],
     "refs": [],
     "links": [
       {
-        "title": "The fifty clans and branch standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 6",
+        "href": "/zubaida/b66354e25611f7f0/#session-6"
       }
     ],
     "slug": "korr-bastion",
@@ -7305,8 +5966,8 @@
     "refs": [],
     "links": [
       {
-        "title": "The fifty clans and branch standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 6",
+        "href": "/zubaida/b66354e25611f7f0/#session-6"
       }
     ],
     "slug": "oathbreaker-hold",
@@ -7320,15 +5981,15 @@
       "Clan Blackquill"
     ],
     "kind": "Transmission root clan",
-    "lead": "Mirella Vance leads Blackquill, a clan of archivists who test the evidence behind extraordinary claims about Arthitean achievement.",
+    "lead": "Blackquill’s archivists work under Mirella Vance to test the evidence behind extraordinary claims of Arthitean achievement.",
     "paragraphs": [
       "Its standing in the Council register rests heavily on the authority of those audits. Blackquill also governs Alabaster Spire, where Eamon Alabaster’s team checks overlapping title families."
     ],
     "refs": [],
     "links": [
       {
-        "title": "The fifty clans and branch standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 6",
+        "href": "/zubaida/b66354e25611f7f0/#session-6"
       }
     ],
     "slug": "blackquill",
@@ -7349,8 +6010,8 @@
     "refs": [],
     "links": [
       {
-        "title": "The fifty clans and branch standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 6",
+        "href": "/zubaida/b66354e25611f7f0/#session-6"
       }
     ],
     "slug": "cindervane",
@@ -7364,15 +6025,15 @@
       "Clan Halcyon Pike"
     ],
     "kind": "Transmission root clan",
-    "lead": "Seraphis Kael leads Halcyon Pike, an escort clan called in when a change of command puts allied title structures at risk.",
+    "lead": "When a change of command puts allied title structures at risk, Seraphis Kael’s escort clan steps in.",
     "paragraphs": [
       "The Council register credits its Second Daughter leader with protecting those handovers. Other clans can continue the transition while the escorts help keep supporting offices secure."
     ],
     "refs": [],
     "links": [
       {
-        "title": "The fifty clans and branch standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 6",
+        "href": "/zubaida/b66354e25611f7f0/#session-6"
       }
     ],
     "slug": "halcyon-pike",
@@ -7393,8 +6054,8 @@
     "refs": [],
     "links": [
       {
-        "title": "The fifty clans and branch standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 6",
+        "href": "/zubaida/b66354e25611f7f0/#session-6"
       }
     ],
     "slug": "coldharbor",
@@ -7408,15 +6069,15 @@
       "Clan Sable Crest"
     ],
     "kind": "Transmission root clan",
-    "lead": "Kassian Moor leads Sable Crest, a diplomatic clan that tries to uncover hostile coalitions before their members formally commit to war.",
+    "lead": "At Sable Crest, Kassian Moor’s diplomats look for signs of a hostile coalition before its members commit to war.",
     "paragraphs": [
       "The Council register describes its treaty work alongside the discreet negotiations of Veilborn. That branch answers to Kassian while retaining its own leader, Isadora Veil."
     ],
     "refs": [],
     "links": [
       {
-        "title": "The fifty clans and branch standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 6",
+        "href": "/zubaida/b66354e25611f7f0/#session-6"
       }
     ],
     "slug": "sable-crest",
@@ -7430,15 +6091,15 @@
       "Clan Glassmire"
     ],
     "kind": "Transmission root clan",
-    "lead": "Neria Glassmire commands a clan that interferes with the paths its opponents use to move between modes.",
+    "lead": "Neria Glassmire’s fighters disrupt the routes their opponents use to move between modes.",
     "paragraphs": [
       "The Council register singles out Glassmire’s ability to close off a rival’s route into a deep extraction. Halatayo created Neria as a Rank Eater."
     ],
     "refs": [],
     "links": [
       {
-        "title": "The fifty clans and branch standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 6",
+        "href": "/zubaida/b66354e25611f7f0/#session-6"
       }
     ],
     "slug": "glassmire",
@@ -7452,15 +6113,15 @@
       "Clan Redthorn"
     ],
     "kind": "Transmission root clan",
-    "lead": "Vane Redthorn leads a house that gives officers repeated, demanding turns at branch leadership under Benzshin.",
+    "lead": "Officers in Vane Redthorn’s house take repeated, demanding turns at branch leadership under Benzshin.",
     "paragraphs": [
       "The Council register describes rapid turnover among candidates. Those who survive the trials put Redthorn in contention for the first twenty-five places."
     ],
     "refs": [],
     "links": [
       {
-        "title": "The fifty clans and branch standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 7",
+        "href": "/zubaida/b66354e25611f7f0/#session-7"
       }
     ],
     "slug": "redthorn",
@@ -7481,8 +6142,8 @@
     "refs": [],
     "links": [
       {
-        "title": "The fifty clans and branch standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 7",
+        "href": "/zubaida/b66354e25611f7f0/#session-7"
       }
     ],
     "slug": "stormweld",
@@ -7496,15 +6157,15 @@
       "Clan Grimward"
     ],
     "kind": "Transmission root clan",
-    "lead": "Gideon Grimward leads a long-established siege house increasingly exposed to faster raiders.",
+    "lead": "Gideon Grimward’s long-established siege house struggles against ever faster raiders.",
     "paragraphs": [
       "The Council register traces its decline to a reluctance to practise with younger rivals. Hollowstep and Pale Anvil exploit the weaknesses left in its border defences."
     ],
     "refs": [],
     "links": [
       {
-        "title": "The fifty clans and branch standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 7",
+        "href": "/zubaida/b66354e25611f7f0/#session-7"
       }
     ],
     "slug": "grimward",
@@ -7518,15 +6179,15 @@
       "Clan Hollowstep"
     ],
     "kind": "Transmission root clan",
-    "lead": "Syra Hollowstep leads stealth raids timed to coincide with rivals’ quarterly assessments.",
+    "lead": "Syra Hollowstep times her stealth raids to coincide with rivals’ quarterly assessments.",
     "paragraphs": [
       "The Council register shows how the clan exploits the divided attention of deputies during a review. Grimward is among the older houses facing pressure on its borders."
     ],
     "refs": [],
     "links": [
       {
-        "title": "The fifty clans and branch standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 7",
+        "href": "/zubaida/b66354e25611f7f0/#session-7"
       }
     ],
     "slug": "hollowstep",
@@ -7540,15 +6201,15 @@
       "Clan Silverreach"
     ],
     "kind": "Transmission root clan",
-    "lead": "Liora Silverreach leads a border relief clan that earns merit through a steady record of keeping people alive.",
+    "lead": "Under Liora Silverreach, this border relief clan earns merit by keeping people alive.",
     "paragraphs": [
       "The Council register pairs Silverreach with Redthorn as two contenders for the first twenty-five places. Redthorn relies on demanding trials for its officers, Silverreach on consistency across rescues."
     ],
     "refs": [],
     "links": [
       {
-        "title": "The fifty clans and branch standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 7",
+        "href": "/zubaida/b66354e25611f7f0/#session-7"
       }
     ],
     "slug": "silverreach",
@@ -7569,8 +6230,8 @@
     "refs": [],
     "links": [
       {
-        "title": "The fifty clans and branch standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 7",
+        "href": "/zubaida/b66354e25611f7f0/#session-7"
       }
     ],
     "slug": "pale-anvil",
@@ -7591,8 +6252,8 @@
     "refs": [],
     "links": [
       {
-        "title": "The fifty clans and branch standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 7",
+        "href": "/zubaida/b66354e25611f7f0/#session-7"
       }
     ],
     "slug": "vhal-syndicate",
@@ -7614,8 +6275,16 @@
     "refs": [],
     "links": [
       {
-        "title": "The fifty clans and branch standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 4",
+        "href": "/zubaida/b66354e25611f7f0/#session-4"
+      },
+      {
+        "title": "Reading 179 · 1 Jan 2027 · Session 7",
+        "href": "/zubaida/b66354e25611f7f0/#session-7"
+      },
+      {
+        "title": "Reading 179 · 1 Jan 2027 · Session 8",
+        "href": "/zubaida/b66354e25611f7f0/#session-8"
       }
     ],
     "slug": "clan-zubaida",
@@ -7629,15 +6298,15 @@
       "Clan Verdan Reach"
     ],
     "kind": "Transmission root clan",
-    "lead": "Cassia Verdan leads a clan that works to restore the fertility of conquered outerverses before losses spread.",
+    "lead": "Cassia Verdan’s clan restores the fertility of conquered outerverses before the damage can spread.",
     "paragraphs": [
       "The Council register names Sunscar among the houses that need its services. Rapid conquest gives Kaelen Sunscar little security when a new holding begins to decay."
     ],
     "refs": [],
     "links": [
       {
-        "title": "The fifty clans and branch standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 7",
+        "href": "/zubaida/b66354e25611f7f0/#session-7"
       }
     ],
     "slug": "verdan-reach",
@@ -7658,8 +6327,8 @@
     "refs": [],
     "links": [
       {
-        "title": "The fifty clans and branch standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 7",
+        "href": "/zubaida/b66354e25611f7f0/#session-7"
       }
     ],
     "slug": "mournhook",
@@ -7673,15 +6342,15 @@
       "Clan Sunscar"
     ],
     "kind": "Transmission root clan",
-    "lead": "Kaelen Sunscar leads a conquest clan whose gains can disappear almost as quickly as it wins them.",
+    "lead": "Under Kaelen Sunscar, the clan can lose territory almost as quickly as it wins it.",
     "paragraphs": [
       "The Council register follows sharp losses when captured holdings lose fertility early. Verdan Reach offers the clan help in arresting that decline."
     ],
     "refs": [],
     "links": [
       {
-        "title": "The fifty clans and branch standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 7",
+        "href": "/zubaida/b66354e25611f7f0/#session-7"
       }
     ],
     "slug": "sunscar",
@@ -7702,8 +6371,8 @@
     "refs": [],
     "links": [
       {
-        "title": "The fifty clans and branch standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 7",
+        "href": "/zubaida/b66354e25611f7f0/#session-7"
       }
     ],
     "slug": "greyscale",
@@ -7717,15 +6386,15 @@
       "Clan Quiet Loom"
     ],
     "kind": "Transmission root clan",
-    "lead": "Selene Quiet leads a clan that plans supply routes across timelines.",
+    "lead": "Planning supply routes across timelines is the work of Selene Quiet’s clan.",
     "paragraphs": [
       "The Council register credits Quiet Loom with keeping goods moving through severe disruptions between modes. Its value to other houses lies in maintaining those deliveries under pressure."
     ],
     "refs": [],
     "links": [
       {
-        "title": "The fifty clans and branch standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 7",
+        "href": "/zubaida/b66354e25611f7f0/#session-7"
       }
     ],
     "slug": "quiet-loom",
@@ -7746,8 +6415,8 @@
     "refs": [],
     "links": [
       {
-        "title": "The fifty clans and branch standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 7",
+        "href": "/zubaida/b66354e25611f7f0/#session-7"
       }
     ],
     "slug": "riftjaw",
@@ -7768,8 +6437,8 @@
     "refs": [],
     "links": [
       {
-        "title": "The fifty clans and branch standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 7",
+        "href": "/zubaida/b66354e25611f7f0/#session-7"
       }
     ],
     "slug": "spirefall",
@@ -7783,15 +6452,15 @@
       "Clan Driftglass"
     ],
     "kind": "Transmission root clan",
-    "lead": "Nadia Driftglass leads an agile scout clan that trades small holdings for intelligence about contracts.",
+    "lead": "Under Nadia Driftglass, this scouting clan trades small holdings for intelligence about contracts.",
     "paragraphs": [
       "The Council register traces its opportunities to feuds among houses higher in the standings. Nadia is a Second Daughter."
     ],
     "refs": [],
     "links": [
       {
-        "title": "The fifty clans and branch standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 7",
+        "href": "/zubaida/b66354e25611f7f0/#session-7"
       }
     ],
     "slug": "driftglass",
@@ -7805,15 +6474,15 @@
       "Clan Flintline"
     ],
     "kind": "Transmission root clan",
-    "lead": "Korrak Flint commands a clan that tests enemy defences through repeated direct assaults.",
+    "lead": "Korrak Flint tests enemy defences with one direct assault after another.",
     "paragraphs": [
       "The Council register names Clan Zubaida among the houses whose vulnerabilities Flintline probes. Rhayhara created Korrak as a Rank Eater."
     ],
     "refs": [],
     "links": [
       {
-        "title": "The fifty clans and branch standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 7",
+        "href": "/zubaida/b66354e25611f7f0/#session-7"
       }
     ],
     "slug": "flintline",
@@ -7827,15 +6496,15 @@
       "Clan Wyrmgate"
     ],
     "kind": "Transmission root clan",
-    "lead": "Tarek Wyrmgate leads a clan known for taking territory at great speed.",
+    "lead": "Speed of conquest distinguishes Tarek Wyrmgate’s clan from its rivals.",
     "paragraphs": [
       "The Council register closes its list of fifty with Wyrmgate. Tarek’s next difficulty is keeping those outerverses productive long enough for conquest to become a lasting gain."
     ],
     "refs": [],
     "links": [
       {
-        "title": "The fifty clans and branch standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 7",
+        "href": "/zubaida/b66354e25611f7f0/#session-7"
       }
     ],
     "slug": "wyrmgate",
@@ -7849,15 +6518,15 @@
       "Clan Kestrel Fold"
     ],
     "kind": "Transmission branch clan",
-    "lead": "Jalen Kestrel leads Kestrel Fold, the fast extraction branch of Dawnbreaker.",
+    "lead": "Dawnbreaker calls on Jalen Kestrel’s branch for rapid extractions.",
     "paragraphs": [
       "The Council register credits the branch with high Amero Velocity despite having few holdings of its own. Talyra Sol-Brand remains responsible for the wider work of restoring fertility."
     ],
     "refs": [],
     "links": [
       {
-        "title": "The fifty clans and branch standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 6",
+        "href": "/zubaida/b66354e25611f7f0/#session-6"
       }
     ],
     "slug": "kestrel-fold",
@@ -7871,15 +6540,15 @@
       "Clan Bramblehold"
     ],
     "kind": "Transmission branch clan",
-    "lead": "Roric Bramble commands Bramblehold, a branch of Korr Bastion stationed at a narrow approach to the fortress.",
+    "lead": "Roric Bramble’s branch of Korr Bastion guards a narrow approach to the fortress.",
     "paragraphs": [
       "The branch protects Bramwell Korr’s flank. The Council register singles out its record of preventing losses at that position."
     ],
     "refs": [],
     "links": [
       {
-        "title": "The fifty clans and branch standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 6",
+        "href": "/zubaida/b66354e25611f7f0/#session-6"
       }
     ],
     "slug": "bramblehold",
@@ -7900,8 +6569,8 @@
     "refs": [],
     "links": [
       {
-        "title": "The fifty clans and branch standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 7",
+        "href": "/zubaida/b66354e25611f7f0/#session-7"
       }
     ],
     "slug": "thornwake",
@@ -7915,15 +6584,15 @@
       "Clan Alabaster Spire"
     ],
     "kind": "Transmission branch clan",
-    "lead": "Eamon Alabaster leads Blackquill’s branch of legal specialists. They examine the six True title tiers before a challenge goes forward.",
+    "lead": "Blackquill’s legal branch examines how families of supporting offices overlap before a challenger files a claim. Eamon Alabaster directs the work.",
     "paragraphs": [
       "The Council register describes how Alabaster Spire checks claims that span several title families. Its work complements the wider archive and audits of Mirella Vance’s clan."
     ],
     "refs": [],
     "links": [
       {
-        "title": "The fifty clans and branch standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 6",
+        "href": "/zubaida/b66354e25611f7f0/#session-6"
       }
     ],
     "slug": "alabaster-spire",
@@ -7944,8 +6613,8 @@
     "refs": [],
     "links": [
       {
-        "title": "The fifty clans and branch standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 6",
+        "href": "/zubaida/b66354e25611f7f0/#session-6"
       }
     ],
     "slug": "oakhaven",
@@ -7966,8 +6635,8 @@
     "refs": [],
     "links": [
       {
-        "title": "The fifty clans and branch standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 6",
+        "href": "/zubaida/b66354e25611f7f0/#session-6"
       }
     ],
     "slug": "veilborn",
@@ -7988,8 +6657,8 @@
     "refs": [],
     "links": [
       {
-        "title": "The fifty clans and branch standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 4",
+        "href": "/zubaida/b66354e25611f7f0/#session-4"
       }
     ],
     "slug": "cinderveil",
@@ -8010,8 +6679,8 @@
     "refs": [],
     "links": [
       {
-        "title": "The fifty clans and branch standings",
-        "href": "/zubaida/b66354e25611f7f0/"
+        "title": "Reading 179 · 1 Jan 2027 · Session 4",
+        "href": "/zubaida/b66354e25611f7f0/#session-4"
       }
     ],
     "slug": "ashreed",
@@ -8037,20 +6706,36 @@
     ],
     "links": [
       {
-        "title": "The founding narrative",
-        "href": "/zubaida/348bd6756a377e3e/"
+        "title": "Reading 176 · 31 Dec 2026 · Session 4",
+        "href": "/zubaida/348bd6756a377e3e/#session-4"
       },
       {
-        "title": "The first waves",
-        "href": "/zubaida/c67c68d927ce037d/"
+        "title": "Reading 177 · 31 Dec 2026 · Session 1",
+        "href": "/zubaida/c67c68d927ce037d/#session-1"
       },
       {
-        "title": "Zarythion’s register",
-        "href": "/zubaida/22cc3d2339beff16/"
+        "title": "Reading 178 · 31 Dec 2026 · Session 1",
+        "href": "/zubaida/22cc3d2339beff16/#session-1"
       },
       {
-        "title": "Council reading",
+        "title": "Reading 178 · 31 Dec 2026 · Session 3",
+        "href": "/zubaida/22cc3d2339beff16/#session-3"
+      },
+      {
+        "title": "Reading 178 · 31 Dec 2026 · Session 5",
+        "href": "/zubaida/22cc3d2339beff16/#session-5"
+      },
+      {
+        "title": "Reading 179 · 1 Jan 2027 · Session 2",
         "href": "/zubaida/b66354e25611f7f0/#session-2"
+      },
+      {
+        "title": "Reading 179 · 1 Jan 2027 · Session 4",
+        "href": "/zubaida/b66354e25611f7f0/#session-4"
+      },
+      {
+        "title": "Reading 179 · 1 Jan 2027 · Session 7",
+        "href": "/zubaida/b66354e25611f7f0/#session-7"
       }
     ],
     "refs": []
@@ -8069,7 +6754,7 @@
     ],
     "links": [
       {
-        "title": "The unyielding resistance of Xerion",
+        "title": "Reading 138 · 1 Oct 2026 · Session 10",
         "href": "/zubaida/1e65432eabdec12d/#session-10"
       }
     ],
@@ -8094,10 +6779,15 @@
       "Annaris"
     ],
     "kind": "Antagonist / Nüreen-associated",
-    "lead": "A major disaster-class adversary specialized in long-horizon cold-war manipulation, contingency and preplanned error. Later email canon explicitly lists Annaris and Deyhamora as separate members of the Seven Disasters, so the former compound rendering is not treated as one identity.",
+    "lead": "Annaris is a member of the Seven Disasters who plans years ahead, turning even deliberate errors to advantage. The July chronicle names Deyhamora as another member.",
     "paragraphs": [],
     "refs": [],
-    "links": [],
+    "links": [
+      {
+        "title": "24 Jul 2026 · The Seven Disasters",
+        "href": "/zubaida/19f9518411db997b/"
+      }
+    ],
     "original": true,
     "slug": "annaris-deyhamora",
     "group": "Archive",
@@ -8148,10 +6838,19 @@
     "name": "Deyhamora",
     "aliases": [],
     "kind": "Antagonist / Seven Disasters",
-    "lead": "A separately named member of the Seven Disasters. The audited email corpus establishes Deyhamora as distinct from Annaris and Inzra, but gives little standalone biography in the retrieved prose.",
+    "lead": "Deyhamora is one of the Seven Disasters. The July chronicle names Deyhamora, Annaris and Inzra separately.",
     "paragraphs": [],
     "refs": [],
-    "links": [],
+    "links": [
+      {
+        "title": "24 Jul 2026 · The Seven Disasters",
+        "href": "/zubaida/19f9518411db997b/"
+      },
+      {
+        "title": "Divine v144 · The heralds of Annaris",
+        "href": "/divine/092/"
+      }
+    ],
     "original": true,
     "slug": "deyhamora",
     "group": "Archive",
@@ -8176,7 +6875,7 @@
       "High Lord Kaelen"
     ],
     "kind": "Imperial / Vanguard / Unresolved Kaelen identity",
-    "lead": "A Kaelen identity presented in the Veyndarion encounter chronicle as “High Lord Kaelen of the Vanguard.” He defeats Ophidion the Omni-Watcher, but the audited emails do not explicitly identify him as either Kaelen Redalious or the later medical Lord Kaelen.",
+    "lead": "High Lord Kaelen of the Vanguard defeats Ophidion the Omni-Watcher in a Veyndarion chronicle. His relationship to Kaelen Redalious and the physician Lord Kaelen remains unknown.",
     "paragraphs": [],
     "refs": [],
     "links": [],
@@ -8192,7 +6891,12 @@
     "lead": "An apex Medonite antagonist whose defining power is Technogenesis: directly manifesting technology she can coherently map, enabling instant technotactical battlefield reconfiguration against the Arthitean Empire.",
     "paragraphs": [],
     "refs": [],
-    "links": [],
+    "links": [
+      {
+        "title": "24 Jul 2026 · The Seven Disasters",
+        "href": "/zubaida/19f9518411db997b/"
+      }
+    ],
     "original": true,
     "slug": "inzra",
     "group": "Archive",
@@ -8315,11 +7019,16 @@
   {
     "name": "Vaelath",
     "aliases": [],
-    "kind": "Attachment-established named identity",
-    "lead": "A named identity established by an email attachment titled “Vaelath.jpeg” within the July Arthitean canon-ingestion correspondence. The retrieved prose does not yet provide a reliable standalone biography for Vaelath.",
+    "kind": "Archive portrait",
+    "lead": "Vaelath is the name on a picture attached to the 24 July 2026 transmission. The text gives no biography or clan for the figure.",
     "paragraphs": [],
     "refs": [],
-    "links": [],
+    "links": [
+      {
+        "title": "24 Jul 2026 · Archive record",
+        "href": "/zubaida/19f9518411db997b/"
+      }
+    ],
     "original": true,
     "slug": "vaelath",
     "group": "Archive",

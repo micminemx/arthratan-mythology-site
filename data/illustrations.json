@@ -1,0 +1,286 @@
+{
+  "/characters/zarathiel/": {
+    "name": "Zarathiel",
+    "target": "/book/78/#p8986"
+  },
+  "/characters/lethra/": {
+    "name": "Lethra",
+    "target": "/book/78/#p8987"
+  },
+  "/characters/veyan/": {
+    "name": "Veyan",
+    "target": "/book/78/#p8997"
+  },
+  "/characters/oren/": {
+    "name": "Oren",
+    "target": "/book/78/#p9006"
+  },
+  "/characters/amren/": {
+    "name": "Amren",
+    "target": "/book/78/#p9115"
+  },
+  "/characters/talla/": {
+    "name": "Talla",
+    "target": "/book/78/#p9115"
+  },
+  "/characters/iven/": {
+    "name": "Iven",
+    "target": "/book/78/#p9000"
+  },
+  "/characters/meris/": {
+    "name": "Meris",
+    "target": "/book/79/#p9358"
+  },
+  "/characters/saeli/": {
+    "name": "Saeli",
+    "target": "/book/79/#p9418"
+  },
+  "/characters/orel/": {
+    "name": "Orel",
+    "target": "/book/79/#p9425"
+  },
+  "/characters/veira/": {
+    "name": "Veira",
+    "target": "/book/79/#p9432"
+  },
+  "/characters/sera/": {
+    "name": "Sera",
+    "target": "/book/79/#p9516"
+  },
+  "/characters/ressa/": {
+    "name": "Ressa",
+    "target": "/book/79/#p9853"
+  },
+  "/characters/vaelkarion/": {
+    "name": "Vaelkarion",
+    "target": "/book/43/#p2749"
+  },
+  "/characters/nerai/": {
+    "name": "Nerai",
+    "target": "/book/78/#p8929"
+  },
+  "/characters/deran/": {
+    "name": "Deran",
+    "target": "/book/78/#p8948"
+  },
+  "/characters/seraine/": {
+    "name": "Seraine",
+    "target": "/book/78/#p8900"
+  },
+  "/characters/mera/": {
+    "name": "Mera",
+    "target": "/book/78/#p8901"
+  },
+  "/characters/arven/": {
+    "name": "Arven",
+    "target": "/book/44/#p3242"
+  },
+  "/characters/ilyara/": {
+    "name": "Ilyara",
+    "target": "/book/74/#p7200"
+  },
+  "/characters/ivara/": {
+    "name": "Ivara",
+    "target": "/book/77/#p8293"
+  },
+  "/characters/nevra/": {
+    "name": "Nevra",
+    "target": "/book/77/#p8483"
+  },
+  "/characters/sela/": {
+    "name": "Sela",
+    "target": "/book/76/#p7879"
+  },
+  "/characters/orven/": {
+    "name": "Orven",
+    "target": "/book/27/#p1231"
+  },
+  "/characters/tovan/": {
+    "name": "Tovan",
+    "target": "/book/77/#p8554"
+  },
+  "/characters/saren/": {
+    "name": "Saren",
+    "target": "/book/77/#p8357"
+  },
+  "/characters/seryn/": {
+    "name": "Seryn",
+    "target": "/book/52/#p4137"
+  },
+  "/characters/avariel/": {
+    "name": "Avariel",
+    "target": "/book/50/#p4032"
+  },
+  "/characters/darven/": {
+    "name": "Darven",
+    "target": "/book/50/#p4034"
+  },
+  "/characters/myrala/": {
+    "name": "Myrala",
+    "target": "/book/50/#p4034"
+  },
+  "/characters/sereth/": {
+    "name": "Sereth",
+    "target": "/book/50/#p4036"
+  },
+  "/characters/volkar/": {
+    "name": "Volkar",
+    "target": "/book/50/#p4038"
+  },
+  "/characters/nysara/": {
+    "name": "Nysara",
+    "target": "/book/50/#p4040"
+  },
+  "/characters/kelthar/": {
+    "name": "Kelthar",
+    "target": "/book/35/#p1618"
+  },
+  "/characters/veyrisa/": {
+    "name": "Veyrisa",
+    "target": "/book/34/#p1550"
+  },
+  "/characters/lysara/": {
+    "name": "Lysara",
+    "target": "/book/50/#p4021"
+  },
+  "/characters/tarevon/": {
+    "name": "Tarevon",
+    "target": "/book/50/#p4021"
+  },
+  "/characters/varethis/": {
+    "name": "Varethis",
+    "target": "/book/35/#p1609"
+  },
+  "/characters/selyara/": {
+    "name": "Selyara",
+    "target": "/book/35/#p1609"
+  },
+  "/characters/seradon/": {
+    "name": "Seradon",
+    "target": "/book/35/#p1642"
+  },
+  "/characters/taleryn/": {
+    "name": "Taleryn",
+    "target": "/book/50/#p4065"
+  },
+  "/characters/vaedros/": {
+    "name": "Vaedros",
+    "target": "/book/50/#p4065"
+  },
+  "/characters/varadon/": {
+    "name": "Varadon",
+    "target": "/book/34/#p1545"
+  },
+  "/characters/kelrys/": {
+    "name": "Kelrys",
+    "target": "/book/34/#p1545"
+  },
+  "/characters/orveth/": {
+    "name": "Orveth",
+    "target": "/book/34/#p1546"
+  },
+  "/characters/thareon/": {
+    "name": "Thareon",
+    "target": "/book/34/#p1546"
+  },
+  "/characters/kaelor/": {
+    "name": "Kaelor",
+    "target": "/book/34/#p1547"
+  },
+  "/characters/rhyven/": {
+    "name": "Rhyven",
+    "target": "/book/34/#p1547"
+  },
+  "/characters/selyra/": {
+    "name": "Selyra",
+    "target": "/book/34/#p1548"
+  },
+  "/characters/helvar/": {
+    "name": "Helvar",
+    "target": "/book/51/#p4090"
+  },
+  "/characters/maerith/": {
+    "name": "Maerith",
+    "target": "/book/51/#p4092"
+  },
+  "/characters/dravon/": {
+    "name": "Dravon",
+    "target": "/book/51/#p4096"
+  },
+  "/characters/kaelis/": {
+    "name": "Kaelis",
+    "target": "/book/51/#p4096"
+  },
+  "/characters/yaros/": {
+    "name": "Yaros",
+    "target": "/book/51/#p4098"
+  },
+  "/characters/tarev/": {
+    "name": "Tarev",
+    "target": "/book/51/#p4098"
+  },
+  "/characters/voren/": {
+    "name": "Voren",
+    "target": "/book/51/#p4100"
+  },
+  "/characters/jareth/": {
+    "name": "Jareth",
+    "target": "/book/51/#p4100"
+  },
+  "/characters/naysira/": {
+    "name": "Naysira",
+    "target": "/book/51/#p4102"
+  },
+  "/characters/keth/": {
+    "name": "Keth",
+    "target": "/book/51/#p4104"
+  },
+  "/characters/seralyth/": {
+    "name": "Seralyth",
+    "target": "/book/51/#p4108"
+  },
+  "/characters/liora/": {
+    "name": "Liora",
+    "target": "/hgl/068/"
+  },
+  "/characters/darian/": {
+    "name": "Darian",
+    "target": "/hgl/112/"
+  },
+  "/clans/veshal/": {
+    "name": "Veshal",
+    "target": "/book/78/#p9068"
+  },
+  "/clans/irel/": {
+    "name": "Irel",
+    "target": "/book/79/#p9380"
+  },
+  "/clans/iravel-branch/": {
+    "name": "Iravel Branch",
+    "target": "/book/42/#p2127"
+  },
+  "/clans/unmatara-north/": {
+    "name": "Unmatara–North",
+    "target": "/book/40/#p2079"
+  },
+  "/clans/north-a/": {
+    "name": "North–A",
+    "target": "/book/40/#p2079"
+  },
+  "/clans/north-branch/": {
+    "name": "North Branch",
+    "target": "/book/79/#p9788"
+  },
+  "/clans/east-branch/": {
+    "name": "East Branch",
+    "target": "/book/79/#p9791"
+  },
+  "/clans/south-branch/": {
+    "name": "South Branch",
+    "target": "/book/79/#p9794"
+  },
+  "/clans/west-branch/": {
+    "name": "West Branch",
+    "target": "/book/79/#p9797"
+  }
+}

@@ -10,6 +10,14 @@ on:
       - "scripts/register-publication-graph.py"
       - "scripts/generate-static-routes.mjs"
       - "scripts/generate-comprehensive-sitemap.py"
+      - "scripts/discovery_scope.py"
+      - "scripts/check-discovery.py"
+      - "data/illustrations.json"
+      - "data/passage-scope.json"
+      - "data/wiki.json"
+      - "data/canon-v75.json"
+      - "data/zubaida-index.json"
+      - "data/zubaida-sessions.json"
       - ".github/workflows/rebuild-publication-discovery.yml"
 
 permissions:
@@ -37,6 +45,9 @@ jobs:
       - name: Regenerate comprehensive sitemap
         if: github.event_name == 'workflow_dispatch'
         run: python scripts/generate-comprehensive-sitemap.py
+
+      - name: Verify route manifest, sitemap and public source directories
+        run: python scripts/check-discovery.py routes
 
       - name: Verify canon boundary, reciprocal relations and exact evidence paths
         shell: bash
@@ -152,7 +163,7 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/static-route-manifest.json crawl/index.html sitemap.xml characters/ myths/ crossscaling/ zubaida/
+          git add data/static-route-manifest.json crawl/index.html sitemap.xml llms.txt llms-full.txt characters/ myths/ crossscaling/ zubaida/
           if git diff --cached --quiet; then
             echo "Discovery and evidence surfaces already current."
             exit 0

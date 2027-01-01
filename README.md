@@ -15,17 +15,24 @@ Rebuild with Python 3.10 or later. From the project root run these commands in o
 ```
 python scripts/build_codex.py
 python scripts/build_wiki.py
-python scripts/build-search-index.py
-python scripts/build-static-search.py
 python scripts/build-site-index.py
 python scripts/normalize-site-index-targets.py
-python scripts/generate-comprehensive-sitemap.py
+python scripts/build-search-index.py
+python scripts/build-static-search.py
 python scripts/build-ai-corpus.py
+python scripts/generate-comprehensive-sitemap.py
+python scripts/check-discovery.py
 ```
 
 The dated archive at `/zubaida/` and classic reader at `/#stories` share 179 texts. Readings 119–179 have content-derived IDs and dated section offsets in `data/readings.json`. Preserve the order of IDs in the classic registry and append new entries. Order controls existing session deep links. Only the display order runs newest first. The four old HEIC attachment gaps are documented in `data/zubaida-integrity-audit.json`. Reading 164 marks one unavailable value in the source.
 
 The classic reader uses `scripts/reader-shell.inc`, `app.js` and `archive.js`. The scope gate pins the six migrated datasets and the January archive additions. Historical texts and original attachments must remain unchanged. The older general compiler and static-route generator predate the wiki and must not be used to rebuild this edition.
+
+### Editorial boundaries
+
+Use the Word edition for rules, and attribute standings and offices in the transmissions to the individual dated register. Keep worked cases in the source. The 71 superseded addresses in data/illustrations.json point to their teaching passages. The book generator writes data/passage-scope.json for direct links and full-text search. Simulation results remain specific to their case. Preserve the original chapter, section and paragraph addresses on every rebuild. Run scripts/omniindex-v2.py for bookmark integrity, evidence links and reachability after regeneration.
+
+The reviewed archive correction removes public contact headers, restores numbered lists and corrects readings 55 and 112. Source line numbers remain stable. The scope gate checks the exact transition and compares the older rendered text with its reading body.
 
 ## Source of truth and release direction
 

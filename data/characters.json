@@ -7,7 +7,7 @@
     "certainty": "Missing facts are listed as gaps rather than inferred. Contextual lineage labels are marked as such when an email gives only a first name, and same-name identities are not merged without an explicit source link.",
     "audit_notes": [
       "Later email canon explicitly lists Annaris and Deyhamora separately among the Seven Disasters; the older compound page-title has been corrected.",
-      "Four of the Seven Disasters remain unnamed in the recovered email prose audited for this edition.",
+      "Four of the Seven Disasters remain unnamed in the transmissions audited for this edition.",
       "The Kaelen identity graph remains unresolved: Kaelen Redalious, Lord Kaelen, High Lord Kaelen of the Vanguard, and the early Grand Architect Kaelen usage are not silently merged.",
       "Real-world correspondent identities remain outside the public character roster unless a clearly separable fictional avatar/reincarnation identity exists.",
       "The original roster dates to 31 August 2026. Current entries distinguish the personal standings governed by Orotus from Rhayhara’s clan judgements. Unlimited Dawn is a historical formation. Its raid rankings have ended."
@@ -28,7 +28,7 @@
       "clan": "",
       "allegiance": "Simulation subject; not established as an Arthitean citizen",
       "family": [],
-      "status": "Active / not contradicted by retrieved canon",
+      "status": "Appears in the archived accounts",
       "appearance": [],
       "personality": [],
       "abilities": [
@@ -39,7 +39,7 @@
       ],
       "equipment": [],
       "feats": [
-        "Acts as the most microdetailed female simulation subject in the retrieved HGL narrative, including menstrual-cycle-linked interstage progression."
+        "Acts as the most microdetailed female simulation subject in the HGL narrative, including menstrual-cycle-linked interstage progression."
       ],
       "history": [],
       "relationships": [],
@@ -70,9 +70,9 @@
       "classification": "Antagonist / Nüreen-associated",
       "role": "Archnüreen / disaster-class cold-war adversary",
       "canon_level": "Extensive",
-      "summary": "A major disaster-class adversary specialized in long-horizon cold-war manipulation, contingency and preplanned error. Later email canon explicitly lists Annaris and Deyhamora as separate members of the Seven Disasters, so the former compound rendering is not treated as one identity.",
+      "summary": "Annaris is a member of the Seven Disasters who plans years ahead, turning even deliberate errors to advantage. The July chronicle names Deyhamora as another member.",
       "aliases": [
-        "Annaris Deyhamora — legacy compound rendering; superseded as an identity merger by later email canon"
+        "The account of 24 July lists Annaris and Deyhamora separately."
       ],
       "titles": [
         "One of the Seven Disasters",
@@ -85,7 +85,7 @@
       "clan": "Nüreen / external adversarial hierarchy",
       "allegiance": "Hostile / adversarial to Arthitean Empire",
       "family": [],
-      "status": "Active / not contradicted by retrieved canon",
+      "status": "Appears in the archived accounts",
       "appearance": [
         "Canonical core antagonist model exists."
       ],
@@ -113,7 +113,7 @@
       "arcs": [],
       "gaps": [
         "Exact relationship to Deyhamora beyond both being separately named among the Seven Disasters.",
-        "The names and identities of the other four Seven Disasters not named in the recovered email prose.",
+        "The names and identities of the other four Seven Disasters not named in the transmissions.",
         "Exact relation to all Seven Disasters members.",
         "Full Nüreen hierarchy position.",
         "Complete chronology and confirmed permanent defeats/victories."
@@ -134,7 +134,7 @@
       "model_note": "",
       "privacy_note": "",
       "canon_notes": [
-        "A later July 2026 email explicitly says the Seven Disasters include Annaris, Deyhamora and Inzra, establishing Annaris and Deyhamora as separate identities."
+        "The account of 24 July 2026 names Annaris, Deyhamora and Inzra as three members of the Seven Disasters."
       ]
     },
     {
@@ -161,7 +161,7 @@
         "Xylar Varvadeil — descendant",
         "Xenon Varvadeil — youngest descendant named in ranking chronicle"
       ],
-      "status": "Active / not contradicted by retrieved canon",
+      "status": "Appears in the archived accounts",
       "appearance": [
         "Canonical model exists on the Asmouth/Kartus model sheet; ignore only the invalid Orotus figure on that sheet."
       ],
@@ -187,7 +187,7 @@
       "relationships": [
         "Rhayhara: primary imperial ruler and recipient of Varvadeil analysis.",
         "Kartus: intelligence figure often paired with Varvadeil research in later stories.",
-        "Vaelia: daughter and leading Archgynocologist.",
+        "Lady Vaelia is his daughter and a leading Archgynocologist.",
         "Valerius/Xylar/Xenon: high-talent descendants."
       ],
       "records": [],
@@ -214,13 +214,13 @@
       "model_note": "The Asmouth figure on this sheet is usable; only the sheet's Orotus depiction is invalid.",
       "privacy_note": "",
       "canon_notes": [
-        "Asmouth tied the erasure of Nilioh to the fair defeat of Nilus. His team then helped Rhayhara stabilise at higher levels. The midguard role in Unlimited Dawn belongs to the historical formation.",
-        "The proposed Archarthitean specialisation in Intelligence is illustrative. His scientific work is established."
+        "Asmouth tied the erasure of Nilioh to the fair defeat of Nilus. His team then helped Rhayhara stabilise at higher levels.",
+        "Asmouth’s scientific work is documented. His exact specialisation at Archarthitean rank remains open."
       ],
       "governing_canon": {
         "edition": "v75",
         "route": "/canon/asmouth-varvadeil/",
-        "summary": "Asmouth tied the erasure of Nilioh to the fair defeat of Nilus. His team then helped Rhayhara stabilise at higher levels. The midguard role in Unlimited Dawn belongs to the historical formation."
+        "summary": "Asmouth tied the erasure of Nilioh to the fair defeat of Nilus. His team then helped Rhayhara stabilise at higher levels."
       }
     },
     {
@@ -239,7 +239,7 @@
       "clan": "Unspecified",
       "allegiance": "Arthitean Empire",
       "family": [],
-      "status": "Active / not contradicted by retrieved canon",
+      "status": "Appears in the archived accounts",
       "appearance": [],
       "personality": [],
       "abilities": [
@@ -286,11 +286,11 @@
         "The Calamity to All"
       ],
       "species": "Mystical alligator-like entity",
-      "sex": "Unspecified in retrieved email prose",
+      "sex": "Unspecified in the transmissions",
       "clan": "Unresolved",
       "allegiance": "Hostile / external adversary",
       "family": [],
-      "status": "Submitted to Rhayhara in the retrieved chronicle; later reused as a recurring personal Sehexi-style training opponent",
+      "status": "Submitted to Rhayhara in the chronicle; later reused as a recurring personal Sehexi-style training opponent",
       "appearance": [
         "Planet-sized.",
         "Alligator-like mystical morphology."
@@ -349,7 +349,7 @@
       "clan": "",
       "allegiance": "Simulation subject; not an Arthitean citizen unless later canon states otherwise",
       "family": [],
-      "status": "Active / not contradicted by retrieved canon",
+      "status": "Appears in the archived accounts",
       "appearance": [],
       "personality": [],
       "abilities": [
@@ -403,7 +403,7 @@
       "family": [
         "Grayus Venakan — named gifted descendant/child"
       ],
-      "status": "Active / not contradicted by retrieved canon",
+      "status": "Appears in the archived accounts",
       "appearance": [],
       "personality": [
         "Relentlessly ambitious, anti-complacency and adaptation-driven.",
@@ -461,17 +461,17 @@
       "classification": "Antagonist / Seven Disasters",
       "role": "Named member of the Seven Disasters",
       "canon_level": "Stub",
-      "summary": "A separately named member of the Seven Disasters. The audited email corpus establishes Deyhamora as distinct from Annaris and Inzra, but gives little standalone biography in the retrieved prose.",
+      "summary": "Deyhamora is one of the Seven Disasters. The July chronicle names Deyhamora, Annaris and Inzra separately.",
       "aliases": [],
       "titles": [
         "One of the Seven Disasters"
       ],
-      "species": "Unresolved in retrieved email prose",
-      "sex": "Unspecified in retrieved email prose",
+      "species": "Unresolved in the transmissions",
+      "sex": "Unspecified in the transmissions",
       "clan": "Unresolved",
       "allegiance": "External / adversarial disaster-class grouping",
       "family": [],
-      "status": "Named as an extant Seven Disaster in the July 2026 canon-ingestion email",
+      "status": "Named among the Seven Disasters in July 2026",
       "appearance": [],
       "personality": [],
       "abilities": [],
@@ -491,7 +491,7 @@
         "Abilities and hax.",
         "Personal history and motives.",
         "Exact relationship to Annaris beyond shared Seven-Disaster membership.",
-        "Whether Deyhamora holds any additional herald role in email canon.",
+        "Whether Deyhamora holds any additional herald role in the transmissions.",
         "Rankings, feats, equipment and current chronology."
       ],
       "related": [
@@ -499,13 +499,13 @@
         "inzra"
       ],
       "source_threads": [
-        "Destiny throne Transcendence — July 2026 Seven Disasters canon-ingestion email"
+        "Destiny throne Transcendence — July 2026 Seven Disasters transmission"
       ],
       "model_art": "",
       "model_note": "",
       "privacy_note": "",
       "canon_notes": [
-        "Later email wording explicitly lists “Annaris, Deyhamora, and Inzra” separately."
+        "The July account explicitly lists “Annaris, Deyhamora, and Inzra” separately."
       ]
     },
     {
@@ -543,7 +543,7 @@
         "Kaelen Redalious — direct descendant/child",
         "Zaxor Redalious — youngest named descendant in the earlier rankings"
       ],
-      "status": "Active / not contradicted by retrieved canon",
+      "status": "Appears in the archived accounts",
       "appearance": [
         "Reddish-brown skin, dark red hair, purple eyes and seven pairs of retractable black phoenix wings.",
         "Canonical core model exists."
@@ -598,13 +598,13 @@
       "model_note": "",
       "privacy_note": "",
       "canon_notes": [
-        "Dyvane holds separate Outer God titles in Amero, Amero Velocity and Amero Acceleration. Benzshin measures the tested descendant’s leadership. Both clan standings belong to the clan. The vanguard position in Unlimited Dawn belongs to the historical formation.",
+        "Dyvane holds separate Outer God titles in Amero, Amero Velocity and Amero Acceleration. Benzshin measures the tested descendant’s leadership. Both clan standings belong to the clan.",
         "Lineal descendants receive at least Mid-Ranked Deityhood and the complete Archarthitean blessing in each vested field. They earn their own scores, positions and offices."
       ],
       "governing_canon": {
         "edition": "v75",
         "route": "/canon/dyvane/",
-        "summary": "Dyvane holds separate Outer God titles in Amero, Amero Velocity and Amero Acceleration. Benzshin measures the tested descendant’s leadership. Both clan standings belong to the clan. The vanguard position in Unlimited Dawn belongs to the historical formation."
+        "summary": "Dyvane holds separate Outer God titles in Amero, Amero Velocity and Amero Acceleration. Benzshin measures the tested descendant’s leadership. Both clan standings belong to the clan."
       }
     },
     {
@@ -623,7 +623,7 @@
       "family": [
         "Dariyus Venakan — parent/clan-head ancestor"
       ],
-      "status": "Active / not contradicted by retrieved canon",
+      "status": "Appears in the archived accounts",
       "appearance": [],
       "personality": [],
       "abilities": [
@@ -674,7 +674,7 @@
         "Qai’lyth is his mother.",
         "Rhayhara Nayhatora is his grandmother."
       ],
-      "status": "Active / not contradicted by retrieved canon",
+      "status": "Appears in the archived accounts",
       "appearance": [
         "Reddish-brown skin, dark red hair, purple eyes and seven pairs of retractable black phoenix wings."
       ],
@@ -739,7 +739,7 @@
       "clan": "Unresolved; the Vaeloria personal name is not automatically merged with the later Vaeloria Clan",
       "allegiance": "Arthitean Empire",
       "family": [],
-      "status": "Active in the retrieved early combat chronicle",
+      "status": "Active in the early combat chronicle",
       "appearance": [
         "Dark red hair.",
         "Purple eyes.",
@@ -793,7 +793,7 @@
       "classification": "Imperial / Vanguard / Unresolved Kaelen identity",
       "role": "High Lord of the Vanguard; combatant against Ophidion",
       "canon_level": "Developed",
-      "summary": "A Kaelen identity presented in the Veyndarion encounter chronicle as “High Lord Kaelen of the Vanguard.” He defeats Ophidion the Omni-Watcher, but the audited emails do not explicitly identify him as either Kaelen Redalious or the later medical Lord Kaelen.",
+      "summary": "High Lord Kaelen of the Vanguard defeats Ophidion the Omni-Watcher in a Veyndarion chronicle. His relationship to Kaelen Redalious and the physician Lord Kaelen remains unknown.",
       "aliases": [
         "High Lord Kaelen of the Vanguard"
       ],
@@ -805,7 +805,7 @@
       "clan": "Vanguard affiliation; surname/clan identity unresolved",
       "allegiance": "Arthitean Empire",
       "family": [],
-      "status": "Active in the retrieved encounter chronology",
+      "status": "Active in the encounter chronology",
       "appearance": [],
       "personality": [],
       "abilities": [
@@ -841,7 +841,7 @@
       "model_note": "",
       "privacy_note": "",
       "canon_notes": [
-        "Kept separate because the source gives a role-title but does not explicitly connect the identity to the other Kaelen usages."
+        "The encounter gives Kaelen a military title and leaves his family unnamed."
       ]
     },
     {
@@ -861,7 +861,7 @@
       "clan": "Medonite / Inzratic forces",
       "allegiance": "Inzratic / hostile to Arthitean Empire",
       "family": [],
-      "status": "Active / not contradicted by retrieved canon",
+      "status": "Appears in the archived accounts",
       "appearance": [
         "Canonical core antagonist model exists: blue skin, silver hair and red eyes in established canon.",
         "Often fights through or alongside advanced robotic/technological systems."
@@ -886,7 +886,8 @@
       "relationships": [
         "Rhayhara — supreme target/adversary of interest.",
         "Qintara/Dyvane — principal imperial military opposition in incursion framing.",
-        "Annaris Deyhamora — separate major disaster-class adversary, not merged with Inzra."
+        "Annaris belongs to the Seven Disasters.",
+        "Deyhamora is another of the Seven Disasters."
       ],
       "records": [],
       "arcs": [],
@@ -931,7 +932,7 @@
       "family": [
         "Valerius — eldest son"
       ],
-      "status": "Active / not contradicted by retrieved canon",
+      "status": "Appears in the archived accounts",
       "appearance": [],
       "personality": [
         "Cold and calculating.",
@@ -954,7 +955,7 @@
         "Zyra Xanthera — leader of the rival supreme tabloid clan"
       ],
       "records": [
-        "Omnivox Clan: highest-ranked broadsheet clan; rank 8 in the retrieved media-clan session."
+        "Omnivox Clan: highest-ranked broadsheet clan; rank 8 in the media-clan session."
       ],
       "arcs": [],
       "gaps": [
@@ -993,7 +994,7 @@
       "family": [
         "Dyvane Redalious — father/clan-head parentage described through direct-descendant wording"
       ],
-      "status": "Active / not contradicted by retrieved canon",
+      "status": "Appears in the archived accounts",
       "appearance": [],
       "personality": [],
       "abilities": [
@@ -1054,7 +1055,7 @@
         "Dyvane Redalious — father",
         "Zeta — mother"
       ],
-      "status": "Active / not contradicted by retrieved canon",
+      "status": "Appears in the archived accounts",
       "appearance": [
         "Canonical Kartus model exists on the Asmouth/Kartus sheet."
       ],
@@ -1114,7 +1115,7 @@
       "canon_level": "Extensive",
       "summary": "Asmouth Varvadeil's daughter and a central figure in the empire's Archgynocology development, combining empathy, HGL literacy and long-horizon clinical research.",
       "aliases": [
-        "Vaelia Unmatara Varvadeil — explicit name used in the reincarnation/proxy-war corpus; linkage to the later Lady Vaelia presentation remains source-qualified"
+        "The name Vaelia Unmatara Varvadeil appears in a separate account of reincarnation."
       ],
       "titles": [
         "Lady",
@@ -1128,7 +1129,7 @@
       "family": [
         "Asmouth Varvadeil — father"
       ],
-      "status": "Active / not contradicted by retrieved canon",
+      "status": "Appears in the archived accounts",
       "appearance": [],
       "personality": [
         "Quiet, highly empathic and analytically sharp.",
@@ -1155,7 +1156,7 @@
       "arcs": [],
       "gaps": [
         "Mother/other parent.",
-        "Exact relationship between the 'Vaelia' in first-person reincarnation-life sessions and the later explicitly Asmouth-descended Lady Vaelia; the retrieved canon strongly overlaps the identity label but does not fully restate the linkage in one place.",
+        "Is Lady Vaelia the same person as Vaelia Unmatara Varvadeil in the account of reincarnation?",
         "Appearance/model.",
         "Full clinical title wording across revisions."
       ],
@@ -1171,7 +1172,7 @@
       "model_note": "",
       "privacy_note": "The public page intentionally omits real-world correspondent identity details that are not necessary to the fictional character.",
       "canon_notes": [
-        "The June proxy-war chronicle explicitly names the reincarnated Arthitean female as Vaelia Unmatara Varvadeil. The later medical arc calls Asmouth’s daughter Lady Vaelia; this edition records the overlap but does not erase the remaining identity-link gap.",
+        "The June chronicle names the reincarnated woman Vaelia Unmatara Varvadeil. The medical account names Asmouth’s daughter Lady Vaelia. Neither text establishes that they are the same person.",
         "The name Vaelia also appears in a rescue simulation. The account leaves open whether that participant and the physician were the same person."
       ]
     },
@@ -1184,12 +1185,12 @@
       "summary": "A nontraditional adversarial anomaly whose passive influence, avatars and feigned vulnerability forced the empire into information warfare and cold-war containment rather than conventional combat.",
       "aliases": [],
       "titles": [],
-      "species": "Unspecified anomaly/entity in retrieved email canon",
-      "sex": "Unspecified in retrieved email canon",
+      "species": "Unspecified anomaly/entity in email canon",
+      "sex": "Unspecified in email canon",
       "clan": "None known",
       "allegiance": "Adversarial",
       "family": [],
-      "status": "Active / not contradicted by retrieved canon",
+      "status": "Appears in the archived accounts",
       "appearance": [],
       "personality": [
         "Uses feigned vulnerability, distributed influence and interpretive manipulation.",
@@ -1247,7 +1248,7 @@
       "clan": "Zolfer",
       "allegiance": "Arthitean Empire",
       "family": [],
-      "status": "Active / not contradicted by retrieved canon",
+      "status": "Appears in the archived accounts",
       "appearance": [
         "Reddish-brown skin, dark red hair, purple eyes and five fingers on each hand. As an Outer Deity she has seven pairs of retractable black phoenix wings."
       ],
@@ -1268,7 +1269,7 @@
         "Personal combat record and current Kafai standing.",
         "Named family and descendants.",
         "Full inventory of related offices.",
-        "Named historical artefacts beyond the workshop illustrations."
+        "Names of individual artefacts."
       ],
       "related": [
         "rhayhara",
@@ -1307,7 +1308,7 @@
       "clan": "Identity linkage to Redalious is unresolved on-page",
       "allegiance": "Arthitean Empire",
       "family": [],
-      "status": "Active / not contradicted by retrieved canon",
+      "status": "Appears in the archived accounts",
       "appearance": [],
       "personality": [],
       "abilities": [
@@ -1341,7 +1342,7 @@
       "model_note": "",
       "privacy_note": "",
       "canon_notes": [
-        "Kept as a separate page until an explicit identity-link is found, to avoid canon-merging by inference."
+        "The medical account identifies Lord Kaelen by his work alongside Lady Vaelia. It leaves his connection to the other men named Kaelen open."
       ]
     },
     {
@@ -1360,7 +1361,7 @@
       "family": [
         "Qintara Unmatara — parent/clan-head ancestor"
       ],
-      "status": "Active / not contradicted by retrieved canon",
+      "status": "Appears in the archived accounts",
       "appearance": [],
       "personality": [],
       "abilities": [
@@ -1407,11 +1408,11 @@
         "The Omni-Watcher"
       ],
       "species": "Abyssal Keshra",
-      "sex": "Unspecified in retrieved email prose",
+      "sex": "Unspecified in the transmissions",
       "clan": "Unresolved",
       "allegiance": "Hostile generated adversary",
       "family": [],
-      "status": "Defeated/shattered by High Lord Kaelen of the Vanguard in the retrieved encounter",
+      "status": "Defeated/shattered by High Lord Kaelen of the Vanguard in the encounter",
       "appearance": [
         "Multidimensional mass of sensory organs."
       ],
@@ -1466,11 +1467,11 @@
         "Historical designation · Smartest figure in several Arthitean ranking lists"
       ],
       "species": "Divine beast · jet-black phoenix",
-      "sex": "Unspecified in retrieved email canon",
+      "sex": "Unspecified in email canon",
       "clan": "",
       "allegiance": "Arthitean Empire — allied/embedded divine beast",
       "family": [],
-      "status": "Active / not contradicted by retrieved canon",
+      "status": "Appears in the archived accounts",
       "appearance": [
         "A holy jet-black phoenix.",
         "Standalone Orotus canon model is authoritative."
@@ -1487,7 +1488,7 @@
       ],
       "equipment": [],
       "feats": [
-        "Designed quests for Rhayhara, Qai'lyth, Dyvane, Kartus, Thalyros, Dariyus and Halatayo in the retrieved Orotion chronicle.",
+        "Designed quests for Rhayhara, Qai'lyth, Dyvane, Kartus, Thalyros, Dariyus and Halatayo in the Orotion chronicle.",
         "Governs individual standings while remaining outside the Arthitean species."
       ],
       "history": [],
@@ -1538,7 +1539,7 @@
       "canon_level": "Extensive",
       "summary": "Rhayhara’s daughter Qai’lyth is the mother of Halatayo. She earned the office of Outer Goddess of Power. The Grand Reincarnation accounts describe her judgements of love, trust, compatibility and akesi synergy.",
       "aliases": [
-        "Qailyth (email spelling variant)"
+        "Qailyth"
       ],
       "titles": [
         "Architect of the Grand Reincarnation",
@@ -1556,7 +1557,7 @@
         "Halatayo is her son.",
         "Earlier accounts credit her descendants with exceptional aptitude for relationships and compatibility."
       ],
-      "status": "Active / not contradicted by retrieved canon",
+      "status": "Appears in the archived accounts",
       "appearance": [
         "Canonical core model exists.",
         "Reddish-brown skin, dark red hair, purple eyes and seven pairs of retractable black phoenix wings."
@@ -1645,7 +1646,7 @@
         "Varek Unmatara — tactical-prodigy descendant/child",
         "Lyra Unmatara — youngest named descendant in the earlier rankings"
       ],
-      "status": "Active / not contradicted by retrieved canon",
+      "status": "Appears in the archived accounts",
       "appearance": [
         "Reddish-brown skin, dark red hair, purple eyes and seven pairs of retractable black phoenix wings.",
         "Canonical core character model exists."
@@ -1701,13 +1702,13 @@
       "model_note": "",
       "privacy_note": "",
       "canon_notes": [
-        "Qintara holds separate Outer Goddess titles in Amero, Amero Velocity and Amero Acceleration. Benzshin measures the tested descendant’s leadership. Both clan standings belong to the clan. The vanguard position in Unlimited Dawn belongs to the historical formation.",
+        "Qintara holds separate Outer Goddess titles in Amero, Amero Velocity and Amero Acceleration. Benzshin measures the tested descendant’s leadership. Both clan standings belong to the clan.",
         "Lineal descendants receive at least Mid-Ranked Deityhood and the complete Archarthitean blessing in each vested field. They earn their own scores, positions and offices."
       ],
       "governing_canon": {
         "edition": "v75",
         "route": "/canon/qintara/",
-        "summary": "Qintara holds separate Outer Goddess titles in Amero, Amero Velocity and Amero Acceleration. Benzshin measures the tested descendant’s leadership. Both clan standings belong to the clan. The vanguard position in Unlimited Dawn belongs to the historical formation."
+        "summary": "Qintara holds separate Outer Goddess titles in Amero, Amero Velocity and Amero Acceleration. Benzshin measures the tested descendant’s leadership. Both clan standings belong to the clan."
       }
     },
     {
@@ -1736,7 +1737,7 @@
         "Halatayo is her grandson through Qai’lyth.",
         "Her direct descendants form the Royal Family."
       ],
-      "status": "Active / not contradicted by retrieved canon",
+      "status": "Appears in the archived accounts",
       "appearance": [
         "Canonical core model exists in the character-model directory.",
         "Reddish-brown skin, dark red hair, purple eyes and retractable black phoenix wings."
@@ -1827,7 +1828,7 @@
       "clan": "Xylaris",
       "allegiance": "Arthitean Empire",
       "family": [],
-      "status": "Active / not contradicted by retrieved canon",
+      "status": "Appears in the archived accounts",
       "appearance": [],
       "personality": [],
       "abilities": [
@@ -1844,7 +1845,7 @@
       "history": [],
       "relationships": [
         "Kartus Vaeloria — cold-war co-commander.",
-        "Lay — principal adversarial target in retrieved cold-war sessions."
+        "Lay — principal adversarial target in cold-war sessions."
       ],
       "records": [],
       "arcs": [],
@@ -1885,7 +1886,7 @@
       "family": [
         "Direct descendants are described as having narrative ultraaptitude; names incompletely enumerated."
       ],
-      "status": "Active / not contradicted by retrieved canon",
+      "status": "Appears in the archived accounts",
       "appearance": [],
       "personality": [],
       "abilities": [
@@ -1940,18 +1941,18 @@
     {
       "slug": "vaelath",
       "name": "Vaelath",
-      "classification": "Attachment-established named identity",
-      "role": "Named character/model identity with unresolved prose role",
+      "classification": "Archive portrait",
+      "role": "Figure named in an attachment",
       "canon_level": "Stub",
-      "summary": "A named identity established by an email attachment titled “Vaelath.jpeg” within the July Arthitean canon-ingestion correspondence. The retrieved prose does not yet provide a reliable standalone biography for Vaelath.",
+      "summary": "Vaelath is the name on a picture attached to the 24 July 2026 transmission. The text gives no biography or clan for the figure.",
       "aliases": [],
       "titles": [],
-      "species": "Unresolved in retrieved prose",
-      "sex": "Unspecified in retrieved email prose",
+      "species": "Unresolved in prose",
+      "sex": "Unspecified in the transmissions",
       "clan": "Unresolved",
       "allegiance": "Unresolved",
       "family": [],
-      "status": "Identity evidenced; in-world status unresolved",
+      "status": "In-world status unknown",
       "appearance": [
         "A dedicated visual attachment labelled “Vaelath.jpeg” exists in the canon correspondence; no prose appearance description was recovered in the audit."
       ],
@@ -1975,7 +1976,7 @@
       ],
       "related": [],
       "source_threads": [
-        "Destiny throne Transcendence — July 2026 canon-ingestion email with Vaelath.jpeg"
+        "Destiny throne Transcendence — July 2026 transmission with Vaelath.jpeg"
       ],
       "model_art": "",
       "model_note": "Email attachment establishes the name Vaelath, but the prose identity remains underdefined.",
@@ -1996,11 +1997,11 @@
         "The Paradox-Weaver"
       ],
       "species": "Keshra-class anomaly / sentient trans-temporal storm",
-      "sex": "Unspecified in retrieved email prose",
+      "sex": "Unspecified in the transmissions",
       "clan": "Unresolved",
       "allegiance": "Hostile generated adversary",
       "family": [],
-      "status": "Defeated/shattered by Qintara in the retrieved encounter",
+      "status": "Defeated/shattered by Qintara in the encounter",
       "appearance": [
         "Colossal.",
         "Manifested as a sentient trans-temporal storm."
@@ -2049,7 +2050,7 @@
       "canon_level": "Developed",
       "summary": "Kaelar Omnivox’s explicitly named eldest son and leader of a highly successful third-recursive branch clan, specializing in prediction of future Kafai-rank breakouts and pre-emptive media-rights acquisition.",
       "aliases": [
-        "Valerius — exact first-name wording in the email; “Omnivox lineage” is a disambiguation label, not an explicitly stated surname"
+        "The account gives Valerius only a first name and identifies his lineage as Omnivox."
       ],
       "titles": [],
       "species": "Arthitean",
@@ -2059,7 +2060,7 @@
       "family": [
         "Kaelar Omnivox — father"
       ],
-      "status": "Active / not contradicted by retrieved canon",
+      "status": "Appears in the archived accounts",
       "appearance": [],
       "personality": [],
       "abilities": [
@@ -2114,7 +2115,7 @@
       "family": [
         "Asmouth Varvadeil — clan-head parent/ancestor"
       ],
-      "status": "Active / not contradicted by retrieved canon",
+      "status": "Appears in the archived accounts",
       "appearance": [],
       "personality": [],
       "abilities": [
@@ -2165,7 +2166,7 @@
       "clan": "Kaelari → reincarnated through Unmatara lineage",
       "allegiance": "Arthitean Empire",
       "family": [],
-      "status": "Active / not contradicted by retrieved canon",
+      "status": "Appears in the archived accounts",
       "appearance": [],
       "personality": [],
       "abilities": [
@@ -2215,7 +2216,7 @@
       "family": [
         "Qintara Unmatara — parent/clan-head ancestor"
       ],
-      "status": "Active / not contradicted by retrieved canon",
+      "status": "Appears in the archived accounts",
       "appearance": [],
       "personality": [],
       "abilities": [
@@ -2260,7 +2261,7 @@
       "aliases": [],
       "titles": [],
       "species": "Keshra entity / Veyndarion-spawned Transadversial Opponent",
-      "sex": "Unspecified in retrieved email prose",
+      "sex": "Unspecified in the transmissions",
       "clan": "Unresolved",
       "allegiance": "Hostile generated adversary",
       "family": [],
@@ -2312,7 +2313,7 @@
       "canon_level": "Developed",
       "summary": "Zyra Xanthera’s explicitly named daughter and leader of a primary branch clan, notable for inherited emotional-perception paraaptitude and technokinetic broadcasting that lets audiences physically experience a warrior’s resolve.",
       "aliases": [
-        "Xelena — exact first-name wording in the email; “Xanthera lineage” is a disambiguation label, not an explicitly stated surname"
+        "The account names Xelena and her Xanthera lineage without giving a surname."
       ],
       "titles": [],
       "species": "Arthitean",
@@ -2322,7 +2323,7 @@
       "family": [
         "Zyra Xanthera — mother"
       ],
-      "status": "Active / not contradicted by retrieved canon",
+      "status": "Appears in the archived accounts",
       "appearance": [],
       "personality": [],
       "abilities": [
@@ -2368,13 +2369,13 @@
       "aliases": [],
       "titles": [],
       "species": "Arthitean",
-      "sex": "Unspecified in retrieved email canon",
+      "sex": "Unspecified in email canon",
       "clan": "Varvadeil",
       "allegiance": "Arthitean Empire",
       "family": [
         "Asmouth Varvadeil — parent/clan-head ancestor"
       ],
-      "status": "Active / not contradicted by retrieved canon",
+      "status": "Appears in the archived accounts",
       "appearance": [],
       "personality": [],
       "abilities": [
@@ -2417,11 +2418,11 @@
       "aliases": [],
       "titles": [],
       "species": "Arthitean",
-      "sex": "Unspecified in retrieved email canon",
+      "sex": "Unspecified in email canon",
       "clan": "Varvadeil",
       "allegiance": "Arthitean Empire",
       "family": [],
-      "status": "Active / not contradicted by retrieved canon",
+      "status": "Appears in the archived accounts",
       "appearance": [],
       "personality": [],
       "abilities": [
@@ -2466,11 +2467,11 @@
         "The Paraconceptual Eraser"
       ],
       "species": "Veyndarion-generated Antiblessing Hypervysal / “entity of absolute inversion”",
-      "sex": "Unspecified in retrieved email prose",
+      "sex": "Unspecified in the transmissions",
       "clan": "Unresolved",
       "allegiance": "Adversarial pressure-construct",
       "family": [],
-      "status": "Overcome in the retrieved Rhayhara testing chronicle",
+      "status": "Overcome in the Rhayhara testing chronicle",
       "appearance": [],
       "personality": [],
       "abilities": [
@@ -2481,7 +2482,7 @@
       "equipment": [],
       "feats": [
         "Pushed Rhayhara’s blessing architecture into a new escalation cycle.",
-        "Its challenge precedes Rhayhara receiving/manifesting the “Blessing of Asymmetric Divinity” in the retrieved chronicle."
+        "Its challenge precedes Rhayhara receiving/manifesting the “Blessing of Asymmetric Divinity” in the chronicle."
       ],
       "history": [
         "Born/codified during the session titled “The Birth of Xylos and the Metaprojected Mirror.”"
@@ -2527,7 +2528,7 @@
       "family": [
         "Dyvane Redalious — father/clan-head parentage"
       ],
-      "status": "Active / not contradicted by retrieved canon",
+      "status": "Appears in the archived accounts",
       "appearance": [],
       "personality": [],
       "abilities": [
@@ -2573,13 +2574,13 @@
       ],
       "species": "Arthitean",
       "sex": "Female",
-      "clan": "Not fully specified in retrieved email canon",
+      "clan": "Clan unknown",
       "allegiance": "Arthitean Empire",
       "family": [
         "Dyvane Redalious — partner/co-parent",
         "Kartus Vaeloria — son"
       ],
-      "status": "Active / not contradicted by retrieved canon",
+      "status": "Appears in the archived accounts",
       "appearance": [],
       "personality": [],
       "abilities": [
@@ -2633,7 +2634,7 @@
       "family": [
         "Xelena — daughter"
       ],
-      "status": "Active / not contradicted by retrieved canon",
+      "status": "Appears in the archived accounts",
       "appearance": [],
       "personality": [
         "Loves theatricality, romance and the discovery of deep synergistic bonds between warriors.",
@@ -2656,7 +2657,7 @@
         "Kaelar Omnivox — leader of the rival apex broadsheet clan"
       ],
       "records": [
-        "Xanthera Clan: highest-ranked tabloid clan; rank 9 in the retrieved media-clan session."
+        "Xanthera Clan: highest-ranked tabloid clan; rank 9 in the media-clan session."
       ],
       "arcs": [],
       "gaps": [

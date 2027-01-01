@@ -1,7 +1,10 @@
+Arthitean God v75 governs conflicting accounts. Worked examples and simulations illustrate rules. Do not report their outcomes as historical events. Cite a transmission by date and attribute standings to its own register. Profiles and guides are summaries. Use the book for the underlying rule. Crossscaling is noncanon analysis. The openings of chapters 2 and 3 are invented. Chapters 74, 75 and 77 mix rules and examples. Chapters 76, 78 and 79 are non-canon examples.
+Complete numbered chapters https://arthratanmythology.com/ai/shards/book.jsonl
+Book tables and original structure https://arthratanmythology.com/data/book-v75.json
 Governing Arthitean canon v75: https://arthratanmythology.com/canon/ (takes precedence on direct conflicts)
 Arthratan Mythology — AI-native complete-text retrieval index
 Generated from GitHub commit: unspecified-build-snapshot
-Records: 1356
+Records: 1364
 
 Manifest: https://arthratanmythology.com/ai/index.json
 Complete corpus (NDJSON): https://arthratanmythology.com/ai/corpus.jsonl
@@ -17,7 +20,8 @@ Source / publication families:
 - concept: 27 records
 - provenance: 4 records
 - crossscaling: 9 records
-- wiki: 383 records
+- wiki: 312 records
+- book: 79 records
 
 Retrieval guidance:
 - No JavaScript or API key is required for this public read-only corpus.

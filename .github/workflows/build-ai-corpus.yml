@@ -6,6 +6,12 @@ on:
     branches: [main]
     paths:
       - 'scripts/build-ai-corpus.py'
+      - 'scripts/discovery_scope.py'
+      - 'scripts/check-discovery.py'
+      - 'data/book-v75.json'
+      - 'data/illustrations.json'
+      - 'data/passage-scope.json'
+      - 'data/zubaida-sessions.json'
       - 'data/characters.json'
       - 'data/wiki.json'
       - 'data/zubaida-index.json'
@@ -39,29 +45,11 @@ jobs:
       - name: Record actual source snapshot
         run: echo "AI_SOURCE_COMMIT=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
 
-      - name: Align AI generator with current concept metadata
-        run: |
-          python - <<'PY'
-          from pathlib import Path
-          p=Path('scripts/build-ai-corpus.py')
-          text=p.read_text(encoding='utf-8')
-          old_title='title=c["title"]'
-          new_title='title=(c.get("title") or c.get("name") or cid.replace("-", " ").title())'
-          if old_title in text:
-              text=text.replace(old_title,new_title,1)
-          elif new_title not in text:
-              raise SystemExit('Expected causal concept title expression not found')
-          old_count='"concept": 19,'
-          new_count='"concept": 27,'
-          if old_count in text:
-              text=text.replace(old_count,new_count,1)
-          elif new_count not in text:
-              raise SystemExit('Expected concept count baseline not found')
-          p.write_text(text, encoding='utf-8')
-          PY
-
       - name: Generate complete-text AI corpus
         run: python scripts/build-ai-corpus.py
+
+      - name: Verify chapter coverage, source boundaries and public text
+        run: python scripts/check-discovery.py ai
 
       - name: Validate generated source/publication boundary
         run: |
@@ -70,6 +58,7 @@ jobs:
           root=pathlib.Path('ai')
           m=json.loads((root/'index.json').read_text(encoding='utf-8'))
           base={'character':43,'concept':27,'divine':317,'hgl':293,'living-canon':91,'provenance':4,'zubaida':179,'wiki':len(json.loads(pathlib.Path('data/wiki.json').read_text(encoding='utf-8')))}
+          base['book']=79
           assert m['validation']['base_expected_counts']==base
           assert m['record_count']==sum(m['counts'].values())
           assert m['counts'].get('myth',0)>=1

@@ -8,6 +8,7 @@ import os
 import json
 import re
 import sys
+import discovery_scope as ds
 
 sys.stdout.reconfigure(encoding='utf-8')
 
@@ -63,8 +64,20 @@ alias_map = {}
 
 def add_entry(entry_id, label, domain, category, aliases, provenance, target_url, description, status="CANONICAL"):
     # Normalize clean label
-    clean_label = label.strip()
+    clean_label = ds.clean(label).strip()
     clean_url = target_url.strip()
+    if clean_url in ds.wiki:
+        item = ds.wiki[clean_url]
+        status = ds.profile(item)
+        description = item['lead']
+    elif entry_id.startswith('v75-'):
+        status = ds.guide(entry_id[4:])
+    elif entry_id.startswith('chron-'):
+        status = 'Historical clarification'
+    elif status == "CANONICAL":
+        status = {'Divine v144 Corpus':'Divine v144 archive',
+                  'Hypergendered Logic (HGL)':'HGL archive',
+                  'Core Concepts & Masterpages':'Reference guide'}.get(domain,'Reference entry')
     assert " " not in clean_url, f"Malformed URL with spaces: {clean_url}"
     assert "Clan Clan" not in clean_label, f"Malformed duplicate Clan label: {clean_label}"
     
@@ -92,7 +105,7 @@ def add_entry(entry_id, label, domain, category, aliases, provenance, target_url
         "aliases": clean_aliases,
         "provenance": provenance,
         "target_url": clean_url,
-        "description": description.strip() if isinstance(description, str) else str(description),
+        "description": ds.clean(description).strip(),
         "status": status
     }
     canonical_entries[entry_id] = entry
@@ -311,16 +324,17 @@ with open(os.path.join(data_dir,'zubaida-index.json'),encoding='utf8') as f:
     zindex=json.load(f)
 for t_idx in range(1,zindex['audit']['source_bearing_transmissions']+1):
     t_id = f"zub-trans-{t_idx:03d}"
+    mid = ds.reading_ids[t_idx-1]
     add_entry(
         entry_id=t_id,
         label=f"Zubaida Transmission {t_idx}",
         domain="Zubaida Transmissions",
-        category="Verbatim Email Transmissions",
+        category="Dated transmissions",
         aliases=[f"Transmission {t_idx}", f"Zub {t_idx}", f"ZUB-{t_idx:03d}"],
-        provenance=f"sources/zubaida/transmission_{t_idx:03d}.txt",
-        target_url=f"/#zubaida:{t_idx}",
-        description=f"Verbatim preserved transmission {t_idx} from Zubaida correspondence, containing primary mythos evidence.",
-        status="CANONICAL"
+        provenance=f"sources/zubaida/{mid}.txt",
+        target_url=f"/zubaida/{mid}/",
+        description=f"Reading {t_idx} from {ds.dates[mid]}. Standings belong to this account.",
+        status="Transmission · " + ds.dates[mid]
     )
 
 # H. Ingest Living Canon & Supersession Chronology
@@ -345,7 +359,7 @@ with open(os.path.join(data_dir, "canon-v75.json"), encoding="utf-8") as f:
             entry_id=f"v75-{s['id']}",
             label=s["title"],
             domain="Living Canon & Cosmological Chronology",
-            category="Governing Canon v75",
+            category="Guides to v75",
             aliases=s["aliases"],
             provenance="data/canon-v75.json",
             target_url=s["route"],

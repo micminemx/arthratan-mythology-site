@@ -124,7 +124,7 @@ def main() -> int:
             eid,
             target,
             provenance=f"sources/zubaida/{mid}.txt",
-            description=f"Verbatim preserved source-bearing Zubaida transmission {mid}.",
+            description=row.get("description"),
         )
         if row.get("target_url") != target:
             changes.append((eid, row.get("target_url"), target))

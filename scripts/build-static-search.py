@@ -3,6 +3,7 @@ import json
 import pathlib
 import re
 from collections import Counter
+import discovery_scope as ds
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 DATA = ROOT / 'data'
@@ -27,13 +28,7 @@ for shard in manifest['shards']:
 
 records.sort(key=lambda r: (-int(r.get('rank_priority', 0)), r.get('title', '').casefold(), r.get('id', '')))
 for r in records:
-    # The historical data shards remain unchanged. Display the reading
-    # itself in search results instead of the original mail envelope.
-    if r['type']=='zubaida' and r['snippet'].startswith('From:'):
-        raw=(ROOT/r['source_path'].lstrip('/')).read_text('utf8')
-        body=raw.split('[NON-QUOTED ZUBAIDA TRANSMISSION]')[-1].strip()
-        r['snippet']=' '.join(body.split())[:200].rsplit(' ',1)[0]+'…'
-        assert '@' not in r['snippet']
+    ds.require_public(r['snippet'])
 counts = Counter(r['type'] for r in records)
 assert len(records) == manifest['meta']['records']
 assert len({r['id'] for r in records}) == len(records)
@@ -52,16 +47,17 @@ for r in records:
     name, url = esc(r['title']), esc(r['route'])
     words = esc(' '.join(r['keywords']+[r['source_id'],r['type']]))
     aliases = esc(json.dumps(r['aliases'], ensure_ascii=False))
-    label = 'NONCANON analytical record.' if r['type']=='crossscaling' else kind
-    if r['canon_status']=='NON_CANONICAL_EXPLANATORY_CONJECTURE':
-        label='Earlier conjecture'
-    elif r['type'] in ('hgl','divine'):
-        label+=' · Archive'
+    label = ds.visible(kind,r['canon_status'])
     # Expose the source category for readers while retaining precise status for clients.
     cards.append(f'''<article class="record" data-type="{r['type']}" data-status="{esc(r['canon_status'])}" data-words="{words}" data-aliases="{aliases}">
-<small>{label}</small><h2><a href="{url}">{name}</a></h2><p class="snippet">{esc(r["snippet"])}</p></article>''')
-    quick.append([r['title'],r['route'],kind,r['aliases']])
-quick.extend([[t,path,'Book passage',[]] for t,path,_ in json.loads((DATA/'book-headings.json').read_text('utf8'))])
+<small>{esc(label)}</small><h2><a href="{url}">{name}</a></h2><p class="snippet">{esc(r["snippet"])}</p></article>''')
+    quick.append([r['title'],r['route'],label,r['aliases']])
+# Keep exact-name discovery for worked cases. These destinations point
+# straight to evidence rather than reviving retired character profiles.
+for case in ds.illustrations.values():
+    quick.append([case['name'],case['target'],ds.passage_label(case['target']),[]])
+quick.extend([[t,path,ds.passage_label(path),[]] for t,path,_ in json.loads((DATA/'book-headings.json').read_text('utf8'))])
+ds.require_public(json.dumps(quick,ensure_ascii=False))
 (DATA/'quick-search.json').write_text(json.dumps(quick,ensure_ascii=False,separators=(',',':')),encoding='utf8')
 intro=hero('Discovery','Search the Codex','Look up a name, a clan or a rule. Choose full book text to find the exact passage in Arthitean God v75.','archive-scholars')
 body=f'''<main id="results">{intro}<div class="wide room">
@@ -79,7 +75,7 @@ plain = [
     '# Arthitean Codex unified search index',
     f'# {len(records)} records; JavaScript not required',
     '# Format: title | type | canon_status | route | aliases | source/data path',
-    '# Canonical site: https://arthratanmythology.com/',
+    '# Canonical site: https://arthratanmythology.com/ · '+ds.RULE,
     '',
 ]
 for r in records:

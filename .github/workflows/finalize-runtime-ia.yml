@@ -6,6 +6,10 @@ on:
     paths:
       - "scripts/harden-spa-rendering.py"
       - "scripts/build-site-index.py"
+      - "scripts/discovery_scope.py"
+      - "data/canon-v75.json"
+      - "data/wiki.json"
+      - "data/zubaida-sessions.json"
       - "scripts/normalize-site-index-targets.py"
       - "scripts/site_index_target_gate.py"
       - "data/site-index.json"
