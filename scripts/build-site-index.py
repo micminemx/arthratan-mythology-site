@@ -126,8 +126,8 @@ for c in chars_data:
     
     # Invariant Orotus Rule
     if "orotus" in cid.lower():
-        aliases.extend(["Sunborn Phoenix", "Divine Beast of the Arthiatan Empire", "Holy Black Phoenix"])
-        desc = "Orotus is the Divine Beast of the Arthiatan Empire, the Sunborn Phoenix. Governed exclusively by Sheet 04 canon model; Sheet 03 humanoid depiction is strictly quarantined."
+        aliases.extend(["Sunborn Phoenix", "Divine Beast of the Arthitean Empire", "Holy Black Phoenix"])
+        desc = c["summary"]
         
     add_entry(
         entry_id=f"char-{cid}",
@@ -170,7 +170,7 @@ for dom_key, dom_val in gci_data.items():
         cid = concept.get("id") or concept["name"].lower().replace(" ", "-")
         cname = concept["name"]
         aliases = list(concept.get("aliases", []))
-        summary = concept.get("summary", "")
+        summary = concept.get("definition", "")
         url = f"/#masterpage:{cid}"
         prov = f"data/global-concept-inventory.json [{dom_key}]"
         
@@ -183,7 +183,7 @@ for dom_key, dom_val in gci_data.items():
             provenance=prov,
             target_url=url,
             description=summary,
-            status="CANONICAL"
+            status="CONJECTURE" if concept.get("status","").startswith("NON_CANONICAL") else "CANONICAL"
         )
 
 # D. Ingest Divine v144 Key Sections
@@ -298,8 +298,18 @@ for inst in culture_ontology.get("institutions", []):
         status="CANONICAL"
     )
 
-# G. Ingest Zubaida Transmissions (1 to 118)
-for t_idx in range(1, 119):
+# Wikis extend the older static registries without duplicating their pages.
+with open(os.path.join(data_dir,'wiki.json'),encoding='utf8') as f:
+    wiki=json.load(f)
+for w in wiki:
+    if w['original']:continue
+    clan=w['url'].startswith('/clans/')
+    add_entry(('clan-' if clan else 'char-')+w['slug'],w['name'],
+              'World, Clans & Warfare Institutions' if clan else 'Characters & Entities',
+              w['kind'],w['aliases'],'data/wiki.json',w['url'],w['lead'],status=w['kind'])
+with open(os.path.join(data_dir,'zubaida-index.json'),encoding='utf8') as f:
+    zindex=json.load(f)
+for t_idx in range(1,zindex['audit']['source_bearing_transmissions']+1):
     t_id = f"zub-trans-{t_idx:03d}"
     add_entry(
         entry_id=t_id,
@@ -324,20 +334,20 @@ for rec in chronology_data.get("supersessions", []):
         aliases=rec.get("aliases", []),
         provenance="data/canon-supersession-chronology.json",
         target_url=f"/#chronology:{rec['id']}",
-        description=rec.get("authoritative_clarification") or rec.get("summary") or "Chronological refinement and historical clarification of canonical terminology.",
+        description="Historical interpretation. " + rec["authoritative_clarification"]["verdict"],
         status="CANONICAL"
     )
 
 # Current governing canon, separate from historical supersession records.
-with open(os.path.join(data_dir, "canon-v65.json"), encoding="utf-8") as f:
+with open(os.path.join(data_dir, "canon-v75.json"), encoding="utf-8") as f:
     for s in json.load(f)["sections"]:
         add_entry(
-            entry_id=f"v65-{s['id']}",
+            entry_id=f"v75-{s['id']}",
             label=s["title"],
             domain="Living Canon & Cosmological Chronology",
-            category="Governing Canon v65",
-            aliases=[],
-            provenance="data/canon-v65.json",
+            category="Governing Canon v75",
+            aliases=s["aliases"],
+            provenance="data/canon-v75.json",
             target_url=s["route"],
             description=s["summary"],
             status="CANONICAL",
@@ -399,7 +409,7 @@ site_index = {
         "worker_id": "AG-20260903-1647-N3K8",
         "title": "Arthratan Mythology / Arthitean Codex Canonical Site Index",
         "description": "Comprehensive human-oriented A–Z and hierarchical directory across all 7 knowledge domains, with full alias resolution and route mapping.",
-        "generated_at": "2026-09-03T23:05:00Z",
+        "generated_at": "2027-01-01T00:00:00Z",
         "metrics": {
             "total_canonical_entries": total_canonical,
             "total_alias_mappings": total_aliases,

@@ -5,7 +5,7 @@
   "timestamp_iso": "2026-09-03T15:20:00BST",
   "domain": "Culture, Clans, Institutions & Warfare",
   "route": "/concepts/culture/",
-  "editorial_note": "Rigorous canonical formalization of the Arthitean imperial clan system, meritocratic traditions (Benzshin, Orotion Quests), warfare doctrines (Proxy Wars, Ke'enmon), and the Grand Reincarnation Architecture.",
+  "editorial_note": "The original records preserve earlier customs and offices. Arthitean God v75 §§5–6, 13A, 18 and 22–23C and Appendix A govern qualification, inheritance, Quests, clan government and Benzshin. Earlier rankings describe the cited period.",
   "summary_metrics": {
     "primary_clans": 4,
     "special_lineages": 2,
@@ -23,7 +23,7 @@
         "Empress Rhayhara (Dynastic Core)"
       ],
       "doctrine": "Extreme formal deduction, reality-architecture modeling, and outercausal simulation.",
-      "role": "State administration, mathematical research, and ontological defense governance."
+      "role": "Asmouth and Varvadeil researchers map transitions beyond Archdivinity. Their work also helps rescue crews trace avatars and locate captives."
     },
     {
       "id": "clan-unmatara",
@@ -33,8 +33,8 @@
         "Lady Qintara Unmatara",
         "Grand-Elder Xeryth"
       ],
-      "doctrine": "Infinitely scaling martial attributes, raw physical dominance, and Imarq fire mastery.",
-      "role": "Frontline planetary conquest, rapid strike offensives, and martial vanguard command."
+      "doctrine": "Tactical Battle Skill, changing tactics under opposition and preserving opportunities for rescue.",
+      "role": "Qintara leads the clan in outerverse conquest. Qelyra Unmatara, her daughter and Chief Officer, serves as second in command."
     },
     {
       "id": "clan-redalious",
@@ -43,8 +43,8 @@
       "leaders": [
         "General Dyvane Redalious"
       ],
-      "doctrine": "Absolute defense, indomitable siege warfare, and unyielding tactical stamina.",
-      "role": "Heavy planetary pacification, causal anchor stabilization, and continental warfare."
+      "doctrine": "Endurance, sustained defence and protection of crews facing hostile interference.",
+      "role": "Dyvane leads the clan in outerverse conquest. Zarvayne Redalious, his son and Chief Officer, serves as second in command."
     },
     {
       "id": "clan-vaeloria",
@@ -71,16 +71,16 @@
     {
       "id": "benzshin",
       "name": "Entering Benzshin",
-      "type": "Meritocratic Rite of Passage",
-      "definition": "The formal clan tradition where noble heirs are stripped of clan luxury and exiled to remote branch clans to conquer the ranking ladder from the bottom purely through suprahard workingness.",
-      "significance": "Eliminates nepotism and enforces unyielding individual accomplishment."
+      "type": "Branch leadership test",
+      "definition": "A clan leader assigns a child or other qualifying lineal descendant to establish or lead a loyal branch, improve it and strengthen its parent. A capable successor and the relevant leaders’ approval are required for a return towards the root.",
+      "significance": "Benzshin Rank evaluates the tested person. Clan Rank and Branch Clan Rank belong to the clan."
     },
     {
       "id": "orotion-quests",
       "name": "Orotion Quests",
-      "type": "Sacred Phoenix Trials",
-      "definition": "The absolute pinnacle of Arthitean progression. When an aspirant conquers a hyperchallenge to exceptional standards, Orotus (the Holy Black Phoenix) directly confers an Orotion Quest with massive biological and spiritual rewards.",
-      "significance": "Divine validation and accession to the Apex Royal strata."
+      "type": "Trials in the earlier accounts",
+      "definition": "The earlier accounts describe trials associated with Orotus, the Holy Black Phoenix. The Arantae system grades a Quest by the accomplishment it requires of its bearer.",
+      "significance": "An achievement can develop a blessing. A title also requires the right qualification and current Kafai and Mefuli standing in the relevant field."
     },
     {
       "id": "proxy-clan-wars",
@@ -107,8 +107,8 @@
       "id": "venakan-celebratisation",
       "name": "Venakan Celebratisation",
       "type": "Civic Victory Festival",
-      "definition": "Grand public festivities commemorating breakthrough achievements in Kafai ranking, celebrating hyperascenders and reinforcing imperial unity.",
-      "significance": "Sociological balancing of extreme competitive pressure through collective triumph."
+      "definition": "Rhayhara can commission Venakan celebrations for exceptional clans, Kafai competitors and promising newcomers.",
+      "significance": "Celebrations bring a rivalry to a wider audience. Viewership leaves the official result in the hands of the appointed judges."
     }
   ],
   "concepts": [
@@ -118,7 +118,7 @@
       "title": "Arthitean Imperial Clan Hierarchy",
       "domain": "Culture, Clans, Institutions & Warfare",
       "route": "/concepts/culture/#clans",
-      "definition": "The multi-tier meritocratic lineage structure governing the Top 50 Clans of the Arthitean Empire, balancing absolute imperial sovereignty with lineage autonomy.",
+      "definition": "Rhayhara judges each recognised clan on overall performance in Clan Rank. A clan with at least one branch can also earn Branch Clan Rank for how effectively and efficiently it governs direct and indirect branches. Each non-root clan has one immediate parent and can found further branches at any depth. Both standings stay with the clan through succession.",
       "sources": [
         "19f9518411db997b",
         "ZUB-001"
@@ -130,18 +130,18 @@
       "title": "Archarthitean Membership",
       "domain": "Culture, Clans, Institutions & Warfare",
       "route": "/concepts/culture/#clans",
-      "definition": "Archarthiteans are the clan leaders of the Top 50 Clans and all of their direct descendants. This status is contingent on the clan remaining in the Top 50 rather than being permanently guaranteed by lineage alone.",
+      "definition": "Archarthiteanhood requires at least one complete six-branch Archarthitean Bloodline Blessing. Each branch carries five endowments. The blessing can arise through accomplishment, inheritance or, for a Rank Eater, direct Royal creation.",
       "sources": [
         "User canon update · 3 September 2026"
       ]
     },
     {
       "id": "archarthitean-rank-contingency",
-      "name": "Top-50 Archarthitean Rank-Contingency Law",
-      "title": "Top-50 Archarthitean Rank-Contingency Law",
+      "name": "Clan standing and Archarthiteanhood",
+      "title": "Clan standing and Archarthiteanhood",
       "domain": "Culture, Clans, Institutions & Warfare",
       "route": "/concepts/culture/#clans",
-      "definition": "If a Top 50 Clan drops out of the Top 50, Rhayhara demotes that clan's leader and every direct descendant whose Archarthiteanhood derives from that leader from Archarthitean to Arthitean. Their respective Archarthitean abilities are lost during demotion, but results already gained through those abilities remain. If that clan leader brings the clan back into the Top 50, the leader and those direct descendants regain their Archarthiteanhood and respective Archarthitean abilities. Rhayhara uses this reversible status law to intensify the drive both to enter the Top 50 and to remain there.",
+      "definition": "A change in the historical Top 50 alone can neither grant nor revoke Archarthiteanhood. Judge the bearer’s qualifying blessings. The vested office of a qualifying ancestor guarantees the exact domain and at least Mid-Ranked Deityhood to lineal descendants, even after that ancestor loses the office.",
       "sources": [
         "User canon update · 3 September 2026"
       ]
@@ -152,7 +152,7 @@
       "title": "Benzshin Meritocratic Oaths",
       "domain": "Culture, Clans, Institutions & Warfare",
       "route": "/concepts/culture/#benzshin",
-      "definition": "Sacred contractual oaths binding clan warriors and scholars to higher imperial duties and anti-destiny overaccomplishment.",
+      "definition": "A clan leader tests a qualifying descendant through leadership of a loyal branch. The descendant’s work, development of members and contribution to the parent count towards Benzshin. A branch may outrank its parent while still answering to it.",
       "sources": [
         "19f9518411db997b"
       ]
@@ -163,7 +163,7 @@
       "title": "Orotion Quests",
       "domain": "Culture, Clans, Institutions & Warfare",
       "route": "/concepts/culture/#orotion-quests",
-      "definition": "Spiritual and martial trials undertaken in honor of Orotus the Holy Black Phoenix Divine Beast to unlock bloodline blessings.",
+      "definition": "Earlier accounts describe trials in honour of Orotus. In the Arantae system a Quest Grade expresses the achievement needed for qualification. A personal title depends on the corresponding qualification and the holder’s current standing.",
       "sources": [
         "19f9406c97ff3670",
         "19ffdaf11c6057c6"

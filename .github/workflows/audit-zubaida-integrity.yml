@@ -4,7 +4,7 @@ on:
     paths:
       - '.github/workflows/audit-zubaida-integrity.yml'
 permissions:
-  contents: write
+  contents: read
 jobs:
   audit:
     runs-on: ubuntu-latest
@@ -18,72 +18,99 @@ jobs:
       - name: Generate integrity report
         shell: python
         run: |
-          import json, pathlib, subprocess
+          import hashlib, json, pathlib, subprocess
+          from datetime import datetime, timezone
           root = pathlib.Path('.')
           index = json.loads((root/'data/zubaida-index.json').read_text(encoding='utf-8'))
           nonsource = json.loads((root/'data/zubaida-nonsource.json').read_text(encoding='utf-8'))
           ledger = json.loads((root/'data/zubaida-attachments.json').read_text(encoding='utf-8'))
           status = json.loads((root/'data/zubaida-preservation-status.json').read_text(encoding='utf-8'))
+          readings = json.loads((root/'data/readings.json').read_text(encoding='utf-8'))
           non_rows = nonsource.get('non_source_records') or nonsource.get('ids') or []
           non_ids = {r['id'] for r in non_rows}
           source_ids = [i for i in index.get('ids', []) if i not in non_ids]
-          source_files = sorted(p.stem for p in (root/'sources/zubaida').glob('*.txt'))
+          sources = {p.stem:p.read_bytes() for p in (root/'sources/zubaida').glob('*.txt') if p.is_file()}
+          source_files = sorted(sources)
           missing_sources = sorted(set(source_ids)-set(source_files))
           unexpected_sources = sorted(set(source_files)-set(source_ids))
+          empty_sources = sorted(i for i,raw in sources.items() if not raw.strip())
+          # Keep the historical source order for numeric cross-references. The reader
+          # displays current readings newest first without changing these positions.
+          batch = [r['id'] for r in readings]
+          mismatched_readings = [r['id'] for r in readings if
+              hashlib.sha256(sources.get(r['id'], b'')).hexdigest() != r['sha256']
+              or r['id'] != r['sha256'][:16]
+              or index.get('recent',{}).get(r['id']) != {k:r[k] for k in ('title','date','number')}]
           expected_attachments=[]
           for row in ledger.get('messages',[]):
             mid=row['message_id']
             for name in row.get('files',[]):
               expected_attachments.append(f'sources/zubaida/attachments/{mid}/{name}')
-          actual_attachments=sorted(str(p.as_posix()) for p in (root/'sources/zubaida/attachments').glob('*/*') if p.is_file())
+          actual_attachments=sorted(p.as_posix() for p in (root/'sources/zubaida/attachments').rglob('*') if p.is_file())
+          empty_attachments=[p for p in actual_attachments if not (root/p).stat().st_size]
           missing_attachments=sorted(set(expected_attachments)-set(actual_attachments))
           unexpected_attachments=sorted(set(actual_attachments)-set(expected_attachments))
           archive=(root/'archive.js').read_text(encoding='utf-8')
           html=(root/'index.html').read_text(encoding='utf-8')
           checks={
-            'sender_message_count_is_128': len(index.get('ids',[]))==128 and index.get('audit',{}).get('sender_messages')==128,
-            'source_id_count_is_118': len(source_ids)==118 and index.get('audit',{}).get('source_bearing_transmissions')==118,
-            'nonsource_count_is_10': len(non_ids)==10,
-            'source_file_count_is_118': len(source_files)==118,
+            'sender_message_count_is_189': len(index['ids'])==len(set(index['ids']))==index['audit']['sender_messages']==189,
+            'source_id_count_is_179': len(source_ids)==index['audit']['source_bearing_transmissions']==179,
+            'nonsource_count_is_10': len(non_ids)==len(non_rows)==10 and non_ids.issubset(index['ids']),
+            'source_file_count_is_179': len(source_files)==179,
             'no_missing_source_files': not missing_sources,
             'no_unexpected_source_files': not unexpected_sources,
-            'ledger_expected_attachment_count_is_53': len(expected_attachments)==53 and ledger.get('expected_attachment_files')==53,
-            'attachment_tree_matches_ledger': not missing_attachments and not unexpected_attachments,
+            'no_empty_source_files': not empty_sources,
+            'unique_source_bodies': len(set(sources.values()))==len(sources),
+            'reading_manifest_matches_sources': not mismatched_readings and set(index['recent'])==set(batch),
+            'reading_order_preserves_legacy_positions': source_ids[118:]==batch and [r['number'] for r in readings]==list(range(119,180)),
+            'preservation_checkpoint_matches': (
+              status['canonical_sender_messages']==len(index['ids']) and status['source_bearing_transmissions']==len(source_ids)
+              and status['non_source_or_reply_shell_messages']==len(non_ids) and status['preserved_source_files']==len(source_files)
+              and status['remaining_source_files']==len(missing_sources) and status['remaining_source_ids']==missing_sources
+              and status['latest_preserved_batch']==batch),
+            'ledger_expected_attachment_count_is_53': len(set(expected_attachments))==len(expected_attachments)==ledger.get('expected_attachment_files')==53,
+            'attachment_tree_matches_ledger': not missing_attachments and not unexpected_attachments and not empty_attachments,
+            'attachment_inventory_current': ledger['repository_present_files']==len(actual_attachments) and ledger['remaining_attachment_files']==len(missing_attachments),
             'reader_has_source_body_parser': 'function txParseTransmission' in archive,
             'reader_filters_nonsource_records': 'function txSourceIds' in archive and 'function txNonSourceRows' in archive and 'txLoadNonSource' in archive,
             'reader_supports_attachment_ledger_schema': 'function txAttachmentFiles' in archive and 'att?.messages' in archive,
             'reader_no_longer_labels_missing_as_pending': 'source text is not yet present in the publication package' not in archive,
-            'archive_cache_busted': 'archive.js?b=20260902b' in html,
+            'archive_cache_busted': 'archive.js?b=20270101' in html,
           }
           report={
-            'generated':'2026-09-02',
+            'generated':datetime.now(timezone.utc).date().isoformat(),
             'head': subprocess.check_output(['git','rev-parse','HEAD'], text=True).strip(),
             'counts':{
               'sender_messages':len(index.get('ids',[])),
               'source_bearing_ids':len(source_ids),
               'classified_nonsource_ids':len(non_ids),
               'source_text_files':len(source_files),
+              'readings_in_latest_batch':len(batch),
               'expected_attachment_files':len(expected_attachments),
               'actual_attachment_files':len(actual_attachments),
               'missing_attachment_files':len(missing_attachments),
             },
             'missing_source_ids':missing_sources,
             'unexpected_source_files':unexpected_sources,
+            'empty_source_ids':empty_sources,
+            'mismatched_reading_ids':mismatched_readings,
+            'attachment_scope':ledger['scope'],
             'missing_attachment_paths':missing_attachments,
             'unexpected_attachment_paths':unexpected_attachments,
+            'empty_attachment_paths':empty_attachments,
             'checks':checks,
             'source_layer_complete': all(v for k,v in checks.items() if not k.startswith('attachment_') and k!='ledger_expected_attachment_count_is_53'),
-            'attachment_layer_complete': checks['ledger_expected_attachment_count_is_53'] and checks['attachment_tree_matches_ledger'],
+            'attachment_layer_complete': all(v for k,v in checks.items() if k.startswith('attachment_') or k=='ledger_expected_attachment_count_is_53'),
             'complete': all(checks.values()),
             'preservation_status_remaining_source_files':status.get('remaining_source_files')
           }
-          (root/'data/zubaida-integrity-audit.json').write_text(json.dumps(report,indent=2,ensure_ascii=False)+'\n',encoding='utf-8')
-      - name: Commit audit report
-        shell: bash
-        run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/zubaida-integrity-audit.json
-          git diff --cached --quiet && exit 0
-          git commit -m 'Record Zubaida integrity audit'
-          git push
+          (root/'data/zubaida-integrity-audit.json').write_bytes((json.dumps(report,indent=2,ensure_ascii=False)+'\n').encode('utf-8'))
+          if not report['source_layer_complete'] or not report['checks']['attachment_inventory_current']:
+              raise SystemExit('Source or attachment inventory no longer matches this edition')
+
+      - name: Retain verification for this revision
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: archive-integrity-${{ github.sha }}
+          path: data/zubaida-integrity-audit.json

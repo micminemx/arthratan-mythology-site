@@ -4,14 +4,15 @@
   "worker_id": "AG-20260903-0947-M4K9",
   "timestamp_iso": "2026-09-03T16:00:00+01:00",
   "domain": "Bloodline, Growth & Adaptation",
-  "route": "/#bloodline-growth",
-  "editorial_note": "Legacy seal, pressure and adaptation records are separate from v65’s hereditary Kanto and tier-specific Paraage Factors.",
+  "route": "/canon/bloodlines/",
+  "editorial_note": "The five endowments, award rules and Paraage factors follow Arthitean God v75. The separate seal accounts retain their historical terminology.",
   "summary_metrics": {
     "total_formalized_concepts": 16,
     "hierarchy_tiers": 7,
     "acyclic_dag_verified": true,
-    "concordance_standard": "Parallel-Forms r > 0.98",
+    "concordance_standard": "No numerical concordance measured for this edition.",
     "primary_source_families": [
+      "Arthitean God v75",
       "Divine v144",
       "New Canon (28 Aug 2026)",
       "HGL (17 Aug 2026)",
@@ -26,13 +27,13 @@
     },
     {
       "tier": 1,
-      "name": "Degree Q Purity Threshold",
-      "scope": "Bloodline Purity & Ontological Density"
+      "name": "Degree Q and ancestry",
+      "scope": "Earlier lineage terminology and universal Arthitean traits"
     },
     {
       "tier": 2,
-      "name": "Bloodline Blessings Substrate",
-      "scope": "Hereditary & Beginningless Endowments"
+      "name": "Bloodline Blessings",
+      "scope": "Five endowments and four categories of support"
     },
     {
       "tier": 3,
@@ -52,7 +53,7 @@
     {
       "tier": 6,
       "name": "Tier Paraage Factors",
-      "scope": "Collective Kanto-development Quality from each immediately lower tier"
+      "scope": "Cumulative Outerprodigyhood Quality across each immediately lower rank"
     }
   ],
   "concepts": [
@@ -72,45 +73,48 @@
     },
     {
       "id": "rh-factors",
-      "name": "RH Factors",
+      "name": "RH Factors and the Founder",
       "tier": 0,
-      "class": "Lineage Determinant Markers",
-      "canon_definition": "Hereditary bloodline determinants unique to royal Arthratan lineages, establishing genetic capacitance and resistance against spiritual and cognitohazard corruption.",
-      "clarification": "RH factors regulate the compatibility of individuals with higher Arthitean ontostates and bloodline blessing retention.",
-      "formal_logic": "RH_Compat(x) : Strain(x) → [0, 1]",
+      "class": "Historical terminology",
+      "canon_definition": "The old term RH Factors appears in descriptions of royal lines. Rhayhara’s own three historical factors govern the depth of her past and parapast.",
+      "clarification": "A new all-time Ability Quality record by an Arthitean other than Rhayhara raises all three factors. Greater historical depth extends the reach of her developmental powers.",
+      "formal_logic": "The Founder System also brings Rhayhara the effects of earlier blessing rewrites. Receiving the effect alone gives her descendants no hereditary claim through the family that achieved it.",
       "sources": [
         "Divine v144:sec-60",
-        "Zubaida Transmissions"
+        "Zubaida Transmissions",
+        "Arthitean God v75 · Part IV §§15, 26 and the Founder’s factors"
       ],
-      "commonly_confused_with": "Rhesus blood factors in human medicine."
+      "commonly_confused_with": "An Arthitean’s lineal guarantee from a vested title is independent of the Founder System.",
+      "governing_reference": "/canon/founders/"
     },
     {
       "id": "degree-q",
-      "name": "Degree Q",
+      "name": "Degree Q and ancestry",
       "tier": 1,
-      "class": "Metaphysical Threshold Index",
-      "canon_definition": "A quantitative and qualitative rating measuring the purity, concentration, and ontological resonance of royal Arthitean blood within a lineage.",
-      "clarification": "Higher Degree Q unlocks advanced brain-lobe recruitment, higher wing maturation, and resistance to causal rewrites.",
-      "formal_logic": "Degree_Q(Indiv) ∈ ℝ⁺; Higher_Q ⇒ Greater_Ontological_Resonance",
+      "class": "Historical terminology",
+      "canon_definition": "Degree Q appears in older descriptions of royal lineage. Every child of an Arthitean is fully Arthitean, including a child with one non-Arthitean parent.",
+      "clarification": "The child has the complete Arthitean genetic, conceptual and physical inheritance. Wing pairs follow the seven stages.",
+      "formal_logic": "A lineage can pass on specific blessings. A bearer’s rank depends on the requirements of the stage reached.",
       "sources": [
         "Divine v144:sec-3",
-        "Divine v144:sec-35"
+        "Divine v144:sec-35",
+        "Arthitean God v75 · Appendix A and immutable traits"
       ],
-      "commonly_confused_with": "Social noble status (Degree Q is a metaphysical physiological invariant)."
+      "commonly_confused_with": "Family prominence alone cannot establish an office.",
+      "governing_reference": "/canon/arthiteans/"
     },
     {
       "id": "bloodline-blessings",
       "name": "Bloodline Blessings",
       "tier": 2,
-      "class": "Hereditary Endowments",
-      "canon_definition": "Direct lineal hereditary Kanto endowments, expressed as Gilokanto or Masokanto through the inheritor’s own characteristics.",
-      "clarification": "Possesses four strictly independent dimensions: Acquisition, Quality, Strength, and Growth Dynamics. Conflating these dimensions violates canon.",
-      "formal_logic": "A successfully actualized rewrite integrates into hereditary identity retroactively. Possession, nature-quality, strength, and growth dynamics remain distinct; neither the ancestor’s current office nor a personality is copied.",
+      "class": "Hereditary endowments",
+      "canon_definition": "Each primary has five endowments. Hyperchronotitude, Kanto and Hyperqualifiedness concern the aim itself. A second Hyperchronotitude and a second Kanto concern becoming increasingly Hyperqualified for that same aim.",
+      "clarification": "Each endowment has its own extent and nature-quality. The inheritor expresses both Kantos as Gilokanto or both as Masokanto. Successful rewrites can make the gift hereditary while its originating deed remains the performer’s own.",
+      "formal_logic": "One primary, one System Blessing, one Metasystem Blessing and a Hypersystem package of three give four categories and six constituents. The five personal endowments sit inside the primary.",
       "sources": [
-        "site/data/new-canon.json:rhayhara-seals",
-        "ANTIGRAVITY_CANON_UPDATE_APOSSIBLE_TOREN_ARTHITEAN_FACTORS.md"
+        "Arthitean God v75 · Part I §§8, 13 and Appendices N, O, AI"
       ],
-      "commonly_confused_with": "Spells or acquired powerups (Bloodline Blessings are inherent structural endowments).",
+      "commonly_confused_with": "The two pressure-based Blessing Factors measure growth. A new package still needs a qualifying accomplishment.",
       "governing_reference": "/canon/bloodlines/"
     },
     {
@@ -182,31 +186,35 @@
     },
     {
       "id": "supramajor",
-      "name": "Supramajor",
+      "name": "Supramajor breakthroughs and new awards",
       "tier": 4,
-      "class": "Retroactive Acquisition Mechanic",
-      "canon_definition": "An extent of majorness so great that it retroactively acquires new Bloodline Blessings whose quality has a Toren index directly proportional to its Supramajorness.",
-      "clarification": "CRITICAL CANON DISTINCTION: Supramajor DOES acquire new blessings. It is retroactive. It scales QUALITY, distinct from strength.",
-      "formal_logic": "Supramajor(M) ⟹ Retroacquire(New_BB) ∧ Quality(New_BB) = Toren(∝ M)",
+      "class": "Historical terminology",
+      "canon_definition": "Older accounts call an extraordinary breakthrough Supramajor. To establish a new award, identify the exact accomplishment and test what the bearer could already achieve.",
+      "clarification": "Indivisibleness identifies the contribution and colour. Antiredundancy tests the entire available system, including combinations. Antirequirement develops new Azure and Violet support through time rewrites to reduce the need for further awards.",
+      "formal_logic": "A genuine record can fall while an earlier blessing still covers the deed. A new award cannot serve as evidence that its own origin qualified.",
       "sources": [
         "ANTIGRAVITY_CANON_UPDATE_APOSSIBLE_TOREN_ARTHITEAN_FACTORS.md",
-        "site/data/new-canon.json:enlightenment-phk-factors"
+        "site/data/new-canon.json:enlightenment-phk-factors",
+        "Arthitean God v75 · Part I §13 and Appendices S, V, X"
       ],
-      "commonly_confused_with": "Strength enhancement (Supramajor governs retroactive acquisition and quality, not strength)."
+      "commonly_confused_with": "Growth of a blessing under pressure can occur without a second award.",
+      "governing_reference": "/canon/three-blessing-laws/"
     },
     {
       "id": "pressurised-hyperenlightenment",
-      "name": "Pressurised-Hyperenlightenment",
+      "name": "Pressurised Hyperenlightenment",
       "tier": 4,
-      "class": "Supramajor Deity Breakthrough",
-      "canon_definition": "A Supramajor breakthrough in Enlightenment that scales higher in countersurpassableness of Unprecedentedness of groundbreakingness when under greater pressure. In Rhayhara, causes brightly glowing eyes and temporarily fiery hair.",
-      "clarification": "Possesses all Supramajor properties: retroactively acquires new blessings with Toren-indexed quality.",
-      "formal_logic": "Pressurised_Hyperenlightenment = Supramajor ∧ Pressurised_Enlightenment ∧ Visual_Manifest(Fiery_Hair, Glowing_Eyes)",
+      "class": "Historical terminology",
+      "canon_definition": "Earlier stories describe a Supramajor breakthrough under pressure, sometimes shown through Rhayhara’s glowing eyes and fiery hair.",
+      "clarification": "For the lasting effect of pressure, Blessing Factor One measures the permanent gain in the Trans-expectation-Surpassingness of blessing Strength per extent of pressure experienced.",
+      "formal_logic": "Blessing Factor Two measures the corresponding gain for Factor One itself. The encounter may change both the blessing and how it responds next time.",
       "sources": [
         "ANTIGRAVITY_CANON_UPDATE_APOSSIBLE_TOREN_ARTHITEAN_FACTORS.md",
-        "site/data/new-canon.json:enlightenment-phk-factors"
+        "site/data/new-canon.json:enlightenment-phk-factors",
+        "Arthitean God v75 · Part IV §§12, 16 and Appendix N"
       ],
-      "commonly_confused_with": "Cosmetic super-state (The physical glowing/fiery manifestation accompanies profound retroactive ontological acquisition)."
+      "commonly_confused_with": "A visible effect alone cannot establish a new hereditary award.",
+      "governing_reference": "/canon/onanhi/"
     },
     {
       "id": "cold-war-adaptation",
@@ -253,49 +261,47 @@
       "id": "archarthitean-factor",
       "name": "Archarthitean Paraage Factors",
       "tier": 6,
-      "class": "Paraage Factor",
-      "canon_definition": "Factor One sets minimum guaranteed Archarthitean Paraage growth per collective ordinary-Arthitean Kanto-development Quality.",
-      "clarification": "Factor Two increases the first factor on the same input. These Paraage factors are not the separate pressure-based Bloodline Blessing Factors.",
-      "formal_logic": "Factor Two increases the first factor on the same input. These Paraage factors are not the separate pressure-based Bloodline Blessing Factors.",
+      "class": "Parahistorical age",
+      "canon_definition": "The cumulative Quality of Outerprodigyhood across all Ordinary Arthiteans supplies the input for the Archarthitean Paraage Factors.",
+      "clarification": "Factor One gives the minimum guaranteed increase in each Archarthitean’s Paraage per unit of that input. Factor Two gives the minimum guaranteed increase in Factor One on the same basis.",
+      "formal_logic": "A whole population can change the result through many small gains. Both factors also grow naturally over time.",
       "sources": [
-        "ANTIGRAVITY_CANON_UPDATE_APOSSIBLE_TOREN_ARTHITEAN_FACTORS.md",
-        "site/data/new-canon.json:enlightenment-phk-factors"
+        "Arthitean God v75 · Part IV §11B"
       ],
-      "commonly_confused_with": "Pressure-based Bloodline Blessing Factors and Mythic Performance Factors are different measures.",
-      "governing_reference": "/canon/outer-deity/"
+      "commonly_confused_with": "Pressure enters the separate Blessing Factors. Paraage measures the extent of life across Parahistory.",
+      "governing_reference": "/canon/paraage/"
     },
     {
       "id": "arthitean-deity-factors",
-      "name": "Arthitean Deity Paraage Factors",
+      "name": "Deity Paraage Factors",
       "tier": 6,
-      "class": "Paraage Factor",
-      "canon_definition": "At each deity tier, collective Kanto-development Quality from the immediately lower tier drives the tier’s Paraage Factors One and Two.",
-      "clarification": "Factor One increases minimum guaranteed Paraage. Factor Two increases Factor One on the same input. Pressure-based Blessing Factors and Mythic Performance Factors are separate.",
-      "formal_logic": "Factor One increases minimum guaranteed Paraage. Factor Two increases Factor One on the same input. Pressure-based Blessing Factors and Mythic Performance Factors are separate.",
+      "class": "Parahistorical age",
+      "canon_definition": "At each rank above Ordinary, the input is cumulative Outerprodigyhood Quality across everyone in the immediately lower rank.",
+      "clarification": "Factor One governs the minimum gain in Paraage per unit of that input. Factor Two governs the minimum gain in Factor One against the same input. Both grow with time.",
+      "formal_logic": "True Deities provide the input for Outer Deities. One Outer holder with several titles receives the guarantee once and stays outside the True source population.",
       "sources": [
-        "ANTIGRAVITY_CANON_UPDATE_APOSSIBLE_TOREN_ARTHITEAN_FACTORS.md",
-        "site/data/new-canon.json:enlightenment-phk-factors"
+        "Arthitean God v75 · Part IV §11B"
       ],
-      "commonly_confused_with": "Pressure-based Bloodline Blessing Factors and Mythic Performance Factors are different measures.",
-      "governing_reference": "/canon/outer-deity/"
+      "commonly_confused_with": "A rewritten year can contain entirely different events without adding to the length of a life.",
+      "governing_reference": "/canon/paraage/"
     }
   ],
   "distinction_matrix": [
     {
-      "distinction": "Acquisition vs Quality vs Strength",
-      "canonical_resolution": "Acquisition determines possession (only Supramajor can retroactively acquire new blessings). Quality determines the intrinsic metacapacity of the blessing (Toren-indexed ∝ Supramajorness). Strength determines operational power output (amplified by Archarthitean & Deity Factor One per willpower). They are orthogonal dimensions."
+      "distinction": "Did the feat earn a blessing?",
+      "canonical_resolution": "Indivisibleness identifies the contribution and colour. Antiredundancy tests the entire available system, including combinations. Antirequirement develops new Azure and Violet support through time rewrites to reduce the need for further awards."
     },
     {
-      "distinction": "Strength Restoration vs Growth Dynamics",
-      "canonical_resolution": "In Rhayhara's seal architecture, removing a seal restores pieces of former strength level keyed to past growth acceleration, but does NOT guarantee the restoration of former growth rate or acceleration dynamics."
+      "distinction": "What can a recovered seal restore?",
+      "canonical_resolution": "Recovering former Strength can leave its former rate of growth and acceleration unrecovered."
     },
     {
-      "distinction": "Archarthitean Factor vs Supramajor",
-      "canonical_resolution": "Archarthitean Factor never acquires new blessings; it exclusively strengthens existing ones. Supramajor is the sole mechanic that retroactively establishes new bloodline blessings."
+      "distinction": "What does pressure change?",
+      "canonical_resolution": "For the lasting effect of pressure, Blessing Factor One measures the permanent gain in the Trans-expectation-Surpassingness of blessing Strength per extent of pressure experienced. Blessing Factor Two measures the corresponding gain for Factor One itself. The encounter may change both the blessing and how it responds next time."
     },
     {
-      "distinction": "Deity Factor One vs Deity Factor Two",
-      "canonical_resolution": "Factor One is a first-order strength factor scaled by willpower. Factor Two is a second-order meta-operator that applies Pressurised-Hyperenlightenment directly to Factor One, amplifying the entire PHK recursive feedback loop."
+      "distinction": "Where does Paraage come from?",
+      "canonical_resolution": "At each rank above Ordinary, the input is cumulative Outerprodigyhood Quality across everyone in the immediately lower rank. Factor One governs the minimum gain in Paraage per unit of that input. Factor Two governs the minimum gain in Factor One against the same input. Both grow with time."
     }
   ]
 }

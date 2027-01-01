@@ -10,7 +10,8 @@
     "arthratan:hgl:<part_id>:<page>",
     "arthratan:new-canon:<section_id>",
     "arthratan:character:<slug>",
-    "arthratan:masterpage:<domain>:<concept_id>"
+    "arthratan:masterpage:<domain>:<concept_id>",
+    "arthratan:book-v75:<paragraph>"
   ],
   "provenance_tiers": {
     "SOURCE_VERBATIM": {
@@ -52,7 +53,7 @@
       "coverage": "100.0%"
     },
     "new_canon_foundation": {
-      "total_anchors": 10,
+      "total_anchors": 8,
       "uri_pattern": "arthratan:new-canon:{section_id}",
       "locator_format": "data/new-canon.json:sections[{section_id}]",
       "coverage": "100.0%"
@@ -62,72 +63,81 @@
       "uri_pattern": "arthratan:masterpage:{domain}:{concept_id}",
       "locator_format": "data/{domain}.json:concepts[{concept_id}]",
       "coverage": "100.0%"
+    },
+    "book_v75": {
+      "total_anchors": 9955,
+      "uri_pattern": "arthratan:book-v75:{paragraph}",
+      "locator_format": "data/book-v75.json chapter containing paragraph → /book/{chapter}/#p{paragraph}",
+      "coverage": "100.0%"
     }
   },
   "provenance_claim_mappings": [
     {
       "claim_id": "CLAIM-APOSSIBLE-DEF",
-      "subject": "Apossible Base Definition",
-      "tier": "AUTHORITATIVE_CLARIFICATION",
-      "verbatim_anchor": "arthratan:new-canon:apossible-toren",
-      "source_brief": "ANTIGRAVITY_CANON_UPDATE_APOSSIBLE_TOREN_ARTHITEAN_FACTORS.md (lines 89-93)",
-      "statement": "Apossible is All things categorically attributable to any recursively ordered Possible levels of Metarules and All things categorically attributable to any recursively ordered Impossible levels of Metarules.",
+      "subject": "Apossible states",
+      "tier": "EDITORIAL_SYNTHESIS",
+      "verbatim_anchor": "arthratan:book-v75:215",
+      "source_brief": "/book/06/#p215",
+      "statement": "Apossible means Rolpossible or a recursively higher Meta-Rolpossible order. A Rolpossible state remains impossible even for complete power to make all ordinary impossibilities actual with their impossibility preserved.",
       "invariants_enforced": [
-        "Uses 'All' (never 'totality')",
-        "Dual categorical attribution",
-        "Rejects 'Metarule governing Impossible'"
-      ]
+        "Preserve the verified order",
+        "Distinguish absolute and reference-relative comparisons"
+      ],
+      "governing_reference": "/canon/amniverses/"
     },
     {
       "claim_id": "CLAIM-TOREN-RECURRENCE",
-      "subject": "Toren Recurrence Relation",
-      "tier": "AUTHORITATIVE_CLARIFICATION",
-      "verbatim_anchor": "arthratan:new-canon:apossible-toren",
-      "source_brief": "ANTIGRAVITY_CANON_UPDATE_APOSSIBLE_TOREN_ARTHITEAN_FACTORS.md (lines 124-138)",
-      "statement": "Toren n interleaves between odd Apossible orders: Apossible^(2n-1) < Toren n < Apossible^(2n+1) for n >= 1.",
+      "subject": "Extent and order in earlier Toren comparisons",
+      "tier": "EDITORIAL_SYNTHESIS",
+      "verbatim_anchor": "arthratan:book-v75:216",
+      "source_brief": "/book/06/#p216",
+      "statement": "The Order Profile records the applicable orders. The Order Index identifies the highest one verified. Extent gives the magnitude within an order.",
       "invariants_enforced": [
-        "Odd Apossible bound",
-        "Extent not integer"
-      ]
+        "Historical Toren notation stays with the earlier edition",
+        "Assess extent within the stated order"
+      ],
+      "governing_reference": "/canon/amniverses/"
     },
     {
       "claim_id": "CLAIM-BLESSING-SUPRAMAJOR",
-      "subject": "Supramajor Retroactive Acquisition",
-      "tier": "AUTHORITATIVE_CLARIFICATION",
-      "verbatim_anchor": "arthratan:new-canon:enlightenment-phk-factors",
-      "source_brief": "ANTIGRAVITY_CANON_UPDATE_APOSSIBLE_TOREN_ARTHITEAN_FACTORS.md (lines 185-198)",
-      "statement": "Supramajor describes an extent of majorness so great that it retroactively acquires new Bloodline Blessings whose quality has a Toren index directly proportional to its Supramajorness.",
+      "subject": "Breakthroughs and new awards",
+      "tier": "EDITORIAL_SYNTHESIS",
+      "verbatim_anchor": "arthratan:book-v75:493",
+      "source_brief": "/book/06/#p493",
+      "statement": "Older accounts call an extraordinary breakthrough Supramajor. To establish a new award, identify the exact accomplishment and test what the bearer could already achieve.",
       "invariants_enforced": [
-        "Does acquire new blessings",
-        "Retroactive acquisition",
-        "Scales quality, not strength"
-      ]
+        "Check lower-colour combinations",
+        "Test all applicable prior support",
+        "Exclude the pending award from its own cause"
+      ],
+      "governing_reference": "/canon/three-blessing-laws/"
     },
     {
       "claim_id": "CLAIM-ARCH-FACTOR-STRENGTH",
-      "subject": "Archarthitean Factor Strength Scaling",
-      "tier": "AUTHORITATIVE_CLARIFICATION",
-      "verbatim_anchor": "arthratan:new-canon:enlightenment-phk-factors",
-      "source_brief": "ANTIGRAVITY_CANON_UPDATE_APOSSIBLE_TOREN_ARTHITEAN_FACTORS.md (lines 169-183)",
-      "statement": "Archarthitean Factor is a factor in the PHK loop; Toren of Pressurised-Enlightenment for increasing Bloodline Blessing strength per willpower at occurrence. Does not acquire new blessings.",
+      "subject": "Archarthitean Paraage Factors",
+      "tier": "EDITORIAL_SYNTHESIS",
+      "verbatim_anchor": "arthratan:book-v75:901",
+      "source_brief": "/book/22/#p901",
+      "statement": "The cumulative Quality of Outerprodigyhood across all Ordinary Arthiteans supplies the input for the Archarthitean Paraage Factors.",
       "invariants_enforced": [
-        "Does NOT acquire new blessings",
-        "Scales strength",
-        "Willpower-scaled"
-      ]
+        "Collective Outerprodigyhood Quality",
+        "The second factor develops the first"
+      ],
+      "governing_reference": "/canon/paraage/"
     },
     {
       "claim_id": "CLAIM-ONTOSTATE-WINGS",
-      "subject": "Black-Phoenix Wing Progression",
-      "tier": "AUTHORITATIVE_CLARIFICATION",
-      "verbatim_anchor": "arthratan:new-canon:arthitean-states",
-      "source_brief": "ANTIGRAVITY_CANON_UPDATE_APOSSIBLE_TOREN_ARTHITEAN_FACTORS.md (lines 158-166)",
-      "statement": "Retractable black-phoenix wing pairs mark status: 1 ordinary, 2 Archarthitean, 3 Lesser, 4 Greater, 5 High-Ranked, 6 True and 7 Outer. Earlier source passages are historical and superseded on this point by v65.",
+      "subject": "Black-phoenix wings",
+      "tier": "EDITORIAL_SYNTHESIS",
+      "verbatim_anchor": "arthratan:book-v75:789",
+      "source_brief": "/book/15/#p789",
+      "statement": "One pair of retractable black-phoenix wings marks an Ordinary Arthitean and two mark an Archarthitean. Lesser, Greater, High, True and Outer Deities have three, four, five, six and seven pairs respectively.",
       "invariants_enforced": [
-        "Seven-tier wing count: 1 ordinary through 7 Outer (v65)",
-        "Only the Lesser / Low-Ranked tier has three pairs",
-        "Additive inheritance"
-      ]
+        "Seven ranks",
+        "Three pairs at Lesser rank",
+        "Higher ranks retain applicable prerequisites"
+      ],
+      "governing_reference": "/canon/deity-ranks/"
     },
     {
       "claim_id": "CLAIM-OROTUS-CANON-MODEL",
@@ -167,5 +177,7 @@
         "Varvadeil Clan loop integration"
       ]
     }
-  ]
+  ],
+  "edition": "Arthitean God v75 · 1 January 2027",
+  "scope_note": "Historic source records retain their original editions. The v75 book supplies the governing text. Summaries identify their anchors and remain editorial."
 }

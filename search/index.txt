@@ -1,176 +1,703 @@
 # Arthitean Codex unified search index
-# 919 records; JavaScript not required
+# 1495 records; JavaScript not required
 # Format: title | type | canon_status | route | aliases | source/data path
 # Canonical site: https://arthratanmythology.com/
 
-Aliza | character | canonical-source-or-dossier | /characters/aliza/ |  | /data/characters.json
-Annaris | character | canonical-source-or-dossier | /characters/annaris-deyhamora/ | Annaris Deyhamora — legacy compound rendering; superseded as an identity merger by later email canon; One of the Seven Disasters; Archnüreen; Unmistaken; Hypercontingency user | /data/characters.json
-Asmouth Varvadeil | character | canonical-source-or-dossier | /characters/asmouth-varvadeil/ | Asmousth (model-directory spelling variant); Head of Clan Varvadeil; Supreme scientific architect | /data/characters.json
-Commander Kaelthas | character | canonical-source-or-dossier | /characters/commander-kaelthas/ | Vanguard Commander | /data/characters.json
-Dalroemar | character | canonical-source-or-dossier | /characters/dalroemar/ | The Calamity to All | /data/characters.json
-Daren | character | canonical-source-or-dossier | /characters/daren/ |  | /data/characters.json
-Dariyus Venakan | character | canonical-source-or-dossier | /characters/dariyus-venakan/ | Head of Clan Venakan; Prime Hyperascender; Hardest Working Arthitean | /data/characters.json
-Deyhamora | character | canonical-source-or-dossier | /characters/deyhamora/ | One of the Seven Disasters | /data/characters.json
-Dyvane Redalious | character | canonical-source-or-dossier | /characters/dyvane-redalious/ | Supreme Male General; Head of Clan Redalious; Endurance Vanguard; Highest Endurance Record; Outer God of Amero; Outer God of Amero Velocity; Outer God of Amero Acceleration | /data/characters.json
-Grayus Venakan | character | canonical-source-or-dossier | /characters/grayus-venakan/ |  | /data/characters.json
-Halatayo | character | canonical-source-or-dossier | /characters/halatayo/ | Conqueror of the Infinite Parachallenge; Outer God of Outclimbing Climbers | /data/characters.json
-High Commander Vaeloria | character | canonical-source-or-dossier | /characters/vaeloria/ | Vaeloria; High Commander | /data/characters.json
-High Lord Kaelen (Vanguard) | character | canonical-source-or-dossier | /characters/high-lord-kaelen-vanguard/ | High Lord Kaelen of the Vanguard; High Lord | /data/characters.json
-Inzra | character | canonical-source-or-dossier | /characters/inzra/ | Archmedonite; Princess Engineer | /data/characters.json
-Kaelar Omnivox | character | canonical-source-or-dossier | /characters/kaelar-omnivox/ | Sovereign of the Absolute Analysis; The Archon of Metaperception — metatitle | /data/characters.json
-Kaelen Redalious | character | canonical-source-or-dossier | /characters/kaelen-redalious/ |  | /data/characters.json
-Kartus Vaeloria | character | canonical-source-or-dossier | /characters/kartus-vaeloria/ | Kartus; Counterlogical Oracle; Premier Intelligence Officer; Leader of Clan Vaeloria | /data/characters.json
-Lady Vaelia | character | canonical-source-or-dossier | /characters/lady-vaelia/ | Vaelia Unmatara Varvadeil — explicit name used in the reincarnation/proxy-war corpus; linkage to the later Lady Vaelia presentation remains source-qualified; Lady; Leading Archgynocologist; Supreme Chief / inaugural high clinical title in later competition material | /data/characters.json
-Lay | character | canonical-source-or-dossier | /characters/lay/ |  | /data/characters.json
-Linaele Zolfer | character | canonical-source-or-dossier | /characters/linaele-zolfer/ | Leader of the Zolfer Clan; Outer Goddess of Adaptive-Growth Forging and Enhancement | /data/characters.json
-Lord Kaelen | character | canonical-source-or-dossier | /characters/lord-kaelen/ | Lord; Leading Archandrologist / later chief-title competitor | /data/characters.json
-Lyra Unmatara | character | canonical-source-or-dossier | /characters/lyra-unmatara/ |  | /data/characters.json
-Ophidion the Omni-Watcher | character | canonical-source-or-dossier | /characters/ophidion/ | Ophidion; The Omni-Watcher | /data/characters.json
-Orotus | character | canonical-source-or-dossier | /characters/orotus/ | Supreme Rank Arbiter; Orotion Quest Granter; Smartest figure in several Arthitean ranking lists | /data/characters.json
-Qai'lyth | character | canonical-source-or-dossier | /characters/qailyth/ | Qailyth (email spelling variant); Architect of the Grand Reincarnation; Ultimate Relational Authority; Outer Goddess of Outclimbing Climbers | /data/characters.json
-Qintara Unmatara | character | canonical-source-or-dossier | /characters/qintara-unmatara/ | Supreme Female General; Head of Clan Unmatara; Best Strategist in the Omniverse; Outer Goddess of Amero; Outer Goddess of Amero Velocity; Outer Goddess of Amero Acceleration | /data/characters.json
-Rhayhara | character | canonical-source-or-dossier | /characters/rhayhara/ | Supreme Empress; Goddess of Arthiteans; Supreme Overworlder to All; Strongest Arthitean; Omnicausal Overworlder (metatitle) | /data/characters.json
-Sylvanna Xylaris | character | canonical-source-or-dossier | /characters/sylvanna-xylaris/ | Supreme Cold-War General; Commander of Clan Xylaris | /data/characters.json
-Thalyros Veyndarion | character | canonical-source-or-dossier | /characters/thalyros-veyndarion/ | Head of Clan Veyndarion; Weaver of the Arthitean Narrative | /data/characters.json
-Vaelath | character | canonical-source-or-dossier | /characters/vaelath/ |  | /data/characters.json
-Vaelstrum the Paradox-Weaver | character | canonical-source-or-dossier | /characters/vaelstrum/ | Vaelstrum; The Paradox-Weaver | /data/characters.json
-Valerius (Omnivox lineage) | character | canonical-source-or-dossier | /characters/valerius-omnivox/ | Valerius — exact first-name wording in the email; “Omnivox lineage” is a disambiguation label, not an explicitly stated surname | /data/characters.json
-Valerius Varvadeil | character | canonical-source-or-dossier | /characters/valerius-varvadeil/ |  | /data/characters.json
-Valthor | character | canonical-source-or-dossier | /characters/valthor/ | Valthor — explicitly introduced as a reference-name in one session | /data/characters.json
-Varek Unmatara | character | canonical-source-or-dossier | /characters/varek-unmatara/ |  | /data/characters.json
-Xael-Gath | character | canonical-source-or-dossier | /characters/xael-gath/ |  | /data/characters.json
-Xelena (Xanthera lineage) | character | canonical-source-or-dossier | /characters/xelena-xanthera/ | Xelena — exact first-name wording in the email; “Xanthera lineage” is a disambiguation label, not an explicitly stated surname | /data/characters.json
-Xenon Varvadeil | character | canonical-source-or-dossier | /characters/xenon-varvadeil/ |  | /data/characters.json
-Xylar Varvadeil | character | canonical-source-or-dossier | /characters/xylar-varvadeil/ |  | /data/characters.json
-Xylos | character | canonical-source-or-dossier | /characters/xylos/ | The Paraconceptual Eraser | /data/characters.json
-Zaxor Redalious | character | canonical-source-or-dossier | /characters/zaxor-redalious/ |  | /data/characters.json
-Zeta | character | canonical-source-or-dossier | /characters/zeta/ | Foreign Affairs Minister | /data/characters.json
-Zyra Xanthera | character | canonical-source-or-dossier | /characters/zyra-xanthera/ | The Empress of the Nakosh Spectacle; Sovereign of the Cultural Pulse — metatitle | /data/characters.json
-Acausality | concept | governing-canon-or-formalization | /#masterpage:acausality |  | /data/masterpages.json
-Antagocognition | concept | governing-canon-or-formalization | /#masterpage:antagocognition |  | /data/masterpages.json
-Antaintelligence & Antahyperintelligence | concept | governing-canon-or-formalization | /#masterpage:antaintelligence |  | /data/masterpages.json
-Anticausal, Hyperanticausal & Ultraanticausal Improvement | concept | governing-canon-or-formalization | /#masterpage:anticausal-improvement |  | /data/masterpages.json
-Antipossibility Families (A(k, n)) | concept | governing-canon-or-formalization | /#masterpage:antipossibility-families |  | /data/masterpages.json
-Antipossible | concept | governing-canon-or-formalization | /#masterpage:antipossible |  | /data/masterpages.json
-Antiprecausality | concept | governing-canon-or-formalization | /#masterpage:antiprecausality |  | /data/masterpages.json
-Apossible | concept | governing-canon-or-formalization | /#masterpage:apossible |  | /data/masterpages.json
-Archarthitean | concept | governing-canon-or-formalization | /#masterpage:archarthitean |  | /data/masterpages.json
-Archarthitean Paraage Factors | concept | governing-canon-or-formalization | /#masterpage:archarthitean-factor |  | /data/masterpages.json
-Archmedonites | concept | governing-canon-or-formalization | /#masterpage:archmedonites |  | /data/masterpages.json
-Archnüreen | concept | governing-canon-or-formalization | /#masterpage:archnureen |  | /data/masterpages.json
-Arsayne | concept | governing-canon-or-formalization | /#masterpage:arsayne |  | /data/masterpages.json
-Arthitean Clan Hierarchy | concept | governing-canon-or-formalization | /#masterpage:clan-system |  | /data/masterpages.json
-Arthitean Deity Paraage Factors | concept | governing-canon-or-formalization | /#masterpage:arthitean-deity-factors |  | /data/masterpages.json
-Arthitean Deity Ranks | concept | governing-canon-or-formalization | /#masterpage:arthitean-deity |  | /data/masterpages.json
-Arthitean Phenotypic Invariants | concept | governing-canon-or-formalization | /#masterpage:phenotypic-invariants |  | /data/masterpages.json
-Axiomatter | concept | governing-canon-or-formalization | /#masterpage:axiomatter |  | /data/masterpages.json
-Benzshin Meritocratic Oaths | concept | governing-canon-or-formalization | /#masterpage:benzshin-oaths |  | /data/masterpages.json
-Black-Phoenix Wing Progression | concept | governing-canon-or-formalization | /#masterpage:black-phoenix-wings |  | /data/masterpages.json
-Bloodline Blessings | concept | governing-canon-or-formalization | /#masterpage:bloodline-blessings |  | /data/masterpages.json
+A first walk through the Empire | living-canon | governing-canon | /canon/first-steps/ | start here; beginner; introduction; reading guide; Foundations | /data/canon-v75.json
+Ajelmut | living-canon | governing-canon | /canon/ajelmut/ | Ajelmut clan; Kronz Ajelmut; forge deities; mystical equipment; adaptive growth; Clans | /data/canon-v75.json
+Amero | living-canon | governing-canon | /canon/amero/ | Causal merit; Amero Velocity; Amero Acceleration; Recovery Acceleration; Imperial Amero Reference Interval; Quests | /data/canon-v75.json
+Antipossibility Orders & Families | living-canon | governing-canon | /#scaling |  | /data/new-canon.json
+Arsayne → Supraarsayne → Hyperarsayne → Ultraarsayne | living-canon | governing-canon | /#scaling |  | /data/new-canon.json
+Arthitean bodies and senses | living-canon | governing-canon | /canon/arthiteans/ | Arthitean physiology; anatomy; appearance; phenotype; Dukra; Venteric; Shae'ro; Shae'ro; Deityhood | /data/canon-v75.json
+Arthitean Ranks, Wings & Lineal Status | living-canon | governing-canon | /#arthiteans |  | /data/new-canon.json
+Arthitean Ranks, Wings & Titles | living-canon | governing-canon | /canon/deity-ranks/ | wings; wing pairs; hierarchy; seven stages; black phoenix; Deityhood | /data/canon-v75.json
+Asmouth Varvadeil | living-canon | governing-canon | /canon/asmouth-varvadeil/ | Asmouth; Varvadeil; Nilioh; Nilus; Transition geometry; Vanguard; People | /data/canon-v75.json
+Benzshin | living-canon | governing-canon | /canon/benzshin/ | Benzshin Rank; Benzshin-Rank Hypercompetitiveness; Descendant test; Branch leadership; Lethra; Veyan; Quests | /data/canon-v75.json
+Bloodline Blessings | living-canon | governing-canon | /canon/bloodlines/ | Bloodline Blessing System; Hypersystem; Metasystem; Ultraadaptation; Transadaptation; hereditary; reward categories; Blessings | /data/canon-v75.json
+Branch Clan Rank | living-canon | governing-canon | /canon/branch-clan-rank/ | branch governance; branch ranking; H3; unranked; governors; Clans | /data/canon-v75.json
+Branch clans | living-canon | governing-canon | /canon/branch-clans/ | root clan; main clan; parent clan; basal clan; direct and indirect branches; branch depth; clan hierarchy; Clans | /data/canon-v75.json
+Chronotitude and the reach of a future | living-canon | governing-canon | /canon/chronotitude/ | Hyperchronotitude; Metachronotitude; Hyperaptitude; Aptitude; Metaaptitude; Outerprodigyhood; Transprodigyhood; Transmodalization; Metatransmodalization; Blessings | /data/canon-v75.json
+Clan merit and metarecords | living-canon | governing-canon | /canon/clan-merit/ | interclan merit; intraclan merit; Zarvayne Redalious; Qelyra Unmatara; metarecords; merit points; Clans | /data/canon-v75.json
+Clan Rank | living-canon | governing-canon | /canon/clan-rank/ | overall clan standing; clan rankings; Talren; Veshal; H2; Clans | /data/canon-v75.json
+Conquest Rank | living-canon | governing-canon | /canon/conquest-rank/ | Conquest Points; Age of Full Outerverse Conquest; Apex holdings; territorial rank; recursive scoring; raid teams; Clans | /data/canon-v75.json
+Crimson, Azure and Violet | living-canon | governing-canon | /canon/three-blessing-laws/ | Indivisibleness; Antiredundancy; Antirequirement; Antiblessing; Outerblessing; colour packages; color packages; Blessings | /data/canon-v75.json
+Dariyus Venakan | living-canon | governing-canon | /canon/dariyus-venakan/ | Dariyus; Venakan; Forge mentor; Armour trial; People | /data/canon-v75.json
+Divinity Irrelevancy | living-canon | governing-canon | /canon/divinity-irrelevancy/ | Divinity Irrelevance; Delabnormal; Ultraabnormable; Hyperabnormable; Outerabnormalness; Counterattributableness; antipredestination; Deityhood | /data/canon-v75.json
+Dukra and personal character | living-canon | governing-canon | /canon/dukra/ | Gynonative; Andronative; beauty; Dukra Gynonativeness; Foundations | /data/canon-v75.json
+Dyvane Redalious | living-canon | governing-canon | /canon/dyvane/ | Dyvane; Redalious; Raw Endurance; Raw Physical Strength; Outer God of War; Benzshin-Rank Hypercompetitiveness; People | /data/canon-v75.json
+Halatayo | living-canon | governing-canon | /canon/halatayo/ | Royal Family; Rhayhara's grandson; Outer God of Outclimbing Climbers; Nerai; Raw Power; People | /data/canon-v75.json
+High Deities and the right to rule a field | living-canon | governing-canon | /canon/high-deities/ | High-Ranked Deity; God of X; Goddess of X; conceptual precedence; Bronze; five pairs; vacancy; Deityhood | /data/canon-v75.json
+How a challenger ascends | living-canon | governing-canon | /canon/succession/ | Fair Competitive Succession; Ascensive Transfer; challenge; rank displacement; transferable blessings; Deityhood | /data/canon-v75.json
+How an Archarthitean meets a rival | living-canon | governing-canon | /canon/archarthiteans/ | Archarthiteanhood; hexabranch; Metaformidable; Formidable; Hyperprodigyhood; prodigy; metaprodigy; two pairs; Deityhood | /data/canon-v75.json
+How to read the records | living-canon | governing-canon | /canon/editorial-boundaries/ | sources; provenance; edition history; v75; Foundations | /data/canon-v75.json
+Kafai | living-canon | governing-canon | /canon/kafai/ | Kafai Rank; Individual rank; Orotus; Personal advancement; Nerai; Deran; Quests | /data/canon-v75.json
+Kanto, Masokanto & Gilokanto | living-canon | governing-canon | /canon/kanto/ | arbitration; Kanto for X; metakanto; Gilokanto; Masokanto; Foundations | /data/canon-v75.json
+Kronz Ajelmut | living-canon | governing-canon | /canon/kronz-ajelmut/ | Kronz; Ajelmut; Forge God; Adaptive equipment; Mystical weapons; People | /data/canon-v75.json
+Lesser and Greater Deities | living-canon | governing-canon | /canon/low-and-mid-deities/ | Low-Ranked Deity; Mid-Ranked Deity; Lesser Arthitean Deity; Greater Arthitean Deity; L1–L6; G1–G6; three pairs; four pairs; Deityhood | /data/canon-v75.json
+Linaele Zolfer | living-canon | governing-canon | /canon/linaele-zolfer/ | Linaele; Zolfer; Forge Goddess; Adaptive armour; Mystical artefacts; People | /data/canon-v75.json
+Lydrextent Ladder | living-canon | governing-canon | /#scaling |  | /data/new-canon.json
+Mefuli | living-canon | governing-canon | /canon/mefuli/ | Mefuli Rank; Five trials; Mefuli challenge; Battle; Rank exchange; Personal advancement; Quests | /data/canon-v75.json
+Metacompeting | living-canon | governing-canon | /canon/metacompeting/ | Metacompeting; Hypercompetitiveness; Metaconscientiousness; Nerai; Deran; H1; H3; Rank Eaters | /data/canon-v75.json
+Mythic feats & Hypertransscale | living-canon | governing-canon | /canon/mythic-extents/ | Divinity Extent; Hypertransscaler-X-Extent; Mythic Feat Extent; Performance Factors; PF1; PF2; Foundations | /data/canon-v75.json
+Negative Rewrite | living-canon | governing-canon | /#negative-rewrite |  | /data/new-canon.json
+Orotus | living-canon | governing-canon | /canon/orotus/ | Divine beast; Black phoenix; Kafai; Mefuli; Personal standings; People | /data/canon-v75.json
+Outclimbing Climbers | living-canon | governing-canon | /canon/outclimbing-climbers/ | Climbers; Outer Goddess of Outclimbing Climbers; Outer God of Outclimbing Climbers; Forced relocation; Pursuit; Quests | /data/canon-v75.json
+Outer Deityhood & Paraage | living-canon | governing-canon | /canon/outer-deity/ | Ultraabnormable; counterattributableness; Outerabnormalness; Paraage Factor One; Deityhood | /data/canon-v75.json
+Outerprodigyhood & Transprodigyhood | living-canon | governing-canon | /canon/prodigyhood/ | Outerprodigyhood; Transprodigyhood; metaquality; overaccomplishment; Foundations | /data/canon-v75.json
+Outerversing Velocity | living-canon | governing-canon | /canon/outerversing-velocity/ | Outerversal Rank; Outerversing Distance; Outerversing-Velocity Rank; Outerversing Acceleration; Climbing; Jumping; Imperial Reference Interval; Quests | /data/canon-v75.json
+Paraage and the age of a deity | living-canon | governing-canon | /canon/paraage/ | parahistorical age; Tier Paraage Factors; Factor One; Factor Two; parapast; Blessings | /data/canon-v75.json
+Qai'lyth | living-canon | governing-canon | /canon/qai-lyth/ | Qai'lyth; Qailyth; Royal Family; Outer Goddess of Power; Outclimbing Climbers; Vaelkarion; People | /data/canon-v75.json
+Qelyra Unmatara | living-canon | governing-canon | /canon/qelyra-unmatara/ | Qelyra; Unmatara Chief Officer; Interclan merit; Metarecords; Merit points; People | /data/canon-v75.json
+Qintara Unmatara | living-canon | governing-canon | /canon/qintara/ | Qintara; Unmatara; Tactical Battle Skill; Outer Goddess of War; Skillset invalidation; Metaskill; Counterskill; People | /data/canon-v75.json
+Quest Rank | living-canon | governing-canon | /canon/quest-rank/ | Rolling month; Quest-Rank Hypercompetitiveness; Weighted net Quality; Quest-Rank Performance; Quest rankings; Quests | /data/canon-v75.json
+Rank Eaters | living-canon | governing-canon | /canon/rank-eaters/ | Rank Eater; Royal creation; H1; H2; H3; three compulsory domains; Parahistory; Rank Eaters | /data/canon-v75.json
+Rank Tempering | living-canon | governing-canon | /canon/rank-tempering/ | Royal Rank Tempering; Kafai Rank Tempering; Clan Rank Tempering; Branch Clan Rank Tempering; Rank Tempering Compounding; competitive pressure; Rank Eaters | /data/canon-v75.json
+Redalious | living-canon | governing-canon | /canon/redalious/ | Redalious clan; Dyvane Redalious; Zarvayne; endurance; Outerverse Conquest Rank Hypercompetitiveness; Clans | /data/canon-v75.json
+Restaysha Paliasteri | living-canon | governing-canon | /canon/restaysha-paliasteri/ | Restaysha; Paliasteri; Outer Goddess of Speed; Competitive Heroism; Moral Good Purity; Rescue; People | /data/canon-v75.json
+Rhayhara Nayhatora | living-canon | governing-canon | /canon/rhayhara/ | Rhayhara; Empress; Nayhatora; Founder System; Royal Family; Sovereignty; Nilioh; Rhayhara Factors; People | /data/canon-v75.json
+Rhayhara's changing purpose | living-canon | governing-canon | /canon/rhayhara/ |  | /data/new-canon.json
+Rhayhara's Founder System | living-canon | governing-canon | /canon/founders/ | Founder System; Rhayhara Factors; Historical-Depth Amplification; Cross-Amplification; Ability Quality; Jeulong; Blessings | /data/canon-v75.json
+Rhayhara's four Seal Factors | living-canon | governing-canon | /canon/rhayhara/ |  | /data/new-canon.json
+Rules, Metarules & Impossibility-Governance | living-canon | governing-canon | /#scaling |  | /data/new-canon.json
+Second Sons and Second Daughters | living-canon | governing-canon | /canon/second-sons-and-daughters/ | Second Son; Second Daughter; Rank Eater descendants; lineal inheritance; Talla; Iven; Zarathiel; Lethra; Rank Eaters | /data/canon-v75.json
+Shallow, Deep and Abyssal | living-canon | governing-canon | /canon/amniverses/ | Shallow Amniverse; Deep Amniverse; Abyssal Amniverse; Rolpossible; Meta-Rolpossible; Apossible; Amni; outerverse transversal; Descenders; Worlds | /data/canon-v75.json
+Sovereignty & Archdeity Physiology | living-canon | governing-canon | /canon/sovereignty/ | Sovereign Ability; Metasovereign Ability; Rulvi; governability; paradox prevalenceness; Foundations | /data/canon-v75.json
+Strength and nature-quality | living-canon | governing-canon | /canon/strength-and-nature-quality/ | Bloodline Blessing Strength; Bloodline Blessing Quality; nature quality; recursion; pressure; Blessings | /data/canon-v75.json
+The Arantae quests | living-canon | governing-canon | /canon/arantae/ | Arantae clan; Quest design; Progressive resistance; Internal quests; Quest-making; Zayfalon; Quests | /data/canon-v75.json
+The Battle for Kanto | living-canon | governing-canon | /canon/battle-for-kanto/ | Kanto Arbitration Law; Gilokanto; Masokanto; Metakanto; Retrolineal Kanto Integration; clan Kanto; Clans | /data/canon-v75.json
+The fall of Nilioh | living-canon | governing-canon | /canon/post-archdivine-era/ | Nilus; Nilioh; post-Archdivine; Archdeity Physiology; Sovereign; Metasovereign; Rulvi; Holaysa; Asmouth; Varvadeil; Worlds | /data/canon-v75.json
+The five endowments | living-canon | governing-canon | /canon/five-endowments/ | Hyperqualifiedness; Hyperqualified; Hyperchronotitude; Kanto; Gilokanto; Masokanto; bridge watch; Blessings | /data/canon-v75.json
+The five grades of blessing grounds | living-canon | governing-canon | /canon/blessing-grounds/ | Violet fertility; Apex Fertile; Extreme Fertile; Extremely Infertile; Violet packages; Antirequirement; Clans | /data/canon-v75.json
+The five Quest Grades | living-canon | governing-canon | /canon/quest-grade/ | White Quest; Bronze Quest; Silver Quest; Gold Quest; Platinum Quest; Quest colour; Quest grade; Quests | /data/canon-v75.json
+The frontiers of the Empire | living-canon | governing-canon | /canon/raids-and-frontiers/ | Unlimited Dawn; Vanguard; Rearguard; Descender; Age of Full Outerverse Conquest; Worlds | /data/canon-v75.json
+The handover at Salth | living-canon | governing-canon | /canon/salth/ | Salth; Lethra; Meris; Iven; Oris; Talren; Namar; Daru; Tess; Appendix AK; Clans | /data/canon-v75.json
+The last captive in the Abyssal campaign | living-canon | governing-canon | /canon/abyssal-campaign/ | Abyssal danger; Descender depth; avatar; true body; relocation; abduction; network conquest; Worlds | /data/canon-v75.json
+The ninety endowments | living-canon | governing-canon | /canon/ninety-endowments/ | 90 endowments; 18 primary blessings; hexabranch; H1.1; H2.5; H3.1; H3.2; H3.3; H3.4; H3.5; H3.6; Metaformidable; Rank Eaters | /data/canon-v75.json
+The pillar clans and Veyndarion | living-canon | governing-canon | /canon/pillar-clans/ | Solvathar; Kaelvoryn; Aurevian; Veyndarion; Thalyros Veyndarion; culture; metaculture; Erasure of Nilioh; Clans | /data/canon-v75.json
+The Royal competition | living-canon | governing-canon | /canon/royal-competition/ | Royal Family; Qai'lyth; Halatayo; Evolvingly Formidable; Evolvingly More Formidable; Metaformidable; Nerai; Vaelkarion; Rank Eaters | /data/canon-v75.json
+The ships Vaelkarion sent empty | living-canon | governing-canon | /canon/dyvane-challenge/ | Vaelkarion; Dyvane's challenge; the place that stayed the same; Appendix AJ; Mefuli trial; empty ships; Rank Eaters | /data/canon-v75.json
+The two families of an Outer title | living-canon | governing-canon | /canon/outer-deities/ | Outer Deityhood; True U_X; TT1–TT6; True-Titulary Surpassal; T_U_X; TT_X; L1–L12; Q1–Q12; seven pairs; Deityhood | /data/canon-v75.json
+The way out of Astlethorn | living-canon | governing-canon | /canon/astlethorn/ | Astlethorn raids; transversal limit; weakest avatars; depth gradient; all-verses conquest; Worlds | /data/canon-v75.json
+Time inside the Empire | living-canon | governing-canon | /canon/imperial-time/ | Time Flow Factor One; Time Flow Factor Two; TFF1; TFF2; Hypertransscale; Metaexpectations; Trans-Temporal; Worlds | /data/canon-v75.json
+Title mining | living-canon | governing-canon | /canon/title-mining/ | Title shadow; Domain saturation; Contested column; Novel domains; Progressive resistance; Combat ceiling; Quests | /data/canon-v75.json
+Training in the Onanhi Realm | living-canon | governing-canon | /canon/onanhi/ | Onanhi Realm; Onanhi training; Blessing Factor One; Blessing Factor Two; BF1; BF2; Shae'ro; Worlds | /data/canon-v75.json
+Training more intensely | living-canon | governing-canon | /canon/training/ | Training intensity; Being a prodigy at training; Dyvane's trial; Qintara's trial; Metaconscientiousness; Quests | /data/canon-v75.json
+Unlimited Dawn | living-canon | governing-canon | /canon/unlimited-dawn/ | Historical formation; Raid teams; Vanguard; Midguard; Rearguard; Age of Full Outerverse Conquest; People | /data/canon-v75.json
+Unmatara | living-canon | governing-canon | /canon/unmatara/ | Unmatara clan; Qintara Unmatara; Qelyra; skill development; adaptive contest; Clans | /data/canon-v75.json
+Vaelia's rescue trial | living-canon | governing-canon | /canon/vaelia/ | Vaelia; Talyra; Identity-Anchored Counter-Invalidation Extraction; Bronze qualification; People | /data/canon-v75.json
+Varvadeil and Paliasteri | living-canon | governing-canon | /canon/frontier-clans/ | Varvadeil clan; Paliasteri clan; Asmouth Varvadeil; Restaysha Paliasteri; transition geometry; rescue; Clans | /data/canon-v75.json
+What a title leaves to descendants | living-canon | governing-canon | /canon/titulineage/ | Immovable Deity-Titulineage Rewrite Law; titlelineage; inheritance; lineal descent; Mid-Ranked minimum; intergenerational; Blessings | /data/canon-v75.json
+What a True title entails | living-canon | governing-canon | /canon/true-titles/ | True Deity; True God; True Goddess; True title multiplicity; Recursive Tituliproliferation; T_X; Silver; six pairs; Ilyara; Deityhood | /data/canon-v75.json
+Which clan is ahead? | living-canon | governing-canon | /canon/clan-competition/ | Clan competition; Three rankings; Clan standings; Clans | /data/canon-v75.json
+Who gives the orders? | living-canon | governing-canon | /canon/clan-governance/ | clan governance; Chief Officer; delegation; senior governor; branch leader; chains of command; succession; Clans | /data/canon-v75.json
+Who holds a title? | living-canon | governing-canon | /canon/title-standing/ | Kafai and Mefuli; Title vesting; Title vacancy; Displacement; Two-key rule; Title qualification; Continuing standing; Quests | /data/canon-v75.json
+Zarvayne Redalious | living-canon | governing-canon | /canon/zarvayne-redalious/ | Zarvayne; Redalious Chief Officer; Merit records; Metarecords; Intraclan merit; People | /data/canon-v75.json
+Zayfalon Arantae | living-canon | governing-canon | /canon/zayfalon-arantae/ | Zayfalon; Arantae founder; Outer God of Quests; Thalyros Veyndarion; Quest maker; People | /data/canon-v75.json
+Zolfer | living-canon | governing-canon | /canon/zolfer/ | Zolfer clan; Linaele Zolfer; adaptive armour; craft inheritance; workshop invitations; Clans | /data/canon-v75.json
+Aegon Redalious | character | Branch leader | /characters/aegon-redalious/ | Aegon | /data/wiki.json
+Aethelgard | character | Unlimited Dawn | /characters/aethelgard/ |  | /data/wiki.json
+Alarion Solvathar | character | Clan leader | /characters/alarion-solvathar/ | Alarion | /data/wiki.json
+Aldric Stormweld | character | Clan leader | /characters/aldric-stormweld/ | Aldric | /data/wiki.json
+Aliza | character | canonical-source-or-dossier | /characters/aliza/ | Aliza | /data/characters.json
+Amren | character | Worked example | /characters/amren/ |  | /data/wiki.json
+Annaris | character | canonical-source-or-dossier | /characters/annaris-deyhamora/ | Annaris Deyhamora — legacy compound rendering; superseded as an identity merger by later email canon; One of the Seven Disasters; Archnüreen; Unmistaken; Hypercontingency user; Annaris | /data/characters.json
+Arven | character | Worked example | /characters/arven/ |  | /data/wiki.json
+Arven Paliasteri | character | Historical roster | /characters/arven-paliasteri/ |  | /data/wiki.json
+Asmouth Varvadeil | character | canonical-source-or-dossier | /characters/asmouth-varvadeil/ | Asmousth (model-directory spelling variant); Head of Clan Varvadeil; Supreme scientific architect; Asmouth Varvadeil; Asmouth | /data/characters.json
+Avariel | character | Worked example | /characters/avariel/ |  | /data/wiki.json
+Avariel Redalious | character | Historical roster | /characters/avariel-redalious/ |  | /data/wiki.json
+Bramwell Korr | character | Clan leader | /characters/bramwell-korr/ | Bramwell | /data/wiki.json
+Caelen of the Forge-Spark | character | Rank Eater | /characters/caelen-of-the-forge-spark/ | Caelen | /data/wiki.json
+Caelum Arantae | character | Historical roster | /characters/caelum-arantae/ |  | /data/wiki.json
+Caelum Vex | character | Second Son | /characters/caelum-vex/ |  | /data/wiki.json
+Cassia Verdan | character | Clan leader | /characters/cassia-verdan/ | Cassia | /data/wiki.json
+Celindra Aurevian | character | Clan leader | /characters/celindra-aurevian/ | Celindra | /data/wiki.json
+Commander Kaelthas | character | canonical-source-or-dossier | /characters/commander-kaelthas/ | Vanguard Commander; Commander Kaelthas; Kaelthas | /data/characters.json
+Corvin Dren | character | Rank Eater | /characters/corvin-dren/ | Corvin | /data/wiki.json
+Dalroemar | character | canonical-source-or-dossier | /characters/dalroemar/ | The Calamity to All; Dalroemar | /data/characters.json
+Darell Morvayne | character | Clan leader | /characters/darell-morvayne/ | Darell; Elder Darell Morvayne | /data/wiki.json
+Daren | character | canonical-source-or-dossier | /characters/daren/ | Daren | /data/characters.json
+Darian | character | Illustrative figure | /characters/darian/ |  | /data/wiki.json
+Darius of the Unlimited Dawn | character | Unlimited Dawn | /characters/darius-of-the-unlimited-dawn/ |  | /data/wiki.json
+Darius Riftjaw | character | Rank Eater | /characters/darius-riftjaw/ |  | /data/wiki.json
+Dariyus Venakan | character | canonical-source-or-dossier | /characters/dariyus-venakan/ | Head of Clan Venakan; Prime Hyperascender; Historical designation · Hardest Working Arthitean; Dariyus Venakan; Dariyus | /data/characters.json
+Darven | character | Worked example | /characters/darven/ |  | /data/wiki.json
+Darven Unmatara | character | Historical roster | /characters/darven-unmatara/ |  | /data/wiki.json
+Daven Torvayne | character | Second Son | /characters/daven-torvayne/ | Daven | /data/wiki.json
+Deran | character | Worked example | /characters/deran/ |  | /data/wiki.json
+Deyhamora | character | canonical-source-or-dossier | /characters/deyhamora/ | One of the Seven Disasters; Deyhamora | /data/characters.json
+Dorian of Zero-Rest | character | Rank Eater | /characters/dorian-of-zero-rest/ | Dorian | /data/wiki.json
+Draven Pale | character | Rank Eater | /characters/draven-pale/ | Draven | /data/wiki.json
+Dravon | character | Worked example | /characters/dravon/ |  | /data/wiki.json
+Dravon Paliasteri | character | Historical roster | /characters/dravon-paliasteri/ |  | /data/wiki.json
+Dremrote'er | character | Herald | /characters/dremroteer/ | Dremrote'er | /data/wiki.json
+Dyvane Redalious | character | canonical-source-or-dossier | /characters/dyvane-redalious/ | Supreme Male General; Head of Clan Redalious; Historical designation · Endurance Vanguard; Historical designation · Highest Endurance Record; Outer God of Amero; Outer God of Amero Velocity; Outer God of Amero Acceleration; Outer God of War; Outer God of Benzshin-Rank Hypercompetitiveness; Outer God of Training More Intensely to Improve Oneself; Outer God of Being a Prodigy at Training More Intensely to Improve Oneself; Outer God of Apex Fertile Outerverse Conquest; Outer God of Raw Endurance; Outer God of Raw Physical Strength; Dyvane Redalious; Dyvane | /data/characters.json
+Eamon Alabaster | character | Second Son | /characters/eamon-alabaster/ | Eamon | /data/wiki.json
+Elara of the Unlimited Dawn | character | Unlimited Dawn | /characters/elara-of-the-unlimited-dawn/ |  | /data/wiki.json
+Elara of Unmatara | character | High priestess | /characters/elara-of-unmatara/ |  | /data/wiki.json
+Elara Venakan | character | Historical roster | /characters/elara-venakan/ |  | /data/wiki.json
+Evelis Tess | character | Second Daughter | /characters/evelis-tess/ | Evelis | /data/wiki.json
+Garret Namar | character | Second Son | /characters/garret-namar/ | Garret | /data/wiki.json
+Gideon Grimward | character | Clan leader | /characters/gideon-grimward/ | Gideon | /data/wiki.json
+Grand-Elder Xeryth | character | Commander | /characters/grand-elder-xeryth/ | Xeryth | /data/wiki.json
+Grayus Venakan | character | canonical-source-or-dossier | /characters/grayus-venakan/ | Grayus Venakan | /data/characters.json
+Halatayo | character | canonical-source-or-dossier | /characters/halatayo/ | Conqueror of the Infinite Parachallenge; Outer God of Outclimbing Climbers; Outer God of Making Evolvingly More Formidable and Metaformidable Arthitean Rank Eaters; Halatayo | /data/characters.json
+Halia Daru | character | Clan leader | /characters/halia-daru/ | Halia | /data/wiki.json
+Helvar | character | Worked example | /characters/helvar/ |  | /data/wiki.json
+Helvar Redalious | character | Historical roster | /characters/helvar-redalious/ |  | /data/wiki.json
+High Commander Vaeloria | character | canonical-source-or-dossier | /characters/vaeloria/ | Vaeloria; High Commander; High Commander Vaeloria; Commander Vaeloria | /data/characters.json
+High Lord Kaelen (Vanguard) | character | canonical-source-or-dossier | /characters/high-lord-kaelen-vanguard/ | High Lord Kaelen of the Vanguard; High Lord; High Lord Kaelen (Vanguard); High Lord Kaelen | /data/characters.json
+Holaysa | character | Named figure | /characters/holaysa/ |  | /data/wiki.json
+Idris | character | Steward | /characters/idris/ |  | /data/wiki.json
+Ilyara | character | Worked example | /characters/ilyara/ |  | /data/wiki.json
+Ilyra of Silent Recursion | character | Rank Eater | /characters/ilyra-of-silent-recursion/ |  | /data/wiki.json
+Ilyra Shatter-Oath | character | Rank Eater | /characters/ilyra-shatter-oath/ |  | /data/wiki.json
+Inzra | character | canonical-source-or-dossier | /characters/inzra/ | Archmedonite; Princess Engineer; Inzra | /data/characters.json
+Isadora Veil | character | Second Daughter | /characters/isadora-veil/ | Isadora | /data/wiki.json
+Ivara | character | Worked example | /characters/ivara/ |  | /data/wiki.json
+Iven | character | Worked example | /characters/iven/ |  | /data/wiki.json
+Jalen Kestrel | character | Second Son | /characters/jalen-kestrel/ | Jalen | /data/wiki.json
+Jareth | character | Worked example | /characters/jareth/ |  | /data/wiki.json
+Jareth Unmatara | character | Historical roster | /characters/jareth-unmatara/ |  | /data/wiki.json
+Jareth Veyndarion | character | Historical roster | /characters/jareth-veyndarion/ |  | /data/wiki.json
+Kaelar Omnivox | character | canonical-source-or-dossier | /characters/kaelar-omnivox/ | Sovereign of the Absolute Analysis; The Archon of Metaperception — metatitle; Kaelar Omnivox; Kaelar | /data/characters.json
+Kaelen Redalious | character | canonical-source-or-dossier | /characters/kaelen-redalious/ | Kaelen Redalious; Kaelen | /data/characters.json
+Kaelen Sunscar | character | Rank Eater | /characters/kaelen-sunscar/ |  | /data/wiki.json
+Kaelir Kharvosh | character | Second Son | /characters/kaelir-kharvosh/ | Kaelir | /data/wiki.json
+Kaelis | character | Worked example | /characters/kaelis/ |  | /data/wiki.json
+Kaelis of the Pale Spear | character | Rank Eater | /characters/kaelis-of-the-pale-spear/ |  | /data/wiki.json
+Kaelis Venakan | character | Historical roster | /characters/kaelis-venakan/ |  | /data/wiki.json
+Kaelith Paliasteri | character | Historical roster | /characters/kaelith-paliasteri/ |  | /data/wiki.json
+Kaelor | character | Worked example | /characters/kaelor/ |  | /data/wiki.json
+Kaelor Redalious | character | Historical roster | /characters/kaelor-redalious/ |  | /data/wiki.json
+Kaelthar Arantae | character | Historical roster | /characters/kaelthar-arantae/ | Kaelthar | /data/wiki.json
+Kalyth of Broken Echoes | character | Rank Eater | /characters/kalyth-of-broken-echoes/ | Kalyth | /data/wiki.json
+Kartus Vaeloria | character | canonical-source-or-dossier | /characters/kartus-vaeloria/ | Kartus; Counterlogical Oracle; Premier Intelligence Officer; Leader of Clan Vaeloria; Kartus Vaeloria | /data/characters.json
+Kassian Moor | character | Second Son | /characters/kassian-moor/ | Kassian | /data/wiki.json
+Kelrys | character | Worked example | /characters/kelrys/ |  | /data/wiki.json
+Kelthar | character | Worked example | /characters/kelthar/ |  | /data/wiki.json
+Keth | character | Worked example | /characters/keth/ |  | /data/wiki.json
+Keth Venakan | character | Historical roster | /characters/keth-venakan/ |  | /data/wiki.json
+Kirriset | character | Person | /characters/kirriset/ |  | /data/wiki.json
+Korrak Flint | character | Rank Eater | /characters/korrak-flint/ | Korrak | /data/wiki.json
+Kronz Ajelmut | character | Person | /characters/kronz-ajelmut/ | Kronz | /data/wiki.json
+Lady Qy'lan | character | Scholar | /characters/lady-qylan/ | Qy'lan; Lady Qy'lan; Qy'lan | /data/wiki.json
+Lady Vaelia | character | canonical-source-or-dossier | /characters/lady-vaelia/ | Vaelia Unmatara Varvadeil — explicit name used in the reincarnation/proxy-war corpus; linkage to the later Lady Vaelia presentation remains source-qualified; Lady; Leading Archgynocologist; Supreme Chief / inaugural high clinical title in later competition material; Lady Vaelia | /data/characters.json
+Lay | character | canonical-source-or-dossier | /characters/lay/ | Lay | /data/characters.json
+Lelanor Unmatara | character | Historical roster | /characters/lelanor-unmatara/ | Lelanor | /data/wiki.json
+Lethra | character | Worked example | /characters/lethra/ |  | /data/wiki.json
+Lina Thornwake | character | Second Daughter | /characters/lina-thornwake/ |  | /data/wiki.json
+Linaele Zolfer | character | canonical-source-or-dossier | /characters/linaele-zolfer/ | Leader of the Zolfer Clan; Outer Goddess of forging and enhancing suitable adaptive-growth mystical equipment, weapons, artefacts and armour that remain effective, useful and reliable through ascent into higher outerverses; Linaele Zolfer; Linaele | /data/characters.json
+Liora | character | Illustrative figure | /characters/liora/ |  | /data/wiki.json
+Liora Silverreach | character | Second Daughter | /characters/liora-silverreach/ |  | /data/wiki.json
+Lira Kesharin | character | Second Daughter | /characters/lira-kesharin/ | Lira | /data/wiki.json
+Lirael Venakan | character | Historical roster | /characters/lirael-venakan/ | Lirael | /data/wiki.json
+Lord Kaelen | character | canonical-source-or-dossier | /characters/lord-kaelen/ | Lord; Leading Archandrologist / later chief-title competitor; Lord Kaelen | /data/characters.json
+Lord Vael'thor | character | Researcher | /characters/lord-vaelthor/ | Vael'thor; Lord Vael'thor; Vael'thor | /data/wiki.json
+Lyra Unmatara | character | canonical-source-or-dossier | /characters/lyra-unmatara/ | Lyra Unmatara; Lyra | /data/characters.json
+Lyraen | character | Diplomatic service | /characters/lyraen/ |  | /data/wiki.json
+Lyrane of Split-Edge | character | Rank Eater | /characters/lyrane-of-split-edge/ | Lyrane | /data/wiki.json
+Lysara | character | Worked example | /characters/lysara/ |  | /data/wiki.json
+Lysara Varvadeil | character | Historical roster | /characters/lysara-varvadeil/ |  | /data/wiki.json
+Maerith | character | Worked example | /characters/maerith/ |  | /data/wiki.json
+Maerith Unmatara | character | Historical roster | /characters/maerith-unmatara/ |  | /data/wiki.json
+Malyk Ashward | character | Rank Eater | /characters/malyk-ashward/ | Malyk | /data/wiki.json
+Marek Veyndarion | character | Clan leader | /characters/marek-veyndarion/ | Marek | /data/wiki.json
+Maren Greyscale | character | Second Daughter | /characters/maren-greyscale/ |  | /data/wiki.json
+Mera | character | Worked example | /characters/mera/ |  | /data/wiki.json
+Meris | character | Worked example | /characters/meris/ |  | /data/wiki.json
+Mirell of the Quiet Pivot | character | Rank Eater | /characters/mirell-of-the-quiet-pivot/ | Mirell | /data/wiki.json
+Mirella Vance | character | Clan leader | /characters/mirella-vance/ | Mirella | /data/wiki.json
+Mireya | character | Duelist | /characters/mireya/ |  | /data/wiki.json
+Myrala | character | Worked example | /characters/myrala/ |  | /data/wiki.json
+Myrala Paliasteri | character | Historical roster | /characters/myrala-paliasteri/ |  | /data/wiki.json
+Nadia Driftglass | character | Second Daughter | /characters/nadia-driftglass/ | Nadia | /data/wiki.json
+Naysira | character | Worked example | /characters/naysira/ |  | /data/wiki.json
+Nerai | character | Worked example | /characters/nerai/ |  | /data/wiki.json
+Neria Glassmire | character | Rank Eater | /characters/neria-glassmire/ | Neria | /data/wiki.json
+Nerissa of Ash-Vector | character | Rank Eater | /characters/nerissa-of-ash-vector/ | Nerissa | /data/wiki.json
+Nevra | character | Worked example | /characters/nevra/ |  | /data/wiki.json
+Nilus | character | Embodied concept | /characters/nilus/ |  | /data/wiki.json
+Null-Axiom | character | Constructed adversary | /characters/null-axiom/ | The Null-Axiom | /data/wiki.json
+Nyra Hollow-Crown | character | Rank Eater | /characters/nyra-hollow-crown/ |  | /data/wiki.json
+Nyra Orenthal | character | Second Daughter | /characters/nyra-orenthal/ |  | /data/wiki.json
+Nyra Unmatara | character | Historical roster | /characters/nyra-unmatara/ |  | /data/wiki.json
+Nysara | character | Worked example | /characters/nysara/ |  | /data/wiki.json
+Nyxia | character | Unlimited Dawn | /characters/nyxia/ |  | /data/wiki.json
+Olyssa Maren | character | Second Daughter | /characters/olyssa-maren/ | Olyssa | /data/wiki.json
+Ophidion the Omni-Watcher | character | canonical-source-or-dossier | /characters/ophidion/ | Ophidion; The Omni-Watcher; Ophidion the Omni-Watcher | /data/characters.json
+Orel | character | Worked example | /characters/orel/ |  | /data/wiki.json
+Oren | character | Worked example | /characters/oren/ |  | /data/wiki.json
+Orin of Valerith | character | Clan leader | /characters/orin-of-valerith/ | Orin | /data/wiki.json
+Orotus | character | canonical-source-or-dossier | /characters/orotus/ | Arbiter of Kafai and Mefuli; Historical designation · Supreme Rank Arbiter; Orotion Quest Granter; Historical designation · Smartest figure in several Arthitean ranking lists; Orotus; The jet-black phoenix | /data/characters.json
+Orrin Coldharbor | character | Clan leader | /characters/orrin-coldharbor/ | Orrin | /data/wiki.json
+Orven | character | Worked example | /characters/orven/ |  | /data/wiki.json
+Orveth | character | Worked example | /characters/orveth/ |  | /data/wiki.json
+Orveth Varvadeil | character | Historical roster | /characters/orveth-varvadeil/ |  | /data/wiki.json
+Osken of the Bare Line | character | Rank Eater | /characters/osken-of-the-bare-line/ | Osken | /data/wiki.json
+Othrys | character | Constructed adversary | /characters/othrys/ | The Orthogonal Nullification | /data/wiki.json
+Perrin Oakhaven | character | Clan leader | /characters/perrin-oakhaven/ | Perrin | /data/wiki.json
+Qai'lyth | character | canonical-source-or-dossier | /characters/qailyth/ | Qailyth (email spelling variant); Architect of the Grand Reincarnation; Ultimate Relational Authority; Outer Goddess of Outclimbing Climbers; Outer Goddess of Power; Outer Goddess of Making Evolvingly Formidable and Metaformidable Arthitean Rank Eaters; Qai'lyth; Qailyth | /data/characters.json
+Qelyra Unmatara | character | Person | /characters/qelyra-unmatara/ | Qelyra | /data/wiki.json
+Qintara Unmatara | character | canonical-source-or-dossier | /characters/qintara-unmatara/ | Supreme Female General; Head of Clan Unmatara; Historical designation · Best Strategist in the Omniverse; Outer Goddess of Amero; Outer Goddess of Amero Velocity; Outer Goddess of Amero Acceleration; Outer Goddess of War; Outer Goddess of Benzshin-Rank Hypercompetitiveness; Outer Goddess of Training More Intensely to Improve Oneself; Outer Goddess of Being a Prodigy at Training More Intensely to Improve Oneself; Outer Goddess of Apex Fertile Outerverse Conquest; Outer Goddess of Raw Skill; Outer Goddess of Precise Skill; Outer Goddess of Efficient Skill; Qintara Unmatara; Qintara | /data/characters.json
+Ressa | character | Worked example | /characters/ressa/ |  | /data/wiki.json
+Restaysha Paliasteri | character | Person | /characters/restaysha-paliasteri/ | Restaysha | /data/wiki.json
+Rhaegon Redalious | character | Historical roster | /characters/rhaegon-redalious/ | Rhaegon | /data/wiki.json
+Rhael Korthavex | character | Second Son | /characters/rhael-korthavex/ | Rhael | /data/wiki.json
+Rhayhara | character | canonical-source-or-dossier | /characters/rhayhara/ | Rhayhara Nayhatora; Supreme Empress; Historical designation · Goddess of Arthiteans; Historical designation · Supreme Overworlder to All; Historical designation · Strongest Arthitean; Historical designation · Omnicausal Overworlder (metatitle); Rhayhara; Empress Rhayhara | /data/characters.json
+Rhyven | character | Worked example | /characters/rhyven/ |  | /data/wiki.json
+Rhyven Arantae | character | Historical roster | /characters/rhyven-arantae/ |  | /data/wiki.json
+Riven Calder | character | Rank Eater | /characters/riven-calder/ | Riven | /data/wiki.json
+Roric Bramble | character | Clan leader | /characters/roric-bramble/ | Roric | /data/wiki.json
+Sable Mournhook | character | Rank Eater | /characters/sable-mournhook/ |  | /data/wiki.json
+Saeli | character | Worked example | /characters/saeli/ |  | /data/wiki.json
+Safiya | character | Duelist | /characters/safiya/ |  | /data/wiki.json
+Saren | character | Worked example | /characters/saren/ |  | /data/wiki.json
+Sela | character | Worked example | /characters/sela/ |  | /data/wiki.json
+Selene Quiet | character | Clan leader | /characters/selene-quiet/ | Selene | /data/wiki.json
+Selyara | character | Worked example | /characters/selyara/ |  | /data/wiki.json
+Selyra | character | Worked example | /characters/selyra/ |  | /data/wiki.json
+Selyra Unmatara | character | Historical roster | /characters/selyra-unmatara/ |  | /data/wiki.json
+Sera | character | Worked example | /characters/sera/ |  | /data/wiki.json
+Seradon | character | Worked example | /characters/seradon/ |  | /data/wiki.json
+Seradon Venakan | character | Historical roster | /characters/seradon-venakan/ |  | /data/wiki.json
+Seraen of the Third Sigil | character | Second Daughter | /characters/seraen-of-the-third-sigil/ | Seraen | /data/wiki.json
+Seraine | character | Worked example | /characters/seraine/ |  | /data/wiki.json
+Seralyth | character | Worked example | /characters/seralyth/ |  | /data/wiki.json
+Seralyth Varvadeil | character | Historical roster | /characters/seralyth-varvadeil/ |  | /data/wiki.json
+Seraphina Paliasteri | character | Historical roster | /characters/seraphina-paliasteri/ | Seraphina | /data/wiki.json
+Seraphine | character | Elder | /characters/seraphine/ |  | /data/wiki.json
+Seraphis Kael | character | Second Daughter | /characters/seraphis-kael/ | Seraphis | /data/wiki.json
+Serena Dorveth | character | Second Daughter | /characters/serena-dorveth/ | Serena | /data/wiki.json
+Sereth | character | Worked example | /characters/sereth/ |  | /data/wiki.json
+Seryn | character | Worked example | /characters/seryn/ |  | /data/wiki.json
+Seryn of the Ninth Measure | character | Rank Eater | /characters/seryn-of-the-ninth-measure/ |  | /data/wiki.json
+Sievon Redalious | character | Imperial adviser | /characters/sievon-redalious/ | Sievon | /data/wiki.json
+Sorik Alverith | character | Second Son | /characters/sorik-alverith/ | Sorik | /data/wiki.json
+Sub-Commander Xyris | character | Officer | /characters/sub-commander-xyris/ | Xyris | /data/wiki.json
+Supreme Commander Tyron | character | Commander | /characters/supreme-commander-tyron/ | Tyron | /data/wiki.json
+Sylas Unmatara | character | Historical roster | /characters/sylas-unmatara/ |  | /data/wiki.json
+Sylvane | character | Vanguard | /characters/sylvane/ | Elite Vanguard Sylvane | /data/wiki.json
+Sylvanna Xylaris | character | canonical-source-or-dossier | /characters/sylvanna-xylaris/ | Supreme Cold-War General; Commander of Clan Xylaris; Sylvanna Xylaris; Sylvanna | /data/characters.json
+Syra Hollowstep | character | Rank Eater | /characters/syra-hollowstep/ | Syra | /data/wiki.json
+Taleryn | character | Worked example | /characters/taleryn/ |  | /data/wiki.json
+Taleryn Arantae | character | Historical roster | /characters/taleryn-arantae/ |  | /data/wiki.json
+Talla | character | Worked example | /characters/talla/ |  | /data/wiki.json
+Talren Prime | character | Clan leader | /characters/talren-prime/ |  | /data/wiki.json
+Talyra | character | Simulation | /characters/talyra/ |  | /data/wiki.json
+Talyra Sol-Brand | character | Clan leader | /characters/talyra-sol-brand/ |  | /data/wiki.json
+Tarek Wyrmgate | character | Rank Eater | /characters/tarek-wyrmgate/ | Tarek | /data/wiki.json
+Tarev | character | Worked example | /characters/tarev/ |  | /data/wiki.json
+Tarev Arantae | character | Historical roster | /characters/tarev-arantae/ |  | /data/wiki.json
+Tarevon | character | Worked example | /characters/tarevon/ |  | /data/wiki.json
+Tarevon Arantae | character | Historical roster | /characters/tarevon-arantae/ |  | /data/wiki.json
+Tariq | character | Keeper of Audits | /characters/tariq/ |  | /data/wiki.json
+Thalvor of the Unmapped Index | character | Rank Eater | /characters/thalvor-of-the-unmapped-index/ | Thalvor | /data/wiki.json
+Thalyros Veyndarion | character | canonical-source-or-dossier | /characters/thalyros-veyndarion/ | Head of Clan Veyndarion; Weaver of the Arthitean Narrative; Thalyros Veyndarion; Thalyros | /data/characters.json
+Thareon | character | Worked example | /characters/thareon/ |  | /data/wiki.json
+Thareon Veyndarion | character | Historical roster | /characters/thareon-veyndarion/ |  | /data/wiki.json
+The Arithmetician | character | Commander | /characters/the-arithmetician/ |  | /data/wiki.json
+Theros | character | Logician | /characters/theros/ |  | /data/wiki.json
+Theryn Kaelvoryn | character | Clan leader | /characters/theryn-kaelvoryn/ |  | /data/wiki.json
+Theryn Oris | character | Second Son | /characters/theryn-oris/ |  | /data/wiki.json
+Torin Cindervane | character | Rank Eater | /characters/torin-cindervane/ | Torin | /data/wiki.json
+Torveth | character | Branch officer | /characters/torveth/ |  | /data/wiki.json
+Tovan | character | Worked example | /characters/tovan/ |  | /data/wiki.json
+Vaedros | character | Worked example | /characters/vaedros/ |  | /data/wiki.json
+Vaedros Veyndarion | character | Historical roster | /characters/vaedros-veyndarion/ |  | /data/wiki.json
+Vaelath | character | canonical-source-or-dossier | /characters/vaelath/ | Vaelath | /data/characters.json
+Vaelen | character | Royal descendant | /characters/vaelen/ |  | /data/wiki.json
+Vaelia | character | Simulation | /characters/vaelia/ |  | /data/wiki.json
+Vaelin Arantae | character | Historical roster | /characters/vaelin-arantae/ | Vaelin | /data/wiki.json
+Vaelis Senvyral | character | Second Daughter | /characters/vaelis-senvyral/ | Vaelis | /data/wiki.json
+Vaelkarion | character | Worked example | /characters/vaelkarion/ |  | /data/wiki.json
+Vaelor Nullmark | character | Rank Eater | /characters/vaelor-nullmark/ | Vaelor | /data/wiki.json
+Vaelstrum the Paradox-Weaver | character | canonical-source-or-dossier | /characters/vaelstrum/ | Vaelstrum; The Paradox-Weaver; Vaelstrum the Paradox-Weaver | /data/characters.json
+Valerius (Omnivox lineage) | character | canonical-source-or-dossier | /characters/valerius-omnivox/ | Valerius — exact first-name wording in the email; “Omnivox lineage” is a disambiguation label, not an explicitly stated surname; Valerius (Omnivox lineage); Valerius Omnivox | /data/characters.json
+Valerius Varvadeil | character | canonical-source-or-dossier | /characters/valerius-varvadeil/ | Valerius Varvadeil | /data/characters.json
+Valthor | character | canonical-source-or-dossier | /characters/valthor/ | Valthor — explicitly introduced as a reference-name in one session; Valthor | /data/characters.json
+Vane Redthorn | character | Second Son | /characters/vane-redthorn/ |  | /data/wiki.json
+Varadon | character | Worked example | /characters/varadon/ |  | /data/wiki.json
+Varek Unmatara | character | canonical-source-or-dossier | /characters/varek-unmatara/ | Varek Unmatara; Varek | /data/characters.json
+Varethis | character | Worked example | /characters/varethis/ |  | /data/wiki.json
+Veira | character | Worked example | /characters/veira/ |  | /data/wiki.json
+Veyan | character | Worked example | /characters/veyan/ |  | /data/wiki.json
+Veykor of the Unbroken Hinge | character | Rank Eater | /characters/veykor-of-the-unbroken-hinge/ | Veykor | /data/wiki.json
+Veyra Vhal | character | Second Daughter | /characters/veyra-vhal/ | Veyra | /data/wiki.json
+Veyrisa | character | Worked example | /characters/veyrisa/ |  | /data/wiki.json
+Veyrisa Paliasteri | character | Historical roster | /characters/veyrisa-paliasteri/ |  | /data/wiki.json
+Veyrisa Venakan | character | Historical roster | /characters/veyrisa-venakan/ |  | /data/wiki.json
+Volkar | character | Worked example | /characters/volkar/ |  | /data/wiki.json
+Vorak of the Open Seam | character | Rank Eater | /characters/vorak-of-the-open-seam/ | Vorak | /data/wiki.json
+Vordil Paliasteri | character | Historical roster | /characters/vordil-paliasteri/ |  | /data/wiki.json
+Vordil Redalious | character | Historical roster | /characters/vordil-redalious/ |  | /data/wiki.json
+Voren | character | Worked example | /characters/voren/ |  | /data/wiki.json
+Voren Redalious | character | Historical roster | /characters/voren-redalious/ |  | /data/wiki.json
+Vorstag | character | Warrior | /characters/vorstag/ |  | /data/wiki.json
+Xael-Gath | character | canonical-source-or-dossier | /characters/xael-gath/ | Xael-Gath | /data/characters.json
+Xelena (Xanthera lineage) | character | canonical-source-or-dossier | /characters/xelena-xanthera/ | Xelena — exact first-name wording in the email; “Xanthera lineage” is a disambiguation label, not an explicitly stated surname; Xelena (Xanthera lineage); Xelena; Xelena Xanthera | /data/characters.json
+Xenon Varvadeil | character | canonical-source-or-dossier | /characters/xenon-varvadeil/ | Xenon Varvadeil | /data/characters.json
+Xerathis | character | Commander | /characters/xerathis/ |  | /data/wiki.json
+Xerion | character | Historical roster | /characters/xerion/ |  | /data/wiki.json
+Xylar Varvadeil | character | canonical-source-or-dossier | /characters/xylar-varvadeil/ | Xylar Varvadeil | /data/characters.json
+Xylia | character | Unlimited Dawn | /characters/xylia/ |  | /data/wiki.json
+Xylos | character | canonical-source-or-dossier | /characters/xylos/ | The Paraconceptual Eraser; Xylos | /data/characters.json
+Yaros | character | Worked example | /characters/yaros/ |  | /data/wiki.json
+Yaros Veyndarion | character | Historical roster | /characters/yaros-veyndarion/ |  | /data/wiki.json
+Zarathiel | character | Worked example | /characters/zarathiel/ |  | /data/wiki.json
+Zarvayne Redalious | character | Person | /characters/zarvayne-redalious/ | Zarvayne; Zarvane Redalious; Zarvane | /data/wiki.json
+Zaryna | character | Historical roster | /characters/zaryna/ |  | /data/wiki.json
+Zaxor Redalious | character | canonical-source-or-dossier | /characters/zaxor-redalious/ | Zaxor Redalious; Zaxor | /data/characters.json
+Zayfalon Arantae | character | Person | /characters/zayfalon-arantae/ | Zayfalon; Zafalon | /data/wiki.json
+Zeta | character | canonical-source-or-dossier | /characters/zeta/ | Foreign Affairs Minister; Zeta | /data/characters.json
+Zubaida | character | First-person accounts | /characters/zubaida/ | Lady Zubaida; Zubaida Begum | /data/wiki.json
+Zyra Xanthera | character | canonical-source-or-dossier | /characters/zyra-xanthera/ | The Empress of the Nakosh Spectacle; Sovereign of the Cultural Pulse — metatitle; Zyra Xanthera; Zyra | /data/characters.json
+Aethel | clan | Historical clan | /clans/aethel/ | Aethel Clan; Clan Aethel | /data/wiki.json
+Ajelmut | clan | Forge clan | /clans/ajelmut/ | Ajelmut Clan; Clan Ajelmut | /data/wiki.json
+Alabaster Spire | clan | Transmission branch clan | /clans/alabaster-spire/ | Clan Alabaster Spire | /data/wiki.json
+Alverith | clan | Rank Eater clan | /clans/alverith/ | Clan Alverith | /data/wiki.json
+Amnifuture Research Clan | clan | Historical clan | /clans/amnifuture-research-clan/ | The Amnifuture Research Clan | /data/wiki.json
+Anchorite Order | clan | clan dossier | /clans/anchorite-order/ | Anchorite Order; The Anchorite Order; Anchorites | /data/clans.json
+Arantae | clan | Quest clan | /clans/arantae/ | Arantae Clan; Clan Arantae | /data/wiki.json
+Ashreed | clan | Transmission branch clan | /clans/ashreed/ | Clan Ashreed | /data/wiki.json
+Ashward | clan | Transmission root clan | /clans/ashward/ | Clan Ashward | /data/wiki.json
+Aurevian | clan | Pillar clan | /clans/aurevian/ | Aurevian Clan; House Aurevian; Clan Aurevian | /data/wiki.json
+Aven | clan | Illustrative branch clan | /clans/aven/ |  | /data/wiki.json
+Benzshin Elite | clan | clan dossier | /clans/benzshin-elite/ | Benzshin Elite; The Benzshin Elite | /data/clans-supplemental.json
+Blackquill | clan | Transmission root clan | /clans/blackquill/ | Clan Blackquill | /data/wiki.json
+Bramblehold | clan | Transmission branch clan | /clans/bramblehold/ | Clan Bramblehold | /data/wiki.json
+Breyvalen | clan | Rank Eater clan | /clans/breyvalen/ | Clan Breyvalen | /data/wiki.json
+Caelith | clan | Transmission root clan | /clans/caelith/ | Clan Caelith | /data/wiki.json
+Cindervane | clan | Transmission root clan | /clans/cindervane/ | Clan Cindervane | /data/wiki.json
+Cinderveil | clan | Transmission branch clan | /clans/cinderveil/ | Clan Cinderveil | /data/wiki.json
+Clan Akesi | clan | Vassal branch clan | /clans/clan-akesi/ | Akesi Clan | /data/wiki.json
+Clan Nay'ruon | clan | Specialist clan | /clans/clan-nayruon/ | Clan Nay'ruon; Nay'ruon Clan | /data/wiki.json
+Clan Sehexi | clan | Specialist clan | /clans/clan-sehexi/ | Sehexi Clan | /data/wiki.json
+Clan Zubaida | clan | Transmission root clan | /clans/clan-zubaida/ | Zubaida Clan | /data/wiki.json
+Coldharbor | clan | Transmission root clan | /clans/coldharbor/ | Clan Coldharbor | /data/wiki.json
+Core Builders Clan | clan | Historical clan | /clans/core-builders-clan/ | The Core Builders Clan | /data/wiki.json
+Daru | clan | Illustrative branch clan | /clans/daru/ |  | /data/wiki.json
+Dawnbreaker | clan | Transmission root clan | /clans/dawnbreaker/ | Clan Dawnbreaker | /data/wiki.json
+Dornveil | clan | Transmission clan | /clans/dornveil/ | Clan Dornveil | /data/wiki.json
+Dorveth | clan | Rank Eater clan | /clans/dorveth/ | Clan Dorveth | /data/wiki.json
+Drenwatch | clan | Transmission root clan | /clans/drenwatch/ | Clan Drenwatch | /data/wiki.json
+Driftglass | clan | Transmission root clan | /clans/driftglass/ | Clan Driftglass | /data/wiki.json
+East Branch | clan | Illustrative branch | /clans/east-branch/ |  | /data/wiki.json
+First Kafai Vanguard | clan | Coalition clan | /clans/first-kafai-vanguard/ | The First Kafai Vanguard; First Kafai Vanguard (Vassal Coalition) | /data/wiki.json
+Flintline | clan | Transmission root clan | /clans/flintline/ | Clan Flintline | /data/wiki.json
+Glassmire | clan | Transmission root clan | /clans/glassmire/ | Clan Glassmire | /data/wiki.json
+Greyscale | clan | Transmission root clan | /clans/greyscale/ | Clan Greyscale | /data/wiki.json
+Grimward | clan | Transmission root clan | /clans/grimward/ | Clan Grimward | /data/wiki.json
+Halatayo's Forward Scout Clan | clan | Historical clan | /clans/halatayos-forward-scout-clan/ | Halatayos Forward Scout Clan; Forward Scout Clan | /data/wiki.json
+Halcyon Pike | clan | Transmission root clan | /clans/halcyon-pike/ | Clan Halcyon Pike | /data/wiki.json
+Hollowstep | clan | Transmission root clan | /clans/hollowstep/ | Clan Hollowstep | /data/wiki.json
+Iravel Branch | clan | Illustrative branch clan | /clans/iravel-branch/ | Iravel | /data/wiki.json
+Irel | clan | Illustrative branch clan | /clans/irel/ |  | /data/wiki.json
+Ironveil | clan | Transmission root clan | /clans/ironveil/ | Clan Ironveil | /data/wiki.json
+Kaelari | clan | Historical clan | /clans/kaelari/ | Kaelari Clan; Clan Kaelari | /data/wiki.json
+Kaelvoryn | clan | Pillar clan | /clans/kaelvoryn/ | Kaelvoryn Clan; House Kaelvoryn; Clan Kaelvoryn | /data/wiki.json
+Kesharin | clan | Rank Eater clan | /clans/kesharin/ | Clan Kesharin | /data/wiki.json
+Keshra Hunters | clan | clan dossier | /clans/keshra-hunters/ | Keshra Hunters; The Keshra Hunters | /data/clans-supplemental.json
+Kestrel Fold | clan | Transmission branch clan | /clans/kestrel-fold/ | Clan Kestrel Fold | /data/wiki.json
+Kharvosh | clan | Rank Eater clan | /clans/kharvosh/ | Clan Kharvosh | /data/wiki.json
+Kharvosh-Ascendant | clan | Transmission clan | /clans/kharvosh-ascendant/ | Clan Kharvosh-Ascendant; Kharvosh Ascendant | /data/wiki.json
+Korr Bastion | clan | Transmission root clan | /clans/korr-bastion/ | Clan Korr Bastion | /data/wiki.json
+Korthavex | clan | Rank Eater clan | /clans/korthavex/ | Clan Korthavex | /data/wiki.json
+Liraen | clan | Transmission clan | /clans/liraen/ | Clan Liraen | /data/wiki.json
+Luminary Sisterhood | clan | clan dossier | /clans/luminary-sisterhood/ | Luminary Sisterhood; The Luminary Sisterhood | /data/clans.json
+Morvayne | clan | Transmission clan | /clans/morvayne/ | Clan Morvayne | /data/wiki.json
+Mournhook | clan | Transmission root clan | /clans/mournhook/ | Clan Mournhook | /data/wiki.json
+Myrmidon | clan | Historical branch clan | /clans/myrmidon/ | Myrmidon Clan; Clan Myrmidon | /data/wiki.json
+Namar | clan | Illustrative branch clan | /clans/namar/ |  | /data/wiki.json
+North Branch | clan | Illustrative branch | /clans/north-branch/ |  | /data/wiki.json
+North–A | clan | Illustrative branch clan | /clans/north-a/ | North-A | /data/wiki.json
+Nullmark | clan | Transmission root clan | /clans/nullmark/ | Clan Nullmark | /data/wiki.json
+Nyreth | clan | Transmission clan | /clans/nyreth/ | Clan Nyreth | /data/wiki.json
+Oakhaven | clan | Transmission branch clan | /clans/oakhaven/ | Clan Oakhaven | /data/wiki.json
+Oathbreaker Hold | clan | Transmission root clan | /clans/oathbreaker-hold/ | Clan Oathbreaker Hold | /data/wiki.json
+Omnivox Clan | clan | clan dossier | /clans/omnivox/ | Omnivox; Omnivox Clan; Clan Omnivox | /data/clans.json
+Orenthal | clan | Rank Eater clan | /clans/orenthal/ | Clan Orenthal | /data/wiki.json
+Oris | clan | Illustrative branch clan | /clans/oris/ |  | /data/wiki.json
+Pale Anvil | clan | Transmission root clan | /clans/pale-anvil/ | Clan Pale Anvil | /data/wiki.json
+Paliasteri | clan | Rescue clan | /clans/paliasteri/ | Paliasteri Clan; Clan Paliasteri | /data/wiki.json
+Qai'lyth's Synergy Clan | clan | Historical clan | /clans/qailyths-synergy-clan/ | Qailyths Synergy Clan; Synergy Clan | /data/wiki.json
+Qiyunta | clan | Specialist clan | /clans/qiyunta/ | Clan Qiyunta; Qiyunta Clan | /data/wiki.json
+Quiet Loom | clan | Transmission root clan | /clans/quiet-loom/ | Clan Quiet Loom | /data/wiki.json
+Redalious Clan | clan | clan dossier | /clans/redalious/ | Redalious; Redalious Clan; Clan Redalious; House Redalious | /data/clans.json
+Redalious-Command | clan | Transmission house | /clans/redalious-command/ | House Redalious-Command; Redalious Command | /data/wiki.json
+Redthorn | clan | Transmission root clan | /clans/redthorn/ | Clan Redthorn | /data/wiki.json
+Rhaelion | clan | Transmission clan | /clans/rhaelion/ | Clan Rhaelion | /data/wiki.json
+Riftjaw | clan | Transmission root clan | /clans/riftjaw/ | Clan Riftjaw | /data/wiki.json
+Royal Family | clan | Royal house | /clans/royal-family/ | Royal House; Royal Crown & Court; Royal Bloodline; Imperial Solar House of Rhayhara | /data/wiki.json
+Sable Crest | clan | Transmission root clan | /clans/sable-crest/ | Clan Sable Crest | /data/wiki.json
+Salth | clan | Illustrative branch clan | /clans/salth/ |  | /data/wiki.json
+Sehexi Wardens | clan | clan dossier | /clans/sehexi-wardens/ | Sehexi Wardens; The Sehexi Wardens | /data/clans-supplemental.json
+Senvyral | clan | Rank Eater clan | /clans/senvyral/ | Clan Senvyral | /data/wiki.json
+Senvyral-Crest | clan | Transmission clan | /clans/senvyral-crest/ | Clan Senvyral-Crest; Senvyral Crest | /data/wiki.json
+Silverreach | clan | Transmission root clan | /clans/silverreach/ | Clan Silverreach | /data/wiki.json
+Solmaris | clan | Transmission clan | /clans/solmaris/ | Clan Solmaris | /data/wiki.json
+Solvathar | clan | Pillar clan | /clans/solvathar/ | Solvathar Clan; House Solvathar; Clan Solvathar | /data/wiki.json
+Solvayne | clan | Transmission root clan | /clans/solvayne/ | Clan Solvayne | /data/wiki.json
+South Branch | clan | Illustrative branch | /clans/south-branch/ |  | /data/wiki.json
+Spirefall | clan | Transmission root clan | /clans/spirefall/ | Clan Spirefall | /data/wiki.json
+Stoic Ascendancy | clan | clan dossier | /clans/stoic-ascendancy/ | Stoic Ascendancy; The Stoic Ascendancy | /data/clans.json
+Stormweld | clan | Transmission root clan | /clans/stormweld/ | Clan Stormweld | /data/wiki.json
+Sunscar | clan | Transmission root clan | /clans/sunscar/ | Clan Sunscar | /data/wiki.json
+Sylvari | clan | Historical clan | /clans/sylvari/ | Sylvari Clan; Clan Sylvari | /data/wiki.json
+Tactician Branch 1 | clan | clan dossier | /clans/tactician-branch-1/ | Tactician Branch 1; Tactician Branch One; The Tactician Branch One | /data/clans-supplemental.json
+Talren | clan | Illustrative clan | /clans/talren/ |  | /data/wiki.json
+Tavrynd | clan | Rank Eater clan | /clans/tavrynd/ | Clan Tavrynd | /data/wiki.json
+Tess | clan | Illustrative branch clan | /clans/tess/ |  | /data/wiki.json
+Thornwake | clan | Transmission branch clan | /clans/thornwake/ | Clan Thornwake | /data/wiki.json
+Torvayne | clan | Rank Eater clan | /clans/torvayne/ | Clan Torvayne | /data/wiki.json
+Unmatara Clan | clan | clan dossier | /clans/unmatara/ | Unmatara; Unmatara Clan; Clan Unmatara; House Unmatara | /data/clans.json
+Unmatara-Command | clan | Transmission house | /clans/unmatara-command/ | House Unmatara-Command; Unmatara Command | /data/wiki.json
+Unmatara–North | clan | Illustrative branch clan | /clans/unmatara-north/ | Unmatara-North | /data/wiki.json
+Vaeloria Clan | clan | clan dossier | /clans/vaeloria/ | Vaeloria; Vaeloria Clan; Clan Vaeloria; Kartus's Coldwar Clan; Kartus's Cold War Clan | /data/clans.json
+Valerith | clan | Transmission clan | /clans/valerith/ | Clan Valerith | /data/wiki.json
+Vanguard Branch 1 | clan | clan dossier | /clans/vanguard-branch-1/ | Vanguard Branch 1; Vanguard Branch One; The Vanguard Branch One | /data/clans-supplemental.json
+Varvadeil Clan | clan | clan dossier | /clans/varvadeil/ | Varvadeil; Varvadeil Clan; Clan Varvadeil | /data/clans.json
+Veilborn | clan | Transmission branch clan | /clans/veilborn/ | Clan Veilborn | /data/wiki.json
+Velkarya | clan | Transmission clan | /clans/velkarya/ | Clan Velkarya | /data/wiki.json
+Venakan Clan | clan | clan dossier | /clans/venakan/ | Venakan; Venakan Clan; Clan Venakan | /data/clans.json
+Verdan Reach | clan | Transmission root clan | /clans/verdan-reach/ | Clan Verdan Reach | /data/wiki.json
+Veshal | clan | Illustrative clan | /clans/veshal/ |  | /data/wiki.json
+Vexspire | clan | Transmission root clan | /clans/vexspire/ | Clan Vexspire | /data/wiki.json
+Veyndarion Clan | clan | clan dossier | /clans/veyndarion/ | Veyndarion; Veyndarion Clan; Clan Veyndarion; House Veyndarion; Veyndarion Scribes; Veyndarion Narrative Clan | /data/clans.json
+Vhal Syndicate | clan | Transmission root clan | /clans/vhal-syndicate/ | Clan Vhal Syndicate | /data/wiki.json
+Vornath | clan | Transmission root clan | /clans/vornath/ | Clan Vornath | /data/wiki.json
+Vorysk | clan | Rank Eater clan | /clans/vorysk/ | Clan Vorysk | /data/wiki.json
+West Branch | clan | Illustrative branch | /clans/west-branch/ |  | /data/wiki.json
+Wyrmgate | clan | Transmission root clan | /clans/wyrmgate/ | Clan Wyrmgate | /data/wiki.json
+Xanthera Clan | clan | clan dossier | /clans/xanthera/ | Xanthera; Xanthera Clan; Clan Xanthera | /data/clans.json
+Xylaris Clan | clan | clan dossier | /clans/xylaris/ | Xylaris; Xylaris Clan; Clan Xylaris | /data/clans.json
+Zarythion | clan | Transmission clan | /clans/zarythion/ | Clan Zarythion; Zarythion Clan | /data/wiki.json
+Zenith Vanguard | clan | clan dossier | /clans/zenith-vanguard/ | Zenith Vanguard; The Zenith Vanguard | /data/clans.json
+Zenthos | clan | Historical clan | /clans/zenthos/ | Zenthos Clan; Clan Zenthos | /data/wiki.json
+Zeta's Diplomatic Vanguard Clan | clan | Historical clan | /clans/zetas-diplomatic-vanguard-clan/ | Zetas Diplomatic Vanguard Clan; Diplomatic Vanguard Clan; Zeta's Diplomatic Clan | /data/wiki.json
+Zetharyn | clan | Rank Eater clan | /clans/zetharyn/ | Clan Zetharyn | /data/wiki.json
+Zolfer | clan | Forge clan | /clans/zolfer/ | Zolfer Clan; Clan Zolfer | /data/wiki.json
+Acausality | concept | governing-canon-or-formalization | /masterpages/acausality/ |  | /data/masterpages.json
+Antagocognition | concept | governing-canon-or-formalization | /masterpages/antagocognition/ |  | /data/masterpages.json
+Antaintelligence & Antahyperintelligence | concept | governing-canon-or-formalization | /masterpages/antaintelligence/ |  | /data/masterpages.json
+Anticausal, Hyperanticausal & Ultraanticausal Improvement | concept | governing-canon-or-formalization | /masterpages/anticausal-improvement/ |  | /data/masterpages.json
+Antipossibility Families (A(k, n)) | concept | governing-canon-or-formalization | /masterpages/antipossibility-families/ |  | /data/masterpages.json
+Antipossible | concept | governing-canon-or-formalization | /masterpages/antipossible/ |  | /data/masterpages.json
+Antiprecausality | concept | governing-canon-or-formalization | /masterpages/antiprecausality/ |  | /data/masterpages.json
+Apossible states | concept | governing-canon-or-formalization | /masterpages/apossible/ |  | /data/masterpages.json
+Arantae quests and titles | concept | governing-canon-or-formalization | /masterpages/orotion-quests/ |  | /data/masterpages.json
+Archarthitean | concept | governing-canon-or-formalization | /masterpages/archarthitean/ |  | /data/masterpages.json
+Archarthitean Paraage Factors | concept | governing-canon-or-formalization | /masterpages/archarthitean-factor/ |  | /data/masterpages.json
+Archmedonite Technology | concept | CANON | /concepts/archmedonite-technology/ | Biomechanical Astral Craft; Slate-Blue Incursion | /data/global-concept-inventory.json
+Archmedonites | concept | governing-canon-or-formalization | /masterpages/archmedonites/ |  | /data/masterpages.json
+Archnéreen Crystalline Monasticism | concept | CANON | /concepts/archn-reen-crystalline-monasticism/ | The Alabaster Priesthood; Porcelain Order | /data/global-concept-inventory.json
+Archnüreen | concept | governing-canon-or-formalization | /masterpages/archnureen/ |  | /data/masterpages.json
+Arsayne | concept | governing-canon-or-formalization | /masterpages/arsayne/ |  | /data/masterpages.json
+Arthitean bodies and senses | concept | governing-canon-or-formalization | /masterpages/phenotypic-invariants/ |  | /data/masterpages.json
+Arthitean Deity ranks | concept | governing-canon-or-formalization | /masterpages/arthitean-deity/ |  | /data/masterpages.json
+Arthitean Phenotypic Baseline | concept | CANON | /concepts/arthitean-phenotypic-baseline/ | Arthitean appearance; Black-phoenix wings | /data/global-concept-inventory.json
+Axiomatter | concept | governing-canon-or-formalization | /masterpages/axiomatter/ |  | /data/masterpages.json
+Benzshin and branch leadership | concept | governing-canon-or-formalization | /masterpages/benzshin-oaths/ |  | /data/masterpages.json
+Bloodline Blessings | concept | governing-canon-or-formalization | /masterpages/bloodline-blessings/ |  | /data/masterpages.json
 BSIH — Bounded Superinheritance | concept | canonical-glossary | /hgl/ | BSIH | /data/hgl-glossary.json
-Cogniscience | concept | governing-canon-or-formalization | /#masterpage:cogniscience |  | /data/masterpages.json
-Cold-War Adaptation | concept | governing-canon-or-formalization | /#masterpage:cold-war-adaptation |  | /data/masterpages.json
-Cold-War Proxy Warfare Architecture | concept | governing-canon-or-formalization | /#masterpage:proxy-wars-doctrine |  | /data/masterpages.json
-Crosspattern Recognition & Metacrosspatterns | concept | governing-canon-or-formalization | /#masterpage:crosspattern-recognition |  | /data/masterpages.json
-Degree Q | concept | governing-canon-or-formalization | /#masterpage:degree-q |  | /data/masterpages.json
+Clan Rank and Branch Clan Rank | concept | governing-canon-or-formalization | /masterpages/clan-system/ |  | /data/masterpages.json
+Clan Redalious Warlord Mastery | concept | CANON | /concepts/clan-redalious-warlord-mastery/ | The Legion Lineage; Redalious Bloodline | /data/global-concept-inventory.json
+Clan Unmatara Vanguard Tenacity | concept | CANON | /concepts/clan-unmatara-vanguard-tenacity/ | The Spear Lineage; Unmatara Bloodline | /data/global-concept-inventory.json
+Clan Vaeloria Shadow Directorate | concept | CANON | /concepts/clan-vaeloria-shadow-directorate/ | The Spymaster Syndicate; Vaeloria Intelligence | /data/global-concept-inventory.json
+Clan Varvadeil Solar Sovereignty | concept | CANON | /concepts/clan-varvadeil-solar-sovereignty/ | The Imperial Bloodline; Varvadeil Lineage | /data/global-concept-inventory.json
+Codex Impossibility Theorem | concept | CANON | /concepts/codex-impossibility-theorem/ | Order Profile; Apossibility | /data/global-concept-inventory.json
+Codex Reincarnation Architecture | concept | CANON | /concepts/codex-reincarnation-architecture/ | Soul Loom of the Codex; Reincarnation Registry | /data/global-concept-inventory.json
+Cogniscience | concept | governing-canon-or-formalization | /masterpages/cogniscience/ |  | /data/masterpages.json
+Cold-War Adaptation | concept | governing-canon-or-formalization | /masterpages/cold-war-adaptation/ |  | /data/masterpages.json
+Cold-War Proxy Warfare Architecture | concept | governing-canon-or-formalization | /masterpages/proxy-wars-doctrine/ |  | /data/masterpages.json
+Crosspattern Recognition & Metacrosspatterns | concept | governing-canon-or-formalization | /masterpages/crosspattern-recognition/ |  | /data/masterpages.json
+Crosspattern Synthesis | concept | SYSTEMIC_RULE | /concepts/crosspattern-synthesis/ | Relational Multi-Trait Invariant Network; Metacrosspattern Mapping | /data/global-concept-inventory.json
+Degree Q and ancestry | concept | governing-canon-or-formalization | /masterpages/degree-q/ |  | /data/masterpages.json
+Deity Paraage Factors | concept | governing-canon-or-formalization | /masterpages/arthitean-deity-factors/ |  | /data/masterpages.json
 FD — Flaw predicate | concept | canonical-glossary | /hgl/ | FD | /data/hgl-glossary.json
-Gamma Realization Map Operator (Γ) | concept | governing-canon-or-formalization | /#masterpage:operator-gamma |  | /data/masterpages.json
-Grand Reincarnation Architecture | concept | governing-canon-or-formalization | /#masterpage:grand-reincarnation |  | /data/masterpages.json
-Greater- and Lesser-Orders | concept | governing-canon-or-formalization | /#masterpage:greater-lesser-orders |  | /data/masterpages.json
-HGL Anti-Collapse Rules | concept | governing-canon-or-formalization | /#masterpage:anti-collapse-rules |  | /data/masterpages.json
-Higher Apossible Orders (Apossiblen) | concept | governing-canon-or-formalization | /#masterpage:higher-apossible |  | /data/masterpages.json
-Holeisa | concept | governing-canon-or-formalization | /#masterpage:holeisa |  | /data/masterpages.json
-Hyperacausality | concept | governing-canon-or-formalization | /#masterpage:hyperacausality |  | /data/masterpages.json
-Hyperarsayne | concept | governing-canon-or-formalization | /#masterpage:hyperarsayne |  | /data/masterpages.json
-Hyperclan 1 & 2 (Varvadeil Clan) | concept | governing-canon-or-formalization | /#masterpage:hyperclans |  | /data/masterpages.json
-Hypergenetics | concept | governing-canon-or-formalization | /#masterpage:hypergenetics |  | /data/masterpages.json
-Hyperinferring & Hyperdeducing | concept | governing-canon-or-formalization | /#masterpage:hyperinferring-deducing |  | /data/masterpages.json
-Hyperlearning | concept | governing-canon-or-formalization | /#masterpage:hyperlearning |  | /data/masterpages.json
-Hypernegative Rewrite | concept | governing-canon-or-formalization | /#masterpage:hypernegative-rewrite |  | /data/masterpages.json
-Hyperverity | concept | governing-canon-or-formalization | /#masterpage:hyperverity |  | /data/masterpages.json
+Gamma Realization Map Operator (Γ) | concept | governing-canon-or-formalization | /masterpages/operator-gamma/ |  | /data/masterpages.json
+Grand Reincarnation Architecture | concept | governing-canon-or-formalization | /masterpages/grand-reincarnation/ |  | /data/masterpages.json
+HGL Anti-Collapse Rules | concept | governing-canon-or-formalization | /masterpages/anti-collapse-rules/ |  | /data/masterpages.json
+Hierarchy of Invariance | concept | CANON | /concepts/hierarchy-of-invariance/ | Titulineage; Inheritable stages | /data/global-concept-inventory.json
+Higher Apossible orders | concept | governing-canon-or-formalization | /masterpages/higher-apossible/ |  | /data/masterpages.json
+Holeisa | concept | governing-canon-or-formalization | /masterpages/holeisa/ |  | /data/masterpages.json
+Hyperacausality | concept | governing-canon-or-formalization | /masterpages/hyperacausality/ |  | /data/masterpages.json
+Hyperarsayne | concept | governing-canon-or-formalization | /masterpages/hyperarsayne/ |  | /data/masterpages.json
+Hyperclan 1 & 2 (Varvadeil Clan) | concept | governing-canon-or-formalization | /masterpages/hyperclans/ |  | /data/masterpages.json
+Hypergendered Logic (HGL) | concept | CANON | /concepts/hypergendered-logic-hgl/ | Ontological Polarity Calculus; Dual-Morphology Equilibrium | /data/global-concept-inventory.json
+Hypergenetics | concept | governing-canon-or-formalization | /masterpages/hypergenetics/ |  | /data/masterpages.json
+Hyperinferring & Hyperdeducing | concept | governing-canon-or-formalization | /masterpages/hyperinferring-deducing/ |  | /data/masterpages.json
+Hyperlearning | concept | governing-canon-or-formalization | /masterpages/hyperlearning/ |  | /data/masterpages.json
+Hypernegative Rewrite | concept | governing-canon-or-formalization | /masterpages/hypernegative-rewrite/ |  | /data/masterpages.json
+Hyperverity | concept | governing-canon-or-formalization | /masterpages/hyperverity/ |  | /data/masterpages.json
 IH — Inheritance / provenance | concept | canonical-glossary | /hgl/ | IH | /data/hgl-glossary.json
-Impossibility-Governance | concept | governing-canon-or-formalization | /#masterpage:impossibility-governance |  | /data/masterpages.json
-Infracausality & Infracause | concept | governing-canon-or-formalization | /#masterpage:infracausality |  | /data/masterpages.json
-Inheritance Operator (IH) | concept | governing-canon-or-formalization | /#masterpage:operator-ih |  | /data/masterpages.json
-Kafai & Mefuli Standing | concept | governing-canon-or-formalization | /#masterpage:kafai-ranks |  | /data/masterpages.json
-Ke'enmon Martial Discipline | concept | governing-canon-or-formalization | /#masterpage:keenmon-discipline |  | /data/masterpages.json
-Law of Additive Ontoinheritance | concept | governing-canon-or-formalization | /#masterpage:ontoinheritance-law |  | /data/masterpages.json
-Learning | concept | governing-canon-or-formalization | /#masterpage:learning |  | /data/masterpages.json
-Lifra & Error-Cause Mechanics | concept | governing-canon-or-formalization | /#masterpage:lifra |  | /data/masterpages.json
-Living Concepts | concept | governing-canon-or-formalization | /#masterpage:living-concepts |  | /data/masterpages.json
+Imperial Golden Solar Sceptre | concept | CANON | /concepts/imperial-golden-solar-sceptre/ | Sceptre of Empress Rhayhara; Solar Ring Staff | /data/global-concept-inventory.json
+Impossibility-Governance | concept | governing-canon-or-formalization | /masterpages/impossibility-governance/ |  | /data/masterpages.json
+Infracausality & Infracause | concept | governing-canon-or-formalization | /masterpages/infracausality/ |  | /data/masterpages.json
+Inheritance Operator (IH) | concept | governing-canon-or-formalization | /masterpages/operator-ih/ |  | /data/masterpages.json
+Kafai and Mefuli | concept | governing-canon-or-formalization | /masterpages/kafai-ranks/ |  | /data/masterpages.json
+Ke'enmon Martial Discipline | concept | governing-canon-or-formalization | /masterpages/keenmon-discipline/ |  | /data/masterpages.json
+Learning | concept | governing-canon-or-formalization | /masterpages/learning/ |  | /data/masterpages.json
+Lifra & Error-Cause Mechanics | concept | governing-canon-or-formalization | /masterpages/lifra/ |  | /data/masterpages.json
+Living Concepts | concept | governing-canon-or-formalization | /masterpages/living-concepts/ |  | /data/masterpages.json
 LSCC — Limit-State Closure Constructor | concept | canonical-glossary | /hgl/ | LSCC | /data/hgl-glossary.json
-Lydrextent Ladder | concept | governing-canon-or-formalization | /#masterpage:lydrextent |  | /data/masterpages.json
-Medonites | concept | governing-canon-or-formalization | /#masterpage:medonites |  | /data/masterpages.json
-Metagovernance Depth | concept | governing-canon-or-formalization | /#masterpage:metagovernance-depth |  | /data/masterpages.json
-Metalearning | concept | governing-canon-or-formalization | /#masterpage:metalearning |  | /data/masterpages.json
-Metarules | concept | governing-canon-or-formalization | /#masterpage:metarules |  | /data/masterpages.json
-Modus-Tollens Causalities | concept | governing-canon-or-formalization | /#masterpage:modus-tollens-causality |  | /data/masterpages.json
-Negative Rewrite | concept | governing-canon-or-formalization | /#masterpage:negative-rewrite |  | /data/masterpages.json
-Nullinfinity | concept | governing-canon-or-formalization | /#masterpage:nullinfinity |  | /data/masterpages.json
-Nullmetapattern Recognition | concept | governing-canon-or-formalization | /#masterpage:nullmetapattern-recognition |  | /data/masterpages.json
-Nullpattern Recognition | concept | governing-canon-or-formalization | /#masterpage:nullpattern-recognition |  | /data/masterpages.json
-Nullrecognition | concept | governing-canon-or-formalization | /#masterpage:nullrecognition |  | /data/masterpages.json
-Nüreen | concept | governing-canon-or-formalization | /#masterpage:nureen |  | /data/masterpages.json
-Omniprecedent | concept | governing-canon-or-formalization | /#masterpage:omniprecedent |  | /data/masterpages.json
-Ordinary Arthitean | concept | governing-canon-or-formalization | /#masterpage:arthitean-base |  | /data/masterpages.json
-Orotion Quests | concept | governing-canon-or-formalization | /#masterpage:orotion-quests |  | /data/masterpages.json
-Orotus (Holy Black Phoenix Divine Beast) | concept | governing-canon-or-formalization | /#masterpage:orotus |  | /data/masterpages.json
-Outercausality Stage 1 | concept | governing-canon-or-formalization | /#masterpage:outercausality-stage-1 |  | /data/masterpages.json
+Lydrextent Ladder | concept | governing-canon-or-formalization | /masterpages/lydrextent/ |  | /data/masterpages.json
+Medonites | concept | governing-canon-or-formalization | /masterpages/medonites/ |  | /data/masterpages.json
+Metagovernance Depth | concept | governing-canon-or-formalization | /masterpages/metagovernance-depth/ |  | /data/masterpages.json
+Metalearning | concept | governing-canon-or-formalization | /masterpages/metalearning/ |  | /data/masterpages.json
+Metarules | concept | governing-canon-or-formalization | /masterpages/metarules/ |  | /data/masterpages.json
+Modus-Tollens Causalities | concept | governing-canon-or-formalization | /masterpages/modus-tollens-causality/ |  | /data/masterpages.json
+Negative Rewrite | concept | governing-canon-or-formalization | /masterpages/negative-rewrite/ |  | /data/masterpages.json
+Negative Rewrite | concept | CANON | /concepts/negative-rewrite/ | Persistence of effects; Causal erasure | /data/global-concept-inventory.json
+Nullinfinity | concept | governing-canon-or-formalization | /masterpages/nullinfinity/ |  | /data/masterpages.json
+Nullmetapattern Recognition | concept | governing-canon-or-formalization | /masterpages/nullmetapattern-recognition/ |  | /data/masterpages.json
+Nullpattern Recognition | concept | governing-canon-or-formalization | /masterpages/nullpattern-recognition/ |  | /data/masterpages.json
+Nullpattern Recognition | concept | SYSTEMIC_RULE | /concepts/nullpattern-recognition/ | Informative Absence Detection; Absence Co-occurrence Parsing | /data/global-concept-inventory.json
+Nullrecognition | concept | governing-canon-or-formalization | /masterpages/nullrecognition/ |  | /data/masterpages.json
+Nüreen | concept | governing-canon-or-formalization | /masterpages/nureen/ |  | /data/masterpages.json
+Omniprecedent | concept | governing-canon-or-formalization | /masterpages/omniprecedent/ |  | /data/masterpages.json
+Order and extent | concept | governing-canon-or-formalization | /masterpages/greater-lesser-orders/ |  | /data/masterpages.json
+Ordinary Arthitean | concept | governing-canon-or-formalization | /masterpages/arthitean-base/ |  | /data/masterpages.json
+Orotus the Sunborn Phoenix | concept | CANON | /concepts/orotus-the-sunborn-phoenix/ | Orotus; Kafai; Mefuli | /data/global-concept-inventory.json
+Orotus, the jet-black phoenix | concept | governing-canon-or-formalization | /masterpages/orotus/ |  | /data/masterpages.json
+Outercausality Stage 1 | concept | governing-canon-or-formalization | /masterpages/outercausality-stage-1/ |  | /data/masterpages.json
 PA — Developmental causal mode | concept | canonical-glossary | /hgl/ | PA | /data/hgl-glossary.json
-Parahistory | concept | governing-canon-or-formalization | /#masterpage:parahistory |  | /data/masterpages.json
-Paratime | concept | governing-canon-or-formalization | /#masterpage:paratime |  | /data/masterpages.json
-Parse, Cogniparse & Technocogniparse | concept | governing-canon-or-formalization | /#masterpage:technocogniparse |  | /data/masterpages.json
+Parahistory | concept | governing-canon-or-formalization | /masterpages/parahistory/ |  | /data/masterpages.json
+Parahistory Stabilizer | concept | CANON | /concepts/parahistory-stabilizer/ | Causal Anchor; Timeline Lattice; Parahistoric Horizon | /data/global-concept-inventory.json
+Paratime | concept | governing-canon-or-formalization | /masterpages/paratime/ |  | /data/masterpages.json
+Parse, Cogniparse & Technocogniparse | concept | governing-canon-or-formalization | /masterpages/technocogniparse/ |  | /data/masterpages.json
 PH — Irreducible phenotype-profile possession | concept | canonical-glossary | /hgl/ | PH | /data/hgl-glossary.json
-Phenotype-Possession Operator (PH) | concept | governing-canon-or-formalization | /#masterpage:operator-ph |  | /data/masterpages.json
-Polarity Availability Operator (PA) | concept | governing-canon-or-formalization | /#masterpage:operator-pa |  | /data/masterpages.json
-Pressurised-Enlightenment | concept | governing-canon-or-formalization | /#masterpage:pressurised-enlightenment |  | /data/masterpages.json
-Pressurised-Hyperenlightenment | concept | governing-canon-or-formalization | /#masterpage:pressurised-hyperenlightenment |  | /data/masterpages.json
+Phenotype-Possession Operator (PH) | concept | governing-canon-or-formalization | /masterpages/operator-ph/ |  | /data/masterpages.json
+Polarity Availability Operator (PA) | concept | governing-canon-or-formalization | /masterpages/operator-pa/ |  | /data/masterpages.json
+Pressurised Hyperenlightenment | concept | governing-canon-or-formalization | /masterpages/pressurised-hyperenlightenment/ |  | /data/masterpages.json
+Pressurised-Enlightenment | concept | governing-canon-or-formalization | /masterpages/pressurised-enlightenment/ |  | /data/masterpages.json
 PSIH — Prefix Superinheritance | concept | canonical-glossary | /hgl/ | PSIH | /data/hgl-glossary.json
-Recursive Metarules (Metarulesn) | concept | governing-canon-or-formalization | /#masterpage:recursive-metarules |  | /data/masterpages.json
-RH Factors | concept | governing-canon-or-formalization | /#masterpage:rh-factors |  | /data/masterpages.json
-Risvulation | concept | governing-canon-or-formalization | /#masterpage:risvulation |  | /data/masterpages.json
-Rules | concept | governing-canon-or-formalization | /#masterpage:rules |  | /data/masterpages.json
-Seal Factor Four (Negative Retroincrease) | concept | governing-canon-or-formalization | /#masterpage:seal-factor-four |  | /data/masterpages.json
-Seal Factor One (Restored Strength) | concept | governing-canon-or-formalization | /#masterpage:seal-factor-one |  | /data/masterpages.json
-Seal Factor Three (Interseal Metadifferential) | concept | governing-canon-or-formalization | /#masterpage:seal-factor-three |  | /data/masterpages.json
-Seal Factor Two (Restoration Acceleration) | concept | governing-canon-or-formalization | /#masterpage:seal-factor-two |  | /data/masterpages.json
+Rank and the lineal guarantee | concept | governing-canon-or-formalization | /masterpages/ontoinheritance-law/ |  | /data/masterpages.json
+Rank Stratification Protocol | concept | CANON | /concepts/rank-stratification-protocol/ | Personal standings; Clan standings | /data/global-concept-inventory.json
+Recursive Metarules (Metarulesn) | concept | governing-canon-or-formalization | /masterpages/recursive-metarules/ |  | /data/masterpages.json
+Recursive Self-Improvement Cycle | concept | SYSTEMIC_RULE | /concepts/recursive-self-improvement-cycle/ | Meta-Learning Spiral; Higher-Order Systemic Calibration | /data/global-concept-inventory.json
+Retrocausal Invariance | concept | CANON | /concepts/retrocausal-invariance/ | Immutable Event Core; Retrograde Causal Anchor | /data/global-concept-inventory.json
+RH Factors and the Founder | concept | governing-canon-or-formalization | /masterpages/rh-factors/ |  | /data/masterpages.json
+Risvulation | concept | governing-canon-or-formalization | /masterpages/risvulation/ |  | /data/masterpages.json
+Rules | concept | governing-canon-or-formalization | /masterpages/rules/ |  | /data/masterpages.json
+Sacred Solar Gate Halo | concept | CANON | /concepts/sacred-solar-gate-halo/ | Double Concentric Orotus Halo; Runic Star Halo | /data/global-concept-inventory.json
+Seal Factor Four (Negative Retroincrease) | concept | governing-canon-or-formalization | /masterpages/seal-factor-four/ |  | /data/masterpages.json
+Seal Factor One (Restored Strength) | concept | governing-canon-or-formalization | /masterpages/seal-factor-one/ |  | /data/masterpages.json
+Seal Factor Three (Interseal Metadifferential) | concept | governing-canon-or-formalization | /masterpages/seal-factor-three/ |  | /data/masterpages.json
+Seal Factor Two (Restoration Acceleration) | concept | governing-canon-or-formalization | /masterpages/seal-factor-two/ |  | /data/masterpages.json
 SIH — Superinheritance | concept | canonical-glossary | /hgl/ | SIH | /data/hgl-glossary.json
-Supraarsayne | concept | governing-canon-or-formalization | /#masterpage:supraarsayne |  | /data/masterpages.json
-Supracause & Asupracausal | concept | governing-canon-or-formalization | /#masterpage:supracause-asupracausal |  | /data/masterpages.json
-Supramajor | concept | governing-canon-or-formalization | /#masterpage:supramajor |  | /data/masterpages.json
-Talmorai | concept | governing-canon-or-formalization | /#masterpage:talmorai |  | /data/masterpages.json
-Technogenesis | concept | governing-canon-or-formalization | /#masterpage:technogenesis |  | /data/masterpages.json
-Technokinesis | concept | governing-canon-or-formalization | /#masterpage:technokinesis |  | /data/masterpages.json
-Toren Scaling Hierarchy (Toren 1–5) | concept | governing-canon-or-formalization | /#masterpage:toren |  | /data/masterpages.json
-Transavatars | concept | governing-canon-or-formalization | /#masterpage:transavatars |  | /data/masterpages.json
-Transboundless | concept | governing-canon-or-formalization | /#masterpage:transboundless |  | /data/masterpages.json
-Transrecursive Hypercausality | concept | governing-canon-or-formalization | /#masterpage:transrecursive-hypercausality |  | /data/masterpages.json
+Solar Bio-Resonance | concept | NON_CANONICAL_EXPLANATORY_CONJECTURE | /concepts/solar-bio-resonance/ | Photonic Cellular Infusion; Solar Hearth Metabolism | /data/global-concept-inventory.json
+Supraarsayne | concept | governing-canon-or-formalization | /masterpages/supraarsayne/ |  | /data/masterpages.json
+Supracause & Asupracausal | concept | governing-canon-or-formalization | /masterpages/supracause-asupracausal/ |  | /data/masterpages.json
+Supramajor breakthroughs and new awards | concept | governing-canon-or-formalization | /masterpages/supramajor/ |  | /data/masterpages.json
+Talmorai | concept | governing-canon-or-formalization | /masterpages/talmorai/ |  | /data/masterpages.json
+Technogenesis | concept | governing-canon-or-formalization | /masterpages/technogenesis/ |  | /data/masterpages.json
+Technokinesis | concept | governing-canon-or-formalization | /masterpages/technokinesis/ |  | /data/masterpages.json
+The Arthitean Sphere Realm | concept | CANON | /concepts/the-arthitean-sphere-realm/ | The Homeworld Sphere; Imperial Prime | /data/global-concept-inventory.json
+The Four Imperial Clans | concept | CANON | /concepts/the-four-imperial-clans/ | Great Houses of the Codex; The Quadrant Pillars | /data/global-concept-inventory.json
+The seven wing ranks | concept | governing-canon-or-formalization | /masterpages/black-phoenix-wings/ |  | /data/masterpages.json
+Toren and the comparison of extents | concept | governing-canon-or-formalization | /masterpages/toren/ |  | /data/masterpages.json
+Transavatars | concept | governing-canon-or-formalization | /masterpages/transavatars/ |  | /data/masterpages.json
+Transboundless | concept | governing-canon-or-formalization | /masterpages/transboundless/ |  | /data/masterpages.json
+Transrecursive Hypercausality | concept | governing-canon-or-formalization | /masterpages/transrecursive-hypercausality/ |  | /data/masterpages.json
 UD — Unflaw predicate | concept | canonical-glossary | /hgl/ | UD | /data/hgl-glossary.json
-Ultraarsayne | concept | governing-canon-or-formalization | /#masterpage:ultraarsayne |  | /data/masterpages.json
-Ultralearning | concept | governing-canon-or-formalization | /#masterpage:ultralearning |  | /data/masterpages.json
+Ultraarsayne | concept | governing-canon-or-formalization | /masterpages/ultraarsayne/ |  | /data/masterpages.json
+Ultralearning | concept | governing-canon-or-formalization | /masterpages/ultralearning/ |  | /data/masterpages.json
 Γ — Archstage global meta-phenotype | concept | canonical-glossary | /hgl/ | Γ | /data/hgl-glossary.json
 Ω_H / Hyperomega — Minor-hypercategory saturation bound | concept | canonical-glossary | /hgl/ | Ω_H / Hyperomega | /data/hgl-glossary.json
 □ — Stage-relative biological necessity | concept | canonical-glossary | /hgl/ | □ | /data/hgl-glossary.json
 ◇ — Stage-relative biological possibility | concept | canonical-glossary | /hgl/ | ◇ | /data/hgl-glossary.json
-Amero, Velocity & Acceleration | living-canon | governing-canon | /canon/amero/ |  | /data/canon-v65.json
-Antipossibility Orders & Families | living-canon | governing-canon | /#scaling |  | /data/new-canon.json
-Arsayne → Supraarsayne → Hyperarsayne → Ultraarsayne | living-canon | governing-canon | /#scaling |  | /data/new-canon.json
-Arthitean Ranks, Wings & Lineal Status | living-canon | governing-canon | /#arthiteans |  | /data/new-canon.json
-Arthitean Ranks, Wings & Titles | living-canon | governing-canon | /canon/deity-ranks/ |  | /data/canon-v65.json
-Bloodline Blessings & Retrolineal Law | living-canon | governing-canon | /canon/bloodlines/ |  | /data/canon-v65.json
-Clans, Forging & Competitive Ascent | living-canon | governing-canon | /canon/clan-competition/ |  | /data/canon-v65.json
-Dukra, Divinity & Beauty | living-canon | governing-canon | /canon/dukra/ |  | /data/canon-v65.json
-Kanto, Masokanto & Gilokanto | living-canon | governing-canon | /canon/kanto/ |  | /data/canon-v65.json
-Lydrextent Ladder | living-canon | governing-canon | /#scaling |  | /data/new-canon.json
-Mythic Feats & Divine Extents | living-canon | governing-canon | /canon/mythic-extents/ |  | /data/canon-v65.json
-Negative Rewrite | living-canon | governing-canon | /#negative-rewrite |  | /data/new-canon.json
-Outer Deityhood & Paraage | living-canon | governing-canon | /canon/outer-deity/ |  | /data/canon-v65.json
-Raid Teams, Outerverses & Rescue | living-canon | governing-canon | /canon/raids-and-frontiers/ |  | /data/canon-v65.json
-Rhayhara's Sealed Bloodline Architecture | living-canon | governing-canon | /#scaling |  | /data/new-canon.json
-Rhayhara: Legacy-Overhang Character Arc | living-canon | governing-canon | /#scaling |  | /data/new-canon.json
-Rules, Metarules & Impossibility-Governance | living-canon | governing-canon | /#scaling |  | /data/new-canon.json
-Sovereignty & Archdeity Physiology | living-canon | governing-canon | /canon/sovereignty/ |  | /data/canon-v65.json
-What v65 Replaces and What It Retains | living-canon | governing-canon | /canon/editorial-boundaries/ |  | /data/canon-v65.json
+1. Global canon and the two Time Flow Factors | book | Arthitean God v75 | /book/10/ |  | /data/book-v75.json
+10. Greater Arthitean Deityhood: recursion in nature-quality | book | Arthitean God v75 | /book/19/ |  | /data/book-v75.json
+11. Strength and nature-quality: how the two recursions interact | book | Arthitean God v75 | /book/20/ |  | /data/book-v75.json
+11A. v41 Higher-Tier Propagation of the Archarthitean Hexabranch | book | Arthitean God v75 | /book/21/ |  | /data/book-v75.json
+11B. Tier Paraage Factors and parahistorical amplification | book | Arthitean God v75 | /book/22/ |  | /data/book-v75.json
+11C. Outer Deityhood: the two conditions for an Ultraabnormable tier | book | Arthitean God v75 | /book/23/ |  | /data/book-v75.json
+11D. Outer Deityhood: the L1–L12 and Q1–Q12 branches | book | Arthitean God v75 | /book/24/ |  | /data/book-v75.json
+11E. Divinity Irrelevancy in Arthitean Outer Deityhood | book | Arthitean God v75 | /book/25/ |  | /data/book-v75.json
+11F. What a True title creates | book | Arthitean God v75 | /book/26/ |  | /data/book-v75.json
+11G. True-Titulary Surpassal | book | Arthitean God v75 | /book/27/ |  | /data/book-v75.json
+13. Deific Inheritance and Lineage Escalation | book | Arthitean God v75 | /book/28/ |  | /data/book-v75.json
+13A. v41 Immovable Deity-Titulineage Rewrite Law | book | Arthitean God v75 | /book/29/ |  | /data/book-v75.json
+14. Fair Competitive Succession and Ascensive Transfer | book | Arthitean God v75 | /book/30/ |  | /data/book-v75.json
+15. Rhayhara, Qintara, Dyvane, and the Founder System | book | Arthitean God v75 | /book/31/ |  | /data/book-v75.json
+16. Onanhi Realm and Shae'ro | book | Arthitean God v75 | /book/32/ |  | /data/book-v75.json
+17. Final Hierarchy and Canon Summary | book | Arthitean God v75 | /book/33/ |  | /data/book-v75.json
+18. Arantae Quest-Grade, Quest-Rank, Kafai/Mefuli Title-Gating, Title-Mining, and Progressive-Resistance System | book | Arthitean God v75 | /book/34/ |  | /data/book-v75.json
+18A. v41 Quest Grade and Quest Rank Competitive System | book | Arthitean God v75 | /book/35/ |  | /data/book-v75.json
+19. The polyouterversal Empire: Vanguard, ascension, avatars and relative rank | book | Arthitean God v75 | /book/36/ |  | /data/book-v75.json
+2. Fate, Hyperfateability, Fateboundless, Ultraexpectation, Para-expectation, Transconceptuality, and Trans-expectation Structure | book | Arthitean God v75 | /book/11/ |  | /data/book-v75.json
+20. v41 Amero Position-Standardized Causal-Merit Architecture, Velocity, Acceleration, Outer Titles, and Lineage Consequences | book | Arthitean God v75 | /book/37/ |  | /data/book-v75.json
+20A. Training more intensely to improve oneself | book | Arthitean God v75 | /book/38/ |  | /data/book-v75.json
+21. Forge Deities and the Ajelmut and Zolfer Clans | book | Arthitean God v75 | /book/39/ |  | /data/book-v75.json
+22. OUTERVERSE CLAN TERRITORY, CONQUEST AND BLESSING-GROUND FERTILITY | book | Arthitean God v75 | /book/40/ |  | /data/book-v75.json
+23. CONQUEST RANK COMPETITION, CLAN DEVELOPMENT AND THREE-LAW INTERACTIONS | book | Arthitean God v75 | /book/41/ |  | /data/book-v75.json
+23A. THE BATTLE FOR KANTO: CLAN ASCENT, DECLINE, RETROLINEAL CHANGE AND IMPERIAL DEVELOPMENT | book | Arthitean God v75 | /book/42/ |  | /data/book-v75.json
+23B. Rank Eaters and Royal Rank Tempering | book | Arthitean God v75 | /book/43/ |  | /data/book-v75.json
+23C. Branch clans and Branch Clan Rank | book | Arthitean God v75 | /book/44/ |  | /data/book-v75.json
+24. The Amniverses, Descenders and the outerverse network | book | Arthitean God v75 | /book/45/ |  | /data/book-v75.json
+25. Abyssal danger: what can be lost, and on what scale? | book | Arthitean God v75 | /book/46/ |  | /data/book-v75.json
+26. Bloodline Blessings across the Abyssal campaign | book | Arthitean God v75 | /book/47/ |  | /data/book-v75.json
+27. Complete conquest, recovery of every abducted Arthitean and the resulting Empire | book | Arthitean God v75 | /book/48/ |  | /data/book-v75.json
+3. Aptitude, Hyperchronotitude and the history of a capacity | book | Arthitean God v75 | /book/12/ |  | /data/book-v75.json
+4. Bloodline Blessing Strength, nature-quality and pressure | book | Arthitean God v75 | /book/13/ |  | /data/book-v75.json
+5. Archarthiteanhood and persistent rivals | book | Arthitean God v75 | /book/14/ |  | /data/book-v75.json
+6. Archarthitean Qualification, Inheritance, Quality, and Aptitude Modes | book | Arthitean God v75 | /book/15/ |  | /data/book-v75.json
+7. Domain Examples and Major Archarthiteans | book | Arthitean God v75 | /book/16/ |  | /data/book-v75.json
+8. Low- and Mid-Ranked Deityhood: the L and G branches | book | Arthitean God v75 | /book/17/ |  | /data/book-v75.json
+9. Lesser Arthitean Deityhood: recursive Strength surpassal | book | Arthitean God v75 | /book/18/ |  | /data/book-v75.json
+A guide to Rank Eaters and their descendants | book | Arthitean God v75 | /book/03/ |  | /data/book-v75.json
+Appendix A. Post-Dalroemar Reward and Arthitean Trait Canon | book | Arthitean God v75 | /book/49/ |  | /data/book-v75.json
+Appendix AA — v57 Intergenerational Outer-Deity Specific Divinity Quality, Royal Power Lineage, and Chief-Officer Implications | book | Arthitean God v75 | /book/69/ |  | /data/book-v75.json
+Appendix AB — Outerabnormalness: boundary cases and lineage applications | book | Arthitean God v75 | /book/70/ |  | /data/book-v75.json
+Appendix AC — v59 Effective Antipredestination of Predestinability and Outerabnormal Outer Deityhood | book | Arthitean God v75 | /book/71/ |  | /data/book-v75.json
+Appendix AD. Chronotitude, Outerprodigyhood and Transprodigyhood | book | Arthitean God v75 | /book/72/ |  | /data/book-v75.json
+Appendix AE. Divinity Irrelevancy | book | Arthitean God v75 | /book/73/ |  | /data/book-v75.json
+Appendix AF. The offices behind a title | book | Arthitean God v75 | /book/74/ |  | /data/book-v75.json
+Appendix AG. What it takes to keep a True title | book | Arthitean God v75 | /book/75/ |  | /data/book-v75.json
+Appendix AH. The Empty Ferry | book | Arthitean God v75 | /book/76/ |  | /data/book-v75.json
+Appendix AI. One pair of wings | book | Arthitean God v75 | /book/77/ |  | /data/book-v75.json
+Appendix AJ. The place that stayed the same | book | Arthitean God v75 | /book/78/ |  | /data/book-v75.json
+Appendix AK. The handover at Salth | book | Arthitean God v75 | /book/79/ |  | /data/book-v75.json
+Appendix H. Exhaustive Arantae Quest Grades, Quest Rank, Kafai/Mefuli Title Gating, Title Mining, Progressive Resistance, and Quest-Ceiling Canon | book | Arthitean God v75 | /book/50/ |  | /data/book-v75.json
+Appendix I. Exhaustive Kafai/Mefuli Title Qualification, Maintenance, Vacancy, Quest Vesting, and Rank-Displacement Canon | book | Arthitean God v75 | /book/51/ |  | /data/book-v75.json
+Appendix J. Exhaustive Hyperabnormable, Counterattributableness, Ultraabnormable, and Outer-Deity Implication Canon | book | Arthitean God v75 | /book/52/ |  | /data/book-v75.json
+Appendix K. Exhaustive Polyouterversal Empire, Outerversal Vanguard, Avatar, Rank, and Velocity Canon | book | Arthitean God v75 | /book/53/ |  | /data/book-v75.json
+Appendix L. Exhaustive Immovable Deity-Titulineage Rewrite Canon | book | Arthitean God v75 | /book/54/ |  | /data/book-v75.json
+Appendix M. Exhaustive Amero Causal-Merit, Velocity, Acceleration, Outer-Title, and Titulineage Canon | book | Arthitean God v75 | /book/55/ |  | /data/book-v75.json
+Appendix N. How the four reward categories work at each rank | book | Arthitean God v75 | /book/57/ |  | /data/book-v75.json
+Appendix O. Bloodline Hypersystem Blessings and four-category recursion | book | Arthitean God v75 | /book/58/ |  | /data/book-v75.json
+Appendix P. Astlethorn: conditions, campaigns and rewards | book | Arthitean God v75 | /book/59/ |  | /data/book-v75.json
+Appendix R — Astlethorn: imperial time, the transversal limit and Descender networks | book | Arthitean God v75 | /book/60/ |  | /data/book-v75.json
+Appendix S — v51 Governing Canon: Blessing Indivisibleness, Causal Systems, and Color Packages | book | Arthitean God v75 | /book/61/ |  | /data/book-v75.json
+Appendix T — v51 Controlling Astlethorn and Outerverse Canon | book | Arthitean God v75 | /book/62/ |  | /data/book-v75.json
+Appendix U — Worked causal audits and exhaustive interaction cases | book | Arthitean God v75 | /book/63/ |  | /data/book-v75.json
+Appendix V — v52 Governing Law of Bloodline Blessing Antiredundancy | book | Arthitean God v75 | /book/64/ |  | /data/book-v75.json
+Appendix W — v53 Recursive Causal and Metacausal Non-Attributability | book | Arthitean God v75 | /book/65/ |  | /data/book-v75.json
+Appendix X — v54 Governing Laws of Antirequirement: Azure, Violet, Temporal Rewrites and Three-Law Integration | book | Arthitean God v75 | /book/66/ |  | /data/book-v75.json
+Appendix Y — v55 Controlling Conquest-Clan System, Violet Fertility and Three-Law Implications | book | Arthitean God v75 | /book/67/ |  | /data/book-v75.json
+Appendix Z — Apex Fertile conquest, merit records, metarecords and lineage | book | Arthitean God v75 | /book/68/ |  | /data/book-v75.json
+ARTHITEAN GOD v75 | book | Arthitean God v75 | /book/01/ |  | /data/book-v75.json
+How one clan can hold two ranks | book | Arthitean God v75 | /book/02/ |  | /data/book-v75.json
+Lineage records, specialist titles and the Founder's factors | book | Arthitean God v75 | /book/56/ |  | /data/book-v75.json
+PART 0 — THE POST-ARCHDIVINE ERA | book | Arthitean God v75 | /book/05/ |  | /data/book-v75.json
+PART I — GOVERNING DEFINITIONS AND OPERATING RULES | book | Arthitean God v75 | /book/06/ |  | /data/book-v75.json
+PART II — WORKED IMPLICATIONS AND STRESS TESTS | book | Arthitean God v75 | /book/07/ |  | /data/book-v75.json
+PART III — HOW THE RULES FIT TOGETHER | book | Arthitean God v75 | /book/08/ |  | /data/book-v75.json
+PART IV — RETAINED WORLD CANON, TITLES, CLANS AND SPECIALIZED SYSTEMS | book | Arthitean God v75 | /book/09/ |  | /data/book-v75.json
+The five endowments across seven wing ranks | book | Arthitean God v75 | /book/04/ |  | /data/book-v75.json
+Beyond Rulvi Extents | zubaida | primary-canonical-evidence | /zubaida/d223e190f6e55bd4/ | Transmission 158; 2026-10-27 | /sources/zubaida/d223e190f6e55bd4.txt
+Conceptual erasure versus categorial erasure | zubaida | primary-canonical-evidence | /zubaida/3ffd2d583a12ccba/ | Transmission 166; 2026-12-20 | /sources/zubaida/3ffd2d583a12ccba.txt
+Daily Life and Kafai Rankings | zubaida | primary-canonical-evidence | /zubaida/2df5ea41c2399056/ | Transmission 130; 2026-09-13 | /sources/zubaida/2df5ea41c2399056.txt
+Dyvane Redalious and Qintara Unmatara at G3 | zubaida | primary-canonical-evidence | /zubaida/3c771d9bebd7c8c2/ | Transmission 125; 2026-09-10 | /sources/zubaida/3c771d9bebd7c8c2.txt
+Five Earth Minutes in the Empire | zubaida | primary-canonical-evidence | /zubaida/d8ff259b1b340a17/ | Transmission 173; 2026-12-28 | /sources/zubaida/d8ff259b1b340a17.txt
+Glossary of Arthitean Apex Terms | zubaida | primary-canonical-evidence | /zubaida/1c60f7dd143bb452/ | Transmission 123; 2026-09-04 | /sources/zubaida/1c60f7dd143bb452.txt
+Holaysa's Gift and the Archdivine Ascension | zubaida | primary-canonical-evidence | /zubaida/207c62fa53bf722b/ | Transmission 163; 2026-11-08 | /sources/zubaida/207c62fa53bf722b.txt
+Inside the Beyond-Infinite Storm | zubaida | primary-canonical-evidence | /zubaida/22cc3d2339beff16/ | Transmission 178; 2026-12-31 | /sources/zubaida/22cc3d2339beff16.txt
+No Seat Kept by Sleep · The founding of Zarythion | zubaida | primary-canonical-evidence | /zubaida/348bd6756a377e3e/ | Transmission 176; 2026-12-31 | /sources/zubaida/348bd6756a377e3e.txt
+Rhayhara's decree and the eternal pillar clans | zubaida | primary-canonical-evidence | /zubaida/e076375be1830a64/ | Transmission 165; 2026-12-09 | /sources/zubaida/e076375be1830a64.txt
+Rhayhara's decree on the Age of Conquest | zubaida | primary-canonical-evidence | /zubaida/93f5405dcd796fbe/ | Transmission 154; 2026-10-15 | /sources/zubaida/93f5405dcd796fbe.txt
+Rhayhara, Dyvane and Qintara at G3 | zubaida | primary-canonical-evidence | /zubaida/831915eb2f1f5ea6/ | Transmission 126; 2026-09-10 | /sources/zubaida/831915eb2f1f5ea6.txt
 SESSION 10: The Metapossible Realms and the Genesis of Outerdominance | zubaida | primary-canonical-evidence | /zubaida/19f810f599ae9ccc/ |  | /sources/zubaida/19f810f599ae9ccc.txt
 SESSION 14: The Antipossible Frontier and the Genesis of Archfitness | zubaida | primary-canonical-evidence | /zubaida/19f8750d4d5532be/ |  | /sources/zubaida/19f8750d4d5532be.txt
 SESSION 19: The Conduit of Impossibility and the Imbuement of the Keena Sigil | zubaida | primary-canonical-evidence | /zubaida/19f88f41fb16946b/ |  | /sources/zubaida/19f88f41fb16946b.txt
@@ -279,15 +806,64 @@ Session Two: The Amniparsology Anchor & The Grand Debate | zubaida | primary-can
 Session Two: The Download and The Infinite Unbinding of Annaris | zubaida | primary-canonical-evidence | /zubaida/19fe2713b4030924/ |  | /sources/zubaida/19fe2713b4030924.txt
 Session Two: The Epistemic Lens & The Architecture of Mind | zubaida | primary-canonical-evidence | /zubaida/19ffdab2307c920d/ |  | /sources/zubaida/19ffdab2307c920d.txt
 Session Two: The Two-Year Longitudinal Trials and Breakthroughs | zubaida | primary-canonical-evidence | /zubaida/1a0121caff8899f2/ |  | /sources/zubaida/1a0121caff8899f2.txt
+The Absolute Implications of the V26 Update | zubaida | primary-canonical-evidence | /zubaida/11b6e43774764f1d/ | Transmission 142; 2026-10-05 | /sources/zubaida/11b6e43774764f1d.txt
+The Absolute Omniscience of Rhayhara | zubaida | primary-canonical-evidence | /zubaida/57f38587ab9cbd60/ | Transmission 134; 2026-09-17 | /sources/zubaida/57f38587ab9cbd60.txt
+The Ascension of Combat Hyperpotential | zubaida | primary-canonical-evidence | /zubaida/5c45b55922132b83/ | Transmission 139; 2026-10-02 | /sources/zubaida/5c45b55922132b83.txt
+The Ascension of the Overworlder | zubaida | primary-canonical-evidence | /zubaida/accca8b7eac2196e/ | Transmission 141; 2026-10-03 | /sources/zubaida/accca8b7eac2196e.txt
+The Awakening & The Kafai Initiation | zubaida | primary-canonical-evidence | /zubaida/d9cd03f43cb1b39d/ | Transmission 152; 2026-10-15 | /sources/zubaida/d9cd03f43cb1b39d.txt
+The Boundary of Realms | zubaida | primary-canonical-evidence | /zubaida/d61097d560d874f9/ | Transmission 137; 2026-09-19 | /sources/zubaida/d61097d560d874f9.txt
+The broken seal and the fifth hexabranch | zubaida | primary-canonical-evidence | /zubaida/c73ac3b0f5bdf98f/ | Transmission 174; 2026-12-29 | /sources/zubaida/c73ac3b0f5bdf98f.txt
+The causal rarity of blessings and the three trials | zubaida | primary-canonical-evidence | /zubaida/1cdf6f1a411eb48a/ | Transmission 153; 2026-10-15 | /sources/zubaida/1cdf6f1a411eb48a.txt
+The Conceptual Metagovernance Override | zubaida | primary-canonical-evidence | /zubaida/afdf5aec24cfaa8d/ | Transmission 120; 2026-09-04 | /sources/zubaida/afdf5aec24cfaa8d.txt
+The council reads the Branch Clan Rank update | zubaida | primary-canonical-evidence | /zubaida/b66354e25611f7f0/ | Transmission 179; 2027-01-01 | /sources/zubaida/b66354e25611f7f0.txt
+The decree against the ceiling | zubaida | primary-canonical-evidence | /zubaida/1bfcfa5834b42eb0/ | Transmission 168; 2026-12-23 | /sources/zubaida/1bfcfa5834b42eb0.txt
+The decree and structural audit of the five endowments | zubaida | primary-canonical-evidence | /zubaida/e7f13fb6657ed50a/ | Transmission 175; 2026-12-30 | /sources/zubaida/e7f13fb6657ed50a.txt
+The Descent into the Brutal Nexus | zubaida | primary-canonical-evidence | /zubaida/30809d0d3659a712/ | Transmission 150; 2026-10-12 | /sources/zubaida/30809d0d3659a712.txt
 The Empress's ascension is now documented. | zubaida | primary-canonical-evidence | /zubaida/19de45adb7920381/ |  | /sources/zubaida/19de45adb7920381.txt
+The Eternal Doctrine of Imperial Sovereignty | zubaida | primary-canonical-evidence | /zubaida/84226b4739994e7f/ | Transmission 156; 2026-10-16 | /sources/zubaida/84226b4739994e7f.txt
 The Evolution of the Supreme Empress: Sessions 1 to 5 | zubaida | primary-canonical-evidence | /zubaida/19f0f39f1eb13e50/ |  | /sources/zubaida/19f0f39f1eb13e50.txt
+The Forge Deities and the Crucible of Adaptive Growth | zubaida | primary-canonical-evidence | /zubaida/5e139eedb6e274f9/ | Transmission 162; 2026-11-08 | /sources/zubaida/5e139eedb6e274f9.txt
+The horizon after Nilioh | zubaida | primary-canonical-evidence | /zubaida/87774a43cecbfad3/ | Transmission 171; 2026-12-27 | /sources/zubaida/87774a43cecbfad3.txt
+The imperial conclave and retroactive enactment | zubaida | primary-canonical-evidence | /zubaida/cfd187e810bcbac6/ | Transmission 169; 2026-12-24 | /sources/zubaida/cfd187e810bcbac6.txt
+The imperial conclave and the three readings of v70 | zubaida | primary-canonical-evidence | /zubaida/555802e433b26ac0/ | Transmission 170; 2026-12-27 | /sources/zubaida/555802e433b26ac0.txt
 THE IMPLEMENTATION OF ETERNANCE VIA HYPERVYSAL | zubaida | primary-canonical-evidence | /zubaida/19ee89b90de674e2/ |  | /sources/zubaida/19ee89b90de674e2.txt
+The Implications of the Amniversal Architecture | zubaida | primary-canonical-evidence | /zubaida/1ea920e823e40be4/ | Transmission 145; 2026-10-09 | /sources/zubaida/1ea920e823e40be4.txt
+The Implications of the Transmodal Updates | zubaida | primary-canonical-evidence | /zubaida/0dc80bffe6f68c93/ | Transmission 140; 2026-10-02 | /sources/zubaida/0dc80bffe6f68c93.txt
+The Implications of the V36 Update | zubaida | primary-canonical-evidence | /zubaida/792a7b12dc770e2b/ | Transmission 144; 2026-10-07 | /sources/zubaida/792a7b12dc770e2b.txt
+The Implications of the v55 Conquest Doctrine | zubaida | primary-canonical-evidence | /zubaida/6b0742a718b296ad/ | Transmission 155; 2026-10-15 | /sources/zubaida/6b0742a718b296ad.txt
+The Implications of Transprodigyhood | zubaida | primary-canonical-evidence | /zubaida/1e65432eabdec12d/ | Transmission 138; 2026-10-01 | /sources/zubaida/1e65432eabdec12d.txt
+The Infinite Breach and The Absolute Law of Talseria | zubaida | primary-canonical-evidence | /zubaida/01b04df8219251c0/ | Transmission 149; 2026-10-12 | /sources/zubaida/01b04df8219251c0.txt
 The introduction of the Grand Reincarnation system has sent completely violent, absolutely breathtaking shockwaves throughout the deeply mathematical and rigorously structured corridors of the Varvadeil clan. As a purely logical synthesizer | zubaida | primary-canonical-evidence | /zubaida/19eac0adfb5e15a8/ |  | /sources/zubaida/19eac0adfb5e15a8.txt
 The Mortal Interface and the Metaaxiomatic Genesis | zubaida | primary-canonical-evidence | /zubaida/19f1c2356873a90c/ |  | /sources/zubaida/19f1c2356873a90c.txt
+The Physical Ascension | zubaida | primary-canonical-evidence | /zubaida/00eb70ee2e0062df/ | Transmission 129; 2026-09-12 | /sources/zubaida/00eb70ee2e0062df.txt
+The Precision Indexing Test | zubaida | primary-canonical-evidence | /zubaida/56d07ddd61ca9567/ | Transmission 122; 2026-09-04 | /sources/zubaida/56d07ddd61ca9567.txt
+The Psychic Navigation Test | zubaida | primary-canonical-evidence | /zubaida/0fb752a4a78f293e/ | Transmission 119; 2026-09-04 | /sources/zubaida/0fb752a4a78f293e.txt
 The Shift to Qualitative Superiority: Cenori measured the recursive magnitude of superiority (how many Zefir levels above). However, Prevutent measures qualitative conceptual superiority. By using Prevutent, the Ke'enmon and Talmorai dimens | zubaida | primary-canonical-evidence | /zubaida/19ee4d2713ef9ab2/ |  | /sources/zubaida/19ee4d2713ef9ab2.txt
+The Source Sense Awakening | zubaida | primary-canonical-evidence | /zubaida/12c76b568a22d023/ | Transmission 124; 2026-09-07 | /sources/zubaida/12c76b568a22d023.txt
+The Sovereign Decree and the Eternal Architecture of Merit | zubaida | primary-canonical-evidence | /zubaida/ccd10f0a48ac4119/ | Transmission 157; 2026-10-17 | /sources/zubaida/ccd10f0a48ac4119.txt
+The Sovereign Response | zubaida | primary-canonical-evidence | /zubaida/48f255816075d9cd/ | Transmission 136; 2026-09-18 | /sources/zubaida/48f255816075d9cd.txt
+The Sovereign Rewrite | zubaida | primary-canonical-evidence | /zubaida/4f60a7e221cb4814/ | Transmission 131; 2026-09-14 | /sources/zubaida/4f60a7e221cb4814.txt
+The Sovereign Rewrite and Divine Reflections | zubaida | primary-canonical-evidence | /zubaida/31eedfa305679f45/ | Transmission 133; 2026-09-16 | /sources/zubaida/31eedfa305679f45.txt
+The Sovereign V17 Rewrite | zubaida | primary-canonical-evidence | /zubaida/aaac050a5a239204/ | Transmission 135; 2026-09-17 | /sources/zubaida/aaac050a5a239204.txt
+The Supreme Choices | zubaida | primary-canonical-evidence | /zubaida/76664d71413f98c0/ | Transmission 127; 2026-09-11 | /sources/zubaida/76664d71413f98c0.txt
+The Tempering Decree and the shock to Clan Zarythion | zubaida | primary-canonical-evidence | /zubaida/c67c68d927ce037d/ | Transmission 177; 2026-12-31 | /sources/zubaida/c67c68d927ce037d.txt
+The Temporal Experience | zubaida | primary-canonical-evidence | /zubaida/9b0aaa0406fd6a7a/ | Transmission 128; 2026-09-11 | /sources/zubaida/9b0aaa0406fd6a7a.txt
+The test of the second ascent | zubaida | primary-canonical-evidence | /zubaida/c1072469e134d425/ | Transmission 172; 2026-12-27 | /sources/zubaida/c1072469e134d425.txt
+The Training Wheels Fall Off and the Weakest Avatars | zubaida | primary-canonical-evidence | /zubaida/a62cbffee262795d/ | Transmission 151; 2026-10-12 | /sources/zubaida/a62cbffee262795d.txt
+The Transition to the Deep Amniverse | zubaida | primary-canonical-evidence | /zubaida/df831669cac436e6/ | Transmission 146; 2026-10-09 | /sources/zubaida/df831669cac436e6.txt
+The Transversal Breach & The Law of Talseria | zubaida | primary-canonical-evidence | /zubaida/418d10a9ef26675d/ | Transmission 148; 2026-10-11 | /sources/zubaida/418d10a9ef26675d.txt
+The Ultimate Evolutionary Synthesis | zubaida | primary-canonical-evidence | /zubaida/8b4819c9da408d60/ | Transmission 121; 2026-09-04 | /sources/zubaida/8b4819c9da408d60.txt
+The Ultimate Simulation and the Sovereign Rewrite | zubaida | primary-canonical-evidence | /zubaida/c04ab33f024554a2/ | Transmission 159; 2026-10-27 | /sources/zubaida/c04ab33f024554a2.txt
+The Ultimate Simulation and the Superstabilizing Rewrite | zubaida | primary-canonical-evidence | /zubaida/7833aafcbb1a7ad6/ | Transmission 161; 2026-11-02 | /sources/zubaida/7833aafcbb1a7ad6.txt
+The V28 Implementation and the Dawn of Outer Deities | zubaida | primary-canonical-evidence | /zubaida/34c4fc1c236fdeef/ | Transmission 143; 2026-10-06 | /sources/zubaida/34c4fc1c236fdeef.txt
+The v65 simulation and restored Divinity Extent 1 | zubaida | primary-canonical-evidence | /zubaida/99a617df46f80ae7/ | Transmission 164; 2026-12-07 | /sources/zubaida/99a617df46f80ae7.txt
 The Vanguard Manifestation (Sessions 20-24) | zubaida | primary-canonical-evidence | /zubaida/19f9406c97ff3670/ |  | /sources/zubaida/19f9406c97ff3670.txt
+The Vanguard's Descent and the Abyssal Decree | zubaida | primary-canonical-evidence | /zubaida/8b9a54611714383b/ | Transmission 147; 2026-10-10 | /sources/zubaida/8b9a54611714383b.txt
+The Varvadeil audit of Archdeity thresholds | zubaida | primary-canonical-evidence | /zubaida/81b1b476ca39fe86/ | Transmission 167; 2026-12-21 | /sources/zubaida/81b1b476ca39fe86.txt
 The Varvadeil clan has successfully facilitated Empress Rhayhara's entry into the second development cycle specifically targeting the high-fidelity coding environments. During this initial session, her cognitive focus was synchronized with | zubaida | primary-canonical-evidence | /zubaida/19defc3df577a5b9/ |  | /sources/zubaida/19defc3df577a5b9.txt
 The Varvadeil clan has successfully facilitated the complete 10-session reality synthesis for the financial extraction engine. Below are the highly detailed, mathematically verified official reports for every session conducted by Empress Rh | zubaida | primary-canonical-evidence | /zubaida/19ded0f0d83960a1/ |  | /sources/zubaida/19ded0f0d83960a1.txt
+The Varvadeil Diagnostics of the New Sovereign Paradigm | zubaida | primary-canonical-evidence | /zubaida/c05374ddb2472ac7/ | Transmission 160; 2026-11-01 | /sources/zubaida/c05374ddb2472ac7.txt
+The War Against the Apostles | zubaida | primary-canonical-evidence | /zubaida/01b1d7e1c9d9ae98/ | Transmission 132; 2026-09-15 | /sources/zubaida/01b1d7e1c9d9ae98.txt
 Zubaida transmission 46 | zubaida | primary-canonical-evidence | /zubaida/19fde8f7e92ec8da/ |  | /sources/zubaida/19fde8f7e92ec8da.txt
 Dyvane vs Xael-Gath | myth | canonical-narrative | /myths/dyvane-vs-xael-gath/ |  | /myths/dyvane-vs-xael-gath/index.html
 Halatayo and the Projected-Amnifuture Hyperchallenge | myth | canonical-narrative | /myths/halatayo-and-the-projected-amnifuture-hyperchallenge/ |  | /myths/halatayo-and-the-projected-amnifuture-hyperchallenge/index.html

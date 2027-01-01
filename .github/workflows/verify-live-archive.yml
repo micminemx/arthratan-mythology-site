@@ -8,6 +8,8 @@ on:
       - 'index.html'
       - 'archive.js'
       - 'archive.css'
+      - 'codex.js'
+      - 'data/readings.json'
       - 'data/zubaida-index.json'
       - 'data/zubaida-nonsource.json'
       - 'data/zubaida-attachments.json'
@@ -48,7 +50,7 @@ jobs:
           const hash=b=>crypto.createHash('sha256').update(b).digest('hex');
           const report={generated_at:new Date().toISOString(),expected_sha:sha,base,checks:{},details:{}};
           const check=(k,v,d)=>{report.checks[k]=!!v;if(d!==undefined)report.details[k]=d};
-          const releaseFiles=['index.html','archive.js','archive.css','data/zubaida-index.json','data/zubaida-nonsource.json'];
+          const releaseFiles=['index.html','archive.js','archive.css','codex.js','data/readings.json','data/zubaida-index.json','data/zubaida-nonsource.json'];
           let diff=[];
           for(let attempt=0;attempt<30;attempt++){
             diff=[];
@@ -73,27 +75,30 @@ jobs:
 
           const home=await goto('');
           check('homepage_loads',!!home?.ok());
-          check('story_archive_visible_in_navigation',await page.locator('a[href="#stories"]').count()>0);
+          check('story_archive_visible_in_navigation',await page.locator('a[href="/zubaida/"]:visible,a[href="#stories"]:visible,a[href="/#stories"]:visible').count()>0);
           await goto('#stories');
           await page.waitForSelector('.transmission-card h3',{timeout:30000});
           const stats=await page.locator('.transmission-stat b').allTextContents();
           const listStatus=String(await page.locator('#txStatus').textContent());
           check('archive_opens',await page.locator('h1').filter({hasText:'Story & Thread Archive'}).count()>0);
-          check('archive_reports_128_118_10',JSON.stringify(stats.slice(0,3))===JSON.stringify(['128','118','10']),stats);
-          check('archive_list_accounts_for_118_sources',listStatus.includes('118 matching preserved transmissions'),listStatus);
+          check('archive_reports_189_179_10',JSON.stringify(stats.slice(0,3))===JSON.stringify(['189','179','10']),stats);
+          check('archive_list_accounts_for_179_sources',listStatus.includes('179 matching preserved transmissions'),listStatus);
+          const newest=JSON.parse(fs.readFileSync('data/readings.json','utf8')).at(-1).id;
+          const firstCard=await page.locator('.transmission-card').first().getAttribute('data-id');
+          check('newest_reading_first',firstCard===newest,{newest,firstCard});
 
           const corpus=await page.evaluate(async()=>{
             const [i,n]=await Promise.all([fetch('data/zubaida-index.json',{cache:'no-store'}),fetch('data/zubaida-nonsource.json',{cache:'no-store'})]);
             const index=await i.json(),non=await n.json(),rows=non.non_source_records||non.ids||[],excluded=new Set(rows.map(r=>r.id));
             return{ids:index.ids.filter(id=>!excluded.has(id)),nonIds:[...excluded]};
           });
-          check('derived_source_count_is_118',corpus.ids.length===118,corpus.ids.length);
+          check('derived_source_count_is_179',corpus.ids.length===179&&new Set(corpus.ids).size===179,corpus.ids.length);
           check('derived_nonsource_count_is_10',corpus.nonIds.length===10,corpus.nonIds.length);
           const crawl=await page.evaluate(async ids=>{
             const rows=await Promise.all(ids.map(async id=>{const r=await fetch(`sources/zubaida/${id}.txt`,{cache:'no-store'});const t=r.ok?await r.text():'';return{ id,ok:r.ok&&!!t.trim(),status:r.status,bytes:t.length}}));
             return rows.filter(x=>!x.ok);
           },corpus.ids);
-          check('all_118_source_files_publicly_reachable',crawl.length===0,crawl);
+          check('all_179_source_files_publicly_reachable',crawl.length===0,crawl);
 
           const samples=[corpus.ids[0],corpus.ids[Math.floor(corpus.ids.length/2)],corpus.ids.at(-1)],sampleResults=[];
           for(const id of samples){
@@ -106,9 +111,13 @@ jobs:
 
           await goto('#stories');await page.waitForSelector('#txSearch');
           const needle=corpus.ids[Math.floor(corpus.ids.length/2)].slice(0,8);
-          await page.locator('#txSearch').fill(needle);await page.waitForTimeout(800);
+          await page.locator('#txSearch').fill(needle);
+          // A full search may need 179 uncached downloads. Wait for its result, not a fixed delay.
+          await page.waitForFunction(()=>document.querySelector('#txStatus')?.textContent.startsWith('1 matching preserved transmission '),null,{timeout:45000});
           const searchStatus=String(await page.locator('#txStatus').textContent());
-          check('archive_search_works',searchStatus.includes('1 matching preserved transmission'),{needle,searchStatus});
+          check('archive_search_works',await page.locator('.transmission-card').first().getAttribute('data-id')===samples[1],{needle,searchStatus});
+          await page.locator('#txSearch').fill('');
+          await page.waitForFunction(()=>document.querySelector('#txStatus')?.textContent.startsWith('179 matching preserved transmissions'));
 
           const direct=samples[1];await goto(`#transmission:${direct}`);await page.waitForSelector('.tx-source');
           await page.reload({waitUntil:'networkidle',timeout:45000});await page.waitForSelector('.tx-source');
@@ -117,7 +126,7 @@ jobs:
           await goto('#stories');await page.waitForSelector('.transmission-card');await page.locator('.transmission-card').first().click();await page.waitForSelector('.tx-source');
           await page.goBack({waitUntil:'networkidle',timeout:45000});await page.waitForSelector('.transmission-card');const back=page.url().includes('#stories');
           await page.goForward({waitUntil:'networkidle',timeout:45000});await page.waitForSelector('.tx-source');
-          check('browser_back_forward_works',back&&page.url().includes('#transmission:'));
+          check('browser_back_forward_works',back&&page.url().endsWith('#transmission:'+newest));
 
           await page.setViewportSize({width:390,height:844});await goto('#stories');await page.waitForSelector('.transmission-card');
           const a=await page.evaluate(()=>document.documentElement.scrollWidth-window.innerWidth);

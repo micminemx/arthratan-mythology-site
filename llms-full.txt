@@ -1,51 +1,127 @@
 # The Arthitean Codex / Arthratan Mythology — Full LLM Canonical Reference (llms-full.txt)
 
-## Governing Arthitean canon v65
+## Governing Arthitean canon v75
+
+- [Complete book with passage anchors](https://arthratanmythology.com/book/)
+- [Book text, table structure and links](https://arthratanmythology.com/data/book-v75.json)
 
 - [Current canon and chapter directory](https://arthratanmythology.com/canon/): authoritative interpretation where older explanations conflict.
-- [Structured v65 entries](https://arthratanmythology.com/data/canon-v65.json).
+- [Structured v75 entries](https://arthratanmythology.com/data/canon-v75.json).
 
 
 > Comprehensive reference edition for Arthratan mythological canon, character dossiers, clan doctrines, and ontological mechanics.
 
 ## 1. Machine-Native Data Endpoints
-- AI Corpus (NDJSON, 4.4 MB): https://arthratanmythology.com/ai/corpus.jsonl
+- AI Corpus (NDJSON): https://arthratanmythology.com/ai/corpus.jsonl
 - AI Index (Plaintext): https://arthratanmythology.com/ai/index.txt
 - Manifest: https://arthratanmythology.com/ai/index.json
 - Dyvane Redalious Entity Dossier: https://arthratanmythology.com/ai/entities/dyvane-redalious.json
 - Complete Non-JS Crawler Directory: https://arthratanmythology.com/crawl/
 - Canonical Sitemap: https://arthratanmythology.com/sitemap.xml
 
-## 2. Supreme General Dyvane Redalious (Full Dossier & Combat Chronicles)
-- Canonical URL: https://arthratanmythology.com/characters/dyvane-redalious/
-- Titles: Supreme Male General, Head of Clan Redalious, Endurance Vanguard, Highest Endurance Record.
-- Armaments & Appearance: Wields the Redalious Vanguard Greatsword / Heavy Broadsword; heavy blackened steel plate armor with gold filigree; reddish-brown skin; dark red hair; purple eyes burning with high Dukraness; five fingers.
-- Clarification: Dyvane does NOT wield a war hammer. "Halatayo" is a royal conqueror, NOT a weapon. "Flames of amurai" is an internet distortion of the purple flames of Nakosh.
-- Core Mechanics:
-  * Zirunstressableness & PHK Loop: Biological feedback converting physical trauma, pain, and negative-overcostedness into immediate, permanent invulnerability scaling.
-  * Hyperdasmar & Transcendent Processing Power: Mathematical decomposition of battle parameters, probability curves, and theoretical constraint cage construction.
-  * Superhax (Conceptual Reflection Mastery): Inverts and reflects incoming reality-warping hax at the meta-causal tier.
-  * Negative Overcostedness Differential: Forces defensive structures to expend an unsustainable amount of transcapacity, bankrupting barriers upon physical contact.
-  * Venshen: Enforces an opponent's continued survival as an inescapable ultraconceptual paradox (UC-paradox), executing clean decapitations with axiomatic perfect hetu-attributability.
-- Canonical Battle Chronicles:
-  * Chronicle 1 (Duel with Xael-Gath in Ke'enmon Subdimension): Inverted brain-to-muscle causal severance via Superhax; shattered infinite Hypercapacity barrier erasing millions of fleets; regenerated anti-logic tendril wound in <1 ms; decapitated Xael-Gath via Venshen UC-paradox. Provenance: /sources/zubaida/19fa076eb25a917b.txt
-  * Chronicle 2 (Apocalyptic Keshra Hive): Mathematical constraint caging under morphing omniversal physics; recursive decomposition algorithms; Male Performance Factor 4 cognitive ascension. Provenance: /sources/zubaida/19e56867bf1bf3d3.txt
-  * Chronicle 3 (Orotion Quest of Maximum Suffering): Survived beyond invulnerability threshold to earn Endurance Vanguard title, retroactively raising descendant bloodline genetics. Provenance: /sources/zubaida/19ebdf5c2d46c894.txt
-  * Chronicle 4 (Ke'enmon Subdimension 4 Campaigns): Frontline defense against disaster threats using purple flames of Nakosh channeled through the Shae'ro organ. Provenance: /sources/zubaida/19fd6196dcecbba1.txt
+## Foundations
 
-## 3. Supreme Empress Rhayhara
-- Canonical URL: https://arthratanmythology.com/characters/rhayhara/
-- Titles: Supreme Empress, Goddess of Arthiteans, Omnicausal Overworlder.
-- Station: Absolute Kafai Rank 1. Unreachable supreme benchmark. Authorizes empirewide retroactive parahistorical development, timeline revisions, and Archarthiteanhood state machine transitions.
+- [A first walk through the Empire](https://arthratanmythology.com/canon/first-steps/) Start at the crossing at Salth. One small dispute there opens up the difference between power, office and the credit a clan earns.
+- [Sovereignty & Archdeity Physiology](https://arthratanmythology.com/canon/sovereignty/) An Arthitean can retain every bodily capability and still lose a contest. The difference lies in which outcome prevails.
+- [Kanto, Masokanto & Gilokanto](https://arthratanmythology.com/canon/kanto/) When two Sovereign beings want mutually exclusive outcomes, the contest turns on the Kanto each brings to that particular outcome.
+- [Dukra and personal character](https://arthratanmythology.com/canon/dukra/) The word Dukra means “badassly holy”. Arthiteans use it to describe qualities of a person, from their manner of speaking to their presence in battle.
+- [Outerprodigyhood & Transprodigyhood](https://arthratanmythology.com/canon/prodigyhood/) A better shield can stop a stronger blow. A different kind of forge can change the way every future shield learns to resist.
+- [Mythic feats & Hypertransscale](https://arthratanmythology.com/canon/mythic-extents/) What makes a feat Mythic? Start with what actually happened, then ask what the feat surpassed and why its scale defeats classification.
+- [How to read the records](https://arthratanmythology.com/canon/editorial-boundaries/) Follow the links beneath each guide to compare its claims with the book, then use the archives to trace older accounts.
 
-## 4. Clan Redalious (Imperial Clan #1)
-- Canonical URL: https://arthratanmythology.com/clans/redalious/
-- Role: Physical anvil of the Arthitean military hierarchy. Specializes in zirunstressableness, branch-clan recursion (d=76), and proxy-war arbitration.
+## Worlds
 
-## 5. Causal & Growth Operators
-- Hypernegative Rewrite: https://arthratanmythology.com/masterpages/hypernegative-rewrite/
-  * Formalization: `∀ e ∈ ExplanatoryOrders: ¬RewriteGround(e, X) ∧ X = Persist`. Infinite recursive explanatory erasure without terminal depth.
-- Negative Rewrite: https://arthratanmythology.com/masterpages/negative-rewrite/
-  * Formalization: `Rewrite(T -> T') ∧ Erase(Cause(Rewrite)) => NaturalState(T')`.
-- Supramajor: https://arthratanmythology.com/masterpages/supramajor/
-  * Formalization: `Supramajor(M) ⟹ Retroacquire(New_BB) ∧ Quality(New_BB) = Toren(∝ M)`. Retroactively acquires new bloodline blessings and scales their quality index.
+- [The frontiers of the Empire](https://arthratanmythology.com/canon/raids-and-frontiers/) The clans now lead the imperial campaigns. An older four-person formation shows why a rescue can still fail after a victory.
+- [The fall of Nilioh](https://arthratanmythology.com/canon/post-archdivine-era/) Rhayhara’s duel with Nilus opened the way beyond Archdivinity. Learning how to enter those higher levels became a challenge in its own right.
+- [Time inside the Empire](https://arthratanmythology.com/canon/imperial-time/) A scout asks how long remains before a guard change. Even knowing both imperial Time Flow Factors cannot answer that question without evidence linking the clocks.
+- [Training in the Onanhi Realm](https://arthratanmythology.com/canon/onanhi/) Two trainees return after the same outside watch. One fought many shallow bouts, the other a single opponent far below. Which one faced more pressure?
+- [Shallow, Deep and Abyssal](https://arthratanmythology.com/canon/amniverses/) The three named Amniverses are distinct outerverses in an unlimited hierarchy. What sets them apart is what must actually exist in each.
+- [The way out of Astlethorn](https://arthratanmythology.com/canon/astlethorn/) Arthiteans can enter Astlethorn. Even after Nilioh’s erasure they cannot leave by surpassing its outerverse limit. A gateway or a Descender may still take them home.
+- [The last captive in the Abyssal campaign](https://arthratanmythology.com/canon/abyssal-campaign/) Suppose the final aggressor surrenders while one captive remains missing. The proposed campaign would still fall short of complete victory.
+
+## Deityhood
+
+- [Outer Deityhood & Paraage](https://arthratanmythology.com/canon/outer-deity/) Even a full account of someone’s advantages can point in the wrong direction. An Outer test asks how strongly that prediction runs against the result.
+- [Arthitean Ranks, Wings & Titles](https://arthratanmythology.com/canon/deity-ranks/) Count pairs of retractable black-phoenix wings to read an Arthitean’s stage. Two pairs mark an Archarthitean. Seven mark an Outer Deity.
+- [Arthitean bodies and senses](https://arthratanmythology.com/canon/arthiteans/) Reddish-brown skin, dark red hair and purple eyes mark an Arthitean. Even with time stopped, each cell retains the full use of its abilities.
+- [How an Archarthitean meets a rival](https://arthratanmythology.com/canon/archarthiteans/) A rival may defeat a smith’s armour once. Can they keep finding ways to defeat it as the smith develops better designs?
+- [Lesser and Greater Deities](https://arthratanmythology.com/canon/low-and-mid-deities/) A Lesser Deity develops the ability to surpass the highest Strength of a blessing. A Greater Deity keeps that ability and can change the kind of work a blessing does.
+- [High Deities and the right to rule a field](https://arthratanmythology.com/canon/high-deities/) The leading contender for God of Strength can leave the office vacant. The best standing and the qualifying deed must belong to the same person.
+- [What a True title entails](https://arthratanmythology.com/canon/true-titles/) A True Goddess named for one field must hold at least two more distinct offices related to it. A single line in a chronicle can conceal a whole career.
+- [The two families of an Outer title](https://arthratanmythology.com/canon/outer-deities/) The Outer God of War has to hold offices related to War and offices related to his extraordinary standing in War. A single office can do both jobs if both relationships hold.
+- [Divinity Irrelevancy](https://arthratanmythology.com/canon/divinity-irrelevancy/) Even a complete account of what makes someone an Outer Deity cannot set a ceiling on their blessings. This law applies to the last finisher in a contest as fully as to the winner.
+- [How a challenger ascends](https://arthratanmythology.com/canon/succession/) An official challenge can transfer a higher bearer’s blessings. An ordinary change of rank can move a title while leaving the old holder’s personal blessings in place.
+
+## Clans
+
+- [Which clan is ahead?](https://arthratanmythology.com/canon/clan-competition/) A governor, a herald and a keeper of the land register can each give a different answer. Start with the question each of them is judging.
+- [Branch clans](https://arthratanmythology.com/canon/branch-clans/) A clan can take orders from its parent, outrank it and govern branches of its own. The same arrangement can continue to any depth.
+- [Clan Rank](https://arthratanmythology.com/canon/clan-rank/) Rhayhara judges every recognised clan on its overall performance. A branch can pass its parent in the imperial standings and still answer to it.
+- [Branch Clan Rank](https://arthratanmythology.com/canon/branch-clan-rank/) How well does a clan govern the branches beneath it? Rhayhara weighs what the clan enables its branches to achieve and how well those gains endure.
+- [Who gives the orders?](https://arthratanmythology.com/canon/clan-governance/) A Chief Officer can oversee many branches while each keeps its own leader. Two orders to the same captain show how authority travels.
+- [The handover at Salth](https://arthratanmythology.com/canon/salth/) In this worked story, Lethra leaves command. Her son Iven stays at Oris and sets out to overtake his new superior.
+- [Conquest Rank](https://arthratanmythology.com/canon/conquest-rank/) A clan can lose a point without losing a single world. Only the Apex Fertile outerverses it conquers and still holds count towards its current place.
+- [The five grades of blessing grounds](https://arthratanmythology.com/canon/blessing-grounds/) A quiet world can offer more opportunity for new Violet blessings than a lethal frontier. The grade depends on whose capabilities meet the challenge.
+- [The Battle for Kanto](https://arthratanmythology.com/canon/battle-for-kanto/) When two Arthiteans can each bring about a result but their intentions conflict, whose will prevails? The answer depends on the precise outcome at stake.
+- [Clan merit and metarecords](https://arthratanmythology.com/canon/clan-merit/) Zarvayne Redalious and Qelyra Unmatara each earned twelve Outer merit titles. Six concern records. Six concern what can be established about records themselves.
+- [Redalious](https://arthratanmythology.com/canon/redalious/) Dyvane’s conquest clan holds contested ground long enough for scouts to find a route and rescuers to use it. His son Zarvayne serves as Chief Officer.
+- [Unmatara](https://arthratanmythology.com/canon/unmatara/) Qintara’s clan turns a brief opening into a chance to act. A rescue can depend as much on a local leader’s timing as on the agreement that opened the way.
+- [Ajelmut](https://arthratanmythology.com/canon/ajelmut/) Kronz Ajelmut leads a clan of craftspeople whose work must keep serving its bearer through ascent into higher outerverses.
+- [Zolfer](https://arthratanmythology.com/canon/zolfer/) Linaele Zolfer’s smiths face a demanding question. Will their armour still serve its wearers when ascent takes them beyond the reach of the forge?
+- [Varvadeil and Paliasteri](https://arthratanmythology.com/canon/frontier-clans/) Varvadeil researchers work out where a captive really is. Paliasteri rescuers must reach that person and bring them home intact.
+- [The pillar clans and Veyndarion](https://arthratanmythology.com/canon/pillar-clans/) Three founding clans shape imperial custom. Their allies in Veyndarion carry those customs through stories, poetry and chronicles.
+
+## Rank Eaters
+
+- [Rank Eaters](https://arthratanmythology.com/canon/rank-eaters/) The Royal Family creates challengers who learn how to threaten an established lead. A Rank Eater can lose the contest and change what it takes to win the next one.
+- [Metacompeting](https://arthratanmythology.com/canon/metacompeting/) A competitor asks how to win the next trial. Someone Metacompeting also asks which trial will teach them the most about competing.
+- [The ninety endowments](https://arthratanmythology.com/canon/ninety-endowments/) Three compulsory domains give a Rank Eater eighteen primary blessings. Each primary carries five personal endowments, before any additional Royal gifts.
+- [Second Sons and Second Daughters](https://arthratanmythology.com/canon/second-sons-and-daughters/) A Rank Eater’s firstborn can be a Second Daughter. Her great-grandson can be a Second Son. The names follow descent at every generation.
+- [The ships Vaelkarion sent empty](https://arthratanmythology.com/canon/dyvane-challenge/) In this illustrative challenge, a Rank Eater beats Dyvane in battle and leaves without his place. It is the crossing that Dyvane wants to see again.
+- [Rank Tempering](https://arthratanmythology.com/canon/rank-tempering/) Rhayhara wants to know what it took to keep first place. A champion who has gone unbeaten for centuries may have had to reinvent her methods every year.
+- [The Royal competition](https://arthratanmythology.com/canon/royal-competition/) Qai’lyth and Halatayo create rivals for an Empire that learns from every challenge. The hardest decision is whose influence lasts.
+
+## People
+
+- [Rhayhara Nayhatora](https://arthratanmythology.com/canon/rhayhara/) The Arthitean Empress judges the clans, creates rivals for their leaders and draws strength from accomplishments made far beyond her reach.
+- [Qai’lyth](https://arthratanmythology.com/canon/qai-lyth/) Rhayhara’s daughter pursues Climbers through higher outerverses. She also creates challengers who can stay dangerous as their opponents learn.
+- [Halatayo](https://arthratanmythology.com/canon/halatayo/) Qai’lyth’s son creates Rank Eaters who grow harder both to defeat today and to contain in the next contest.
+- [Orotus](https://arthratanmythology.com/canon/orotus/) A jet-black phoenix governs the two standings by which individual Arthiteans are ordered across the Empire.
+- [Dyvane Redalious](https://arthratanmythology.com/canon/dyvane/) Dyvane leads Redalious. The Outer God of War began competing with Qintara over their friend Zayfalon’s Quests when all three were children.
+- [Qintara Unmatara](https://arthratanmythology.com/canon/qintara/) Qintara leads Unmatara and holds the office of Outer Goddess of War. She can turn an opponent’s best technique into a liability.
+- [Zarvayne Redalious](https://arthratanmythology.com/canon/zarvayne-redalious/) Dyvane’s son serves as Redalious Chief Officer. If his teaching works, the next person to beat his record may be someone he trained.
+- [Qelyra Unmatara](https://arthratanmythology.com/canon/qelyra-unmatara/) As Unmatara Chief Officer, Qelyra can earn merit by helping the very rival whose record she hopes to surpass.
+- [Vaelia’s rescue trial](https://arthratanmythology.com/canon/vaelia/) In a simulation, Vaelia earns a rescue office while Qintara stands a full Kafai rank above her. The difference lies in whose return the rescue must secure.
+- [Asmouth Varvadeil](https://arthratanmythology.com/canon/asmouth-varvadeil/) Asmouth helped the Empress reach beyond Archdivinity. His work begins with a question about what an observation can actually establish.
+- [Restaysha Paliasteri](https://arthratanmythology.com/canon/restaysha-paliasteri/) Restaysha loves to run and fly. Above all she wants her speed to bring people home, and a single missed rescue weighs heavily on her.
+- [Zayfalon Arantae](https://arthratanmythology.com/canon/zayfalon-arantae/) The Outer God of Quests got his start trying to set two childhood friends a challenge they could attempt but could barely hope to finish in time.
+- [Dariyus Venakan](https://arthratanmythology.com/canon/dariyus-venakan/) Mentor to two rival smiths, Dariyus would choose the better work and show both makers how he knew.
+- [Linaele Zolfer](https://arthratanmythology.com/canon/linaele-zolfer/) The leader of Zolfer forges equipment that has to keep working when an ascent changes the conditions it was made for.
+- [Kronz Ajelmut](https://arthratanmythology.com/canon/kronz-ajelmut/) The leader of Ajelmut shares Linaele’s demanding craft. A tool can work flawlessly for the first bearer and fail the person sent to relieve them.
+- [Unlimited Dawn](https://arthratanmythology.com/canon/unlimited-dawn/) Two rescue problems from the days of the old formation ask how much time remains before a captive disappears again.
+
+## Quests
+
+- [Kafai](https://arthratanmythology.com/canon/kafai/) Kafai comes first in every comparison of personal standing. Even the last place in Kafai 11 outranks the first place in Kafai 12.
+- [Mefuli](https://arthratanmythology.com/canon/mefuli/) Four trials chosen by the incumbent and a fifth trial of battle decide whether two competitors exchange places within a Kafai rank.
+- [Benzshin](https://arthratanmythology.com/canon/benzshin/) A clan leader gives a child or other qualifying lineal descendant responsibility for a loyal branch. What has improved because that person led it?
+- [Who holds a title?](https://arthratanmythology.com/canon/title-standing/) A challenger can unseat a god without becoming one. The leader in a field must also qualify by accomplishment before the office can pass.
+- [Outclimbing Climbers](https://arthratanmythology.com/canon/outclimbing-climbers/) A captor keeps climbing while the rescue party gives chase. Reaching the captor’s last known height may only reveal how far ahead they are now.
+- [Outerversing Velocity](https://arthratanmythology.com/canon/outerversing-velocity/) One Arthitean stands highest, another climbs fastest and a third is gaining speed. The Empire keeps a different standing for each achievement.
+- [The Arantae quests](https://arthratanmythology.com/canon/arantae/) Zayfalon’s clan creates challenges for particular Arthiteans. Sometimes the most difficult assignment is designing a good quest for someone else.
+- [The five Quest Grades](https://arthratanmythology.com/canon/quest-grade/) A quest’s colour tells you the highest direct title qualification that full completion can establish for its intended bearer.
+- [Quest Rank](https://arthratanmythology.com/canon/quest-rank/) Quest Rank compares what Arthiteans actually gained from the graded quests they completed in the preceding month.
+- [Title mining](https://arthratanmythology.com/canon/title-mining/) Arantae questmakers can seek a genuinely new field or prepare someone to challenge the holder of a familiar one.
+- [Amero](https://arthratanmythology.com/canon/amero/) An Arthitean can save lives and still lose Amero. The Empire compares the benefit they caused with what their actual position made reasonable to expect.
+- [Training more intensely](https://arthratanmythology.com/canon/training/) Dyvane changes the load on a crossing. Qintara gives an opponent control of her next exercise. Both can intensify a drill without adding a minute.
+
+## Blessings
+
+- [The five endowments](https://arthratanmythology.com/canon/five-endowments/) A rescuer can have more than enough qualifications to bring someone home and still be getting better at building that reserve.
+- [Bloodline Blessings](https://arthratanmythology.com/canon/bloodlines/) Every personal blessing comes with a system that adapts to help its bearer. Follow a rescue from the person doing the work to the support that keeps their powers available.
+- [Crimson, Azure and Violet](https://arthratanmythology.com/canon/three-blessing-laws/) A medic brings home a second captive under the same conditions. A new blessing depends on what the rescue required and what earlier gifts could already do.
+- [Chronotitude and the reach of a future](https://arthratanmythology.com/canon/chronotitude/) A future rescue can change how capable its rescuer has always been. The captive still needs someone to make the journey.
+- [Strength and nature-quality](https://arthratanmythology.com/canon/strength-and-nature-quality/) A brace that withstands a heavier blow has gained Strength. A brace that can now protect a causal link has gained a new kind of function.
+- [What a title leaves to descendants](https://arthratanmythology.com/canon/titulineage/) A title may be lost in a day. Its first legitimate vesting permanently changes the inheritance of every lineal descendant, including those born before it was earned.
+- [Paraage and the age of a deity](https://arthratanmythology.com/canon/paraage/) A young contender can have a longer life across Parahistory than a chronologically older rival. The achievements of a whole rank can deepen the lives of the rank above.
+- [Rhayhara’s Founder System](https://arthratanmythology.com/canon/founders/) A captive’s breakthrough can reach Rhayhara before anyone discovers where the captive is being held. The Founder System carries the effects of a blessing across that separation.

@@ -34,21 +34,6 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Correct runtime-hardener metric schema keys
-        shell: python
-        run: |
-          from pathlib import Path
-          p = Path('scripts/harden-spa-rendering.py')
-          text = p.read_text(encoding='utf-8')
-          replacements = {
-              'metrics.total_aliases': 'metrics.total_alias_mappings',
-              'metrics.total_terms': 'metrics.total_indexable_terms',
-              'metrics.domains': 'metrics.domains_count',
-          }
-          for old, new in replacements.items():
-              text = text.replace(old, new)
-          p.write_text(text, encoding='utf-8', newline='')
-
       - name: Validate runtime IA tooling syntax
         run: python -m py_compile scripts/harden-spa-rendering.py scripts/build-site-index.py scripts/normalize-site-index-targets.py scripts/site_index_target_gate.py scripts/omniindex-v2.py
 

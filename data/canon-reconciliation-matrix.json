@@ -15,15 +15,16 @@
   ],
   "findings": {
     "bloodline_blessings": {
-      "canonical_nature": "Metaphysical hereditary endowments unique to Arthitean royal and warrior bloodlines.",
+      "canonical_nature": "Each primary has five endowments. Hyperchronotitude, Kanto and Hyperqualifiedness concern the aim itself. A second Hyperchronotitude and a second Kanto concern becoming increasingly Hyperqualified for that same aim.",
       "distinct_dimensions": {
-        "acquisition": "Whether the blessing is possessed. Historically hereditary/beginningless; now expandable retroactively via Supramajor.",
-        "quality": "The fundamental tier and metacapacity of the blessing. Toren-indexed directly proportionally to Supramajorness.",
-        "strength": "The operational power level of the blessing. Amplified by Archarthitean Factor and Deity Factor One per willpower at occurrence.",
-        "growth_dynamics": "Separately tracked from raw strength; former growth-rate and acceleration are not guaranteed to restore upon seal removal."
+        "acquisition": "A new award requires an independently qualifying accomplishment. Existing blessings can pass by inheritance or lawful transfer.",
+        "quality": "Nature-quality identifies the kind of function each endowment makes available.",
+        "strength": "Strength measures the reach of a blessing. Low L1–L6 develop Strength and Mid G1–G6 develop nature-quality.",
+        "growth_dynamics": "Blessing Factors One and Two measure permanent development under pressure. The separate Paraage factors concern the depth of life across Parahistory."
       },
       "occurrences_count": 988,
-      "key_provenance": "site/data/new-canon.json (rhayhara-seals), site/data/divine.json (sections 3, 35, 60)"
+      "key_provenance": "Arthitean God v75, Part I §§8, 13 and Appendices N, O, AI",
+      "governing_reference": "/canon/bloodlines/"
     },
     "enlightenment_family": {
       "variants": [
@@ -32,38 +33,47 @@
         "Pressurised-Hyperenlightenment"
       ],
       "pressurised_enlightenment": "A major breakthrough in Enlightenment that scales higher in countersurpassableness of Unprecedentedness of groundbreakingness when under greater pressure.",
-      "pressurised_hyperenlightenment": "A Supramajor breakthrough in Enlightenment scaling higher in countersurpassableness under greater pressure, retroactively acquiring new Bloodline Blessings with Toren-indexed quality.",
+      "pressurised_hyperenlightenment": "The earlier term describes a breakthrough under pressure. A new award still requires the tests of Indivisibleness and Antiredundancy.",
       "visual_manifestation": "Rhayhara's eyes briefly glow brightly and hair temporarily becomes fiery-like.",
-      "occurrences_count": 345
+      "occurrences_count": 345,
+      "status": "Historical terminology",
+      "governing_reference": "/canon/three-blessing-laws/"
     },
     "phk_loop": {
       "canonical_nature": "Stress-amplified exponential recursion: PHK ↑ → Physiology factors ↑ → PHK ↑ faster. Difficulty feeds the rate at which growth feeds growth.",
       "varvadeil_clan_rule": "The Varvadeil clan incorporates biological and brain-lobe factors that create recursive improvement feedback loops into PHK.",
-      "archarthitean_factor": "Factor in PHK loop; Toren of Pressurised-Enlightenment for increasing Bloodline Blessing strength per willpower at occurrence (does NOT acquire new blessings).",
-      "arthitean_deity_factor_one": "Factor in PHK loop; Toren of Pressurised-Hyperenlightenment for increasing Bloodline Blessing strength per willpower at occurrence.",
-      "arthitean_deity_factor_two": "Pressurised-Hyperenlightenment for Arthitean Deity Factor One. In the PHK loop, Factor Two applies Pressurised-Hyperenlightenment directly to Factor One, recursively amplifying the feedback loop.",
-      "occurrences_count": 619
+      "archarthitean_factor": "The cumulative Quality of Outerprodigyhood across all Ordinary Arthiteans supplies the input for the Archarthitean Paraage Factors.",
+      "arthitean_deity_factor_one": "The minimum guaranteed increase in Paraage per cumulative Outerprodigyhood Quality across the immediately lower rank.",
+      "arthitean_deity_factor_two": "The minimum guaranteed increase in the first factor against the same collective input. Both factors grow naturally over time.",
+      "occurrences_count": 619,
+      "status": "Historical PHK vocabulary. Tier factors below follow Part IV §11B.",
+      "governing_reference": "/canon/paraage/"
     },
     "ontostates_and_wings": {
-      "hierarchy": "Arthitean ⊂ Archarthitean ⊂ Arthitean Deity (additive inheritance: A → (A+B) → (A+B+C)).",
-      "wing_rules": "Historical three-state shorthand superseded. The governing hierarchy includes five distinct deity tiers; see /canon/deity-ranks/.",
-      "rhayhara_status": "Currently the sole living Arthitean Deity, retaining Archarthitean and Arthitean properties with 3 pairs of black-phoenix wings."
+      "hierarchy": "Ordinary → Archarthitean → Lesser → Greater → High → True → Outer",
+      "wing_rules": "One pair of retractable black-phoenix wings marks an Ordinary Arthitean and two mark an Archarthitean. Lesser, Greater, High, True and Outer Deities have three, four, five, six and seven pairs respectively.",
+      "rhayhara_status": "Rhayhara rules the Empire. Dyvane and Qintara each hold Outer offices. The seven wing ranks are distinct from post-Archdivine levels of capability.",
+      "governing_reference": "/canon/deity-ranks/"
     },
     "scaling_and_metagovernance": {
       "metagovernance_foundation": "Rules (depth 0), Metarules (depth 1), Metarules² (depth 2), ..., Metarulesⁿ (depth n).",
-      "apossible_definition": "All things categorically attributable to any recursively ordered Possible levels of Metarules and All things categorically attributable to any recursively ordered Impossible levels of Metarules.",
-      "apossible_constraints": "Must use 'All' (NOT 'totality'). Must preserve categorical attribution and recursive levels. Reject 'Metarule governing Impossible'.",
+      "apossible_definition": "Apossible means Rolpossible or a recursively higher Meta-Rolpossible order. A Rolpossible state remains impossible even for complete power to make all ordinary impossibilities actual with their impossibility preserved.",
+      "apossible_constraints": "The Order Profile records the applicable orders. The Order Index identifies the highest one verified. Extent gives the magnitude within an order.",
       "toren_ladder": {
         "toren_1": "beyond Apossible, below Apossible³",
         "toren_2": "beyond Apossible³, below Apossible⁵",
         "toren_3": "beyond Apossible⁵, below Apossible⁷",
         "toren_4": "beyond Apossible⁷, below Apossible⁹",
         "toren_5": "beyond Apossible⁹, below Apossible¹¹",
-        "recurrence_shorthand": "Apossible^(2n-1) < Toren n < Apossible^(2n+1)"
+        "recurrence_shorthand": "Apossible^(2n-1) < Toren n < Apossible^(2n+1)",
+        "status": "Historical notation only"
       },
-      "migration_policy": "Apossible and Toren supersede Lydrextent and Ultraarsayne for current scaling; Lydrextent/Arsayne retained historically in source texts and Rhayhara's legacy seal narrative."
+      "migration_policy": "The Toren ladder records the terminology of the historical audit. Apply Rolpossible and Meta-Rolpossible orders under v75 Part I §2.5.",
+      "governing_reference": "/canon/amniverses/"
     }
   },
   "governing_reference": "/canon/editorial-boundaries/",
-  "status": "Historical September 2026 audit; v65 supersedes direct conflicts."
+  "status": "Historical September 2026 inventory with interpretations reconciled to Arthitean God v75.",
+  "edition": "Arthitean God v75 · 1 January 2027",
+  "scope_note": "Dates, source inventory and occurrence counts belong to the earlier audit. Current rulings follow the cited v75 chapters."
 }

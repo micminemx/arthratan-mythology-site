@@ -4,8 +4,8 @@
   "worker_id": "AG-20260903-1727-M1R8",
   "timestamp_iso": "2026-09-03T17:50:00BST",
   "domain": "Arthitean Biology, Gender & HGL Bridge",
-  "route": "/concepts/biology/",
-  "editorial_note": "Rigorous canonical formalization of pure-blooded Arthitean physiological invariants, waste-free cellular energetics, and the four formal operators of Hypergendered Logic (PA, IH, PH, Γ) derived directly from Zubaida transmission 19f9518411db997b and HGL source pages 252-277. Strict segregation enforced between verbatim source canon and secondary explanatory conjectures.",
+  "route": "/canon/arthiteans/",
+  "editorial_note": "Arthitean God v75 describes universal traits and Archdeity Physiology. The individual descriptions below come from Zubaida transmission 19f9518411db997b. Hypergendered Logic supplies the four operators. Conjectures are listed separately.",
   "summary_metrics": {
     "phenotypic_invariants": 6,
     "hgl_category_tiers": 6,
@@ -65,7 +65,7 @@
     {
       "hypothesis": "Melanophotonic Cellular Pigmentation",
       "status": "NON_CANONICAL_EXPLANATORY_CONJECTURE",
-      "disclaimer": "Speculative terminology from generated handoffs. Canonical pigmentation is defined as 'reddish-brown celestial bronze and polished earth'."
+      "disclaimer": "The fixed pigment is reddish-brown. A visual comparison to polished bronze supplies no cellular mechanism."
     },
     {
       "hypothesis": "Metaphysical-Frequency Acoustic Ear Resonance",
@@ -190,18 +190,20 @@
       "name": "Arthitean Phenotypic Invariants",
       "title": "Arthitean Phenotypic Invariants",
       "domain": "Arthitean Biology, Gender & HGL Bridge",
-      "route": "/concepts/biology/#invariants",
-      "definition": "The immutable, transbarriel physical and physiological mandate of all pure-blooded Arthiteans: reddish-brown celestial bronze skin, dark red crimson hair, piercing purple eyes, strictly humanoid anatomy with exactly five fingers per hand, and waste-free cellular metabolism.",
+      "route": "/masterpages/phenotypic-invariants/",
+      "definition": "Every Arthitean has reddish-brown skin, dark red hair, purple eyes, five fingers on each hand and retractable black-phoenix wings. Even a child with one non-Arthitean parent is fully Arthitean. Colouring persists across rewrites. Wing pairs follow rank. The body converts all waste to pure energy.",
       "sources": [
-        "19f9518411db997b"
-      ]
+        "19f9518411db997b",
+        "Arthitean God v75 · Part I §§4, 9B.9 and Appendix A"
+      ],
+      "governing_reference": "/canon/arthiteans/"
     },
     {
       "id": "operator-pa",
       "name": "Polarity Availability Operator (PA)",
       "title": "Polarity Availability Operator (PA)",
       "domain": "Arthitean Biology, Gender & HGL Bridge",
-      "route": "/concepts/biology/#operator-pa",
+      "route": "/masterpages/operator-pa/",
       "definition": "Modal operator specifying what anatomy, physiology, and polarity traits are necessarily developable from an inner developmental causal condition.",
       "sources": [
         "HGL-001",
@@ -213,7 +215,7 @@
       "name": "Inheritance Operator (IH)",
       "title": "Inheritance Operator (IH)",
       "domain": "Arthitean Biology, Gender & HGL Bridge",
-      "route": "/concepts/biology/#operator-ih",
+      "route": "/masterpages/operator-ih/",
       "definition": "Modal operator asserting that the current state inherits inheritable logical and state properties derived specifically from an authoritative source.",
       "sources": [
         "HGL-001",
@@ -225,7 +227,7 @@
       "name": "Phenotype-Possession Operator (PH)",
       "title": "Phenotype-Possession Operator (PH)",
       "domain": "Arthitean Biology, Gender & HGL Bridge",
-      "route": "/concepts/biology/#operator-ph",
+      "route": "/masterpages/operator-ph/",
       "definition": "Constitutive operator asserting that the bearer irreducibly possesses the complete hypergendered phenotype-profile as an indivisible whole.",
       "sources": [
         "HGL-001",
@@ -237,7 +239,7 @@
       "name": "Gamma Realization Map Operator (Γ)",
       "title": "Gamma Realization Map Operator (Γ)",
       "domain": "Arthitean Biology, Gender & HGL Bridge",
-      "route": "/concepts/biology/#operator-gamma",
+      "route": "/masterpages/operator-gamma/",
       "definition": "The canonical projection function mapping formal constitutive category and polarity states to observable physical outputs, governed by strict non-injectivity.",
       "sources": [
         "HGL-001",
@@ -249,7 +251,7 @@
       "name": "HGL Anti-Collapse Rules",
       "title": "HGL Anti-Collapse Rules",
       "domain": "Arthitean Biology, Gender & HGL Bridge",
-      "route": "/concepts/biology/#anti-collapse",
+      "route": "/masterpages/anti-collapse-rules/",
       "definition": "The five structural mathematical principles preventing degenerate collapse, unauthorized nesting, and category conflation in Hypergendered Logic.",
       "sources": [
         "HGL-001",

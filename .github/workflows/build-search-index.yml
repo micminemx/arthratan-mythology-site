@@ -55,8 +55,10 @@ jobs:
           manifest=json.load(open(root/'data/search-index.json', encoding='utf-8'))
           meta=manifest['meta']
           assert meta['records'] == sum(s['records'] for s in manifest['shards'])
-          assert meta['coverage']['characters'] == 43
-          assert meta['coverage']['zubaida_source_transmissions'] == 118
+          wiki=json.loads((root/'data/wiki.json').read_text(encoding='utf-8'))
+          assert meta['coverage']['characters'] == sum(w['url'].startswith('/characters/') for w in wiki)
+          assert meta['coverage']['clans'] == sum(w['url'].startswith('/clans/') for w in wiki)
+          assert meta['coverage']['zubaida_source_transmissions'] == 179
           assert meta['coverage']['divine_sections'] == 317
           assert meta['coverage']['hgl_pages'] == 293
 
@@ -112,12 +114,23 @@ jobs:
 
       - name: Commit generated search data and static page when changed
         run: |
-          if git diff --quiet -- data/search-index.json data/search-index-meta.json data/search-index-*.json search/index.html search/index.txt search/opensearch.xml; then
+          # Disregard provenance-only changes so publication doesn't race itself.
+          if git diff --quiet -- data/quick-search.json 'data/search-index-*.json' ':!data/search-index-meta.json' search/index.html search/index.txt search/opensearch.xml &&
+             python - <<'PY'
+          import json, pathlib, subprocess
+          for name in ('data/search-index.json','data/search-index-meta.json'):
+              old=json.loads(subprocess.check_output(['git','show','HEAD:'+name]))
+              new=json.loads(pathlib.Path(name).read_bytes())
+              for item in (old,new):
+                  item.get('meta',item).pop('generated_from_commit',None)
+              if old!=new: raise SystemExit(1)
+          PY
+          then
             echo 'Search corpus and static search surface already current.'
             exit 0
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/search-index.json data/search-index-meta.json data/search-index-*.json search/index.html search/index.txt search/opensearch.xml
+          git add data/quick-search.json data/search-index.json data/search-index-meta.json data/search-index-*.json search/index.html search/index.txt search/opensearch.xml
           git commit -m 'SEARCH-003: index Myths and Crossscaling with canon status'
           git push

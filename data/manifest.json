@@ -1,7 +1,7 @@
 {
   "title": "The Arthitean Codex",
-  "edition": "Arthitean God v65 governing canon, alongside Divine v144 and HGL archives",
-  "generated": "28 August 2026",
+  "edition": "Arthitean God v75 · 1 January 2027",
+  "generated": "1 January 2027",
   "privacy": "Public and crawlable.",
   "stats": {
     "divine_sections": 317,
@@ -10,7 +10,10 @@
     "hgl_pages": 293,
     "hgl_toc_entries": 1037,
     "hgl_major_parts": 95,
-    "conversation_canon_sections": 8
+    "conversation_canon_sections": 8,
+    "v75_guides": 83,
+    "v75_chapters": 79,
+    "v75_paragraphs": 9955
   },
   "keyword_counts": {
     "Rhayhara": 143,
@@ -43,5 +46,9 @@
     "PH": 731,
     "Unflaw": 5,
     "Flaw": 12
-  }
+  },
+  "archive_scope": "Archive statistics and keyword counts describe the 28 August 2026 snapshot. The v75 guide, chapter and paragraph counts are independent.",
+  "governing_reference": "/canon/",
+  "book": "/book/",
+  "library": "/library/"
 }

@@ -7,12 +7,13 @@ on:
     paths:
       - 'scripts/build-ai-corpus.py'
       - 'data/characters.json'
+      - 'data/wiki.json'
       - 'data/zubaida-index.json'
       - 'sources/zubaida/**'
       - 'data/divine.json'
       - 'data/hgl-pages.json'
       - 'data/new-canon.json'
-      - 'data/canon-v65.json'
+      - 'data/canon-v75.json'
       - 'data/causal-ontology.json'
       - 'data/hgl-glossary.json'
       - 'myths/**'
@@ -68,7 +69,7 @@ jobs:
           import json, pathlib
           root=pathlib.Path('ai')
           m=json.loads((root/'index.json').read_text(encoding='utf-8'))
-          base={'character':43,'concept':27,'divine':317,'hgl':293,'living-canon':19,'provenance':4,'zubaida':118}
+          base={'character':43,'concept':27,'divine':317,'hgl':293,'living-canon':91,'provenance':4,'zubaida':179,'wiki':len(json.loads(pathlib.Path('data/wiki.json').read_text(encoding='utf-8')))}
           assert m['validation']['base_expected_counts']==base
           assert m['record_count']==sum(m['counts'].values())
           assert m['counts'].get('myth',0)>=1
@@ -100,6 +101,20 @@ jobs:
 
       - name: Commit generated public corpus
         run: |
+          # Preserve the checked-in manifests if only the source stamp changed.
+          if git diff --quiet -- ai/corpus.jsonl ai/shards/ ai/README.md &&
+             python - <<'PY'
+          import json, pathlib, subprocess
+          for path in pathlib.Path('ai/entities').glob('*.json'):
+              old=json.loads(subprocess.check_output(['git','show','HEAD:'+path.as_posix()]))
+              new=json.loads(path.read_bytes())
+              for item in (old,new): item.pop('generated_from_commit',None)
+              if old!=new: raise SystemExit(1)
+          PY
+          then
+            echo 'AI records and entity evidence already current.'
+            exit 0
+          fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add ai/

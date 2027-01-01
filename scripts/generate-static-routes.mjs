@@ -20,7 +20,7 @@ const zIndex=readJSON('data/zubaida-index.json');
 const nonSource=readJSON('data/zubaida-nonsource.json');
 const excluded=new Set((nonSource.ids||[]).map(x=>typeof x==='string'?x:x.id));
 const sourceIds=(zIndex.ids||zIndex.source_transmissions?.map(x=>x.id)||[]).filter(id=>!excluded.has(id));
-if(sourceIds.length!==118) throw new Error(`Expected 118 source-bearing Zubaida IDs; found ${sourceIds.length}`);
+if(sourceIds.length!==179) throw new Error(`Expected 179 source-bearing Zubaida IDs; found ${sourceIds.length}`);
 const zMeta=readJSON('data/zubaida-metadata.json');
 const metaRecords=zMeta.records || zMeta.transmissions || [];
 const metaById=new Map(metaRecords.map(r=>[r.transmission_id || r.id,r]));

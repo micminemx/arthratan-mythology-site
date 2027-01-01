@@ -67,13 +67,15 @@ async function main() {
     browser_errors: [],
   };
 
-  if (ids.length !== 118) {
-    report.checks.derived_118_source_ids = false;
-    report.fatal = `Derived ${ids.length} source-bearing IDs instead of 118.`;
+  report.checks.indexed_189_records = index.ids.length === 189 && new Set(index.ids).size === 189 && report.corpus.sender_messages === 189;
+  report.checks.classified_10_nonsource = nonSourceRows.length === 10 && new Set(nonSourceRows.map(r => r.id)).size === 10;
+  report.checks.derived_179_source_ids = ids.length === 179 && report.corpus.expected_source_bearing === 179 && ids.every(id => /^[0-9a-f]{16}$/.test(id));
+  if (!Object.values(report.checks).every(Boolean)) {
+    report.fatal = `Expected 189 indexed records including 179 unique sources and 10 admin records. Found ${index.ids.length} indexed, ${ids.length} source and ${nonSourceRows.length} admin.`;
+    report.complete = false;
     fs.writeFileSync(reportPath, JSON.stringify(report, null, 2) + '\n');
     process.exit(1);
   }
-  report.checks.derived_118_source_ids = true;
 
   const expected = new Map();
   for (const id of ids) {
@@ -87,7 +89,7 @@ async function main() {
     if (!text.trim()) report.raw_source_failures.push({ id, stage: 'local', reason: 'empty preserved source file', rel });
     expected.set(id, text);
   }
-  report.checks.local_118_source_files_present = expected.size === 118 && report.raw_source_failures.length === 0;
+  report.checks.local_179_source_files_present = expected.size === 179 && report.raw_source_failures.length === 0;
 
   let cursor = 0;
   const workers = Array.from({ length: 8 }, async () => {
@@ -115,7 +117,7 @@ async function main() {
     }
   });
   await Promise.all(workers);
-  report.checks.live_raw_sources_118_of_118 = report.raw_source_failures.length === 0;
+  report.checks.live_raw_sources_179_of_179 = expected.size === 179 && report.raw_source_failures.length === 0;
 
   const browser = await chromium.launch({ headless: true });
   const page = await browser.newPage({ viewport: { width: 1365, height: 900 } });
@@ -147,7 +149,7 @@ async function main() {
   }
 
   await browser.close();
-  report.checks.rendered_source_panels_118_of_118 = report.render_failures.length === 0;
+  report.checks.rendered_source_panels_179_of_179 = expected.size === 179 && report.render_failures.length === 0;
   report.checks.no_uncaught_browser_errors = report.browser_errors.length === 0;
   report.counts = {
     source_ids: ids.length,
@@ -155,7 +157,7 @@ async function main() {
     raw_source_failures: report.raw_source_failures.length,
     render_failures: report.render_failures.length,
     browser_errors: report.browser_errors.length,
-    render_passes: ids.length - report.render_failures.length,
+    render_passes: expected.size - report.render_failures.length,
   };
   report.complete = Object.values(report.checks).every(Boolean);
 

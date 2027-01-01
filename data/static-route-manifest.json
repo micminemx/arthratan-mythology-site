@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-04T14:24:34Z",
+  "generated": "2027-01-01T14:26:27Z",
   "origin": "https://arthratanmythology.com",
-  "count": 939,
+  "count": 1092,
   "routes": [
     {
       "kind": "character",
@@ -435,7 +435,7 @@
       "key": "phenotypic-invariants",
       "url": "/masterpages/phenotypic-invariants/",
       "source": "data/masterpages.json",
-      "title": "Arthitean Phenotypic Invariants"
+      "title": "Arthitean bodies and senses"
     },
     {
       "kind": "masterpage",
@@ -477,14 +477,14 @@
       "key": "archarthitean-factor",
       "url": "/masterpages/archarthitean-factor/",
       "source": "data/masterpages.json",
-      "title": "Archarthitean Factor"
+      "title": "Archarthitean Paraage Factors"
     },
     {
       "kind": "masterpage",
       "key": "arthitean-deity-factors",
       "url": "/masterpages/arthitean-deity-factors/",
       "source": "data/masterpages.json",
-      "title": "Arthitean Deity Factors One & Two"
+      "title": "Deity Paraage Factors"
     },
     {
       "kind": "masterpage",
@@ -505,7 +505,7 @@
       "key": "degree-q",
       "url": "/masterpages/degree-q/",
       "source": "data/masterpages.json",
-      "title": "Degree Q"
+      "title": "Degree Q and ancestry"
     },
     {
       "kind": "masterpage",
@@ -533,14 +533,14 @@
       "key": "pressurised-hyperenlightenment",
       "url": "/masterpages/pressurised-hyperenlightenment/",
       "source": "data/masterpages.json",
-      "title": "Pressurised-Hyperenlightenment"
+      "title": "Pressurised Hyperenlightenment"
     },
     {
       "kind": "masterpage",
       "key": "rh-factors",
       "url": "/masterpages/rh-factors/",
       "source": "data/masterpages.json",
-      "title": "RH Factors"
+      "title": "RH Factors and the Founder"
     },
     {
       "kind": "masterpage",
@@ -575,7 +575,7 @@
       "key": "supramajor",
       "url": "/masterpages/supramajor/",
       "source": "data/masterpages.json",
-      "title": "Supramajor"
+      "title": "Supramajor breakthroughs and new awards"
     },
     {
       "kind": "masterpage",
@@ -785,14 +785,14 @@
       "key": "clan-system",
       "url": "/masterpages/clan-system/",
       "source": "data/masterpages.json",
-      "title": "Arthitean Imperial Clan Hierarchy"
+      "title": "Clan Rank and Branch Clan Rank"
     },
     {
       "kind": "masterpage",
       "key": "benzshin-oaths",
       "url": "/masterpages/benzshin-oaths/",
       "source": "data/masterpages.json",
-      "title": "Benzshin Meritocratic Oaths"
+      "title": "Benzshin and branch leadership"
     },
     {
       "kind": "masterpage",
@@ -820,7 +820,7 @@
       "key": "orotion-quests",
       "url": "/masterpages/orotion-quests/",
       "source": "data/masterpages.json",
-      "title": "Orotion Quests"
+      "title": "Arantae quests and titles"
     },
     {
       "kind": "masterpage",
@@ -848,21 +848,21 @@
       "key": "arthitean-base",
       "url": "/masterpages/arthitean-base/",
       "source": "data/masterpages.json",
-      "title": "Arthitean (Base Ontostate)"
+      "title": "Ordinary Arthitean"
     },
     {
       "kind": "masterpage",
       "key": "arthitean-deity",
       "url": "/masterpages/arthitean-deity/",
       "source": "data/masterpages.json",
-      "title": "Arthitean Deity (Goddess/God of Arthiteans)"
+      "title": "Arthitean Deity ranks"
     },
     {
       "kind": "masterpage",
       "key": "black-phoenix-wings",
       "url": "/masterpages/black-phoenix-wings/",
       "source": "data/masterpages.json",
-      "title": "Black-Phoenix Wing Progression"
+      "title": "The seven wing ranks"
     },
     {
       "kind": "masterpage",
@@ -876,14 +876,14 @@
       "key": "kafai-ranks",
       "url": "/masterpages/kafai-ranks/",
       "source": "data/masterpages.json",
-      "title": "Kafai Ranks"
+      "title": "Kafai and Mefuli"
     },
     {
       "kind": "masterpage",
       "key": "ontoinheritance-law",
       "url": "/masterpages/ontoinheritance-law/",
       "source": "data/masterpages.json",
-      "title": "Law of Additive Ontoinheritance"
+      "title": "Rank and the lineal guarantee"
     },
     {
       "kind": "masterpage",
@@ -911,7 +911,7 @@
       "key": "orotus",
       "url": "/masterpages/orotus/",
       "source": "data/masterpages.json",
-      "title": "Orotus (Holy Black Phoenix Divine Beast)"
+      "title": "Orotus, the jet-black phoenix"
     },
     {
       "kind": "masterpage",
@@ -953,7 +953,7 @@
       "key": "apossible",
       "url": "/masterpages/apossible/",
       "source": "data/masterpages.json",
-      "title": "Apossible"
+      "title": "Apossible states"
     },
     {
       "kind": "masterpage",
@@ -967,14 +967,14 @@
       "key": "greater-lesser-orders",
       "url": "/masterpages/greater-lesser-orders/",
       "source": "data/masterpages.json",
-      "title": "Greater- and Lesser-Orders"
+      "title": "Order and extent"
     },
     {
       "kind": "masterpage",
       "key": "higher-apossible",
       "url": "/masterpages/higher-apossible/",
       "source": "data/masterpages.json",
-      "title": "Higher Apossible Orders (Apossibleⁿ)"
+      "title": "Higher Apossible orders"
     },
     {
       "kind": "masterpage",
@@ -1037,7 +1037,7 @@
       "key": "toren",
       "url": "/masterpages/toren/",
       "source": "data/masterpages.json",
-      "title": "Toren Scaling Hierarchy (Toren 1–5)"
+      "title": "Toren and the comparison of extents"
     },
     {
       "kind": "masterpage",
@@ -1086,7 +1086,9 @@
       "key": "rank-stratification-protocol",
       "url": "/concepts/rank-stratification-protocol/",
       "source": "data/global-concept-inventory.json",
-      "title": "Rank Stratification Protocol"
+      "title": "Rank Stratification Protocol",
+      "governing_reference": "/canon/kafai/",
+      "edition": "Historical concept index"
     },
     {
       "kind": "concept",
@@ -1114,7 +1116,9 @@
       "key": "arthitean-phenotypic-baseline",
       "url": "/concepts/arthitean-phenotypic-baseline/",
       "source": "data/global-concept-inventory.json",
-      "title": "Arthitean Phenotypic Baseline"
+      "title": "Arthitean Phenotypic Baseline",
+      "governing_reference": "/canon/arthiteans/",
+      "edition": "Historical concept index"
     },
     {
       "kind": "concept",
@@ -1156,7 +1160,9 @@
       "key": "the-four-imperial-clans",
       "url": "/concepts/the-four-imperial-clans/",
       "source": "data/global-concept-inventory.json",
-      "title": "The Four Imperial Clans"
+      "title": "The Four Imperial Clans",
+      "governing_reference": "/canon/branch-clans/",
+      "edition": "Historical concept index"
     },
     {
       "kind": "concept",
@@ -1184,7 +1190,9 @@
       "key": "orotus-the-sunborn-phoenix",
       "url": "/concepts/orotus-the-sunborn-phoenix/",
       "source": "data/global-concept-inventory.json",
-      "title": "Orotus the Sunborn Phoenix"
+      "title": "Orotus the Sunborn Phoenix",
+      "governing_reference": "/canon/orotus/",
+      "edition": "Historical concept index"
     },
     {
       "kind": "concept",
@@ -6363,85 +6371,85 @@
       "kind": "canon",
       "key": "sovereignty",
       "url": "/canon/sovereignty/",
-      "source": "data/canon-v65.json",
+      "source": "data/canon-v75.json",
       "title": "Sovereignty & Archdeity Physiology"
     },
     {
       "kind": "canon",
       "key": "kanto",
       "url": "/canon/kanto/",
-      "source": "data/canon-v65.json",
+      "source": "data/canon-v75.json",
       "title": "Kanto, Masokanto & Gilokanto"
     },
     {
       "kind": "canon",
       "key": "mythic-extents",
       "url": "/canon/mythic-extents/",
-      "source": "data/canon-v65.json",
-      "title": "Mythic Feats & Divine Extents"
+      "source": "data/canon-v75.json",
+      "title": "Mythic feats & Hypertransscale"
     },
     {
       "kind": "canon",
       "key": "dukra",
       "url": "/canon/dukra/",
-      "source": "data/canon-v65.json",
-      "title": "Dukra, Divinity & Beauty"
+      "source": "data/canon-v75.json",
+      "title": "Dukra and personal character"
     },
     {
       "kind": "canon",
       "key": "bloodlines",
       "url": "/canon/bloodlines/",
-      "source": "data/canon-v65.json",
-      "title": "Bloodline Blessings & Retrolineal Law"
+      "source": "data/canon-v75.json",
+      "title": "Bloodline Blessings"
     },
     {
       "kind": "canon",
       "key": "deity-ranks",
       "url": "/canon/deity-ranks/",
-      "source": "data/canon-v65.json",
+      "source": "data/canon-v75.json",
       "title": "Arthitean Ranks, Wings & Titles"
     },
     {
       "kind": "canon",
       "key": "outer-deity",
       "url": "/canon/outer-deity/",
-      "source": "data/canon-v65.json",
+      "source": "data/canon-v75.json",
       "title": "Outer Deityhood & Paraage"
     },
     {
       "kind": "canon",
       "key": "clan-competition",
       "url": "/canon/clan-competition/",
-      "source": "data/canon-v65.json",
-      "title": "Clans, Forging & Competitive Ascent"
+      "source": "data/canon-v75.json",
+      "title": "Which clan is ahead?"
     },
     {
       "kind": "canon",
       "key": "amero",
       "url": "/canon/amero/",
-      "source": "data/canon-v65.json",
-      "title": "Amero, Velocity & Acceleration"
+      "source": "data/canon-v75.json",
+      "title": "Amero"
     },
     {
       "kind": "canon",
       "key": "raids-and-frontiers",
       "url": "/canon/raids-and-frontiers/",
-      "source": "data/canon-v65.json",
-      "title": "Raid Teams, Outerverses & Rescue"
+      "source": "data/canon-v75.json",
+      "title": "The frontiers of the Empire"
     },
     {
       "kind": "canon",
       "key": "editorial-boundaries",
       "url": "/canon/editorial-boundaries/",
-      "source": "data/canon-v65.json",
-      "title": "What v65 Replaces and What It Retains"
+      "source": "data/canon-v75.json",
+      "title": "How to read the records"
     },
     {
       "kind": "canon",
       "key": "canon",
       "url": "/canon/",
-      "source": "data/canon-v65.json",
-      "title": "Current Canon v65"
+      "source": "data/canon-v75.json",
+      "title": "The canon"
     },
     {
       "kind": "myth",
@@ -6594,7 +6602,1078 @@
       "source": "crossscaling/rhayhara-othrys-orthogonal-escalation/index.html",
       "title": "Rhayhara–Othrys Orthogonal Escalation Chain",
       "canon_status": "noncanon-analytical"
+    },
+    {
+      "kind": "canon",
+      "key": "first-steps",
+      "url": "/canon/first-steps/",
+      "source": "data/canon-v75.json",
+      "title": "A first walk through the Empire"
+    },
+    {
+      "kind": "canon",
+      "key": "prodigyhood",
+      "url": "/canon/prodigyhood/",
+      "source": "data/canon-v75.json",
+      "title": "Outerprodigyhood & Transprodigyhood"
+    },
+    {
+      "kind": "canon",
+      "key": "branch-clans",
+      "url": "/canon/branch-clans/",
+      "source": "data/canon-v75.json",
+      "title": "Branch clans"
+    },
+    {
+      "kind": "canon",
+      "key": "clan-rank",
+      "url": "/canon/clan-rank/",
+      "source": "data/canon-v75.json",
+      "title": "Clan Rank"
+    },
+    {
+      "kind": "canon",
+      "key": "branch-clan-rank",
+      "url": "/canon/branch-clan-rank/",
+      "source": "data/canon-v75.json",
+      "title": "Branch Clan Rank"
+    },
+    {
+      "kind": "canon",
+      "key": "clan-governance",
+      "url": "/canon/clan-governance/",
+      "source": "data/canon-v75.json",
+      "title": "Who gives the orders?"
+    },
+    {
+      "kind": "canon",
+      "key": "salth",
+      "url": "/canon/salth/",
+      "source": "data/canon-v75.json",
+      "title": "The handover at Salth"
+    },
+    {
+      "kind": "canon",
+      "key": "conquest-rank",
+      "url": "/canon/conquest-rank/",
+      "source": "data/canon-v75.json",
+      "title": "Conquest Rank"
+    },
+    {
+      "kind": "canon",
+      "key": "blessing-grounds",
+      "url": "/canon/blessing-grounds/",
+      "source": "data/canon-v75.json",
+      "title": "The five grades of blessing grounds"
+    },
+    {
+      "kind": "canon",
+      "key": "battle-for-kanto",
+      "url": "/canon/battle-for-kanto/",
+      "source": "data/canon-v75.json",
+      "title": "The Battle for Kanto"
+    },
+    {
+      "kind": "canon",
+      "key": "clan-merit",
+      "url": "/canon/clan-merit/",
+      "source": "data/canon-v75.json",
+      "title": "Clan merit and metarecords"
+    },
+    {
+      "kind": "canon",
+      "key": "redalious",
+      "url": "/canon/redalious/",
+      "source": "data/canon-v75.json",
+      "title": "Redalious"
+    },
+    {
+      "kind": "canon",
+      "key": "unmatara",
+      "url": "/canon/unmatara/",
+      "source": "data/canon-v75.json",
+      "title": "Unmatara"
+    },
+    {
+      "kind": "canon",
+      "key": "ajelmut",
+      "url": "/canon/ajelmut/",
+      "source": "data/canon-v75.json",
+      "title": "Ajelmut"
+    },
+    {
+      "kind": "canon",
+      "key": "zolfer",
+      "url": "/canon/zolfer/",
+      "source": "data/canon-v75.json",
+      "title": "Zolfer"
+    },
+    {
+      "kind": "canon",
+      "key": "frontier-clans",
+      "url": "/canon/frontier-clans/",
+      "source": "data/canon-v75.json",
+      "title": "Varvadeil and Paliasteri"
+    },
+    {
+      "kind": "canon",
+      "key": "pillar-clans",
+      "url": "/canon/pillar-clans/",
+      "source": "data/canon-v75.json",
+      "title": "The pillar clans and Veyndarion"
+    },
+    {
+      "kind": "canon",
+      "key": "rank-eaters",
+      "url": "/canon/rank-eaters/",
+      "source": "data/canon-v75.json",
+      "title": "Rank Eaters"
+    },
+    {
+      "kind": "canon",
+      "key": "metacompeting",
+      "url": "/canon/metacompeting/",
+      "source": "data/canon-v75.json",
+      "title": "Metacompeting"
+    },
+    {
+      "kind": "canon",
+      "key": "ninety-endowments",
+      "url": "/canon/ninety-endowments/",
+      "source": "data/canon-v75.json",
+      "title": "The ninety endowments"
+    },
+    {
+      "kind": "canon",
+      "key": "second-sons-and-daughters",
+      "url": "/canon/second-sons-and-daughters/",
+      "source": "data/canon-v75.json",
+      "title": "Second Sons and Second Daughters"
+    },
+    {
+      "kind": "canon",
+      "key": "dyvane-challenge",
+      "url": "/canon/dyvane-challenge/",
+      "source": "data/canon-v75.json",
+      "title": "The ships Vaelkarion sent empty"
+    },
+    {
+      "kind": "canon",
+      "key": "rank-tempering",
+      "url": "/canon/rank-tempering/",
+      "source": "data/canon-v75.json",
+      "title": "Rank Tempering"
+    },
+    {
+      "kind": "canon",
+      "key": "royal-competition",
+      "url": "/canon/royal-competition/",
+      "source": "data/canon-v75.json",
+      "title": "The Royal competition"
+    },
+    {
+      "kind": "canon",
+      "key": "rhayhara",
+      "url": "/canon/rhayhara/",
+      "source": "data/canon-v75.json",
+      "title": "Rhayhara Nayhatora"
+    },
+    {
+      "kind": "canon",
+      "key": "qai-lyth",
+      "url": "/canon/qai-lyth/",
+      "source": "data/canon-v75.json",
+      "title": "Qai’lyth"
+    },
+    {
+      "kind": "canon",
+      "key": "halatayo",
+      "url": "/canon/halatayo/",
+      "source": "data/canon-v75.json",
+      "title": "Halatayo"
+    },
+    {
+      "kind": "canon",
+      "key": "orotus",
+      "url": "/canon/orotus/",
+      "source": "data/canon-v75.json",
+      "title": "Orotus"
+    },
+    {
+      "kind": "canon",
+      "key": "dyvane",
+      "url": "/canon/dyvane/",
+      "source": "data/canon-v75.json",
+      "title": "Dyvane Redalious"
+    },
+    {
+      "kind": "canon",
+      "key": "qintara",
+      "url": "/canon/qintara/",
+      "source": "data/canon-v75.json",
+      "title": "Qintara Unmatara"
+    },
+    {
+      "kind": "canon",
+      "key": "zarvayne-redalious",
+      "url": "/canon/zarvayne-redalious/",
+      "source": "data/canon-v75.json",
+      "title": "Zarvayne Redalious"
+    },
+    {
+      "kind": "canon",
+      "key": "qelyra-unmatara",
+      "url": "/canon/qelyra-unmatara/",
+      "source": "data/canon-v75.json",
+      "title": "Qelyra Unmatara"
+    },
+    {
+      "kind": "canon",
+      "key": "vaelia",
+      "url": "/canon/vaelia/",
+      "source": "data/canon-v75.json",
+      "title": "Vaelia’s rescue trial"
+    },
+    {
+      "kind": "canon",
+      "key": "asmouth-varvadeil",
+      "url": "/canon/asmouth-varvadeil/",
+      "source": "data/canon-v75.json",
+      "title": "Asmouth Varvadeil"
+    },
+    {
+      "kind": "canon",
+      "key": "restaysha-paliasteri",
+      "url": "/canon/restaysha-paliasteri/",
+      "source": "data/canon-v75.json",
+      "title": "Restaysha Paliasteri"
+    },
+    {
+      "kind": "canon",
+      "key": "zayfalon-arantae",
+      "url": "/canon/zayfalon-arantae/",
+      "source": "data/canon-v75.json",
+      "title": "Zayfalon Arantae"
+    },
+    {
+      "kind": "canon",
+      "key": "dariyus-venakan",
+      "url": "/canon/dariyus-venakan/",
+      "source": "data/canon-v75.json",
+      "title": "Dariyus Venakan"
+    },
+    {
+      "kind": "canon",
+      "key": "linaele-zolfer",
+      "url": "/canon/linaele-zolfer/",
+      "source": "data/canon-v75.json",
+      "title": "Linaele Zolfer"
+    },
+    {
+      "kind": "canon",
+      "key": "kronz-ajelmut",
+      "url": "/canon/kronz-ajelmut/",
+      "source": "data/canon-v75.json",
+      "title": "Kronz Ajelmut"
+    },
+    {
+      "kind": "canon",
+      "key": "kafai",
+      "url": "/canon/kafai/",
+      "source": "data/canon-v75.json",
+      "title": "Kafai"
+    },
+    {
+      "kind": "canon",
+      "key": "mefuli",
+      "url": "/canon/mefuli/",
+      "source": "data/canon-v75.json",
+      "title": "Mefuli"
+    },
+    {
+      "kind": "canon",
+      "key": "benzshin",
+      "url": "/canon/benzshin/",
+      "source": "data/canon-v75.json",
+      "title": "Benzshin"
+    },
+    {
+      "kind": "canon",
+      "key": "title-standing",
+      "url": "/canon/title-standing/",
+      "source": "data/canon-v75.json",
+      "title": "Who holds a title?"
+    },
+    {
+      "kind": "canon",
+      "key": "outclimbing-climbers",
+      "url": "/canon/outclimbing-climbers/",
+      "source": "data/canon-v75.json",
+      "title": "Outclimbing Climbers"
+    },
+    {
+      "kind": "canon",
+      "key": "outerversing-velocity",
+      "url": "/canon/outerversing-velocity/",
+      "source": "data/canon-v75.json",
+      "title": "Outerversing Velocity"
+    },
+    {
+      "kind": "canon",
+      "key": "arantae",
+      "url": "/canon/arantae/",
+      "source": "data/canon-v75.json",
+      "title": "The Arantae quests"
+    },
+    {
+      "kind": "canon",
+      "key": "quest-grade",
+      "url": "/canon/quest-grade/",
+      "source": "data/canon-v75.json",
+      "title": "The five Quest Grades"
+    },
+    {
+      "kind": "canon",
+      "key": "quest-rank",
+      "url": "/canon/quest-rank/",
+      "source": "data/canon-v75.json",
+      "title": "Quest Rank"
+    },
+    {
+      "kind": "canon",
+      "key": "title-mining",
+      "url": "/canon/title-mining/",
+      "source": "data/canon-v75.json",
+      "title": "Title mining"
+    },
+    {
+      "kind": "canon",
+      "key": "training",
+      "url": "/canon/training/",
+      "source": "data/canon-v75.json",
+      "title": "Training more intensely"
+    },
+    {
+      "kind": "canon",
+      "key": "unlimited-dawn",
+      "url": "/canon/unlimited-dawn/",
+      "source": "data/canon-v75.json",
+      "title": "Unlimited Dawn"
+    },
+    {
+      "kind": "canon",
+      "key": "arthiteans",
+      "url": "/canon/arthiteans/",
+      "source": "data/canon-v75.json",
+      "title": "Arthitean bodies and senses"
+    },
+    {
+      "kind": "canon",
+      "key": "post-archdivine-era",
+      "url": "/canon/post-archdivine-era/",
+      "source": "data/canon-v75.json",
+      "title": "The fall of Nilioh"
+    },
+    {
+      "kind": "canon",
+      "key": "five-endowments",
+      "url": "/canon/five-endowments/",
+      "source": "data/canon-v75.json",
+      "title": "The five endowments"
+    },
+    {
+      "kind": "canon",
+      "key": "three-blessing-laws",
+      "url": "/canon/three-blessing-laws/",
+      "source": "data/canon-v75.json",
+      "title": "Crimson, Azure and Violet"
+    },
+    {
+      "kind": "canon",
+      "key": "chronotitude",
+      "url": "/canon/chronotitude/",
+      "source": "data/canon-v75.json",
+      "title": "Chronotitude and the reach of a future"
+    },
+    {
+      "kind": "canon",
+      "key": "archarthiteans",
+      "url": "/canon/archarthiteans/",
+      "source": "data/canon-v75.json",
+      "title": "How an Archarthitean meets a rival"
+    },
+    {
+      "kind": "canon",
+      "key": "low-and-mid-deities",
+      "url": "/canon/low-and-mid-deities/",
+      "source": "data/canon-v75.json",
+      "title": "Lesser and Greater Deities"
+    },
+    {
+      "kind": "canon",
+      "key": "strength-and-nature-quality",
+      "url": "/canon/strength-and-nature-quality/",
+      "source": "data/canon-v75.json",
+      "title": "Strength and nature-quality"
+    },
+    {
+      "kind": "canon",
+      "key": "high-deities",
+      "url": "/canon/high-deities/",
+      "source": "data/canon-v75.json",
+      "title": "High Deities and the right to rule a field"
+    },
+    {
+      "kind": "canon",
+      "key": "true-titles",
+      "url": "/canon/true-titles/",
+      "source": "data/canon-v75.json",
+      "title": "What a True title entails"
+    },
+    {
+      "kind": "canon",
+      "key": "outer-deities",
+      "url": "/canon/outer-deities/",
+      "source": "data/canon-v75.json",
+      "title": "The two families of an Outer title"
+    },
+    {
+      "kind": "canon",
+      "key": "divinity-irrelevancy",
+      "url": "/canon/divinity-irrelevancy/",
+      "source": "data/canon-v75.json",
+      "title": "Divinity Irrelevancy"
+    },
+    {
+      "kind": "canon",
+      "key": "succession",
+      "url": "/canon/succession/",
+      "source": "data/canon-v75.json",
+      "title": "How a challenger ascends"
+    },
+    {
+      "kind": "canon",
+      "key": "titulineage",
+      "url": "/canon/titulineage/",
+      "source": "data/canon-v75.json",
+      "title": "What a title leaves to descendants"
+    },
+    {
+      "kind": "canon",
+      "key": "paraage",
+      "url": "/canon/paraage/",
+      "source": "data/canon-v75.json",
+      "title": "Paraage and the age of a deity"
+    },
+    {
+      "kind": "canon",
+      "key": "founders",
+      "url": "/canon/founders/",
+      "source": "data/canon-v75.json",
+      "title": "Rhayhara’s Founder System"
+    },
+    {
+      "kind": "canon",
+      "key": "imperial-time",
+      "url": "/canon/imperial-time/",
+      "source": "data/canon-v75.json",
+      "title": "Time inside the Empire"
+    },
+    {
+      "kind": "canon",
+      "key": "onanhi",
+      "url": "/canon/onanhi/",
+      "source": "data/canon-v75.json",
+      "title": "Training in the Onanhi Realm"
+    },
+    {
+      "kind": "canon",
+      "key": "amniverses",
+      "url": "/canon/amniverses/",
+      "source": "data/canon-v75.json",
+      "title": "Shallow, Deep and Abyssal"
+    },
+    {
+      "kind": "canon",
+      "key": "astlethorn",
+      "url": "/canon/astlethorn/",
+      "source": "data/canon-v75.json",
+      "title": "The way out of Astlethorn"
+    },
+    {
+      "kind": "canon",
+      "key": "abyssal-campaign",
+      "url": "/canon/abyssal-campaign/",
+      "source": "data/canon-v75.json",
+      "title": "The last captive in the Abyssal campaign"
+    },
+    {
+      "kind": "hub",
+      "key": "book",
+      "url": "/book/",
+      "source": "data/book-v75.json",
+      "title": "Arthitean God v75"
+    },
+    {
+      "kind": "book",
+      "key": "01",
+      "url": "/book/01/",
+      "source": "data/book-v75.json",
+      "title": "ARTHITEAN GOD v75"
+    },
+    {
+      "kind": "book",
+      "key": "02",
+      "url": "/book/02/",
+      "source": "data/book-v75.json",
+      "title": "How one clan can hold two ranks"
+    },
+    {
+      "kind": "book",
+      "key": "03",
+      "url": "/book/03/",
+      "source": "data/book-v75.json",
+      "title": "A guide to Rank Eaters and their descendants"
+    },
+    {
+      "kind": "book",
+      "key": "04",
+      "url": "/book/04/",
+      "source": "data/book-v75.json",
+      "title": "The five endowments across seven wing ranks"
+    },
+    {
+      "kind": "book",
+      "key": "05",
+      "url": "/book/05/",
+      "source": "data/book-v75.json",
+      "title": "PART 0 — THE POST-ARCHDIVINE ERA"
+    },
+    {
+      "kind": "book",
+      "key": "06",
+      "url": "/book/06/",
+      "source": "data/book-v75.json",
+      "title": "PART I — GOVERNING DEFINITIONS AND OPERATING RULES"
+    },
+    {
+      "kind": "book",
+      "key": "07",
+      "url": "/book/07/",
+      "source": "data/book-v75.json",
+      "title": "PART II — WORKED IMPLICATIONS AND STRESS TESTS"
+    },
+    {
+      "kind": "book",
+      "key": "08",
+      "url": "/book/08/",
+      "source": "data/book-v75.json",
+      "title": "PART III — HOW THE RULES FIT TOGETHER"
+    },
+    {
+      "kind": "book",
+      "key": "09",
+      "url": "/book/09/",
+      "source": "data/book-v75.json",
+      "title": "PART IV — RETAINED WORLD CANON, TITLES, CLANS AND SPECIALIZED SYSTEMS"
+    },
+    {
+      "kind": "book",
+      "key": "10",
+      "url": "/book/10/",
+      "source": "data/book-v75.json",
+      "title": "1. Global canon and the two Time Flow Factors"
+    },
+    {
+      "kind": "book",
+      "key": "11",
+      "url": "/book/11/",
+      "source": "data/book-v75.json",
+      "title": "2. Fate, Hyperfateability, Fateboundless, Ultraexpectation, Para-expectation, Transconceptuality, and Trans-expectation Structure"
+    },
+    {
+      "kind": "book",
+      "key": "12",
+      "url": "/book/12/",
+      "source": "data/book-v75.json",
+      "title": "3. Aptitude, Hyperchronotitude and the history of a capacity"
+    },
+    {
+      "kind": "book",
+      "key": "13",
+      "url": "/book/13/",
+      "source": "data/book-v75.json",
+      "title": "4. Bloodline Blessing Strength, nature-quality and pressure"
+    },
+    {
+      "kind": "book",
+      "key": "14",
+      "url": "/book/14/",
+      "source": "data/book-v75.json",
+      "title": "5. Archarthiteanhood and persistent rivals"
+    },
+    {
+      "kind": "book",
+      "key": "15",
+      "url": "/book/15/",
+      "source": "data/book-v75.json",
+      "title": "6. Archarthitean Qualification, Inheritance, Quality, and Aptitude Modes"
+    },
+    {
+      "kind": "book",
+      "key": "16",
+      "url": "/book/16/",
+      "source": "data/book-v75.json",
+      "title": "7. Domain Examples and Major Archarthiteans"
+    },
+    {
+      "kind": "book",
+      "key": "17",
+      "url": "/book/17/",
+      "source": "data/book-v75.json",
+      "title": "8. Low- and Mid-Ranked Deityhood: the L and G branches"
+    },
+    {
+      "kind": "book",
+      "key": "18",
+      "url": "/book/18/",
+      "source": "data/book-v75.json",
+      "title": "9. Lesser Arthitean Deityhood: recursive Strength surpassal"
+    },
+    {
+      "kind": "book",
+      "key": "19",
+      "url": "/book/19/",
+      "source": "data/book-v75.json",
+      "title": "10. Greater Arthitean Deityhood: recursion in nature-quality"
+    },
+    {
+      "kind": "book",
+      "key": "20",
+      "url": "/book/20/",
+      "source": "data/book-v75.json",
+      "title": "11. Strength and nature-quality: how the two recursions interact"
+    },
+    {
+      "kind": "book",
+      "key": "21",
+      "url": "/book/21/",
+      "source": "data/book-v75.json",
+      "title": "11A. v41 Higher-Tier Propagation of the Archarthitean Hexabranch"
+    },
+    {
+      "kind": "book",
+      "key": "22",
+      "url": "/book/22/",
+      "source": "data/book-v75.json",
+      "title": "11B. Tier Paraage Factors and parahistorical amplification"
+    },
+    {
+      "kind": "book",
+      "key": "23",
+      "url": "/book/23/",
+      "source": "data/book-v75.json",
+      "title": "11C. Outer Deityhood: the two conditions for an Ultraabnormable tier"
+    },
+    {
+      "kind": "book",
+      "key": "24",
+      "url": "/book/24/",
+      "source": "data/book-v75.json",
+      "title": "11D. Outer Deityhood: the L1–L12 and Q1–Q12 branches"
+    },
+    {
+      "kind": "book",
+      "key": "25",
+      "url": "/book/25/",
+      "source": "data/book-v75.json",
+      "title": "11E. Divinity Irrelevancy in Arthitean Outer Deityhood"
+    },
+    {
+      "kind": "book",
+      "key": "26",
+      "url": "/book/26/",
+      "source": "data/book-v75.json",
+      "title": "11F. What a True title creates"
+    },
+    {
+      "kind": "book",
+      "key": "27",
+      "url": "/book/27/",
+      "source": "data/book-v75.json",
+      "title": "11G. True-Titulary Surpassal"
+    },
+    {
+      "kind": "book",
+      "key": "28",
+      "url": "/book/28/",
+      "source": "data/book-v75.json",
+      "title": "13. Deific Inheritance and Lineage Escalation"
+    },
+    {
+      "kind": "book",
+      "key": "29",
+      "url": "/book/29/",
+      "source": "data/book-v75.json",
+      "title": "13A. v41 Immovable Deity-Titulineage Rewrite Law"
+    },
+    {
+      "kind": "book",
+      "key": "30",
+      "url": "/book/30/",
+      "source": "data/book-v75.json",
+      "title": "14. Fair Competitive Succession and Ascensive Transfer"
+    },
+    {
+      "kind": "book",
+      "key": "31",
+      "url": "/book/31/",
+      "source": "data/book-v75.json",
+      "title": "15. Rhayhara, Qintara, Dyvane, and the Founder System"
+    },
+    {
+      "kind": "book",
+      "key": "32",
+      "url": "/book/32/",
+      "source": "data/book-v75.json",
+      "title": "16. Onanhi Realm and Shae'ro"
+    },
+    {
+      "kind": "book",
+      "key": "33",
+      "url": "/book/33/",
+      "source": "data/book-v75.json",
+      "title": "17. Final Hierarchy and Canon Summary"
+    },
+    {
+      "kind": "book",
+      "key": "34",
+      "url": "/book/34/",
+      "source": "data/book-v75.json",
+      "title": "18. Arantae Quest-Grade, Quest-Rank, Kafai/Mefuli Title-Gating, Title-Mining, and Progressive-Resistance System"
+    },
+    {
+      "kind": "book",
+      "key": "35",
+      "url": "/book/35/",
+      "source": "data/book-v75.json",
+      "title": "18A. v41 Quest Grade and Quest Rank Competitive System"
+    },
+    {
+      "kind": "book",
+      "key": "36",
+      "url": "/book/36/",
+      "source": "data/book-v75.json",
+      "title": "19. The polyouterversal Empire: Vanguard, ascension, avatars and relative rank"
+    },
+    {
+      "kind": "book",
+      "key": "37",
+      "url": "/book/37/",
+      "source": "data/book-v75.json",
+      "title": "20. v41 Amero Position-Standardized Causal-Merit Architecture, Velocity, Acceleration, Outer Titles, and Lineage Consequences"
+    },
+    {
+      "kind": "book",
+      "key": "38",
+      "url": "/book/38/",
+      "source": "data/book-v75.json",
+      "title": "20A. Training more intensely to improve oneself"
+    },
+    {
+      "kind": "book",
+      "key": "39",
+      "url": "/book/39/",
+      "source": "data/book-v75.json",
+      "title": "21. Forge Deities and the Ajelmut and Zolfer Clans"
+    },
+    {
+      "kind": "book",
+      "key": "40",
+      "url": "/book/40/",
+      "source": "data/book-v75.json",
+      "title": "22. OUTERVERSE CLAN TERRITORY, CONQUEST AND BLESSING-GROUND FERTILITY"
+    },
+    {
+      "kind": "book",
+      "key": "41",
+      "url": "/book/41/",
+      "source": "data/book-v75.json",
+      "title": "23. CONQUEST RANK COMPETITION, CLAN DEVELOPMENT AND THREE-LAW INTERACTIONS"
+    },
+    {
+      "kind": "book",
+      "key": "42",
+      "url": "/book/42/",
+      "source": "data/book-v75.json",
+      "title": "23A. THE BATTLE FOR KANTO: CLAN ASCENT, DECLINE, RETROLINEAL CHANGE AND IMPERIAL DEVELOPMENT"
+    },
+    {
+      "kind": "book",
+      "key": "43",
+      "url": "/book/43/",
+      "source": "data/book-v75.json",
+      "title": "23B. Rank Eaters and Royal Rank Tempering"
+    },
+    {
+      "kind": "book",
+      "key": "44",
+      "url": "/book/44/",
+      "source": "data/book-v75.json",
+      "title": "23C. Branch clans and Branch Clan Rank"
+    },
+    {
+      "kind": "book",
+      "key": "45",
+      "url": "/book/45/",
+      "source": "data/book-v75.json",
+      "title": "24. The Amniverses, Descenders and the outerverse network"
+    },
+    {
+      "kind": "book",
+      "key": "46",
+      "url": "/book/46/",
+      "source": "data/book-v75.json",
+      "title": "25. Abyssal danger: what can be lost, and on what scale?"
+    },
+    {
+      "kind": "book",
+      "key": "47",
+      "url": "/book/47/",
+      "source": "data/book-v75.json",
+      "title": "26. Bloodline Blessings across the Abyssal campaign"
+    },
+    {
+      "kind": "book",
+      "key": "48",
+      "url": "/book/48/",
+      "source": "data/book-v75.json",
+      "title": "27. Complete conquest, recovery of every abducted Arthitean and the resulting Empire"
+    },
+    {
+      "kind": "book",
+      "key": "49",
+      "url": "/book/49/",
+      "source": "data/book-v75.json",
+      "title": "Appendix A. Post-Dalroemar Reward and Arthitean Trait Canon"
+    },
+    {
+      "kind": "book",
+      "key": "50",
+      "url": "/book/50/",
+      "source": "data/book-v75.json",
+      "title": "Appendix H. Exhaustive Arantae Quest Grades, Quest Rank, Kafai/Mefuli Title Gating, Title Mining, Progressive Resistance, and Quest-Ceiling Canon"
+    },
+    {
+      "kind": "book",
+      "key": "51",
+      "url": "/book/51/",
+      "source": "data/book-v75.json",
+      "title": "Appendix I. Exhaustive Kafai/Mefuli Title Qualification, Maintenance, Vacancy, Quest Vesting, and Rank-Displacement Canon"
+    },
+    {
+      "kind": "book",
+      "key": "52",
+      "url": "/book/52/",
+      "source": "data/book-v75.json",
+      "title": "Appendix J. Exhaustive Hyperabnormable, Counterattributableness, Ultraabnormable, and Outer-Deity Implication Canon"
+    },
+    {
+      "kind": "book",
+      "key": "53",
+      "url": "/book/53/",
+      "source": "data/book-v75.json",
+      "title": "Appendix K. Exhaustive Polyouterversal Empire, Outerversal Vanguard, Avatar, Rank, and Velocity Canon"
+    },
+    {
+      "kind": "book",
+      "key": "54",
+      "url": "/book/54/",
+      "source": "data/book-v75.json",
+      "title": "Appendix L. Exhaustive Immovable Deity-Titulineage Rewrite Canon"
+    },
+    {
+      "kind": "book",
+      "key": "55",
+      "url": "/book/55/",
+      "source": "data/book-v75.json",
+      "title": "Appendix M. Exhaustive Amero Causal-Merit, Velocity, Acceleration, Outer-Title, and Titulineage Canon"
+    },
+    {
+      "kind": "book",
+      "key": "56",
+      "url": "/book/56/",
+      "source": "data/book-v75.json",
+      "title": "Lineage records, specialist titles and the Founder’s factors"
+    },
+    {
+      "kind": "book",
+      "key": "57",
+      "url": "/book/57/",
+      "source": "data/book-v75.json",
+      "title": "Appendix N. How the four reward categories work at each rank"
+    },
+    {
+      "kind": "book",
+      "key": "58",
+      "url": "/book/58/",
+      "source": "data/book-v75.json",
+      "title": "Appendix O. Bloodline Hypersystem Blessings and four-category recursion"
+    },
+    {
+      "kind": "book",
+      "key": "59",
+      "url": "/book/59/",
+      "source": "data/book-v75.json",
+      "title": "Appendix P. Astlethorn: conditions, campaigns and rewards"
+    },
+    {
+      "kind": "book",
+      "key": "60",
+      "url": "/book/60/",
+      "source": "data/book-v75.json",
+      "title": "Appendix R — Astlethorn: imperial time, the transversal limit and Descender networks"
+    },
+    {
+      "kind": "book",
+      "key": "61",
+      "url": "/book/61/",
+      "source": "data/book-v75.json",
+      "title": "Appendix S — v51 Governing Canon: Blessing Indivisibleness, Causal Systems, and Color Packages"
+    },
+    {
+      "kind": "book",
+      "key": "62",
+      "url": "/book/62/",
+      "source": "data/book-v75.json",
+      "title": "Appendix T — v51 Controlling Astlethorn and Outerverse Canon"
+    },
+    {
+      "kind": "book",
+      "key": "63",
+      "url": "/book/63/",
+      "source": "data/book-v75.json",
+      "title": "Appendix U — Worked causal audits and exhaustive interaction cases"
+    },
+    {
+      "kind": "book",
+      "key": "64",
+      "url": "/book/64/",
+      "source": "data/book-v75.json",
+      "title": "Appendix V — v52 Governing Law of Bloodline Blessing Antiredundancy"
+    },
+    {
+      "kind": "book",
+      "key": "65",
+      "url": "/book/65/",
+      "source": "data/book-v75.json",
+      "title": "Appendix W — v53 Recursive Causal and Metacausal Non-Attributability"
+    },
+    {
+      "kind": "book",
+      "key": "66",
+      "url": "/book/66/",
+      "source": "data/book-v75.json",
+      "title": "Appendix X — v54 Governing Laws of Antirequirement: Azure, Violet, Temporal Rewrites and Three-Law Integration"
+    },
+    {
+      "kind": "book",
+      "key": "67",
+      "url": "/book/67/",
+      "source": "data/book-v75.json",
+      "title": "Appendix Y — v55 Controlling Conquest-Clan System, Violet Fertility and Three-Law Implications"
+    },
+    {
+      "kind": "book",
+      "key": "68",
+      "url": "/book/68/",
+      "source": "data/book-v75.json",
+      "title": "Appendix Z — Apex Fertile conquest, merit records, metarecords and lineage"
+    },
+    {
+      "kind": "book",
+      "key": "69",
+      "url": "/book/69/",
+      "source": "data/book-v75.json",
+      "title": "Appendix AA — v57 Intergenerational Outer-Deity Specific Divinity Quality, Royal Power Lineage, and Chief-Officer Implications"
+    },
+    {
+      "kind": "book",
+      "key": "70",
+      "url": "/book/70/",
+      "source": "data/book-v75.json",
+      "title": "Appendix AB — Outerabnormalness: boundary cases and lineage applications"
+    },
+    {
+      "kind": "book",
+      "key": "71",
+      "url": "/book/71/",
+      "source": "data/book-v75.json",
+      "title": "Appendix AC — v59 Effective Antipredestination of Predestinability and Outerabnormal Outer Deityhood"
+    },
+    {
+      "kind": "book",
+      "key": "72",
+      "url": "/book/72/",
+      "source": "data/book-v75.json",
+      "title": "Appendix AD. Chronotitude, Outerprodigyhood and Transprodigyhood"
+    },
+    {
+      "kind": "book",
+      "key": "73",
+      "url": "/book/73/",
+      "source": "data/book-v75.json",
+      "title": "Appendix AE. Divinity Irrelevancy"
+    },
+    {
+      "kind": "book",
+      "key": "74",
+      "url": "/book/74/",
+      "source": "data/book-v75.json",
+      "title": "Appendix AF. The offices behind a title"
+    },
+    {
+      "kind": "book",
+      "key": "75",
+      "url": "/book/75/",
+      "source": "data/book-v75.json",
+      "title": "Appendix AG. What it takes to keep a True title"
+    },
+    {
+      "kind": "book",
+      "key": "76",
+      "url": "/book/76/",
+      "source": "data/book-v75.json",
+      "title": "Appendix AH. The Empty Ferry"
+    },
+    {
+      "kind": "book",
+      "key": "77",
+      "url": "/book/77/",
+      "source": "data/book-v75.json",
+      "title": "Appendix AI. One pair of wings"
+    },
+    {
+      "kind": "book",
+      "key": "78",
+      "url": "/book/78/",
+      "source": "data/book-v75.json",
+      "title": "Appendix AJ. The place that stayed the same"
+    },
+    {
+      "kind": "book",
+      "key": "79",
+      "url": "/book/79/",
+      "source": "data/book-v75.json",
+      "title": "Appendix AK. The handover at Salth"
+    },
+    {
+      "kind": "hub",
+      "key": "library",
+      "url": "/library/",
+      "source": "library/index.html",
+      "title": "Library"
     }
   ],
-  "scope_note": "Includes canonical corpus routes plus canonical Myth narrative routes and explicitly labelled noncanon analytical Crossscaling routes; canon_status preserves the boundary."
+  "scope_note": "Guide and book routes use Arthitean God v75. The library also links historical editions. Existing source routes, original transmissions and the publication status of myths and crossscaling entries are preserved."
 }

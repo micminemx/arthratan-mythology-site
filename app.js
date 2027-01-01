@@ -37,7 +37,7 @@ function artAction(label,href,img,cls='primary'){return `<a class="${cls} art-ac
 
 async function home(){const m=await load('manifest');setCrumb('Sanctuary');main.innerHTML=`
 <section class="hero"><img src="assets/art/arthratan-twilight-citadel.webp" alt="Arthratan mythology citadel populated by black-phoenix-winged Arthiteans"><div class="hero-content"><div class="eyebrow">Living visual world-canon · Arthratan mythology</div><h1>The Arthitean Codex</h1><p>A navigable sanctuary for <b>Divine v144</b>, <b>Hypergendered Logic</b>, and the newest living canon—converted from document-mass into visual systems, character architecture, searchable source-pages and formal substructures.</p><div class="hero-actions">${artAction('Enter the Visual Atlas','#atlas','assets/art/chibi-sources.webp')}${artAction('Search all canon','#search','assets/art/chibi-search.webp','secondary')}</div></div></section>
-<section class="section-head"><div class="eyebrow">Governing Canon · v65</div><h2>Current Arthitean canon</h2><p>Explore Sovereignty, Kanto, Bloodline Blessings, deity ranks, clans and Outerverses. Older explanations yield to this edition where they conflict.</p><p><a class="primary" href="/canon/">Browse the v65 reference</a></p></section><div class="stats-strip"><div class="stat"><b>${m.stats.divine_sections}</b><span>Divine sections</span></div><div class="stat"><b>${m.stats.hgl_pages}</b><span>HGL source pages</span></div><div class="stat"><b>${m.stats.hgl_toc_entries}</b><span>HGL indexed headings</span></div><div class="stat"><b>${m.stats.conversation_canon_sections}</b><span>Newest canon nodes</span></div></div>
+<section class="section-head"><div class="eyebrow">Governing Canon · v75</div><h2>Current Arthitean canon</h2><p>Explore Sovereignty, Kanto, Bloodline Blessings, deity ranks, clans and Outerverses. Older explanations yield to this edition where they conflict.</p><p><a class="primary" href="/canon/">Browse the v75 reference</a></p></section><div class="stats-strip"><div class="stat"><b>${m.stats.divine_sections}</b><span>Divine sections</span></div><div class="stat"><b>${m.stats.hgl_pages}</b><span>HGL source pages</span></div><div class="stat"><b>${m.stats.hgl_toc_entries}</b><span>HGL indexed headings</span></div><div class="stat"><b>${m.stats.conversation_canon_sections}</b><span>Newest canon nodes</span></div></div>
 <div class="section-head"><h2>Enter by system, not by document</h2><p>The site keeps the complete source material accessible, but the default experience is concept-first: diagrams, ladders, operator maps, character arcs and crosslinked subpages.</p></div>
 <div class="grid three gateway-grid">${gatewayCard('Metagovernance & Ultraarsayne','Scaling','Rules → Metarules → Antipossibility → Lydrextent → Arsayne-family totality recursion.','#scaling','assets/art/chibi-scaling.webp')}${gatewayCard('Rhayhara','Goddess of Arthiteans','Sealed legacy, beginningless past, Negative Rewrite growth and the tension between former war-goddess power and present protector-rulership.','#rhayhara','assets/art/chibi-rhayhara.webp')}${gatewayCard('Hypergendered Logic','Formal biology','PA, IH, PH, Γ, Suprafemale/Supramale recursion, Archwomanhood/Archmanhood and transordinal inheritance.','#hgl','assets/art/chibi-hgl.webp')}</div>
 <div class="section-head"><h2>Arthitean visual identity</h2><p>The site’s original artwork follows the canon: reddish-brown skin, dark-red hair, purple eyes, and black phoenix-like wings—not angelic or demonic wings.</p></div><div class="phenotype-art"><img src="assets/art/arthitean-royal-pair.webp" alt="Arthitean man and woman with reddish-brown skin, dark-red hair, purple eyes and black phoenix-like wings"></div><div class="section-head"><h2>Arthitean living portraiture</h2><p>Generated character art now replaces the former abstract decorative figures throughout the living-canon pages.</p></div><div class="art-gallery">${artCard('assets/art/rhayhara-crowned.webp','Rhayhara','Goddess of Arthiteans · phoenix-crowned ruler',true)}${artCard('assets/art/arthitean-male-warrior.webp','Arthitean male','Extremely masculine divine warrior',true)}${artCard('assets/art/arthitean-female-goddess.webp','Arthitean female','Goddessly, strongly feminine Arthitean',true)}</div><div class="section-head"><h2>Arthratan mythology panoramas</h2><p>World-art is used as page architecture: civilization, rulership, warfare, archives, gates and metaphysical ascent.</p></div><div class="arthratan-mosaic">${artCard('assets/art/arthratan-palace.webp','The Celestial Palace','Arthitean imperial-metaphysical architecture')}${artCard('assets/art/arthratan-phoenix-throne.webp','Phoenix Throne','Divine sovereignty at monumental scale')}${artCard('assets/art/arthratan-gates.webp','Celestial Gates','Thresholds between higher Arthratan structures')}${artCard('assets/art/arthratan-archive-scholars.webp','Living Archive','Arthitean scholarship within the mythology')}</div>`}
@@ -58,7 +58,7 @@ ${artBanner('assets/art/arthratan-shattered-divide.webp','Negative Rewrite · vi
 <div class="section-head"><h2>Four worked examples</h2></div><div class="grid two">${s.examples.map(([a,b])=>card(a,'Negative Rewrite example',b)).join('')}</div>
 <div class="section-head"><h2>Canonical definition</h2></div><div class="card">${s.body.map(p=>`<p style="margin:0 0 12px">${esc(p)}</p>`).join('')}</div>`}
 
-async function arthiteans(){const c=await load('canon');const s=c.sections.find(x=>x.id==='arthitean-states');setCrumb('Arthitean Ranks');main.innerHTML=pageIntro('Governing canon v65','Arthitean Ranks & Wings','The seven-tier ladder keeps inherited architecture, demonstrated accomplishments, standing and vested titles distinct.','assets/art/chibi-arthiteans.webp')+`
+async function arthiteans(){const c=await load('canon');const s=c.sections.find(x=>x.id==='arthitean-states');setCrumb('Arthitean Ranks');main.innerHTML=pageIntro('Governing canon v75','Arthitean Ranks & Wings','The seven-tier ladder keeps inherited architecture, demonstrated accomplishments, standing and vested titles distinct.','assets/art/chibi-arthiteans.webp')+`
 <div class="section-head"><h2>Seven distinct statuses</h2><p>Each wing count marks a different tier.</p></div><div class="grid two">${s.body.slice(0,7).map(p=>{const [title,...detail]=p.split(': ');return card(title,'Arthitean status',detail.join(': '));}).join('')}</div>
 <div class="section-head"><h2>Qualification, inheritance & succession</h2></div><div class="card">${s.body.slice(7).map(p=>`<p>${esc(p)}</p>`).join('')}<p><a href="/canon/deity-ranks/">Read the full governing reference</a></p></div>`}
 
@@ -124,8 +124,8 @@ async function masterpagesHub(){
     </div>`;
   }
 
-  main.innerHTML = pageIntro('Canonical concept atlas · Source vs explanation · Formal ontology','Masterpages Directory','Authoritative masterpages unifying verbatim source canon, explanatory analysis, mathematical formalization, and character links.','assets/art/chibi-scaling.webp') + `
-  <div class="warning"><b>Source-vs-Explanation Invariant:</b> Masterpages enforce strict visual and structural separation between verbatim source canon (gold panels) and non-canonical explanatory commentary (teal panels).</div>
+  main.innerHTML = pageIntro('Canonical concept atlas · Source vs explanation · Formal ontology','Masterpages Directory','Authoritative masterpages unifying canon summaries, explanatory analysis, mathematical formalization, and character links.','assets/art/chibi-scaling.webp') + `
+  <div class="warning"><b>Source-vs-Explanation Invariant:</b> Masterpages enforce strict visual and structural separation between canon summaries (gold panels) and non-canonical explanatory commentary (teal panels).</div>
   ${domainHtml}
   `;
 }
@@ -159,7 +159,7 @@ async function masterpageView(id){
           'empress-rhayhara':'rhayhara',
           'asmouth':'asmouth-varvadeil',
           'annaris':'annaris-deyhamora',
-          'orotus':'holy-black-phoenix',
+          'holy-black-phoenix':'orotus',
           'qai\'lyth':'qailyth'
         }[cslug] || cslug;
         const href = canonical === 'rhayhara' ? '#rhayhara' : `#character:${canonical}`;
@@ -174,10 +174,10 @@ async function masterpageView(id){
   ` : '';
 
   main.innerHTML = pageIntro(m.class, m.title, m.summary, 'assets/art/chibi-scaling.webp') + `
-    <div class="concept-nav"><a href="#masterpages">← Masterpages directory</a><a href="#masterpages">${esc(m.domain_name)}</a></div>
+    <div class="concept-nav"><a href="#masterpages">← Masterpages directory</a>${m.governing_reference ? `<a href="${esc(m.governing_reference)}">Read the v75 guide</a>` : ""}<a href="#masterpages">${esc(m.domain_name)}</a></div>
 
-    <div class="section-head"><h2 style="color:#FFD700">Verbatim Source Canon</h2><p>Primary authoritative text, normalized only for typography.</p></div>
-    <div class="card" style="border-left:4px solid #FFD700; background:rgba(255,215,0,0.04)">${canonHtml || '<p>No verbatim fragment recorded.</p>'}</div>
+    <div class="section-head"><h2 style="color:#FFD700">Canon summary</h2><p>Follow the current guide where the archive differs.</p></div>
+    <div class="card" style="border-left:4px solid #FFD700; background:rgba(255,215,0,0.04)">${canonHtml || '<p>No summary recorded.</p>'}</div>
 
     <div class="section-head"><h2 style="color:#00FFCC">Explanatory & Causal Analysis</h2><p>Non-canonical interpretive analysis to make the underlying mechanics inspectable.</p></div>
     <div class="card" style="border-left:4px solid #00FFCC; background:rgba(0,255,204,0.04)">
@@ -610,7 +610,7 @@ async function router(){
     if(h.startsWith('index:'))return siteIndexView(h.slice(6));
     if(h==='index'||h==='glossary')return siteIndexView('');
     if(h==='ontology'||h==='causal-ontology'||h==='causality')return causalOntologyView();
-    if(h==='home'||h==='')return home();
+    if(h==='home'||h==='')return location.replace('/');
     if(h==='atlas')return atlas();
     if(h==='scaling')return scaling();
     if(h==='negative-rewrite')return negativeRewrite();
@@ -619,7 +619,7 @@ async function router(){
     if(h==='hgl')return hgl();
     if(h==='divine')return divine();
     if(h==='hgl-archive')return hglArchive();
-    if(h==='search')return searchPage();
+    if(h==='search')return location.replace('/search/?q='+encodeURIComponent(new URLSearchParams(location.search).get('q')||''));
     if(h==='sources')return sources();
     if(h.startsWith('divine-section:')){
       setBreadcrumbs([{label:'Sanctuary',href:'#home'},{label:'Divine v144 Archive',href:'#divine'},{label:'Section '+h.split(':')[1]}]);

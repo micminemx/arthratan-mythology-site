@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 import { readdir, readFile } from "node:fs/promises";
+import { createHash } from "node:crypto";
 import path from "node:path";
 import process from "node:process";
 
@@ -112,6 +113,19 @@ function zubaidaCrossrefs(base) {
   }
   if (Array.isArray(d.coverage)) {
     if (base && d.coverage[0] !== base.source.size) fail(f, "coverage[0]", `${d.coverage[0]} != source corpus ${base.source.size}`);
+    // Edges point into the original reviewed prefix by position. Appending new
+    // readings is safe, but sorting the master IDs would silently retarget them.
+    if (d.reviewed !== d.coverage[3] || !Number.isInteger(d.remaining) || d.remaining < 0 || d.reviewed + d.remaining !== d.coverage[0]) {
+      fail(f, "coverage", "reviewed and pending counts must match the corpus");
+    }
+    if (d.remaining && d.status !== "partial") fail(f, "status", "pending cross-references require partial status");
+    if (base) {
+      const reviewedIds = [...base.source].slice(0, d.reviewed).join("\n");
+      if (createHash("sha256").update(reviewedIds).digest("hex") !== d.reviewed_source_ids_sha256) {
+        fail(f, "source_order", "reviewed source order changed, invalidating positional cross-references");
+      }
+    }
+    if ([...seenSources].some(i => i >= d.reviewed)) fail(f, "edges", "edge points into unreviewed readings");
     if (d.coverage[4] !== rows.length) fail(f, "coverage[4]", `${d.coverage[4]} != encoded edges ${rows.length}`);
     if (d.coverage[5] !== concepts.size) fail(f, "coverage[5]", `${d.coverage[5]} != concepts ${concepts.size}`);
     if (d.coverage[3] > d.coverage[0] || seenSources.size > d.coverage[3]) fail(f, "coverage[3]", "reviewed-source coverage is inconsistent");
@@ -119,8 +133,28 @@ function zubaidaCrossrefs(base) {
 }
 
 function zubaidaCharacters(base) {
-  const f = "data/zubaida-character-links.json", d = docs.get(f);
+  const f = "data/zubaida-character-links.json";
+  let d = docs.get(f);
   if (!d) return;
+  // Match the CI compatibility view in memory when validating a fresh checkout.
+  // Preserve the compact archive representation and its original Git blob IDs.
+  if (!d.entity && !d.tx && d.e && d.t) {
+    const unpack = (fields, rows, label, select) => {
+      if (!Array.isArray(fields) || !O(rows)) {
+        fail(f, label, "malformed field registry or encoded rows");
+        return {};
+      }
+      return Object.fromEntries(Object.entries(rows).map(([key, row]) => {
+        if (!Array.isArray(row)) fail(f, key, "expected encoded array row");
+        const x = Object.fromEntries(fields.map((field, i) => [field, A(row)[i]]));
+        return [key, select(x)];
+      }));
+    };
+    d = { ...d,
+      entity: unpack(d.ef, d.e, "e", x => ({ n: x.name, k: x.kind, a: A(x.aliases) })),
+      tx: unpack(d.tf, d.t, "t", x => ({ sha: x.sha, e: A(x.entities) })),
+    };
+  }
   for (const k of ["reviewed","expected","remaining"]) if (!Number.isInteger(d[k]) || d[k] < 0) fail(f,k,"must be non-negative integer");
   if (Number.isInteger(d.reviewed) && Number.isInteger(d.remaining) && d.reviewed + d.remaining !== d.expected) fail(f,"coverage","reviewed + remaining != expected");
   if (base && Number.isInteger(d.expected) && d.expected !== base.source.size) fail(f,"expected",`${d.expected} != source corpus ${base.source.size}`);
