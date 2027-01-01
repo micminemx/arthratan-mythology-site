@@ -6,7 +6,6 @@ import json
 import os
 import pathlib
 import re
-import shutil
 import unicodedata
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
@@ -20,7 +19,7 @@ BASE_EXPECTED = {
     "zubaida": 118,
     "divine": 317,
     "hgl": 293,
-    "living-canon": 19,
+    "living-canon": 91,
     "concept": 27,
     "provenance": 4,
 }
@@ -136,10 +135,12 @@ new_canon_doc = load("new-canon.json")
 for s in new_canon_doc.get("sections", []):
     sid = s["id"]
     route = {"negative-rewrite": "/#negative-rewrite", "arthitean-states": "/#arthiteans", "metagovernance": "/#scaling"}.get(sid, "/#scaling")
+    if sid.startswith("rhayhara-"):
+        route="/canon/rhayhara/"
     add(id="living:" + sid, type="living-canon", title=s["title"], route=route, source_locator="/data/new-canon.json#" + sid, full_text=compact(s))
 
-for s in load("canon-v65.json")["sections"]:
-    add(id="v65:" + s["id"], type="living-canon", title=s["title"], route=s["route"], source_locator="/data/canon-v65.json#" + s["id"], full_text=compact(s))
+for s in load("canon-v75.json")["sections"]:
+    add(id="v75:" + s["id"], type="living-canon", title=s["title"], route=s["route"], source_locator="/data/canon-v75.json#" + s["id"], aliases=s["aliases"], full_text=compact(s))
 
 causal_doc = load("causal-ontology.json")
 for c in causal_doc.get("concepts", []):
@@ -199,20 +200,24 @@ assert all("NONCANON" in r["full_text"] for r in records if r["type"] == "crosss
 order = {"character": 0, "zubaida": 1, "divine": 2, "hgl": 3, "living-canon": 4, "myth": 5, "concept": 6, "provenance": 7, "crossscaling": 8}
 records.sort(key=lambda r: (order[r["type"]], r["id"]))
 
-if OUT.exists():
-    shutil.rmtree(OUT, ignore_errors=True)
 OUT.mkdir(parents=True, exist_ok=True)
 (OUT / "shards").mkdir(exist_ok=True)
 (OUT / "entities").mkdir(exist_ok=True)
 
 def write_json(path, obj, pretty=False):
     text = json.dumps(obj, ensure_ascii=False, sort_keys=True, indent=2 if pretty else None, separators=None if pretty else (",", ":")) + "\n"
-    path.write_text(text, encoding="utf-8")
+    if path.name == "zubaida.jsonl":
+        assert path.read_bytes() == text.encode("utf-8"), "Archive record mismatch"
+    else:
+        path.write_text(text, encoding="utf-8", newline="")
     return {"bytes": len(text.encode("utf-8")), "sha256": sha256_text(text)}
 
 def write_jsonl(path, rows):
     text = "".join(json.dumps(r, ensure_ascii=False, sort_keys=True, separators=(",", ":")) + "\n" for r in rows)
-    path.write_text(text, encoding="utf-8")
+    if path.name == "zubaida.jsonl":
+        assert path.read_bytes() == text.encode("utf-8"), "Archive record mismatch"
+    else:
+        path.write_text(text, encoding="utf-8", newline="")
     return {"bytes": len(text.encode("utf-8")), "sha256": sha256_text(text)}
 
 corpus_meta = write_jsonl(OUT / "corpus.jsonl", records)
@@ -262,14 +267,14 @@ manifest = {
     "shards": shards,
     "entities": entity_manifest,
     "record_schema": ["id", "type", "title", "canonical_route", "aliases", "entities_mentioned", "concepts", "source_locator", "full_text", "text_length", "word_count", "text_sha256", "chunk_id", "chunk_offset", "integrity"],
-    "source_rule": "Machine retrieval is additive. Primary/preserved source canon remains authoritative and separately retrievable. Myths are canonical narrative realizations. Crossscaling records are explicitly CROSSSCALE-ONLY / NONCANON analytical surfaces and must never be mistaken for native Arthratan objects or feats.",
+    "source_rule": "Machine retrieval is additive. Arthitean God v75 governs direct conflicts. Historical texts are preserved separately. Myths are canonical narrative realizations. Crossscaling records are explicitly CROSSSCALE-ONLY / NONCANON analytical surfaces and must never be mistaken for native Arthratan objects or feats.",
     "access": "Public read-only HTTP; JavaScript and API keys are not required.",
     "validation": {"expected_counts": expected_counts, "base_expected_counts": BASE_EXPECTED, "publication_counts_dynamic": publication_counts, "unique_ids": True, "record_hashes_verified": True, "crossscaling_noncanon_boundary_verified": True, "dyvane_story_evidence_records": dyvane_doc["records"], "dyvane_story_evidence_counts": dyvane_doc["counts"]},
 }
 write_json(OUT / "index.json", manifest, pretty=True)
 
 index_lines = [
-    "Governing Arthitean canon v65: https://arthratanmythology.com/canon/ (takes precedence on direct conflicts)",
+    "Governing Arthitean canon v75: https://arthratanmythology.com/canon/ (takes precedence on direct conflicts)",
     "Arthratan Mythology — AI-native complete-text retrieval index",
     f"Generated from GitHub commit: {SOURCE_COMMIT}",
     f"Records: {len(records)}",
@@ -292,9 +297,9 @@ index_lines += [
     "- Treat every crossscaling record as CROSSSCALE-ONLY / NONCANON analytical interpretation.",
     "- For configured structured access, use the separately documented Arthratan Canon API.",
 ]
-(OUT / "index.txt").write_text("\n".join(index_lines) + "\n", encoding="utf-8")
+(OUT / "index.txt").write_text("\n".join(index_lines) + "\n", encoding="utf-8",newline='')
 
 readme = f"""# Arthratan AI Retrieval Surface\n\nThis directory is generated by `scripts/build-ai-corpus.py` for **AI-LIVE-001**.\n\n- `index.json` — deterministic manifest, counts, hashes and schema.\n- `corpus.jsonl` — {len(records)} complete-text records.\n- `shards/` — source/publication-type NDJSON shards, including canonical Myths and explicitly noncanon Crossscaling.\n- `entities/` — precomputed entity evidence dossiers; use `dyvane-redalious.json` as the acceptance canary for Character → Myth → Crossscaling → primary-evidence retrieval.\n- `index.txt` — plain-text discovery entry point.\n\nThe surface is public, read-only and requires neither JavaScript nor a secret key. Primary source canon is not replaced: each record exposes its canonical route and source locator. Myth records are canonical narrative realizations; Crossscaling records are analytical and explicitly NONCANON.\n"""
-(OUT / "README.md").write_text(readme, encoding="utf-8")
+(OUT / "README.md").write_text(readme, encoding="utf-8",newline='')
 
 print(json.dumps({"records": len(records), "counts": dict(counts), "corpus": corpus_meta, "dyvane": dyvane_doc["counts"]}, indent=2))

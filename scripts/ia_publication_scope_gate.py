@@ -37,6 +37,18 @@ V65_RELEASE_PATHS = {
     "data/masterpages.json": "a43c341b962179f8f2852d99091767b5de40e41aed22e8006331054731b136d0",
 }
 
+# One-time v75 migration. The guide file and every reviewed replacement are
+# pinned. The v65 allowlist cannot be mixed with v75 or applied to later work.
+V75_EDITION = "cc95e2aa772340c5dfb57c27de5938f06ef81d5a7074fb4c7f21b7c8bb568098"
+V75_RELEASE_PATHS = {
+    "data/characters.json": "cf611b498c95304870418fd2dbf72f02e0e116d07e5657a36e111a52b64c8042",
+    "data/clans.json": "f06a155d13767e43c0d1868d5434f13406eaecf25dda9e89c0a0a510b61d7aeb",
+    "data/masterpages.json": "b1846d4356b853c5a0efca48cf0def4c2fbee1ceaf96f68b928714d829a279e9",
+    "data/clans-supplemental.json": "1be9acac0e38687600e8832b511f8ddf51508a4cb28d59d71a4c8207ec1e0861",
+    "data/culture-clans-ontology.json": "e9470b724c9d7aa936faffe9a39fe20d4f302576b9b4005f8ecd15b18d7cf688",
+    "data/global-concept-inventory.json": "1c287837f38af1d84d4cc3d6c69c7fedc47bb174163463ced660d56eb7174717"
+}
+
 RELATION_BLOCK = re.compile(
     r"<!--\s*PUBLICATION-RELATIONS:START\s*-->.*?<!--\s*PUBLICATION-RELATIONS:END\s*-->",
     re.I | re.S,
@@ -76,19 +88,29 @@ def main() -> int:
     failures: list[str] = []
 
     is_v65_release = "data/canon-v65.json" in paths and base_text("data/canon-v65.json") is None
+    edition = ROOT / "data/canon-v75.json"
+    is_v75_release = (
+        "data/canon-v75.json" in paths and edition.is_file()
+        and hashlib.sha256(edition.read_bytes()).hexdigest() == V75_EDITION
+        and "data/canon-v75.json" not in git("ls-tree", "-r", "--name-only", BASE, "data/canon-v75.json").splitlines()
+        and set(V75_RELEASE_PATHS).issubset(paths)
+    )
     accepted_replacements = []
     for path in paths:
-        if path.startswith("sources/") or (is_v65_release and (path.startswith(("myths/", "zubaida/")) or path.startswith("data/zubaida-"))):
+        if is_v75_release and ("zubaida" in path.lower() or path.startswith(("myths/", "crossscaling/"))
+                              or path in {"archive.js", "archive.css", "styles.css"}):
+            fail(f"Protected archive or narrative path changed: {path}", failures)
+        elif path.startswith("sources/") or (is_v65_release and (path.startswith(("myths/", "zubaida/")) or path.startswith("data/zubaida-"))):
             fail(f"Protected Myth or source path changed: {path}", failures)
         elif path in PROHIBITED_EXACT:
             f = ROOT / path
-            expected = V65_RELEASE_PATHS.get(path)
-            if is_v65_release and expected and f.is_file() and hashlib.sha256(f.read_bytes()).hexdigest() == expected:
+            expected = (V75_RELEASE_PATHS if is_v75_release else V65_RELEASE_PATHS).get(path)
+            if (is_v65_release or is_v75_release) and expected and f.is_file() and hashlib.sha256(f.read_bytes()).hexdigest() == expected:
                 accepted_replacements.append(path)
             else:
                 fail(f"Prohibited canon/source path changed: {path}", failures)
     if accepted_replacements:
-        print("Exact owner-authorized v65 reconciliations: " + ", ".join(accepted_replacements))
+        print("Exact edition-specific reconciliations: " + ", ".join(accepted_replacements))
 
     # Myth/Crossscaling prose must be equivalent modulo the explicitly generated
     # relationship block and insignificant whitespace around its insertion point.
@@ -129,7 +151,7 @@ def main() -> int:
         for item in failures[:100]:
             print(" -", item)
         return 1
-    print("PASS: protected Myth/Transmission source untouched; only exact v65 replacement datasets permitted; Crossscaling NONCANON boundary intact.")
+    print("PASS: protected Myth/Transmission source untouched; only exact edition-specific replacement datasets permitted; Crossscaling NONCANON boundary intact.")
     return 0
 
 

@@ -13,24 +13,30 @@
   "masterpages": [
     {
       "id": "phenotypic-invariants",
-      "title": "Arthitean Phenotypic Invariants",
+      "title": "Arthitean bodies and senses",
       "domain_key": "BIOLOGY",
       "domain_name": "Arthitean Biology, Gender & HGL Bridge",
-      "class": "Canonical Principle",
-      "summary": "Arthitean phenotype includes reddish-brown skin, dark-red hair, purple eyes and black-phoenix wings; wing count depends on status.",
+      "class": "Arthitean anatomy",
+      "summary": "Every Arthitean has reddish-brown skin, dark red hair, purple eyes, five fingers on each hand and retractable black-phoenix wings.",
       "source_canon": [
-        "Arthitean phenotype includes reddish-brown skin, dark-red hair, purple eyes and black-phoenix wings; wing count depends on status.",
-        "Archdeity Physiology converts waste to energy without the named human disposal anatomy. Natural Dukra beauty develops continuously in every aspect and does not require the visible phenotype to change."
+        "Every Arthitean has reddish-brown skin, dark red hair, purple eyes, five fingers on each hand and retractable black-phoenix wings.",
+        "Even a child with one non-Arthitean parent is fully Arthitean. Colouring persists across rewrites. Wing pairs follow rank. The body converts all waste to pure energy."
       ],
-      "explanation": "",
+      "explanation": "Dukra beauty grows with experienced time across appearance, voice, personality, movement and presence. Visible features can remain unchanged as their beauty increases.",
       "formalization": [],
-      "related_concepts": [],
+      "related_concepts": [
+        "arthitean-base",
+        "black-phoenix-wings",
+        "hypergenetics"
+      ],
       "related_characters": [],
       "source_occurrences": [
-        "19f9518411db997b"
+        "Arthitean God v75 · Part I §§4, 9B.9 and Appendix A"
       ],
-      "commonly_confused_with": [],
-      "governing_reference": "/canon/dukra/"
+      "commonly_confused_with": [
+        "A particular portrait can show an individual expression of a trait. It cannot establish a new trait for the entire species."
+      ],
+      "governing_reference": "/canon/arthiteans/"
     },
     {
       "id": "operator-gamma",
@@ -137,67 +143,82 @@
       "title": "Archarthitean Paraage Factors",
       "domain_key": "BLOODLINE",
       "domain_name": "Bloodline & Growth",
-      "class": "PHK Loop Strength Factor",
-      "summary": "Factor One sets minimum guaranteed Archarthitean Paraage growth per collective ordinary-Arthitean Kanto-development Quality.",
+      "class": "Parahistorical age",
+      "summary": "The cumulative Quality of Outerprodigyhood across all Ordinary Arthiteans supplies the input for the Archarthitean Paraage Factors.",
       "source_canon": [
-        "Factor One sets minimum guaranteed Archarthitean Paraage growth per collective ordinary-Arthitean Kanto-development Quality.",
-        "Factor Two increases the first factor on the same input. These Paraage factors are not the separate pressure-based Bloodline Blessing Factors."
+        "The cumulative Quality of Outerprodigyhood across all Ordinary Arthiteans supplies the input for the Archarthitean Paraage Factors.",
+        "Factor One gives the minimum guaranteed increase in each Archarthitean’s Paraage per unit of that input. Factor Two gives the minimum guaranteed increase in Factor One on the same basis."
       ],
-      "explanation": "",
+      "explanation": "A whole population can change the result through many small gains. Both factors also grow naturally over time.",
       "formalization": [],
-      "related_concepts": [],
+      "related_concepts": [
+        "arthitean-deity-factors",
+        "archarthitean",
+        "parahistory"
+      ],
       "related_characters": [],
       "source_occurrences": [
-        "ANTIGRAVITY_CANON_UPDATE_APOSSIBLE_TOREN_ARTHITEAN_FACTORS.md",
-        "site/data/new-canon.json:enlightenment-phk-factors"
+        "Arthitean God v75 · Part IV §11B"
       ],
-      "commonly_confused_with": [],
-      "governing_reference": "/canon/outer-deity/"
+      "commonly_confused_with": [
+        "Pressure enters the separate Blessing Factors. Paraage measures the extent of life across Parahistory."
+      ],
+      "governing_reference": "/canon/paraage/"
     },
     {
       "id": "arthitean-deity-factors",
-      "title": "Arthitean Deity Paraage Factors",
+      "title": "Deity Paraage Factors",
       "domain_key": "BLOODLINE",
       "domain_name": "Bloodline & Growth",
-      "class": "Apex PHK Loop Recursion Factors",
-      "summary": "At each deity tier, collective Kanto-development Quality from the immediately lower tier drives the tier’s Paraage Factors One and Two.",
+      "class": "Parahistorical age",
+      "summary": "At each rank above Ordinary, the input is cumulative Outerprodigyhood Quality across everyone in the immediately lower rank.",
       "source_canon": [
-        "At each deity tier, collective Kanto-development Quality from the immediately lower tier drives the tier’s Paraage Factors One and Two.",
-        "Factor One increases minimum guaranteed Paraage. Factor Two increases Factor One on the same input. Pressure-based Blessing Factors and Mythic Performance Factors are separate."
+        "At each rank above Ordinary, the input is cumulative Outerprodigyhood Quality across everyone in the immediately lower rank.",
+        "Factor One governs the minimum gain in Paraage per unit of that input. Factor Two governs the minimum gain in Factor One against the same input. Both grow with time."
       ],
-      "explanation": "",
+      "explanation": "True Deities provide the input for Outer Deities. One Outer holder with several titles receives the guarantee once and stays outside the True source population.",
       "formalization": [],
-      "related_concepts": [],
+      "related_concepts": [
+        "archarthitean-factor",
+        "arthitean-deity",
+        "parahistory"
+      ],
       "related_characters": [],
       "source_occurrences": [
-        "ANTIGRAVITY_CANON_UPDATE_APOSSIBLE_TOREN_ARTHITEAN_FACTORS.md",
-        "site/data/new-canon.json:enlightenment-phk-factors"
+        "Arthitean God v75 · Part IV §11B"
       ],
-      "commonly_confused_with": [],
-      "governing_reference": "/canon/outer-deity/"
+      "commonly_confused_with": [
+        "A rewritten year can contain entirely different events without adding to the length of a life."
+      ],
+      "governing_reference": "/canon/paraage/"
     },
     {
       "id": "bloodline-blessings",
       "title": "Bloodline Blessings",
       "domain_key": "BLOODLINE",
       "domain_name": "Bloodline & Growth",
-      "class": "Hereditary Endowments",
-      "summary": "Direct lineal hereditary Kanto endowments, expressed as Gilokanto or Masokanto through the inheritor’s own characteristics.",
+      "class": "Hereditary endowments",
+      "summary": "Each primary has five endowments. Hyperchronotitude, Kanto and Hyperqualifiedness concern the aim itself. A second Hyperchronotitude and a second Kanto concern becoming increasingly Hyperqualified for that same aim.",
       "source_canon": [
-        "Direct lineal hereditary Kanto endowments, expressed as Gilokanto or Masokanto through the inheritor’s own characteristics.",
-        "A successfully actualized rewrite integrates into hereditary identity retroactively. Possession, nature-quality, strength, and growth dynamics remain distinct; neither the ancestor’s current office nor a personality is copied."
+        "Each primary has five endowments. Hyperchronotitude, Kanto and Hyperqualifiedness concern the aim itself. A second Hyperchronotitude and a second Kanto concern becoming increasingly Hyperqualified for that same aim.",
+        "Each endowment has its own extent and nature-quality. The inheritor expresses both Kantos as Gilokanto or both as Masokanto. Successful rewrites can make the gift hereditary while its originating deed remains the performer’s own."
       ],
-      "explanation": "",
+      "explanation": "One primary, one System Blessing, one Metasystem Blessing and a Hypersystem package of three give four categories and six constituents. The five personal endowments sit inside the primary.",
       "formalization": [],
-      "related_concepts": [],
+      "related_concepts": [
+        "archarthitean",
+        "ontoinheritance-law",
+        "supramajor"
+      ],
       "related_characters": [
         "rhayhara"
       ],
       "source_occurrences": [
-        "site/data/new-canon.json:rhayhara-seals",
-        "ANTIGRAVITY_CANON_UPDATE_APOSSIBLE_TOREN_ARTHITEAN_FACTORS.md"
+        "Arthitean God v75 · Part I §§8, 13 and Appendices N, O, AI"
       ],
-      "commonly_confused_with": [],
+      "commonly_confused_with": [
+        "The two pressure-based Blessing Factors measure growth. A new package still needs a qualifying accomplishment."
+      ],
       "governing_reference": "/canon/bloodlines/"
     },
     {
@@ -224,25 +245,30 @@
     },
     {
       "id": "degree-q",
-      "title": "Degree Q",
+      "title": "Degree Q and ancestry",
       "domain_key": "BLOODLINE",
       "domain_name": "Bloodline & Growth",
-      "class": "Metaphysical Threshold Index",
-      "summary": "A quantitative and qualitative rating measuring the purity, concentration, and ontological resonance of royal Arthitean blood within a lineage.",
+      "class": "Historical terminology",
+      "summary": "Degree Q appears in older descriptions of royal lineage. Every child of an Arthitean is fully Arthitean, including a child with one non-Arthitean parent.",
       "source_canon": [
-        "A quantitative and qualitative rating measuring the purity, concentration, and ontological resonance of royal Arthitean blood within a lineage."
+        "Degree Q appears in older descriptions of royal lineage. Every child of an Arthitean is fully Arthitean, including a child with one non-Arthitean parent.",
+        "The child has the complete Arthitean genetic, conceptual and physical inheritance. Wing pairs follow the seven stages."
       ],
-      "explanation": "Higher Degree Q unlocks advanced brain-lobe recruitment, higher wing maturation, and resistance to causal rewrites.",
-      "formalization": [
-        "Degree_Q(Indiv) ∈ ℝ⁺; Higher_Q ⇒ Greater_Ontological_Resonance"
+      "explanation": "A lineage can pass on specific blessings. A bearer’s rank depends on the requirements of the stage reached.",
+      "formalization": [],
+      "related_concepts": [
+        "hypergenetics",
+        "black-phoenix-wings",
+        "ontoinheritance-law"
       ],
-      "related_concepts": [],
       "related_characters": [],
       "source_occurrences": [
         "Divine v144:sec-3",
-        "Divine v144:sec-35"
+        "Divine v144:sec-35",
+        "Arthitean God v75 · Appendix A and immutable traits"
       ],
-      "commonly_confused_with": "Social noble status (Degree Q is a metaphysical physiological invariant)."
+      "commonly_confused_with": "Family prominence alone cannot establish an office.",
+      "governing_reference": "/canon/arthiteans/"
     },
     {
       "id": "hyperclans",
@@ -312,49 +338,59 @@
     },
     {
       "id": "pressurised-hyperenlightenment",
-      "title": "Pressurised-Hyperenlightenment",
+      "title": "Pressurised Hyperenlightenment",
       "domain_key": "BLOODLINE",
       "domain_name": "Bloodline & Growth",
-      "class": "Supramajor Deity Breakthrough",
-      "summary": "A Supramajor breakthrough in Enlightenment that scales higher in countersurpassableness of Unprecedentedness of groundbreakingness when under greater pressure. In Rhayhara, causes brightly glowing eyes and temporarily fiery hair.",
+      "class": "Historical terminology",
+      "summary": "Earlier stories describe a Supramajor breakthrough under pressure, sometimes shown through Rhayhara’s glowing eyes and fiery hair.",
       "source_canon": [
-        "A Supramajor breakthrough in Enlightenment that scales higher in countersurpassableness of Unprecedentedness of groundbreakingness when under greater pressure. In Rhayhara, causes brightly glowing eyes and temporarily fiery hair."
+        "Earlier stories describe a Supramajor breakthrough under pressure, sometimes shown through Rhayhara’s glowing eyes and fiery hair.",
+        "For the lasting effect of pressure, Blessing Factor One measures the permanent gain in the Trans-expectation-Surpassingness of blessing Strength per extent of pressure experienced."
       ],
-      "explanation": "Possesses all Supramajor properties: retroactively acquires new blessings with Toren-indexed quality.",
-      "formalization": [
-        "Pressurised_Hyperenlightenment = Supramajor ∧ Pressurised_Enlightenment ∧ Visual_Manifest(Fiery_Hair, Glowing_Eyes)"
+      "explanation": "Blessing Factor Two measures the corresponding gain for Factor One itself. The encounter may change both the blessing and how it responds next time.",
+      "formalization": [],
+      "related_concepts": [
+        "pressurised-enlightenment",
+        "bloodline-blessings",
+        "supramajor"
       ],
-      "related_concepts": [],
       "related_characters": [
         "rhayhara"
       ],
       "source_occurrences": [
         "ANTIGRAVITY_CANON_UPDATE_APOSSIBLE_TOREN_ARTHITEAN_FACTORS.md",
-        "site/data/new-canon.json:enlightenment-phk-factors"
+        "site/data/new-canon.json:enlightenment-phk-factors",
+        "Arthitean God v75 · Part IV §§12, 16 and Appendix N"
       ],
-      "commonly_confused_with": "Cosmetic super-state (The physical glowing/fiery manifestation accompanies profound retroactive ontological acquisition)."
+      "commonly_confused_with": "A visible effect alone cannot establish a new hereditary award.",
+      "governing_reference": "/canon/onanhi/"
     },
     {
       "id": "rh-factors",
-      "title": "RH Factors",
+      "title": "RH Factors and the Founder",
       "domain_key": "BLOODLINE",
       "domain_name": "Bloodline & Growth",
-      "class": "Lineage Determinant Markers",
-      "summary": "Hereditary bloodline determinants unique to royal Arthratan lineages, establishing genetic capacitance and resistance against spiritual and cognitohazard corruption.",
+      "class": "Historical terminology",
+      "summary": "The old term RH Factors appears in descriptions of royal lines. Rhayhara’s own three historical factors govern the depth of her past and parapast.",
       "source_canon": [
-        "Hereditary bloodline determinants unique to royal Arthratan lineages, establishing genetic capacitance and resistance against spiritual and cognitohazard corruption."
+        "The old term RH Factors appears in descriptions of royal lines. Rhayhara’s own three historical factors govern the depth of her past and parapast.",
+        "A new all-time Ability Quality record by an Arthitean other than Rhayhara raises all three factors. Greater historical depth extends the reach of her developmental powers."
       ],
-      "explanation": "RH factors regulate the compatibility of individuals with higher Arthitean ontostates and bloodline blessing retention.",
-      "formalization": [
-        "RH_Compat(x) : Strain(x) → [0, 1]"
+      "explanation": "The Founder System also brings Rhayhara the effects of earlier blessing rewrites. Receiving the effect alone gives her descendants no hereditary claim through the family that achieved it.",
+      "formalization": [],
+      "related_concepts": [
+        "bloodline-blessings",
+        "ontoinheritance-law",
+        "parahistory"
       ],
-      "related_concepts": [],
       "related_characters": [],
       "source_occurrences": [
         "Divine v144:sec-60",
-        "Zubaida Transmissions"
+        "Zubaida Transmissions",
+        "Arthitean God v75 · Part IV §§15, 26 and the Founder’s factors"
       ],
-      "commonly_confused_with": "Rhesus blood factors in human medicine."
+      "commonly_confused_with": "An Arthitean’s lineal guarantee from a vested title is independent of the Founder System.",
+      "governing_reference": "/canon/founders/"
     },
     {
       "id": "seal-factor-four",
@@ -451,25 +487,30 @@
     },
     {
       "id": "supramajor",
-      "title": "Supramajor",
+      "title": "Supramajor breakthroughs and new awards",
       "domain_key": "BLOODLINE",
       "domain_name": "Bloodline & Growth",
-      "class": "Retroactive Acquisition Mechanic",
-      "summary": "An extent of majorness so great that it retroactively acquires new Bloodline Blessings whose quality has a Toren index directly proportional to its Supramajorness.",
+      "class": "Historical terminology",
+      "summary": "Older accounts call an extraordinary breakthrough Supramajor. To establish a new award, identify the exact accomplishment and test what the bearer could already achieve.",
       "source_canon": [
-        "An extent of majorness so great that it retroactively acquires new Bloodline Blessings whose quality has a Toren index directly proportional to its Supramajorness."
+        "Older accounts call an extraordinary breakthrough Supramajor. To establish a new award, identify the exact accomplishment and test what the bearer could already achieve.",
+        "Indivisibleness identifies the contribution and colour. Antiredundancy tests the entire available system, including combinations. Antirequirement develops new Azure and Violet support through time rewrites to reduce the need for further awards."
       ],
-      "explanation": "CRITICAL CANON DISTINCTION: Supramajor DOES acquire new blessings. It is retroactive. It scales QUALITY, distinct from strength.",
-      "formalization": [
-        "Supramajor(M) ⟹ Retroacquire(New_BB) ∧ Quality(New_BB) = Toren(∝ M)"
+      "explanation": "A genuine record can fall while an earlier blessing still covers the deed. A new award cannot serve as evidence that its own origin qualified.",
+      "formalization": [],
+      "related_concepts": [
+        "bloodline-blessings",
+        "pressurised-hyperenlightenment",
+        "toren"
       ],
-      "related_concepts": [],
       "related_characters": [],
       "source_occurrences": [
         "ANTIGRAVITY_CANON_UPDATE_APOSSIBLE_TOREN_ARTHITEAN_FACTORS.md",
-        "site/data/new-canon.json:enlightenment-phk-factors"
+        "site/data/new-canon.json:enlightenment-phk-factors",
+        "Arthitean God v75 · Part I §13 and Appendices S, V, X"
       ],
-      "commonly_confused_with": "Strength enhancement (Supramajor governs retroactive acquisition and quality, not strength)."
+      "commonly_confused_with": "Growth of a blessing under pressure can occur without a second award.",
+      "governing_reference": "/canon/three-blessing-laws/"
     },
     {
       "id": "talmorai",
@@ -1100,44 +1141,54 @@
     },
     {
       "id": "clan-system",
-      "title": "Arthitean Clan Hierarchy",
+      "title": "Clan Rank and Branch Clan Rank",
       "domain_key": "CULTURE",
       "domain_name": "Culture, Clans, Institutions & Warfare",
-      "class": "Canonical Principle",
-      "summary": "Imperial clans and their branches compete across distinct conquest, merit, craft and title domains.",
+      "class": "Clan governance",
+      "summary": "Rhayhara judges two standings for each clan. Clan Rank compares overall performance. Branch Clan Rank compares the clan’s collective work governing direct and indirect branches.",
       "source_canon": [
-        "Imperial clans and their branches compete across distinct conquest, merit, craft and title domains.",
-        "Standing and responsibilities depend on the relevant comparison. Clan membership is not lineal descent; clan rank is not a substitute for a qualifying Bloodline Blessing or deity title."
+        "Rhayhara judges two standings for each clan. Clan Rank compares overall performance. Branch Clan Rank compares the clan’s collective work governing direct and indirect branches.",
+        "A branch answers to a parent and can outrank it. A leader, Chief Officer and authorised members may share responsibility for its branches. The record belongs to the clan through a handover."
       ],
-      "explanation": "",
+      "explanation": "Judge what the branches achieved for the clan’s functions, aims and intended influence. A count of branches alone cannot supply either place. Lower rank numbers are better.",
       "formalization": [],
-      "related_concepts": [],
+      "related_concepts": [
+        "benzshin-oaths",
+        "kafai-ranks",
+        "ontoinheritance-law"
+      ],
       "related_characters": [],
       "source_occurrences": [
-        "19f9518411db997b",
-        "ZUB-001"
+        "Arthitean God v75 · Part IV §23C and Appendix AK"
       ],
-      "commonly_confused_with": [],
-      "governing_reference": "/canon/clan-competition/"
+      "commonly_confused_with": [
+        "Benzshin Rank evaluates the particular descendant tested through a branch assignment."
+      ],
+      "governing_reference": "/canon/branch-clans/"
     },
     {
       "id": "benzshin-oaths",
-      "title": "Benzshin Meritocratic Oaths",
+      "title": "Benzshin and branch leadership",
       "domain_key": "CULTURE",
       "domain_name": "Culture, Clans, Institutions & Warfare",
-      "class": "Canonical Principle",
-      "summary": "Sacred contractual oaths binding clan warriors and scholars to higher imperial duties and anti-destiny overaccomplishment.",
+      "class": "A descendant’s assignment",
+      "summary": "In Benzshin, a clan leader’s child or qualifying lineal descendant establishes or leads a loyal branch and proves merit by improving it.",
       "source_canon": [
-        "Sacred contractual oaths binding clan warriors and scholars to higher imperial duties and anti-destiny overaccomplishment."
+        "In Benzshin, a clan leader’s child or qualifying lineal descendant establishes or leads a loyal branch and proves merit by improving it.",
+        "Benzshin Rank measures the individual’s leadership, development and benefit produced. The branch has a Clan Rank of its own and can govern further branches."
       ],
-      "explanation": "",
+      "explanation": "Strong work may lead towards the main clan with the required approvals and a successor in place. A descendant can also stay longer or move deeper.",
       "formalization": [],
-      "related_concepts": [],
+      "related_concepts": [
+        "clan-system",
+        "ontoinheritance-law"
+      ],
       "related_characters": [],
       "source_occurrences": [
-        "19f9518411db997b"
+        "Arthitean God v75 · Appendix A, Benzshin and Benzshin Rank"
       ],
-      "commonly_confused_with": ""
+      "commonly_confused_with": "Branch depth measures organisational distance from the root. It tells us neither the leader’s personal rank nor their degree of kinship.",
+      "governing_reference": "/canon/benzshin/"
     },
     {
       "id": "proxy-wars-doctrine",
@@ -1198,47 +1249,55 @@
     },
     {
       "id": "orotion-quests",
-      "title": "Orotion Quests",
+      "title": "Arantae quests and titles",
       "domain_key": "CULTURE",
       "domain_name": "Culture, Clans, Institutions & Warfare",
-      "class": "Canonical Principle",
-      "summary": "Spiritual and martial trials undertaken in honor of Orotus the Holy Black Phoenix Divine Beast to unlock bloodline blessings.",
+      "class": "Quest grades",
+      "summary": "Zayfalon Arantae and the Arantae clan issue quests calibrated to the intended bearer. A full White quest establishes at least one blessing. Bronze, Silver and Gold qualify one ordinary, True and Outer title respectively. Platinum qualifies several distinct Outer titles.",
       "source_canon": [
-        "Spiritual and martial trials undertaken in honor of Orotus the Holy Black Phoenix Divine Beast to unlock bloodline blessings."
+        "Zayfalon Arantae and the Arantae clan issue quests calibrated to the intended bearer. A full White quest establishes at least one blessing. Bronze, Silver and Gold qualify one ordinary, True and Outer title respectively. Platinum qualifies several distinct Outer titles.",
+        "Quest Grade concerns the highest direct title qualification the deed can support. The same task may have a different grade for a different contender."
       ],
-      "explanation": "",
+      "explanation": "For each office, check the necessary standing and the full requirements of its tier. An earlier qualifying deed can stand while the office remains vacant.",
       "formalization": [],
-      "related_concepts": [],
-      "related_characters": [
-        "holy-black-phoenix"
+      "related_concepts": [
+        "kafai-ranks",
+        "arthitean-deity",
+        "bloodline-blessings"
       ],
+      "related_characters": [],
       "source_occurrences": [
-        "19f9406c97ff3670",
-        "19ffdaf11c6057c6"
+        "Arthitean God v75 · Part IV §§18, 18A and Appendices H–I"
       ],
-      "commonly_confused_with": ""
+      "commonly_confused_with": "The colour of a quest and the colour of a blessing answer different questions.",
+      "governing_reference": "/canon/quest-grade/"
     },
     {
       "id": "archarthitean",
       "title": "Archarthitean",
       "domain_key": "HIGHER_ONTOLOGY",
       "domain_name": "Higher Ontology, Species & World-Structure",
-      "class": "Ascended Inheritance State",
-      "summary": "An Arthitean with at least one Archarthitean Bloodline Blessing and its complete six-branch domain architecture, marked by two wing pairs.",
+      "class": "Second wing rank",
+      "summary": "An Archarthitean possesses at least one complete six-branch Archarthitean Bloodline Blessing. Two pairs of wings mark this stage.",
       "source_canon": [
-        "An Arthitean with at least one Archarthitean Bloodline Blessing and its complete six-branch domain architecture, marked by two wing pairs.",
-        "The accomplishment routes are species-wide far-surpassing in X or species-wide far-surpassing in Kanto strength for that objective. The established rules also allow inheritance and fair competitive transfers; a Top 50 clan position is not the general rank test."
+        "An Archarthitean possesses at least one complete six-branch Archarthitean Bloodline Blessing. Two pairs of wings mark this stage.",
+        "Either personal route can establish all six branches. Far surpass all Arthiteans in the field itself, or far surpass them in Metachronotitude Strength for that first aim."
       ],
-      "explanation": "",
+      "explanation": "The other two pairs of branches concern formidable and persistently formidable rivals. Each branch carries five endowments. Inheritance and official competitive transfer can also supply the complete domain. Royal creation gives a Rank Eater three domains at once.",
       "formalization": [],
-      "related_concepts": [],
+      "related_concepts": [
+        "bloodline-blessings",
+        "archarthitean-factor",
+        "arthitean-deity"
+      ],
       "related_characters": [],
       "source_occurrences": [
-        "site/data/new-canon.json:arthitean-states",
-        "ANTIGRAVITY_CANON_UPDATE_APOSSIBLE_TOREN_ARTHITEAN_FACTORS.md"
+        "Arthitean God v75 · Part I §14 and Part IV §§5–7, 14, 23B"
       ],
-      "commonly_confused_with": [],
-      "governing_reference": "/canon/deity-ranks/"
+      "commonly_confused_with": [
+        "An inherited domain adapts to the heir’s own rivals. The ancestor’s personal victories stay on the ancestor’s record."
+      ],
+      "governing_reference": "/canon/archarthiteans/"
     },
     {
       "id": "archmedonites",
@@ -1287,67 +1346,83 @@
       "title": "Ordinary Arthitean",
       "domain_key": "HIGHER_ONTOLOGY",
       "domain_name": "Higher Ontology, Species & World-Structure",
-      "class": "Foundational Royal Species",
-      "summary": "The base Arthitean rank has one pair of retractable black-phoenix wings, ordinary Bloodline Blessings and full Archdeity Physiology.",
+      "class": "First wing rank",
+      "summary": "An Ordinary Arthitean has one pair of retractable black-phoenix wings, ordinary Bloodline Blessings and fully functioning Archdeity Physiology.",
       "source_canon": [
-        "The base Arthitean rank has one pair of retractable black-phoenix wings, ordinary Bloodline Blessings and full Archdeity Physiology.",
-        "Higher statuses add their own requirements without withholding ordinary Arthiteans’ Sovereign and Metasovereign functional completeness."
+        "An Ordinary Arthitean has one pair of retractable black-phoenix wings, ordinary Bloodline Blessings and fully functioning Archdeity Physiology.",
+        "Every cell and organ retains Sovereign and Metasovereign proficiency even in stopped time. A rival can still prevail in a contested outcome through Kanto."
       ],
-      "explanation": "",
+      "explanation": "The fall of Nilioh opened further levels of capability while leaving Archdeity Physiology intact.",
       "formalization": [],
-      "related_concepts": [],
+      "related_concepts": [
+        "phenotypic-invariants",
+        "archarthitean",
+        "black-phoenix-wings"
+      ],
       "related_characters": [],
       "source_occurrences": [
-        "site/data/new-canon.json:arthitean-states",
-        "ANTIGRAVITY_CANON_UPDATE_APOSSIBLE_TOREN_ARTHITEAN_FACTORS.md"
+        "Arthitean God v75 · Part I §4 and Part IV §17"
       ],
-      "commonly_confused_with": [],
-      "governing_reference": "/canon/deity-ranks/"
+      "commonly_confused_with": [
+        "Archdeity Physiology belongs to every Arthitean. The rank of Archarthitean has its own requirements."
+      ],
+      "governing_reference": "/canon/arthiteans/"
     },
     {
       "id": "arthitean-deity",
-      "title": "Arthitean Deity Ranks",
+      "title": "Arthitean Deity ranks",
       "domain_key": "HIGHER_ONTOLOGY",
       "domain_name": "Higher Ontology, Species & World-Structure",
-      "class": "Apex Ontostate Sovereignty",
-      "summary": "Deityhood spans Lesser / Low-Ranked, Greater / Mid-Ranked, High-Ranked, True and Outer ranks, with three through seven wing pairs respectively.",
+      "class": "Third through seventh wing ranks",
+      "summary": "Lesser, Greater, High, True and Outer Deities have three through seven pairs respectively. Each keeps the applicable lower requirements.",
       "source_canon": [
-        "Deityhood spans Lesser / Low-Ranked, Greater / Mid-Ranked, High-Ranked, True and Outer ranks, with three through seven wing pairs respectively.",
-        "Each higher rank adds the appropriate blessing, title, accomplishment, and standing requirements. Rhayhara is not the only deity; Dyvane and Qintara, for example, hold vested Outer titles."
+        "Lesser, Greater, High, True and Outer Deities have three through seven pairs respectively. Each keeps the applicable lower requirements.",
+        "Lesser Deities develop blessing Strength. Greater Deities also develop nature-quality. A High Deity holds an office with the qualifying deed and current standing. True rank also requires at least two other genuinely related offices."
       ],
-      "explanation": "",
+      "explanation": "An Outer title retains True X and adds True U_X, each with its own family of offices. The TT branches specialise in related True titles. Thirty primaries belong to the named Outer title. The twenty-four Outer L and Q branches count once per bearer.",
       "formalization": [],
-      "related_concepts": [],
+      "related_concepts": [
+        "black-phoenix-wings",
+        "kafai-ranks",
+        "archarthitean",
+        "ontoinheritance-law"
+      ],
       "related_characters": [
         "rhayhara"
       ],
       "source_occurrences": [
-        "site/data/new-canon.json:arthitean-states",
-        "ANTIGRAVITY_CANON_UPDATE_APOSSIBLE_TOREN_ARTHITEAN_FACTORS.md"
+        "Arthitean God v75 · Part IV §§8–11G, 17–18"
       ],
-      "commonly_confused_with": [],
+      "commonly_confused_with": [
+        "Wing rank, personal competitive standing and the number of offices held each answer a different question."
+      ],
       "governing_reference": "/canon/deity-ranks/"
     },
     {
       "id": "black-phoenix-wings",
-      "title": "Black-Phoenix Wing Progression",
+      "title": "The seven wing ranks",
       "domain_key": "HIGHER_ONTOLOGY",
       "domain_name": "Higher Ontology, Species & World-Structure",
-      "class": "Physical Ontostate Marker",
-      "summary": "Retractable black-phoenix wing pairs mark status: 1 ordinary, 2 Archarthitean, 3 Lesser, 4 Greater, 5 High-Ranked, 6 True and 7 Outer.",
+      "class": "Physical marker of rank",
+      "summary": "One pair of retractable black-phoenix wings marks an Ordinary Arthitean and two mark an Archarthitean. Lesser, Greater, High, True and Outer Deities have three, four, five, six and seven pairs respectively.",
       "source_canon": [
-        "Retractable black-phoenix wing pairs mark status: 1 ordinary, 2 Archarthitean, 3 Lesser, 4 Greater, 5 High-Ranked, 6 True and 7 Outer.",
-        "Three pairs marks the Lesser / Low-Ranked tier specifically, not all deity ranks."
+        "One pair of retractable black-phoenix wings marks an Ordinary Arthitean and two mark an Archarthitean. Lesser, Greater, High, True and Outer Deities have three, four, five, six and seven pairs respectively.",
+        "A Rank Eater begins with two pairs, three compulsory domains and ninety personal endowments. Every one of those domains belongs to the same bearer."
       ],
-      "explanation": "",
+      "explanation": "Count pairs by the bearer’s current stage. Adding another blessing at the same stage leaves the count unchanged.",
       "formalization": [],
-      "related_concepts": [],
+      "related_concepts": [
+        "arthitean-base",
+        "archarthitean",
+        "arthitean-deity"
+      ],
       "related_characters": [],
       "source_occurrences": [
-        "site/data/new-canon.json:arthitean-states",
-        "ANTIGRAVITY_CANON_UPDATE_APOSSIBLE_TOREN_ARTHITEAN_FACTORS.md"
+        "Arthitean God v75 · Part IV §§6, 17 and Appendix AI"
       ],
-      "commonly_confused_with": [],
+      "commonly_confused_with": [
+        "Kafai and Mefuli measure personal competitive standing within their own system."
+      ],
       "governing_reference": "/canon/deity-ranks/"
     },
     {
@@ -1374,46 +1449,57 @@
     },
     {
       "id": "kafai-ranks",
-      "title": "Kafai & Mefuli Standing",
+      "title": "Kafai and Mefuli",
       "domain_key": "HIGHER_ONTOLOGY",
       "domain_name": "Higher Ontology, Species & World-Structure",
-      "class": "Hierarchical Rank System",
-      "summary": "Kafai and applicable Mefuli standing help determine eligibility for live, domain-specific deity titles.",
+      "class": "Personal standing",
+      "summary": "Orotus governs one billion Kafai ranks. Each contains an immense number of Mefuli places. A lower Kafai number wins the comparison, then a lower Mefuli number breaks a tie within the same Kafai.",
       "source_canon": [
-        "Kafai and applicable Mefuli standing help determine eligibility for live, domain-specific deity titles.",
-        "For a relevant title X, lower Kafai rank is better among same-sex holders of the requisite X blessing; lower Mefuli breaks same-Kafai standing. A favorable rank is not a substitute for the qualifying accomplishment, underlying status or legitimate vesting."
+        "Orotus governs one billion Kafai ranks. Each contains an immense number of Mefuli places. A lower Kafai number wins the comparison, then a lower Mefuli number breaks a tie within the same Kafai.",
+        "For a given title, compare all same-sex Arthiteans with the relevant Archarthitean blessing, including those who have never completed the quest. The incumbent must keep the lead."
       ],
-      "explanation": "",
+      "explanation": "An unqualified leader can leave the office vacant. A qualified contender who later takes the lead can use the earlier accomplishment if all conditions hold.",
       "formalization": [],
-      "related_concepts": [],
+      "related_concepts": [
+        "orotus",
+        "orotion-quests",
+        "arthitean-deity"
+      ],
       "related_characters": [],
       "source_occurrences": [
-        "Divine v144:sec-60"
+        "Arthitean God v75 · Appendices A and I"
       ],
-      "commonly_confused_with": [],
-      "governing_reference": "/canon/deity-ranks/"
+      "commonly_confused_with": [
+        "A Rank Eater starts without a numbered place. Its gifts concern the pursuit of advancement."
+      ],
+      "governing_reference": "/canon/kafai/"
     },
     {
       "id": "ontoinheritance-law",
-      "title": "Law of Additive Ontoinheritance",
+      "title": "Rank and the lineal guarantee",
       "domain_key": "HIGHER_ONTOLOGY",
       "domain_name": "Higher Ontology, Species & World-Structure",
-      "class": "Ontological Governance Law",
-      "summary": "Higher Arthitean status retains the qualifying lower-tier architecture and adds its own requirements.",
+      "class": "Inheritance and succession",
+      "summary": "A higher stage keeps the required lower powers. Legitimate vesting of a God, Goddess, True or Outer title also guarantees every lineal descendant at least Mid rank and the complete six-branch blessing of that field.",
       "source_canon": [
-        "Higher Arthitean status retains the qualifying lower-tier architecture and adds its own requirements.",
-        "Apply additive inheritance across the full seven-tier ladder, not just the earlier three-state shorthand. Independently held lineage floors do not depend on the ancestor continuing to hold office."
+        "A higher stage keeps the required lower powers. Legitimate vesting of a God, Goddess, True or Outer title also guarantees every lineal descendant at least Mid rank and the complete six-branch blessing of that field.",
+        "The guarantee reaches every generation from the start of each descendant’s independent existence, including those born before vesting. It survives a later vacancy. Higher stages stand."
       ],
-      "explanation": "",
+      "explanation": "A promotion in the same field reinforces the grant. Distinct vested fields supply distinct domains. The heir must earn their own office, standing and personal record.",
       "formalization": [],
-      "related_concepts": [],
+      "related_concepts": [
+        "arthitean-deity",
+        "bloodline-blessings",
+        "clan-system"
+      ],
       "related_characters": [],
       "source_occurrences": [
-        "site/data/new-canon.json:arthitean-states",
-        "site/app.js:arthiteans()"
+        "Arthitean God v75 · Part IV §§13–14 and Appendix L"
       ],
-      "commonly_confused_with": [],
-      "governing_reference": "/canon/deity-ranks/"
+      "commonly_confused_with": [
+        "A clan appointment alone establishes no genealogical link."
+      ],
+      "governing_reference": "/canon/titulineage/"
     },
     {
       "id": "living-concepts",
@@ -1482,27 +1568,30 @@
     },
     {
       "id": "orotus",
-      "title": "Orotus (Holy Black Phoenix Divine Beast)",
+      "title": "Orotus, the jet-black phoenix",
       "domain_key": "HIGHER_ONTOLOGY",
       "domain_name": "Higher Ontology, Species & World-Structure",
-      "class": "Sacred Divine Beast / Totem",
-      "summary": "The Holy Black Phoenix Divine Beast of the Arthratan Mythology. The governing canonical model is Orotus_Divine_Beast_Holy_Black_Phoenix_CANON_MODEL.png. Embodying primordial black flame, sacred majesty, and sovereign aerial dominion.",
+      "class": "Divine beast",
+      "summary": "Orotus is the jet-black phoenix and divine beast who governs Kafai and Mefuli.",
       "source_canon": [
-        "The Holy Black Phoenix Divine Beast of the Arthratan Mythology. The governing canonical model is Orotus_Divine_Beast_Holy_Black_Phoenix_CANON_MODEL.png. Embodying primordial black flame, sacred majesty, and sovereign aerial dominion."
+        "Orotus is the jet-black phoenix and divine beast who governs Kafai and Mefuli.",
+        "Orotus determines Kafai ranks. Mefuli contests establish standing within a Kafai rank. Lower numbers are better in both."
       ],
-      "explanation": "CRITICAL CANON INVARIANT: The Orotus shown on Asmouth_Kartus_..._MODELS__OROTUS_ON_SHEET_INVALID.png is strictly INVALID and must never be used as a reference. Orotus is a holy divine beast, not an ordinary bird or corrupted monster.",
-      "formalization": [
-        "Orotus = Holy_Black_Phoenix ∧ Model_Source(CANON_MODEL) ∧ Reject(SHEET_INVALID)"
+      "explanation": "Rhayhara judges the two clan standings. The distinction matters when a successful branch leader changes personal position.",
+      "formalization": [],
+      "related_concepts": [
+        "kafai-ranks",
+        "clan-system",
+        "benzshin-oaths"
       ],
-      "related_concepts": [],
       "related_characters": [
-        "holy-black-phoenix"
+        "orotus"
       ],
       "source_occurrences": [
-        "Orotus_Divine_Beast_Holy_Black_Phoenix_CANON_MODEL.png",
-        "Character Visual Bible"
+        "Arthitean God v75 · Appendix A §§A1 and Benzshin"
       ],
-      "commonly_confused_with": "The invalid sheet model (The user strictly mandated that the sheet version is invalid)."
+      "commonly_confused_with": "The clan’s place belongs to the clan even after a change of leader.",
+      "governing_reference": "/canon/orotus/"
     },
     {
       "id": "technogenesis",
@@ -1614,25 +1703,27 @@
     },
     {
       "id": "apossible",
-      "title": "Apossible",
+      "title": "Apossible states",
       "domain_key": "SCALING",
       "domain_name": "Scaling & Metagovernance",
-      "class": "Categorical Attribution Master Structure",
-      "summary": "Apossible is All things categorically attributable to any recursively ordered Possible levels of Metarules and All things categorically attributable to any recursively ordered Impossible levels of Metarules.",
+      "class": "Orders of impossibility",
+      "summary": "Apossible means Rolpossible or a recursively higher Meta-Rolpossible order. A Rolpossible state remains impossible even for complete power to make all ordinary impossibilities actual with their impossibility preserved.",
       "source_canon": [
-        "Apossible is All things categorically attributable to any recursively ordered Possible levels of Metarules and All things categorically attributable to any recursively ordered Impossible levels of Metarules."
+        "Apossible means Rolpossible or a recursively higher Meta-Rolpossible order. A Rolpossible state remains impossible even for complete power to make all ordinary impossibilities actual with their impossibility preserved.",
+        "The first Meta-Rolpossible order applies the same test against complete power over all Rolpossible states with their order preserved. Repeat against each preceding order."
       ],
-      "explanation": "CRITICAL CANON INVARIANT: Uses 'All', never 'totality'. Not merely 'the Metarule governing Impossible'. Preserves categorical attribution across all recursive levels of Possible and Impossible.",
-      "formalization": [
-        "Apossible = All(Categorically_Attributable(Possible, MRⁿ)) ∧ All(Categorically_Attributable(Impossible, MRⁿ))"
+      "explanation": "Amni actuality means the state naturally exists at its highest verified order with its full Order Profile intact.",
+      "formalization": [],
+      "related_concepts": [
+        "higher-apossible",
+        "greater-lesser-orders"
       ],
-      "related_concepts": [],
       "related_characters": [],
       "source_occurrences": [
-        "ANTIGRAVITY_CANON_UPDATE_APOSSIBLE_TOREN_ARTHITEAN_FACTORS.md",
-        "site/data/new-canon.json:apossible-toren"
+        "Arthitean God v75 · Part I §2.5 and Part IV §24"
       ],
-      "commonly_confused_with": "Totality (Totality is explicitly rejected because some infinities do not possess a completed-whole interpretation); or 'Metarule governing Impossible' (which loses the categorical attribution structure)."
+      "commonly_confused_with": "An unknown route or an unusually difficult feat alone establishes no order of impossibility.",
+      "governing_reference": "/canon/amniverses/"
     },
     {
       "id": "arsayne",
@@ -1657,47 +1748,51 @@
     },
     {
       "id": "greater-lesser-orders",
-      "title": "Greater- and Lesser-Orders",
+      "title": "Order and extent",
       "domain_key": "SCALING",
       "domain_name": "Scaling & Metagovernance",
-      "class": "Metrological Comparison Framework",
-      "summary": "Relational framework establishing strict precedence and domination rules between categorical attribution structures (Apossible) and extent strata (Toren).",
+      "class": "Comparing Apossibilities",
+      "summary": "The order of an Apossible state identifies the kind of impossibility it preserves. Extent answers how far it goes within that order.",
       "source_canon": [
-        "Relational framework establishing strict precedence and domination rules between categorical attribution structures (Apossible) and extent strata (Toren)."
+        "The order of an Apossible state identifies the kind of impossibility it preserves. Extent answers how far it goes within that order.",
+        "A comparison needs a specified reference. Deep includes Apossibilities relative to inhabitants as well as the absolute Apossibilities already present in Shallow."
       ],
-      "explanation": "Ensures no scale ambiguity: Toren n is bounded between odd Apossible orders and cannot collapse into an arithmetic integer.",
-      "formalization": [
-        "Order_Rank(Apossible^(2n-1)) < Order_Rank(Toren n) < Order_Rank(Apossible^(2n+1))"
+      "explanation": "Increasing the magnitude of one obstacle does not by itself establish that the obstacle remains impossible for complete capability over its own order.",
+      "formalization": [],
+      "related_concepts": [
+        "apossible",
+        "higher-apossible"
       ],
-      "related_concepts": [],
       "related_characters": [],
       "source_occurrences": [
-        "ANTIGRAVITY_CANON_UPDATE_APOSSIBLE_TOREN_ARTHITEAN_FACTORS.md",
-        "site/data/new-canon.json:apossible-toren"
+        "Arthitean God v75 · Part I §2.5 and Part IV §24"
       ],
-      "commonly_confused_with": "Standard ordinal numbers."
+      "commonly_confused_with": "A difficulty rating alone cannot establish a higher order.",
+      "governing_reference": "/canon/amniverses/"
     },
     {
       "id": "higher-apossible",
-      "title": "Higher Apossible Orders (Apossibleⁿ)",
+      "title": "Higher Apossible orders",
       "domain_key": "SCALING",
       "domain_name": "Scaling & Metagovernance",
-      "class": "Cumulative Recursive Attribution",
-      "summary": "Apossible² is All recursive Possible levels Metarule of Apossible, All recursive Impossible levels Metarule of Apossible, and All recursive Apossible levels Metarule of Apossible. Higher orders continue cumulating lower Apossible orders.",
+      "class": "Recursive impossibility",
+      "summary": "Each Meta-Rolpossible order begins with what stays impossible even for complete capability over the preceding order, with that order preserved.",
       "source_canon": [
-        "Apossible² is All recursive Possible levels Metarule of Apossible, All recursive Impossible levels Metarule of Apossible, and All recursive Apossible levels Metarule of Apossible. Higher orders continue cumulating lower Apossible orders."
+        "Each Meta-Rolpossible order begins with what stays impossible even for complete capability over the preceding order, with that order preserved.",
+        "The Order Profile records the applicable orders. The Order Index identifies the highest one verified. Extent gives the magnitude within an order."
       ],
-      "explanation": "Higher orders recursively include all lower-order Apossible attribution branches without terminal bound.",
-      "formalization": [
-        "Apossibleⁿ = All(Possible_MR(Apossibleⁿ⁻¹)) ∧ All(Impossible_MR(Apossibleⁿ⁻¹)) ∧ ⋀_{j=1}^{n-1} All(Apossibleʲ_MR(Apossibleⁿ⁻¹))"
+      "explanation": "A route that makes observation easier can leave the order of the observed inhabitant unchanged.",
+      "formalization": [],
+      "related_concepts": [
+        "apossible",
+        "greater-lesser-orders"
       ],
-      "related_concepts": [],
       "related_characters": [],
       "source_occurrences": [
-        "ANTIGRAVITY_CANON_UPDATE_APOSSIBLE_TOREN_ARTHITEAN_FACTORS.md",
-        "site/data/new-canon.json:apossible-toren"
+        "Arthitean God v75 · Part I §2.5 and Part IV §24"
       ],
-      "commonly_confused_with": "Numerical exponentiation (Represents recursive cumulative category-attribution, not arithmetic powers)."
+      "commonly_confused_with": "The number of worlds between an avatar and its true body measures Descender depth.",
+      "governing_reference": "/canon/amniverses/"
     },
     {
       "id": "hyperarsayne",
@@ -1876,25 +1971,30 @@
     },
     {
       "id": "toren",
-      "title": "Toren Scaling Hierarchy (Toren 1–5)",
+      "title": "Toren and the comparison of extents",
       "domain_key": "SCALING",
       "domain_name": "Scaling & Metagovernance",
-      "class": "Interleaving Extent Strata",
-      "summary": "Toren 1 is an extent or degree so high that it goes beyond what is Apossible but is below what is Apossible³. Toren 2 goes beyond Apossible³ but below Apossible⁵; Toren 3 beyond Apossible⁵ but below Apossible⁷; Toren 4 beyond Apossible⁷ but below Apo...",
+      "class": "Historical terminology",
+      "summary": "Toren is an earlier scale of extent. A Bloodline Blessing now calls for separate comparisons of Strength and nature-quality.",
       "source_canon": [
-        "Toren 1 is an extent or degree so high that it goes beyond what is Apossible but is below what is Apossible³. Toren 2 goes beyond Apossible³ but below Apossible⁵; Toren 3 beyond Apossible⁵ but below Apossible⁷; Toren 4 beyond Apossible⁷ but below Apossible⁹; Toren 5 beyond Apossible⁹ but below Apossible¹¹."
+        "Toren is an earlier scale of extent. A Bloodline Blessing now calls for separate comparisons of Strength and nature-quality.",
+        "The first comparison asks how far the blessing works. The second asks what kind of work it can do. Apply both to each of the five endowments and then examine their interaction."
       ],
-      "explanation": "Shorthand representation: Apossible^(2n−1) < Toren n < Apossible^(2n+1). Governs Bloodline Blessing quality in Supramajor breakthroughs and strength scaling in Archarthitean/Deity Factors.",
-      "formalization": [
-        "Apossible^(2n−1) < Toren(n) < Apossible^(2n+1) ∀ n ≥ 1"
+      "explanation": "Each rank’s Paraage factors use cumulative Outerprodigyhood Quality in the immediately lower rank. An older measurement of extent cannot replace that input.",
+      "formalization": [],
+      "related_concepts": [
+        "greater-lesser-orders",
+        "bloodline-blessings",
+        "arthitean-deity-factors"
       ],
-      "related_concepts": [],
       "related_characters": [],
       "source_occurrences": [
         "ANTIGRAVITY_CANON_UPDATE_APOSSIBLE_TOREN_ARTHITEAN_FACTORS.md",
-        "site/data/new-canon.json:apossible-toren"
+        "site/data/new-canon.json:apossible-toren",
+        "Arthitean God v75 · Part IV §§4, 8–11B"
       ],
-      "commonly_confused_with": "Cardinal steps (Toren is an extent that specifically interleaves between odd Apossible orders)."
+      "commonly_confused_with": "The Order Index of an Apossible state is a separate comparison.",
+      "governing_reference": "/canon/strength-and-nature-quality/"
     },
     {
       "id": "ultraarsayne",

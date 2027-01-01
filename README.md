@@ -2,6 +2,26 @@
 
 GitHub Pages implementation of the Arthitean Codex website. **GitHub `main` is the authoritative implementation and published source of truth.** Google Drive hosts the coordination board, primary source materials and archival/project snapshots; the legacy Drive browser preview is reference/backup material and must not automatically overwrite repository implementation files.
 
+## Local v75 reading edition
+
+On Windows, double-click **Open Arthratan.cmd**. It runs a Python standard-library preview on a random loopback port and opens the default browser. Close the terminal to stop the preview. For other systems run `python3 scripts/preview.py`. Direct file URLs cannot resolve the site’s root-relative paths.
+
+Edit the guides in `data/canon-v75.json`. The separate `data/book-v75.json` contains the author's text in reading order with Word bookmarks. Paragraph IDs count nonempty paragraphs including cells. Only reimport after reviewing an updated source and retesting every citation. The import command for this edition is `python scripts/import_v75.py path/to/edition.docx`.
+
+Rebuild the home page, library, book and guides with Python 3.10 or later. Character, clan and other collection pages are checked-in HTML. Edit the HTML and corresponding data together. From the project root run these commands in order.
+
+```
+python scripts/build_codex.py
+python scripts/build-search-index.py
+python scripts/build-static-search.py
+python scripts/build-site-index.py
+python scripts/normalize-site-index-targets.py
+python scripts/generate-comprehensive-sitemap.py
+python scripts/build-ai-corpus.py
+```
+
+The legacy hash reader uses `scripts/reader-shell.inc`, `app.js` and the original archive assets. The archive content and its dedicated indexes are preserved. Search and AI workflows check that the transmission shards match. The scope check pins the six explicitly migrated datasets to this single v75 change. Historical source editions retain their wording. Do not regenerate this edition with the older general-purpose site compiler.
+
 ## Source of truth and release direction
 
 - Website implementation changes are coordinated through `ARTHRATAN_WEBSITE_WORK_BOUNTY_BOARD.md` and committed to GitHub `main` within each task's declared file/scope boundary.

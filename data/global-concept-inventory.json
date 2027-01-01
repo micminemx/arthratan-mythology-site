@@ -23,11 +23,10 @@
           "concept_id": "CPT-CAUS-001",
           "name": "Negative Rewrite",
           "aliases": [
-            "Total Erasure",
-            "Negative Ontological Revision",
-            "Null-Branch Collapsing"
+            "Persistence of effects",
+            "Causal erasure"
           ],
-          "definition": "The systemic ontological erasure of an event or entity from causality such that neither physical manifestation nor causal reverberations survive, except within quarantined Codex memory anchors.",
+          "definition": "The change survives after the rewrite erases its own occurrence and causal role. A city restored this way remains standing even though the act of restoring it has been erased.",
           "source_occurrences": [
             {
               "source": "Zubaida",
@@ -107,10 +106,10 @@
           "concept_id": "CPT-SCAL-001",
           "name": "Hierarchy of Invariance",
           "aliases": [
-            "The Ascending Invariance Ladder",
-            "Stratified Sovereignty"
+            "Titulineage",
+            "Inheritable stages"
           ],
-          "definition": "The governing law that lower ontological tiers can never impose existential modification upon higher tiers without catastrophic systemic rejection.",
+          "definition": "Arthiteans retain the lower stages’ endowments as they rise. A titleholder’s legitimate vesting can establish an enduring minimum stage for descendants, while command of a clan remains a separate question.",
           "source_occurrences": [
             {
               "source": "Divine v144",
@@ -130,10 +129,10 @@
           "concept_id": "CPT-SCAL-002",
           "name": "Codex Impossibility Theorem",
           "aliases": [
-            "The Null Boundary",
-            "Absolute Horizon"
+            "Order Profile",
+            "Apossibility"
           ],
-          "definition": "Formalized mathematical proofs establishing that certain actions (e.g. creating ungrounded divine power without causal cost) are strictly impossible in the multiverse.",
+          "definition": "Earlier accounts classify possibilities and impossibilities under specified systems of rules. In the current book an Apossible state has to preserve its verified order and profile. A lack of knowledge about how to realise a state cannot establish a new order.",
           "source_occurrences": [
             {
               "source": "HGL",
@@ -153,10 +152,10 @@
           "concept_id": "CPT-SCAL-003",
           "name": "Rank Stratification Protocol",
           "aliases": [
-            "Orotion Rank Arbiter Order",
-            "Imperial Caste Scale"
+            "Personal standings",
+            "Clan standings"
           ],
-          "definition": "The formal grading system of sovereign potency judged and ratified by Orotus the Holy Black Phoenix.",
+          "definition": "Orotus governs Kafai and Mefuli. Rhayhara judges Clan Rank and Branch Clan Rank. Each governing clan holds its own record even when officers share responsibility.",
           "source_occurrences": [
             {
               "source": "Divine v144",
@@ -259,10 +258,10 @@
           "concept_id": "CPT-BIOL-001",
           "name": "Arthitean Phenotypic Baseline",
           "aliases": [
-            "Bronze-Crimson-Violet Triad",
-            "Pure Arthitean Morphotype"
+            "Arthitean appearance",
+            "Black-phoenix wings"
           ],
-          "definition": "The inviolable morphological triad shared by all pure-blooded Arthiteans: warm bronze skin, cascading burgundy/crimson hair, and radiant violet/amethyst eyes with subtle pointed ear tips.",
+          "definition": "Every Arthitean has reddish-brown skin, dark red hair, purple eyes, five fingers on each hand and retractable black-phoenix wings.",
           "source_occurrences": [
             {
               "source": "Visual Model Sheets",
@@ -312,7 +311,7 @@
             "Photonic Cellular Infusion",
             "Solar Hearth Metabolism"
           ],
-          "definition": "The physiological capacity of Arthiteans to process direct solar radiation through their skin pigment, granting sustained vitality and resilience without standard metabolic exhaustion.",
+          "definition": "Solar Bio-Resonance is an earlier conjecture about absorption of sunlight. The book establishes that Arthitean bodies convert all waste into energy. That rule alone says nothing about whether skin can harvest light.",
           "source_occurrences": [
             {
               "source": "Divine v144",
@@ -326,7 +325,7 @@
           "dependencies": [
             "CPT-BIOL-001"
           ],
-          "status": "CANON"
+          "status": "NON_CANONICAL_EXPLANATORY_CONJECTURE"
         }
       ]
     },
@@ -343,7 +342,7 @@
             "The Imperial Bloodline",
             "Varvadeil Lineage"
           ],
-          "definition": "The primordial imperial bloodline embodying living solar divinity, supreme command authority, and cosmic architecture, led by Empress Rhayhara and Lord Asmouth.",
+          "definition": "Asmouth and the Varvadeil researchers mapped the transitions that helped Empress Rhayhara ascend beyond Archdivinity. Rhayhara retains imperial sovereignty. Scientific guidance establishes no Royal ancestry.",
           "source_occurrences": [
             {
               "source": "Zubaida",
@@ -366,7 +365,7 @@
             "The Spear Lineage",
             "Unmatara Bloodline"
           ],
-          "definition": "The martial bloodline of vanguard commanders characterized by indomitable battle resilience, two-handed polearm mastery, and physical sacrifice, led by General Qintara.",
+          "definition": "Qintara leads Unmatara, a root conquest clan known for tactical skill and adaptive intervention. Her daughter Qelyra serves as Chief Officer. Lineal inheritance and appointment to command follow separate rules.",
           "source_occurrences": [
             {
               "source": "Divine v144",
@@ -389,7 +388,7 @@
             "The Legion Lineage",
             "Redalious Bloodline"
           ],
-          "definition": "The strategic military bloodline specializing in heavy plate infantry warfare, cruciform greatswords, and battlefield discipline, led by General Dyvane.",
+          "definition": "Dyvane leads Redalious, a root conquest clan known for endurance and sustained defence. His son Zarvayne serves as Chief Officer. The clan retains its own standings when a leader changes.",
           "source_occurrences": [
             {
               "source": "Divine v144",
@@ -411,7 +410,7 @@
       "domain_name": "Culture, Clans, Institutions & Warfare",
       "route_prefix": "/concepts/culture/",
       "target_masterpage": "MP-007",
-      "description": "Societal structures, the four primary imperial clans, military command doctrine, and civil rituals.",
+      "description": "Imperial clans, branch governance, competitive standings, military command and cultural traditions.",
       "concepts": [
         {
           "concept_id": "CPT-CULT-001",
@@ -420,7 +419,7 @@
             "Great Houses of the Codex",
             "The Quadrant Pillars"
           ],
-          "definition": "The institutional pillars of the Arthitean Empire: Clan Varvadeil (Imperial/Science), Clan Unmatara (Vanguard), Clan Redalious (Heavy Military), and Clan Vaeloria (Intelligence/Shadow).",
+          "definition": "An earlier grouping of Varvadeil, Unmatara, Redalious and Vaeloria. The Empire has many more clans. Its cultural pillar clans are Solvathar, Kaelvoryn and Aurevian, allied with Veyndarion.",
           "source_occurrences": [
             {
               "source": "Divine v144",
@@ -445,7 +444,7 @@
             "The Spymaster Syndicate",
             "Vaeloria Intelligence"
           ],
-          "definition": "The covert state security, intelligence, and internal audit apparatus tasked with preempting heresy and subversion, commanded by Spymaster Kartus.",
+          "definition": "Kartus founded Vaeloria, a clan specialising in intelligence and counter-espionage. Its rivalry with Sylvanna’s Xylaris plays out through strategic contests in Talmorai.",
           "source_occurrences": [
             {
               "source": "Divine v144",
@@ -517,10 +516,11 @@
           "concept_id": "CPT-ONTO-002",
           "name": "Orotus the Sunborn Phoenix",
           "aliases": [
-            "The Holy Black Phoenix",
-            "Divine Beast Arbiter"
+            "Orotus",
+            "Kafai",
+            "Mefuli"
           ],
-          "definition": "The primordial Divine Beast of the Empire with gold-tipped obsidian plumage and radiant violet eyes, acting as cosmic rank arbiter and guardian of the Sacred Solar Gate.",
+          "definition": "Orotus is the jet-black phoenix and divine beast who governs Kafai and Mefuli. Rhayhara judges the two clan standings.",
           "source_occurrences": [
             {
               "source": "Sheet 04 Visual Model",
@@ -563,7 +563,7 @@
         },
         {
           "concept_id": "CPT-ONTO-004",
-          "name": "Archn\u00e9reen Crystalline Monasticism",
+          "name": "Archnéreen Crystalline Monasticism",
           "aliases": [
             "The Alabaster Priesthood",
             "Porcelain Order"

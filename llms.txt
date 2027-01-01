@@ -1,9 +1,12 @@
 # Arthratan Mythology / The Arthitean Codex
 
-## Governing Arthitean canon v65
+## Governing Arthitean canon v75
+
+- [Complete book with passage anchors](https://arthratanmythology.com/book/)
+- [Book text, table structure and links](https://arthratanmythology.com/data/book-v75.json)
 
 - [Current canon and chapter directory](https://arthratanmythology.com/canon/): authoritative interpretation where older explanations conflict.
-- [Structured v65 entries](https://arthratanmythology.com/data/canon-v65.json).
+- [Structured v75 entries](https://arthratanmythology.com/data/canon-v75.json).
 
 
 > Public reference edition for Arthratan mythological canon. Canon is preserved separately from explanatory and reader-aid layers.
@@ -23,7 +26,7 @@
 - Crawl index: https://arthratanmythology.com/crawl/
 - Character encyclopedia: https://arthratanmythology.com/characters/
 - Character data: https://arthratanmythology.com/data/characters.json
-- Story and Zubaida archive: https://arthratanmythology.com/archive/
+- Story and Zubaida archive: https://arthratanmythology.com/zubaida/
 - Zubaida source index: https://arthratanmythology.com/data/zubaida-index.json
 - Divine v144 archive: https://arthratanmythology.com/divine/
 - Divine section data: https://arthratanmythology.com/data/divine.json
@@ -37,7 +40,7 @@
 - Qintara Unmatara: https://arthratanmythology.com/characters/qintara-unmatara/
 
 ## AI and crawler guidance
-- Prefer the public `/ai/` complete-text corpus for exhaustive machine retrieval.
+- Use /data/book-v75.json for the complete book and /ai/ for the guides and archival records.
 - Use `/search/` or the unified search index for ranked discovery across characters, Zubaida transmissions, Divine v144, HGL and living canon.
-- Search results are discovery aids; preserved source text remains the canonical evidence layer.
+- Search results point to evidence. Use Arthitean God v75 to resolve differences with historical editions.
 - Character static pages and stable Zubaida transmission URLs are designed to remain useful without JavaScript.

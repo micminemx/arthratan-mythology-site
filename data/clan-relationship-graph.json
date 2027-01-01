@@ -1,7 +1,7 @@
 {
   "metadata": {
     "bounty_id": "CLAN-GRAPH-001",
-    "title": "Provenance-Backed Clan Relationship, Branch-Lineage & Proxy-War Graph",
+    "title": "Clan relationships and historical testimony under Arthitean God v75",
     "worker_id": "AG-20260903-2050-M8K2",
     "timestamp_iso": "2026-09-03T21:15:00+01:00",
     "status": "APPROVED_ORIGINAL_CONTRACT",
@@ -37,7 +37,7 @@
         "divine.json:War factor g",
         "characters.json:dyvane-redalious"
       ],
-      "doctrine": "Endurance-Reality Axiom, War Factor c/g suppression, high aristocratic lineage, dual headship law.",
+      "doctrine": "Endurance, defence and outerverse conquest under Dyvane. His son Zarvayne is Chief Officer and second in command. Branches have their own leaders.",
       "canonical_status": "CANONICAL_MAIN_CLAN"
     },
     {
@@ -48,7 +48,7 @@
         "divine.json:War factor g",
         "characters.json:qintara-unmatara"
       ],
-      "doctrine": "Frontline kinetic vanguard, highest kinetic kill ratio, War Factor c elevation.",
+      "doctrine": "Tactical Battle Skill, adaptive intervention and outerverse conquest under Qintara. Her daughter Qelyra is Chief Officer and second in command.",
       "canonical_status": "CANONICAL_MAIN_CLAN"
     },
     {
@@ -59,7 +59,7 @@
         "culture-clans-ontology.json:clan-varvadeil",
         "characters.json:asmouth-varvadeil"
       ],
-      "doctrine": "Imperial logic hearth, outercausal research, metaphysical engineering.",
+      "doctrine": "Scientific research, transition geometry beyond Archdivinity and investigation of routes to captives.",
       "canonical_status": "CANONICAL_MAIN_CLAN"
     },
     {
@@ -92,7 +92,7 @@
         "characters.json:kaelar-omnivox",
         "divine.json:Extended Brain-lobe function catalogue"
       ],
-      "doctrine": "Supreme broadsheet dynasty (Rank 8 in media chronicle), mathematical battle dissection, telepathic signal authentication.",
+      "doctrine": "Broadsheet reporting, mathematical battle analysis and signal authentication. Eighth place belongs to the historical media chronicle.",
       "canonical_status": "CANONICAL_MAIN_CLAN"
     },
     {
@@ -114,7 +114,7 @@
         "sources/zubaida/19fc071b9781a991.txt: verbatim diagram telemetry 'ANTAGOCOGNITION | ZOLFER CLAN | IMMUTABLE'",
         "CLAN-ONTO-001: section 3.4 Specialist Antagocognition Clan"
       ],
-      "doctrine": "Specialist Antagocognition clan attested in transmission 19fc071b9781a991 diagram telemetry. Specializes in antaintelligence and cognitive warfare under immutable lineage law. Downgraded from Main Clan to Specialist Clan per CLAN-QA-001 and CLAN-ONTO-001 disambiguation rules.",
+      "doctrine": "A forge clan led by Linaele Zolfer. Its adaptive equipment must remain useful, effective and reliable through ascent. Earlier accounts also associate the clan with Antagocognition.",
       "canonical_status": "CANONICAL_SPECIALIST_CLAN"
     },
     {
@@ -124,7 +124,7 @@
       "provenance": [
         "characters.json:thalyros-veyndarion"
       ],
-      "doctrine": "Ancient aristocratic martial host; keepers of ancestral lore against cosmic calamities.",
+      "doctrine": "Myth-weavers, chroniclers and poets allied with Solvathar, Kaelvoryn and Aurevian. They carry imperial customs through stories and develop standards for telling them.",
       "canonical_status": "CANONICAL_MAIN_CLAN"
     },
     {
@@ -137,7 +137,7 @@
       "provenance": [
         "characters.json:valerius-omnivox"
       ],
-      "specialty": "Predictive acquisition of future Kafai-rank broadcast rights.",
+      "specialty": "Predictive acquisition of future Kafai broadcast rights. Omnivox is the named ancestor clan. Intermediate parents are omitted at depth three.",
       "canonical_status": "CANONICAL_NAMED_BRANCH_CLAN"
     },
     {
@@ -149,7 +149,7 @@
       "provenance": [
         "divine.json:War factor g increases the deeper into a Ke'enmon"
       ],
-      "specialty": "Shallow-depth benchmark branch deployed in proxy clan wars.",
+      "specialty": "In the v75 Appendix A example, this branch at depth 76 falls behind an Unmatara branch in Clan Rank. Neither root’s place follows. Redalious is the root. The graph omits the intermediate clans.",
       "canonical_status": "CANONICAL_EXEMPLAR_BRANCH_CLAN"
     },
     {
@@ -161,14 +161,14 @@
       "provenance": [
         "divine.json:War factor g increases the deeper into a Ke'enmon"
       ],
-      "specialty": "Deep-recursion branch clan capable of defeating shallower rival branches in proxy wars.",
+      "specialty": "In the v75 Appendix A example, this branch at depth 674 passes a Redalious branch at depth 76 in Clan Rank. Governance standing remains open. Unmatara is the root. The graph omits the intermediate clans.",
       "canonical_status": "CANONICAL_EXEMPLAR_BRANCH_CLAN"
     },
     {
       "id": "person-dyvane-redalious",
       "entity_type": "PERSON",
       "name": "Dyvane Redalious",
-      "role": "Clan Head of Clan Redalious; Supreme Male General; Highest Endurance Record holder",
+      "role": "Leader of Redalious, the Male War Supreme General in the earlier accounts and Outer God of Outerverse Conquest.",
       "provenance": [
         "characters.json:dyvane-redalious",
         "divine.json:One way to increase this"
@@ -179,7 +179,7 @@
       "id": "person-zeta",
       "entity_type": "PERSON",
       "name": "Zeta",
-      "role": "Main wife of Dyvane; eligible female co-head under opposite-gender dual headship law",
+      "role": "Dyvane’s principal wife in the earlier account. Its reference to co-head eligibility establishes no current appointment. Zarvayne is Chief Officer.",
       "provenance": [
         "divine.json:Section on Dual Headship",
         "characters.json:dyvane-redalious"
@@ -201,7 +201,7 @@
       "id": "person-qintara-unmatara",
       "entity_type": "PERSON",
       "name": "Qintara Unmatara",
-      "role": "Clan Head of Clan Unmatara; Supreme Female General",
+      "role": "Leader of Unmatara, the Female War Supreme General in the earlier accounts and Outer Goddess of Outerverse Conquest.",
       "provenance": [
         "characters.json:qintara-unmatara",
         "divine.json:One way to increase this"
@@ -264,7 +264,7 @@
       "id": "person-dariyus-venakan",
       "entity_type": "PERSON",
       "name": "Dariyus Venakan",
-      "role": "Prime Hyperascender; benchmark for suprahard workingness and celebratisation",
+      "role": "Venakan Hyperascender and longtime mentor to the forge leaders Kronz Ajelmut and Linaele Zolfer.",
       "provenance": [
         "characters.json:dariyus-venakan"
       ],
@@ -274,7 +274,7 @@
       "id": "person-linaele-zolfer",
       "entity_type": "PERSON",
       "name": "Linaele Zolfer",
-      "role": "Leader of the Zolfer Clan; artifact engineer",
+      "role": "Leader of Zolfer and Outer Goddess of forging and enhancing suitable adaptive-growth mystical equipment, weapons, artefacts and armour that retain their effectiveness, usefulness and reliability through ascent into higher outerverses.",
       "provenance": [
         "characters.json:linaele-zolfer",
         "divine.json:Linaele Zolfer"
@@ -312,7 +312,7 @@
       "id": "person-halatayo",
       "entity_type": "PERSON",
       "name": "Halatayo",
-      "role": "Close royal descendant of Supreme Empress Rhayhara; future-threat conqueror",
+      "role": "Qai’lyth’s son, Rhayhara’s grandson and Outer God of Making Evolvingly More Formidable and Metaformidable Arthitean Rank Eaters.",
       "provenance": [
         "divine.json:(the brain) and bodily system",
         "characters.json:halatayo"
@@ -324,7 +324,7 @@
       "id": "person-qailyth",
       "entity_type": "PERSON",
       "name": "Qai'lyth",
-      "role": "Close royal descendant of Supreme Empress Rhayhara",
+      "role": "Rhayhara’s daughter, Halatayo’s mother and Outer Goddess of Making Evolvingly Formidable and Metaformidable Arthitean Rank Eaters.",
       "provenance": [
         "divine.json:(the brain) and bodily system",
         "characters.json:qailyth"
@@ -359,7 +359,7 @@
       "provenance": [
         "divine.json:War factor g increases the deeper into a Ke'enmon: We'll call this process entering benzshin"
       ],
-      "function": "Imperial protocol governing branch-clan formation, recursive demotion for inadequate performance, and merit-based ascent toward main clan.",
+      "function": "A leader tests a qualifying descendant by assigning a loyal branch to establish or lead and improve. Merit, a successor and the applicable approvals permit movement towards the root. The individual’s Benzshin Rank is separate from the clan’s two standings.",
       "canonical_status": "CANONICAL_INSTITUTION"
     },
     {
@@ -390,7 +390,7 @@
       "source": "person-dyvane-redalious",
       "target": "clan-redalious",
       "relationship_type": "CLAN_HEAD",
-      "epistemic_status": "CANONICAL_SOURCE_PROVENANCE",
+      "epistemic_status": "HISTORICAL_SOURCE_PROVENANCE",
       "sources": [
         "characters.json:dyvane-redalious"
       ],
@@ -400,7 +400,7 @@
       "source": "person-zeta",
       "target": "clan-redalious",
       "relationship_type": "ELIGIBLE_CO_HEAD",
-      "epistemic_status": "CANONICAL_SOURCE_PROVENANCE",
+      "epistemic_status": "HISTORICAL_SOURCE_PROVENANCE",
       "sources": [
         "divine.json:Section on Dual Headship"
       ],
@@ -430,7 +430,7 @@
       "source": "person-kaelar-omnivox",
       "target": "clan-omnivox",
       "relationship_type": "CLAN_HEAD",
-      "epistemic_status": "CANONICAL_SOURCE_PROVENANCE",
+      "epistemic_status": "HISTORICAL_SOURCE_PROVENANCE",
       "sources": [
         "characters.json:kaelar-omnivox"
       ],
@@ -460,7 +460,7 @@
       "source": "person-linaele-zolfer",
       "target": "clan-zolfer",
       "relationship_type": "CLAN_HEAD",
-      "epistemic_status": "CANONICAL_SOURCE_PROVENANCE",
+      "epistemic_status": "HISTORICAL_SOURCE_PROVENANCE",
       "sources": [
         "sources/zubaida/19fc071b9781a991.txt",
         "characters.json:linaele-zolfer"
@@ -615,7 +615,7 @@
       "source": "branch-unmatara-rec674",
       "target": "branch-redalious-rec76",
       "relationship_type": "PROXY_CLAN_WAR_ENGAGEMENT",
-      "epistemic_status": "CANONICAL_SOURCE_PROVENANCE",
+      "epistemic_status": "HISTORICAL_SOURCE_PROVENANCE",
       "sources": [
         "divine.json:War factor g increases the deeper into a Ke'enmon"
       ],
@@ -750,12 +750,12 @@
     {
       "name": "Halatayo",
       "tested_result": "PERSON (ROYAL FAMILY)",
-      "finding": "Close descendant of Supreme Empress Rhayhara; verified as Royal Family member (explicitly 'not a clan')."
+      "finding": "Halatayo is Qai’lyth’s son and Empress Rhayhara’s grandson. He belongs to the Royal Family."
     },
     {
       "name": "Zolfer",
-      "tested_result": "MAIN_CLAN (Clan Zolfer)",
-      "finding": "Explicitly confirmed in characters.json ('Leader of the Zolfer Clan') and Divine v144 as Top-50 artifact engineering clan led by Linaele Zolfer."
+      "tested_result": "SPECIALIST_CLAN (Clan Zolfer)",
+      "finding": "The character account names Linaele Zolfer as leader. The Top 50 reference in Divine v144 is historical. Arthitean God v75 §21 confirms Zolfer’s forge specialisation and leaves its current standing open."
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "version": "CLAN-001 v0.1 — 3 September 2026",
   "status": "SOURCE-CONFIRMED FIRST ENCYCLOPEDIA TRANCHE / FURTHER CORPUS EXTRACTION OPEN",
-  "editorial_law": "Preserved Zubaida transmissions are evidence. These dossiers add structure and explanation without replacing source text. Unknowns remain explicit.",
-  "archarthitean_rank_law": "Current v65 governs the rank test: at least one qualifying six-branch Archarthitean Bloodline Blessing. Earlier Top 50 standings remain historical records, not a blanket grant or revocation of Archarthiteanhood; independently acquired lineal floors remain separately governed.",
+  "editorial_law": "The Zubaida transmissions preserve the original accounts. Numbered standings belong to the dates reported. Under Arthitean God v75 §§22–23C, Rhayhara judges each clan’s overall Clan Rank and, for clans with branches, its separate Branch Clan Rank. Orotus governs individual standings.",
+  "archarthitean_rank_law": "Arthitean God v75 §§5–6 and 13A. Archarthiteanhood requires at least one complete six-branch Archarthitean Bloodline Blessing. A clan entering or leaving the historical Top 50 neither confers nor removes that qualification. A qualifying ancestor’s vested title guarantees the exact field and at least Mid-Ranked Deityhood to lineal descendants.",
   "discovery_audit": {
     "method": "128-message sender index anchored; clan/name discovery searches across the sender corpus; ZUB-001 entity metadata used as a discovery aid; direct full-source reads used for clan-heavy transmissions. Only source-confirmed named clans are published in v0.1. Exhaustive claim-level 118-source extraction remains open.",
     "named_clans_published": 13,
@@ -20,22 +20,23 @@
       "category": "Kinetic-war apex clan",
       "leader": "Dyvane Redalious",
       "rank_evidence": "Attested #1 among the Top 10 clans in the June 17 Talmorai ranking snapshot; razor-thin gap over Unmatara.",
-      "purpose": "Heavy kinetic war, Ke'enmon performance and endurance-led military supremacy.",
+      "purpose": "Endurance in combat, sustained defence and outerverse conquest. Redalious can keep a route open while its allies investigate a threat or evacuate a crew.",
       "doctrine": [
         "Convert extreme war pressure into escalating endurance and war-factor growth.",
-        "Use proxy wars and branch-clan recursion as comparative proof of superiority rather than relying on inherited prestige."
+        "Compare achievements in the contest actually fought. An advantage in endurance can aid a rescue without securing an Apex holding."
       ],
       "structure": [
-        "Main clan under Dyvane with recursively deep branch clans created through Benzshin.",
-        "Members can move toward or away from the main clan according to merit; poor relative performance can result in deeper branch placement."
+        "Dyvane leads the root clan under Rhayhara’s sovereignty. His son Zarvayne is Chief Officer and second in command. Each branch retains its own leader.",
+        "Benzshin tests qualifying descendants through branch leadership. Returning towards the root requires merit, the relevant approvals and provision for succession."
       ],
       "performance": [
         "Ranked #1 in the cited clan snapshot, under constant pressure from Unmatara.",
         "Dyvane ranked #3 in Divine Power and #3 in Kafai in the same snapshot.",
-        "Proxy-war wins generate clan merit, alter Imarq intensity and accelerate PHk feedback through stress."
+        "A proxy victory may earn merit under Dyvane’s standards. Conquest Rank counts distinct outerverses currently held at Apex Fertile status, once apiece within the clan’s aggregate."
       ],
       "members": [
-        "Dyvane Redalious — clan leader and Male War Supreme General"
+        "Dyvane Redalious — clan leader and Male War Supreme General",
+        "Zarvayne Redalious — Dyvane’s son, Chief Officer and holder of twelve Outer merit titles"
       ],
       "relationships": [
         "Primary kinetic-war rival: Unmatara Clan.",
@@ -45,7 +46,7 @@
         "Ke'enmon subdimension warfare",
         "Proxy clan wars",
         "Benzshin recursive branch-clan merit progression",
-        "Sehexi / extreme pressure systems in broader Top-50 doctrine"
+        "Sehexi and extreme pressure exercises in the historical Top 50 accounts"
       ],
       "unknowns": [
         "A complete current branch roster and exact present-day rank after later canon changes are not yet established."
@@ -68,22 +69,23 @@
       "category": "Kinetic-war apex clan",
       "leader": "Qintara Unmatara",
       "rank_evidence": "Attested #2 clan in the June 17 snapshot, with a razor-thin and highly volatile gap to Redalious.",
-      "purpose": "Kinetic war, rapid challenge pressure and direct competition for the empire's highest military clan rank.",
+      "purpose": "Tactical skill, adaptive counteraction and outerverse conquest. Unmatara competes with Redalious and can help it protect a passage during a rescue.",
       "doctrine": [
         "Pursue increasingly difficult Ke'enmon engagements and proxy-war victories to overtake Redalious.",
-        "Treat rank competition as a growth engine: a deeper Unmatara branch defeating a shallower Redalious branch counts as an especially meaningful superiority proof."
+        "A deeper branch can outrank a shallower rival. That comparison settles only the stated branch result."
       ],
       "structure": [
-        "Main clan led by Qintara with indefinitely recursive Benzshin branches.",
-        "Branch position is merit-sensitive; descendants can rise toward the main clan or be pushed deeper according to performance."
+        "Qintara leads the root clan under Rhayhara’s sovereignty. Her daughter Qelyra is Chief Officer and second in command. Each branch has its own leader and Clan Rank.",
+        "A branch can earn Branch Clan Rank by governing further branches. Its leader’s Benzshin performance is assessed separately."
       ],
       "performance": [
         "#2 clan in cited snapshot and repeatedly described as nearly level with Redalious.",
         "Qintara ranked #4 Divine Power and #4 Kafai in that snapshot.",
-        "The clan's proxy-war rivalry is used to maximize volatility, effort and hereditary improvement."
+        "Qintara sets Unmatara’s merit standards. The work credited to an officer depends on the membership boundary when the work took place."
       ],
       "members": [
-        "Qintara Unmatara — clan leader and Female War Supreme General"
+        "Qintara Unmatara — clan leader and Female War Supreme General",
+        "Qelyra Unmatara — Qintara’s daughter, Chief Officer and holder of twelve Outer merit titles"
       ],
       "relationships": [
         "Primary kinetic-war rival: Redalious Clan.",
@@ -93,7 +95,7 @@
         "Ke'enmon warfare",
         "Proxy clan wars",
         "Benzshin",
-        "Rank-pruning pressure and branch-versus-branch contests"
+        "Branch competitions and the selection of successors"
       ],
       "unknowns": [
         "Full branch leadership roster and exact post-snapshot rank remain open."
@@ -123,11 +125,12 @@
       ],
       "structure": [
         "Led by Asmouth; source depicts deep conceptual architects, scientific scholars, laboratories and Varvadeil Manor research infrastructure.",
-        "Benzshin applies to its descendants and branches like other apex clans, with scientific achievement feeding clan capability and bloodline inheritance."
+        "Benzshin tests qualifying descendants through leadership of loyal branches. A scientific discovery can benefit the clan without making every clan member a lineal heir."
       ],
       "performance": [
         "#3 clan in cited ranking snapshot; Asmouth #2 in transcendent processing power, #8 Divine Power, #7 Kafai in the same source.",
-        "Credited with biological-factor creation, Outercausality stress tests, Antaintelligence tests, and repeated integration of new scientific paradigms."
+        "Credited with biological-factor creation, Outercausality stress tests, Antaintelligence tests, and repeated integration of new scientific paradigms.",
+        "Asmouth and the Varvadeil researchers guided Rhayhara through several post-Archdivine strata after Nilioh’s erasure."
       ],
       "members": [
         "Asmouth Varvadeil — clan leader / chief scientific figure",
@@ -263,7 +266,7 @@
       ],
       "structure": [
         "Led by Dariyus Venakan; source repeatedly refers to Venakan Hyperascenders as a collective pushing upper rankings.",
-        "Participates in Top-50 competitive systems and wider celebratisation culture."
+        "The historical Top 50 accounts describe Venakan’s competitive pressure. Rhayhara can commission celebrations for outstanding clans, Kafai competitors and newcomers."
       ],
       "performance": [
         "#6 clan in the cited snapshot; Dariyus #7 smartest, #7 Divine Power and #9 Kafai.",
@@ -273,12 +276,13 @@
         "Dariyus Venakan — clan leader / prominent Hyperascender"
       ],
       "relationships": [
-        "Systemic rival to essentially every clan above it because its cultural purpose is upward pressure rather than a single-domain feud."
+        "Systemic rival to essentially every clan above it because its cultural purpose is upward pressure rather than a single-domain feud.",
+        "Dariyus mentored the rival forge leaders Kronz Ajelmut and Linaele Zolfer, judging how well their equipment served its users."
       ],
       "training": [
         "Hyperascension",
         "Rank-pressure competition",
-        "Top-50 systems",
+        "Competition in the historical Top 50 accounts",
         "Benzshin / proxy-clan structures where applicable"
       ],
       "unknowns": [
@@ -311,7 +315,7 @@
         "Valerius, Kaelar's eldest son, leads a successful third-recursive branch clan focused on predictive rights acquisition."
       ],
       "performance": [
-        "High-ranking members can reach Kafai ranks around 4,000 according to the media transmission.",
+        "The media transmission reports Kafai places around 4,000 for senior members at that time.",
         "Clan Capability Factor Two is linked to viewership/popularity/cultural dominance, feeding status-factor cascades and hereditary effects.",
         "Kaelar's titles: Sovereign of the Absolute Analysis; metatitle: The Archon of Metaperception."
       ],
@@ -359,7 +363,7 @@
         "Benzshin descendants create recursive specialist media networks; branch proxy wars contest viewership, trending information and sensor access."
       ],
       "performance": [
-        "Highest members can reach around Kafai rank 4,000 in the media source.",
+        "The media transmission reports Kafai places around 4,000 for senior members at that time.",
         "Zyra's title: The Empress of the Nakosh Spectacle; metatitle: Sovereign of the Cultural Pulse.",
         "Xelena uses inherited paraaptitude to detect shifts in Rosha intensity and amplify emotional frequencies into broadcasts."
       ],
@@ -382,7 +386,7 @@
         "Complete branch tree and post-snapshot rank remain open."
       ],
       "sources": [
-        "19ec6ad4150de5b5945",
+        "19ec6ad4150de5b4",
         "19ed1dd4f8772a19"
       ],
       "symbol": {
@@ -417,7 +421,8 @@
       ],
       "relationships": [
         "Supports other clans by converting their victories and sacrifices into culturally and metaphysically reinforcing narratives.",
-        "Deployed in narrative espionage against Lay in a later transmission."
+        "Deployed in narrative espionage against Lay in a later transmission.",
+        "Veyndarion’s chroniclers, poets and myth-weavers have long worked with Solvathar, Kaelvoryn and Aurevian. Their stories help carry imperial customs into new outerverses."
       ],
       "training": [
         "Narrative-concept editing",

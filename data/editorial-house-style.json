@@ -12,28 +12,48 @@
     },
     {
       "rule_id": "RULE-APOSSIBLE-ALL",
-      "principle": "Strict Use of 'All' in Apossible Definitions",
-      "enforcement": "Always use 'All' instead of 'totality'. Never define Apossible as merely 'the Metarule governing Impossible'."
+      "principle": "Apossible orders",
+      "enforcement": "Apossible means Rolpossible or a recursively higher Meta-Rolpossible order. A Rolpossible state remains impossible even for complete power to make all ordinary impossibilities actual with their impossibility preserved."
     },
     {
       "rule_id": "RULE-TOREN-BOUNDS",
-      "principle": "Toren Odd-Power Interleaving Bounds",
-      "enforcement": "Toren n must always be described as interleaving between Apossible^(2n-1) and Apossible^(2n+1). It is an extent, not an integer step."
+      "principle": "Historical Toren notation",
+      "enforcement": "Keep older notation with its source. Describe current orders and extent under Part I §2.5."
     },
     {
       "rule_id": "RULE-BLESSINGS-DIMENSIONS",
-      "principle": "Orthogonal Bloodline Blessing Mechanics",
-      "enforcement": "Strictly separate Blessing Acquisition (retroactive via Supramajor), Quality (Toren-indexed), Strength (Archarthitean & Deity Factor One), and Growth Dynamics (separately tracked)."
+      "principle": "Five personal endowments",
+      "enforcement": "Each primary has five endowments. Hyperchronotitude, Kanto and Hyperqualifiedness concern the aim itself. A second Hyperchronotitude and a second Kanto concern becoming increasingly Hyperqualified for that same aim. Evaluate extent and nature-quality separately for each."
     },
     {
       "rule_id": "RULE-WING-PAIR-COUNT",
-      "principle": "Black-Phoenix Wing Progression",
-      "enforcement": "Retractable black-phoenix wing pairs mark status: 1 ordinary, 2 Archarthitean, 3 Lesser, 4 Greater, 5 High-Ranked, 6 True and 7 Outer."
+      "principle": "The seven wing ranks",
+      "enforcement": "One pair of retractable black-phoenix wings marks an Ordinary Arthitean and two mark an Archarthitean. Lesser, Greater, High, True and Outer Deities have three, four, five, six and seven pairs respectively."
     },
     {
       "rule_id": "RULE-OROTUS-MODEL-LOCK",
       "principle": "Orotus Canonical Model Authority",
       "enforcement": "Orotus_Divine_Beast_Holy_Black_Phoenix_CANON_MODEL.png is the sole canonical reference. The sheet-invalid model is strictly repudiated."
+    },
+    {
+      "rule_id": "RULE-PARAAGE",
+      "principle": "Paraage and pressure",
+      "enforcement": "At each rank above Ordinary, the input is cumulative Outerprodigyhood Quality across everyone in the immediately lower rank. Reserve pressure measures for the Blessing Factors."
+    },
+    {
+      "rule_id": "RULE-CLAN-STANDINGS",
+      "principle": "Clan and personal results",
+      "enforcement": "Rhayhara judges two standings for each clan. Clan Rank compares overall performance. Branch Clan Rank compares the clan’s collective work governing direct and indirect branches. Benzshin Rank belongs to the tested descendant."
+    },
+    {
+      "rule_id": "RULE-TITLE-FAMILIES",
+      "principle": "The offices behind a title",
+      "enforcement": "A True office requires at least two other distinct related offices. Outer rank entails two such families. Identify any shared office and count it once."
+    },
+    {
+      "rule_id": "RULE-ARCH-TRIGGERS",
+      "principle": "Archarthitean qualification",
+      "enforcement": "Either personal route can establish all six branches. Far surpass all Arthiteans in the field itself, or far surpass them in Metachronotitude Strength for that first aim."
     }
   ],
   "compoterm_lexicon": {
@@ -67,30 +87,34 @@
     },
     "Pressurised-Hyperenlightenment": {
       "type": "Canonical Orthography",
-      "definition": "Supramajor breakthrough in Enlightenment scaling under pressure; accompanied by Rhayhara fiery hair and glowing eyes."
+      "definition": "Historical term for a breakthrough under pressure. The colour and eligibility of a new award follow Part I §13."
     }
   },
   "terminology_normalization_map": {
     "pressurized enlightenment": "Pressurised-Enlightenment",
     "pressurised hyperenlightenment": "Pressurised-Hyperenlightenment",
-    "arthitean god": "Arthitean Deity",
-    "goddess of arthiteans": "Arthitean Deity (Rhayhara)",
-    "black phoenix wing": "Black-Phoenix Wings (1–7 pairs by status under the v65 hierarchy)",
-    "lydextent": "Lydrextent (historical) / Apossible & Toren (contemporary)",
+    "arthitean god": "Arthitean God",
+    "goddess of arthiteans": "Rhayhara (historical designation)",
+    "black phoenix wing": "Black-phoenix wings by rank, one to seven pairs",
+    "lydextent": "Lydrextent (historical spelling)",
     "ultra arsayne": "Ultraarsayne",
     "hyper arsayne": "Hyperarsayne",
     "supra arsayne": "Supraarsayne"
   },
   "centralized_masterpage_redirects": {
-    "negative rewrite questions": "/#causality",
-    "rules and metarules": "/#scaling",
-    "apossible and toren": "/#scaling",
-    "antipossibility coordinates": "/#scaling",
-    "bloodline blessings architecture": "/#bloodline-growth",
-    "rhayhara seal factors": "/#bloodline-growth",
-    "phk loop and factors": "/#bloodline-growth",
-    "living concepts and transavatars": "/#higher-ontology",
-    "three arthitean ontostates": "/#higher-ontology",
-    "orotus holy black phoenix": "/#higher-ontology"
-  }
+    "negative rewrite questions": "/masterpages/negative-rewrite/",
+    "rules and metarules": "/masterpages/metarules/",
+    "apossible and toren": "/canon/amniverses/",
+    "antipossibility coordinates": "/masterpages/antipossibility-families/",
+    "bloodline blessings architecture": "/canon/bloodlines/",
+    "rhayhara seal factors": "/masterpages/seal-factor-one/",
+    "phk loop and factors": "/canon/paraage/",
+    "living concepts and transavatars": "/masterpages/living-concepts/",
+    "three arthitean ontostates": "/canon/deity-ranks/",
+    "orotus holy black phoenix": "/canon/orotus/",
+    "branch clan rank": "/canon/branch-clan-rank/",
+    "clan rank": "/canon/clan-rank/",
+    "rank eaters": "/canon/rank-eaters/"
+  },
+  "edition": "Arthitean God v75 · 1 January 2027"
 }

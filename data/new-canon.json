@@ -1,5 +1,5 @@
 {
-  "version": "28 August 2026",
+  "version": "Arthitean God v75 · 1 January 2027",
   "sections": [
     {
       "id": "metagovernance",
@@ -9,7 +9,9 @@
         "Rules are governance-structures that determine what is allowed, disallowed, valid, invalid, possible, impossible, or otherwise classifiable within their governed scope.",
         "Metarules are the rules that govern rules. Metarules² govern Metarules; Metarules³ govern Metarules²; and the recursion continues without a terminal order.",
         "Metagovernance depth is the recursive order at which governance is applied to governance. Ordinary rules are governance-depth 0, Metarules are governance-depth 1, Metarules² are governance-depth 2, and so forth.",
-        "Impossibility-governance is the rules-and-metarules structure that determines what can be classified, contained, or represented as impossible."
+        "Impossibility-governance is the rules-and-metarules structure that determines what can be classified, contained, or represented as impossible.",
+        "Apossible means Rolpossible or a recursively higher Meta-Rolpossible order. A Rolpossible state remains impossible even for complete power to make all ordinary impossibilities actual with their impossibility preserved.",
+        "The Order Profile records the applicable orders. The Order Index identifies the highest one verified. Extent gives the magnitude within an order."
       ]
     },
     {
@@ -48,18 +50,22 @@
     {
       "id": "arthitean-states",
       "title": "Arthitean Ranks, Wings & Lineal Status",
-      "kicker": "Seven distinct tiers in v65",
+      "kicker": "Seven wing ranks",
       "body": [
         "Ordinary Arthitean: 1 wing pair. Ordinary Bloodline Blessings and full Archdeity Physiology.",
-        "Archarthitean: 2 wing pairs. At least one Archarthitean Bloodline Blessing with the complete six-branch domain architecture.",
-        "Lesser / Low-Ranked Deity: 3 wing pairs. Archarthiteanhood plus L1–L6 for Bloodline Blessing Strength.",
-        "Greater / Mid-Ranked Deity: 4 wing pairs. The Low-Ranked stack plus G1–G6 for Bloodline Blessing nature-quality.",
-        "High-Ranked Deity: 5 wing pairs. The Mid-Ranked stack plus the X blessing, a qualifying God/Goddess accomplishment and applicable Kafai/Mefuli standing.",
-        "True Deity: 6 wing pairs. The High-Ranked stack plus a qualifying True-title accomplishment and continuing applicable standing.",
-        "Outer Deity: 7 wing pairs. The True stack, applicable Outer-title accomplishment and standing, Outer L1–L12 and Q1–Q12.",
-        "The accomplishment routes are species-wide far-surpassing in X or species-wide far-surpassing in Kanto strength for that objective. The established rules also allow inheritance and fair competitive transfers; a Top 50 clan position is not the general rank test.",
-        "Apply additive inheritance across the full seven-tier ladder, not just the earlier three-state shorthand. Independently held lineage floors do not depend on the ancestor continuing to hold office.",
-        "Legitimate God/Goddess, True or Outer title vesting rewrites every lineal descendant to at least genuine Mid-Ranked Deityhood, with the full six-branch Archarthitean blessing for the exact X. It is not limited to descendants born after vesting. It does not hand descendants the ancestor’s current title, rank standing or deeds, nor does it follow clan membership alone."
+        "Archarthitean: 2 wing pairs. At least one complete six-branch Archarthitean domain with five endowments per branch.",
+        "Lesser / Low-Ranked Deity: 3 wing pairs. L1–L6 develop Strength beyond the current highest Bloodline Blessing Strength.",
+        "Greater / Mid-Ranked Deity: 4 wing pairs. G1–G6 develop nature-quality beyond the best the bearer already possesses. L1–L6 continue.",
+        "High-Ranked Deity: 5 wing pairs. A Mid Deity holds the complete domain blessing, the qualifying God or Goddess accomplishment and the best relevant Kafai and Mefuli standing.",
+        "True Deity: 6 wing pairs. The holder keeps the High office, adds the True qualification and T_X pursuit, maintains standing and actually holds at least two other distinct related offices.",
+        "Outer Deity: 7 wing pairs. The holder maintains True X and True U_X with their actual related offices, the Outer qualification and all required standings. TT_X adds the pursuit of related True titles. Shared Outer L1–L12 and Q1–Q12 count once per bearer. Divinity Irrelevancy follows from Outer status.",
+        "Either personal route can establish all six branches. Far surpass all Arthiteans in the field itself, or far surpass them in Metachronotitude Strength for that first aim.",
+        "The other two pairs of branches concern formidable and persistently formidable rivals. Each branch carries five endowments. Inheritance and official competitive transfer can also supply the complete domain. Royal creation gives a Rank Eater three domains at once.",
+        "Each primary has five endowments. Hyperchronotitude, Kanto and Hyperqualifiedness concern the aim itself. A second Hyperchronotitude and a second Kanto concern becoming increasingly Hyperqualified for that same aim.",
+        "A higher stage keeps the required lower powers. Legitimate vesting of a God, Goddess, True or Outer title also guarantees every lineal descendant at least Mid rank and the complete six-branch blessing of that field.",
+        "The guarantee reaches every generation from the start of each descendant’s independent existence, including those born before vesting. It survives a later vacancy. Higher stages stand.",
+        "Rhayhara judges two standings for each clan. Clan Rank compares overall performance. Branch Clan Rank compares the clan’s collective work governing direct and indirect branches.",
+        "Benzshin Rank measures the individual’s leadership, development and benefit produced. The branch has a Clan Rank of its own and can govern further branches."
       ],
       "governing_reference": "/canon/deity-ranks/"
     },
@@ -71,7 +77,9 @@
         "Negative Rewrite is a rewrite that first produces an effect and then rewrites its own occurrence, existence, and causal role so that the rewrite is no longer true to have ever occurred in any sense, while the effect it produced remains real.",
         "In simpler terms: something is changed, and then the fact that anything changed it is erased, without undoing the change.",
         "Persistence Rule: the effect of a Negative Rewrite becomes causally independent of the rewrite once instantiated. Erasing the rewrite’s occurrence, existence, history, or causal status therefore does not erase or reverse its already-produced effect.",
-        "Operational sequence: effect-generation → causal-origin erasure → effect persistence."
+        "Operational sequence: effect-generation → causal-origin erasure → effect persistence.",
+        "Hypernegative Rewrite preserves the result while removing every route back to a rewrite as its origin, including causes, reasons and all higher combinations of them.",
+        "Rhayhara’s Retrolineal Kanto Integration makes successful changes hereditary. A record of the causal rewrite can survive in Parahistory."
       ],
       "examples": [
         [
@@ -94,8 +102,8 @@
     },
     {
       "id": "rhayhara-seals",
-      "title": "Rhayhara’s Sealed Bloodline Architecture",
-      "kicker": "Legacy, recovery, suppression & negative retroincrease",
+      "title": "Rhayhara’s four Seal Factors",
+      "kicker": "The earlier seal accounts",
       "body": [
         "Rhayhara’s biology differs from ordinary Arthiteans. She has a maximum amount of seals on her bloodline blessings. Remembering a key lost emotional memory of her past removes one seal; only one seal can be undone at a time.",
         "Each seal requires a memory further into her past than her current recovery-state. Rhayhara has always existed and never began to exist, and has existed for more than a maximumless amount of Ultraarsayne of time.",
@@ -109,14 +117,15 @@
     },
     {
       "id": "rhayhara-legacy",
-      "title": "Rhayhara: Legacy-Overhang Character Arc",
-      "kicker": "Recover strength without becoming the person she used to be",
+      "title": "Rhayhara’s changing purpose",
+      "kicker": "The Empress after the fall of Nilioh",
       "body": [
-        "The seals can restore previously possessed strength without necessarily restoring the former growth-rate or acceleration-rate that once produced that strength. Rhayhara therefore struggles to match what she once was even while every recovered seal exalts her enormously.",
-        "The further into her past one goes, the more she was a war goddess: a ruthless warrior who fought primarily to punish evil. Present Rhayhara fights much more to save others.",
-        "She understands she may never be fully as strong as she wants. Her answer is not to surpass every feat-level of her past, but to surpass the nature of her past character: becoming a compassionate ruler without rejecting herself as a warrior.",
-        "Her warriorhood is repurposed rather than discarded: warrior-for-rescue rather than merely executioner-of-evil. Her past self can remain physically superior in selected respects while her present self seeks moral and rulership superiority."
-      ]
+        "Earlier accounts tie Rhayhara’s recovery of sealed Strength to lost memories. They describe a warrior who once fought chiefly to punish evil and now devotes more of that power to saving others.",
+        "On 23 December 2026, her fair defeat of Nilus erased Nilioh, the prohibition on unlimited higher capabilities based solely on their height. Asmouth and the Varvadeil researchers helped her reach and stabilise in several post-Archdivine strata. She retained full Archdeity Physiology. Holaysa remained beyond every measured point.",
+        "The Founder System gives Rhayhara the effects of qualifying earlier blessing rewrites even when the original performer is far from home. Her own three historical factors deepen her past and parapast.",
+        "Rhayhara judges Clan Rank and Branch Clan Rank. With Qai’lyth, Halatayo and the Royal Family, she also tests how successive generations of Rank Eaters change competition."
+      ],
+      "governing_reference": "/canon/rhayhara/"
     }
   ]
 }

@@ -1,15 +1,16 @@
 {
-  "generated": "2026-08-31",
+  "generated": "2027-01-01",
   "methodology": {
-    "scope": "Named identity-stable characters evidenced in Arthitean/Arthratan-related email canon, including Arthiteans, non-Arthitean allies and antagonists, simulation/constructed adversaries, and attachment-established named identities.",
-    "precedence": "Later explicit canon corrections and retroactive-rewrite instructions supersede older contradictory descriptions.",
+    "scope": "The 43 identities in the original character archive, including Arthiteans, allies, antagonists and constructed opponents. The original accounts and source links sit alongside the later rulings in Arthitean God v75.",
+    "precedence": "Arthitean God v75 governs conflicting claims. Older standings belong to the accounts in which they were recorded. The titles listed here include names used in those accounts and selected offices. A complete register would also need the independently vested offices behind every True title.",
     "privacy": "Real-world correspondents are not published as fictional character pages merely because they appear in the email transport layer; fictional avatar/reincarnation identities are represented by their canon names.",
     "certainty": "Missing facts are listed as gaps rather than inferred. Contextual lineage labels are marked as such when an email gives only a first name, and same-name identities are not merged without an explicit source link.",
     "audit_notes": [
       "Later email canon explicitly lists Annaris and Deyhamora separately among the Seven Disasters; the older compound page-title has been corrected.",
       "Four of the Seven Disasters remain unnamed in the recovered email prose audited for this edition.",
       "The Kaelen identity graph remains unresolved: Kaelen Redalious, Lord Kaelen, High Lord Kaelen of the Vanguard, and the early Grand Architect Kaelen usage are not silently merged.",
-      "Real-world correspondent identities remain outside the public character roster unless a clearly separable fictional avatar/reincarnation identity exists."
+      "Real-world correspondent identities remain outside the public character roster unless a clearly separable fictional avatar/reincarnation identity exists.",
+      "The original roster dates to 31 August 2026. Current entries distinguish the personal standings governed by Orotus from Rhayhara’s clan judgements. Unlimited Dawn is a historical formation. Its raid rankings have ended."
     ]
   },
   "characters": [
@@ -142,7 +143,7 @@
       "classification": "Imperial / Clan Head / Scientist",
       "role": "Head of Clan Varvadeil; supreme scientific architect",
       "canon_level": "Extensive",
-      "summary": "The Varvadeil clan head and one of the empire's foremost scientific minds, specializing in biological architecture, conceptual calculation and the formal interpretation of Arthitean upgrades.",
+      "summary": "Asmouth heads Varvadeil. His research ranges from biological systems and conceptual calculation to the passages beyond Archdivinity. He travelled with the formations that entered the Shallow Amniverse and later crossed into Deep.",
       "aliases": [
         "Asmousth (model-directory spelling variant)"
       ],
@@ -179,7 +180,8 @@
       "feats": [
         "Ranked #2 in one top-intelligence list beneath Orotus.",
         "Top-ten divine-power and Kafai placement in the June ranking chronicle.",
-        "Leads Varvadeil scientific readings of major empirewide updates."
+        "Leads Varvadeil scientific readings of major empirewide updates.",
+        "Helped Rhayhara identify post-Archdivine routes with the Varvadeil researchers."
       ],
       "history": [],
       "relationships": [
@@ -212,12 +214,13 @@
       "model_note": "The Asmouth figure on this sheet is usable; only the sheet's Orotus depiction is invalid.",
       "privacy_note": "",
       "canon_notes": [
-        "Governing v65: Asmouth Varvadeil is the Midguard scientist of Unlimited Dawn, serving alongside its two Vanguard fighters and Rearguard mobility specialist."
+        "Asmouth tied the erasure of Nilioh to the fair defeat of Nilus. His team then helped Rhayhara stabilise at higher levels. The midguard role in Unlimited Dawn belongs to the historical formation.",
+        "The proposed Archarthitean specialisation in Intelligence is illustrative. His scientific work is established."
       ],
       "governing_canon": {
-        "edition": "v65",
-        "route": "/canon/raids-and-frontiers/",
-        "summary": "Asmouth Varvadeil is the Midguard scientist of Unlimited Dawn, serving alongside its two Vanguard fighters and Rearguard mobility specialist."
+        "edition": "v75",
+        "route": "/canon/asmouth-varvadeil/",
+        "summary": "Asmouth tied the erasure of Nilioh to the fair defeat of Nilus. His team then helped Rhayhara stabilise at higher levels. The midguard role in Unlimited Dawn belongs to the historical formation."
       }
     },
     {
@@ -386,12 +389,12 @@
       "classification": "Imperial / Clan Head / Hyperascender",
       "role": "Head of Clan Venakan; first parahistorical Hyperascender",
       "canon_level": "Extensive",
-      "summary": "The Venakan founder/head and empirewide anti-complacency pressure mechanism, defined by Suprahard Workingness, rapid adaptation and aggressive rank displacement.",
+      "summary": "Dariyus founded Venakan and became known for outworking rivals ahead of him. He brought that attention to improvement to the forge, where he showed two rival smiths how to test the real differences between their designs.",
       "aliases": [],
       "titles": [
         "Head of Clan Venakan",
         "Prime Hyperascender",
-        "Hardest Working Arthitean"
+        "Historical designation · Hardest Working Arthitean"
       ],
       "species": "Arthitean",
       "sex": "Male",
@@ -417,7 +420,7 @@
         "Originally described as Rhayhara's personal servant before selection/boost into the Venakan system.",
         "First parahistorical Hyperascender.",
         "Orotion Quest: displaced an entrenched top-tier clan through Suprahard Workingness.",
-        "Holds Hardest Working Arthitean record."
+        "Earlier rankings give him the Hardest Working Arthitean record."
       ],
       "history": [],
       "relationships": [],
@@ -433,7 +436,8 @@
         "grayus-venakan",
         "orotus",
         "dyvane-redalious",
-        "qintara-unmatara"
+        "qintara-unmatara",
+        "linaele-zolfer"
       ],
       "source_threads": [
         "New five sessions",
@@ -443,12 +447,12 @@
       "model_note": "",
       "privacy_note": "",
       "canon_notes": [
-        "Governing v65: Dariyus Venakan is Linaele Zolfer and Kronz Ajelmut’s long-time impartial mentor. He values demonstrated quality of craft in part because suitable equipment saves lives and supports ascent."
+        "Dariyus mentored Linaele Zolfer and Kronz Ajelmut. He judged each commission by what it did for its intended user, especially when better equipment could save lives or make an ascent safer."
       ],
       "governing_canon": {
-        "edition": "v65",
-        "route": "/canon/clan-competition/",
-        "summary": "Dariyus Venakan is Linaele Zolfer and Kronz Ajelmut’s long-time impartial mentor. He values demonstrated quality of craft in part because suitable equipment saves lives and supports ascent."
+        "edition": "v75",
+        "route": "/canon/dariyus-venakan/",
+        "summary": "Dariyus mentored Linaele Zolfer and Kronz Ajelmut. He judged each commission by what it did for its intended user, especially when better equipment could save lives or make an ascent safer."
       }
     },
     {
@@ -510,29 +514,38 @@
       "classification": "Imperial / Clan Head / Military",
       "role": "Head of Clan Redalious; Supreme Male General",
       "canon_level": "Extensive",
-      "summary": "The supreme male general and Redalious clan head, built around extraordinary endurance, brute-force pressure, deep Ke'enmon training and a bloodline specialized for thriving near defeat. Holds the three current Outer God titles for Amero, Amero Velocity and Amero Acceleration.",
+      "summary": "Dyvane leads Redalious. He reached Archarthiteanhood in childhood through Endurance and other combat fields. The earlier accounts follow his training in Ke’enmon, his use of brute force and the Redalious talent for thriving near defeat.",
       "aliases": [],
       "titles": [
         "Supreme Male General",
         "Head of Clan Redalious",
-        "Endurance Vanguard",
-        "Highest Endurance Record",
+        "Historical designation · Endurance Vanguard",
+        "Historical designation · Highest Endurance Record",
         "Outer God of Amero",
         "Outer God of Amero Velocity",
-        "Outer God of Amero Acceleration"
+        "Outer God of Amero Acceleration",
+        "Outer God of War",
+        "Outer God of Benzshin-Rank Hypercompetitiveness",
+        "Outer God of Training More Intensely to Improve Oneself",
+        "Outer God of Being a Prodigy at Training More Intensely to Improve Oneself",
+        "Outer God of Apex Fertile Outerverse Conquest",
+        "Outer God of Raw Endurance",
+        "Outer God of Raw Physical Strength"
       ],
       "species": "Arthitean",
       "sex": "Male",
       "clan": "Redalious",
       "allegiance": "Arthitean Empire",
       "family": [
+        "Zarvayne Redalious is his son and serves directly under Dyvane as Chief Officer.",
         "Zeta — partner/co-parent of Kartus",
         "Kartus — son of Dyvane and Zeta",
         "Kaelen Redalious — direct descendant/child",
-        "Zaxor Redalious — youngest named descendant"
+        "Zaxor Redalious — youngest named descendant in the earlier rankings"
       ],
       "status": "Active / not contradicted by retrieved canon",
       "appearance": [
+        "Reddish-brown skin, dark red hair, purple eyes and seven pairs of retractable black phoenix wings.",
         "Canonical core model exists."
       ],
       "personality": [
@@ -549,13 +562,16 @@
       "feats": [
         "Holds the empire's Highest Endurance Record in the June ranking chronicle.",
         "Orotion Quest: survived a Keshra coalition after being pushed beyond invulnerability and overaccomplished the Endurance Vanguard title.",
-        "Top-tier Kafai and divine-power placement."
+        "Earlier rankings · Top-tier Kafai and divine-power placement."
       ],
-      "history": [],
+      "history": [
+        "Dyvane and Qintara competed to complete more of their childhood friend Zayfalon’s Quests."
+      ],
       "relationships": [
         "Qintara: supreme-general counterpart and Unmatara rival benchmark.",
         "Zeta: co-parent of Kartus.",
-        "Kartus, Kaelen, Zaxor: named descendants."
+        "Kartus, Kaelen, Zaxor: named descendants.",
+        "Zarvayne Redalious earned twelve Outer merit titles in records and metarecords across the clans."
       ],
       "records": [],
       "arcs": [],
@@ -582,12 +598,13 @@
       "model_note": "",
       "privacy_note": "",
       "canon_notes": [
-        "Governing v65: Dyvane leads Redalious and serves as a Vanguard of Unlimited Dawn. In v65 he is the current Outer God of Amero, Amero Velocity and Amero Acceleration. Each exact vested title triggers its own six-branch domain blessing for lineal descendants alongside the genuine Mid-Ranked floor, not the inheritance of his personal scores or offices."
+        "Dyvane holds separate Outer God titles in Amero, Amero Velocity and Amero Acceleration. Benzshin measures the tested descendant’s leadership. Both clan standings belong to the clan. The vanguard position in Unlimited Dawn belongs to the historical formation.",
+        "Lineal descendants receive at least Mid-Ranked Deityhood and the complete Archarthitean blessing in each vested field. They earn their own scores, positions and offices."
       ],
       "governing_canon": {
-        "edition": "v65",
-        "route": "/canon/amero/",
-        "summary": "Dyvane leads Redalious and serves as a Vanguard of Unlimited Dawn. In v65 he is the current Outer God of Amero, Amero Velocity and Amero Acceleration. Each exact vested title triggers its own six-branch domain blessing for lineal descendants alongside the genuine Mid-Ranked floor, not the inheritance of his personal scores or offices."
+        "edition": "v75",
+        "route": "/canon/dyvane/",
+        "summary": "Dyvane holds separate Outer God titles in Amero, Amero Velocity and Amero Acceleration. Benzshin measures the tested descendant’s leadership. Both clan standings belong to the clan. The vanguard position in Unlimited Dawn belongs to the historical formation."
       }
     },
     {
@@ -640,21 +657,27 @@
       "slug": "halatayo",
       "name": "Halatayo",
       "classification": "Royal / Vanguard",
-      "role": "Royal Family member; future-threat conqueror",
+      "role": "Royal creator of Rank Eaters and Outer God of Outclimbing Climbers",
       "canon_level": "Developed",
-      "summary": "A Royal Family member characterized by intuitive royal intellect, exceptional divine agility and the ability to challenge projected-future threats.",
+      "summary": "Halatayo is Qai’lyth’s son and Rhayhara’s grandson. Mother and son pursue Climbers through higher outerverses. Earlier adventures also record his intuitive judgement, agility and challenge to a projected future threat.",
       "aliases": [],
       "titles": [
         "Conqueror of the Infinite Parachallenge",
-        "Outer God of Outclimbing Climbers"
+        "Outer God of Outclimbing Climbers",
+        "Outer God of Making Evolvingly More Formidable and Metaformidable Arthitean Rank Eaters"
       ],
       "species": "Arthitean",
-      "sex": "Unspecified in retrieved email canon",
+      "sex": "Male",
       "clan": "Royal Family",
       "allegiance": "Arthitean Empire",
-      "family": [],
+      "family": [
+        "Qai’lyth is his mother.",
+        "Rhayhara Nayhatora is his grandmother."
+      ],
       "status": "Active / not contradicted by retrieved canon",
-      "appearance": [],
+      "appearance": [
+        "Reddish-brown skin, dark red hair, purple eyes and seven pairs of retractable black phoenix wings."
+      ],
       "personality": [],
       "abilities": [
         "Divine Agility.",
@@ -666,21 +689,21 @@
       "equipment": [],
       "feats": [
         "Orotion Quest: destroyed a projected Amnifuture hyperchallenge threatening Clan Capability Factor Two.",
-        "Top-ten intelligence, divine power and Kafai placement."
+        "Earlier rankings · Top-ten intelligence, divine power and Kafai placement."
       ],
       "history": [],
       "relationships": [],
       "records": [],
       "arcs": [],
       "gaps": [
-        "Sex/gender specification.",
-        "Parents and exact Royal genealogy.",
-        "Appearance and detailed personality.",
-        "Whether Halatayo's lineage has named descendants."
+        "Individual appearance and detailed personality.",
+        "Named descendants and wider family tree."
       ],
       "related": [
         "rhayhara",
-        "orotus"
+        "orotus",
+        "qailyth",
+        "dyvane-redalious"
       ],
       "source_threads": [
         "Orotion Quests and the Apex Royals",
@@ -690,12 +713,12 @@
       "model_note": "",
       "privacy_note": "",
       "canon_notes": [
-        "Governing v65: Halatayo is Qai’lyth’s son and Rhayhara’s grandson. He is the current Outer God of Outclimbing Climbers."
+        "Halatayo specialises in creating Rank Eaters who grow harder to face and harder to neutralise as lasting rivals. His competition with Dyvane for Raw Power concerns a separate male office."
       ],
       "governing_canon": {
-        "edition": "v65",
-        "route": "/canon/raids-and-frontiers/#outclimbing-climbers",
-        "summary": "Halatayo is Qai’lyth’s son and Rhayhara’s grandson. He is the current Outer God of Outclimbing Climbers."
+        "edition": "v75",
+        "route": "/canon/halatayo/",
+        "summary": "Halatayo specialises in creating Rank Eaters who grow harder to face and harder to neutralise as lasting rivals. His competition with Dyvane for Raw Power concerns a separate male office."
       }
     },
     {
@@ -893,7 +916,7 @@
       "slug": "kaelar-omnivox",
       "name": "Kaelar Omnivox",
       "classification": "Imperial / Media / Omnivox Clan",
-      "role": "Clan leader of the highest-ranked broadsheet clan",
+      "role": "Leader of the Omnivox broadsheet clan",
       "canon_level": "Extensive",
       "summary": "The cold, calculating leader of the Omnivox Clan, the empire’s highest-ranked broadsheet clan in the June media chronicle. He treats battle journalism as exact supralogical analysis and mathematical dissection.",
       "aliases": [],
@@ -981,7 +1004,7 @@
       ],
       "equipment": [],
       "feats": [
-        "Top-ten divine-power placement.",
+        "Earlier rankings · Top-ten divine-power placement.",
         "High single-digit Mefuli prestige in the June comparison narrative."
       ],
       "history": [],
@@ -1049,7 +1072,7 @@
       "equipment": [],
       "feats": [
         "Orotion Quest against a Keshra anti-logical plot; built a system that automatically dismantled similar future plots.",
-        "Top-ten intelligence and Kafai placement.",
+        "Earlier rankings · Top-ten intelligence and Kafai placement.",
         "Co-led the information-containment response to Lay with Sylvanna Xylaris."
       ],
       "history": [],
@@ -1148,7 +1171,8 @@
       "model_note": "",
       "privacy_note": "The public page intentionally omits real-world correspondent identity details that are not necessary to the fictional character.",
       "canon_notes": [
-        "The June proxy-war chronicle explicitly names the reincarnated Arthitean female as Vaelia Unmatara Varvadeil. The later medical arc calls Asmouth’s daughter Lady Vaelia; this edition records the overlap but does not erase the remaining identity-link gap."
+        "The June proxy-war chronicle explicitly names the reincarnated Arthitean female as Vaelia Unmatara Varvadeil. The later medical arc calls Asmouth’s daughter Lady Vaelia; this edition records the overlap but does not erase the remaining identity-link gap.",
+        "The name Vaelia also appears in a rescue simulation. The account leaves open whether that participant and the physician were the same person."
       ]
     },
     {
@@ -1210,47 +1234,46 @@
       "slug": "linaele-zolfer",
       "name": "Linaele Zolfer",
       "classification": "Imperial / Zolfer Clan",
-      "role": "Leader of the Zolfer Clan",
+      "role": "Leader of Zolfer and rival of Kronz Ajelmut",
       "canon_level": "Developed",
-      "summary": "Linaele leads Zolfer and is the Outer Goddess of forging and enhancement of suitable adaptive-growth mystical equipment that remains functional across higher Outerverses. She and Ajelmut leader Kronz are friendly, intense rivals mentored impartially by Dariyus Venakan.",
+      "summary": "Linaele leads Zolfer. She and Kronz Ajelmut are friends and intense rivals. Their mentor Dariyus taught both to judge a design by how reliably it serves the person relying on it.",
       "aliases": [],
       "titles": [
         "Leader of the Zolfer Clan",
-        "Outer Goddess of Adaptive-Growth Forging and Enhancement"
+        "Outer Goddess of forging and enhancing suitable adaptive-growth mystical equipment, weapons, artefacts and armour that remain effective, useful and reliable through ascent into higher outerverses"
       ],
       "species": "Arthitean",
-      "sex": "Unspecified in retrieved email prose",
+      "sex": "Female",
       "clan": "Zolfer",
       "allegiance": "Arthitean Empire",
       "family": [],
       "status": "Active / not contradicted by retrieved canon",
       "appearance": [
-        "As an Arthitean, subject to the canon-wide visual baseline stated in the same ingestion session: reddish-brown skin, dark red hair, purple eyes and five fingers per hand."
+        "Reddish-brown skin, dark red hair, purple eyes and five fingers on each hand. As an Outer Deity she has seven pairs of retractable black phoenix wings."
       ],
       "personality": [],
       "abilities": [
         "Clan-level artifact engineering mandate through the Zolfer infrastructure.",
-        "Operates within an imperial system where Zolfer artifacts grant genuine amplification but constrain hostile use toward evil beings or Arthiteans."
+        "Earlier Zolfer accounts describe artefacts that amplify performance while restricting hostile use to evil beings or Arthiteans."
       ],
       "equipment": [],
       "feats": [
-        "Recognized in the deep-canon ingestion as leader of a Top-50-clan organization."
+        "An earlier chronicle places Zolfer among the top fifty clans."
       ],
       "history": [],
       "relationships": [],
       "records": [],
       "arcs": [],
       "gaps": [
-        "Sex/gender is not explicitly stated in the retrieved Linaele passage.",
-        "Personal combat abilities and Kafai rank.",
-        "Family/descendants.",
-        "Individual titles/metatitles beyond clan leadership.",
-        "Personal appearance beyond species-wide Arthitean baseline.",
-        "Specific named artifacts personally created by Linaele."
+        "Personal combat record and current Kafai standing.",
+        "Named family and descendants.",
+        "Full inventory of related offices.",
+        "Named historical artefacts beyond the workshop illustrations."
       ],
       "related": [
         "rhayhara",
-        "asmouth-varvadeil"
+        "asmouth-varvadeil",
+        "dariyus-venakan"
       ],
       "source_threads": [
         "Destiny throne Transcendence — Architectural Initialization & Deep-Canon Ingestion"
@@ -1259,12 +1282,12 @@
       "model_note": "",
       "privacy_note": "",
       "canon_notes": [
-        "Governing v65: Linaele leads Zolfer and is the Outer Goddess of forging and enhancement of suitable adaptive-growth mystical equipment that remains functional across higher Outerverses. She and Ajelmut leader Kronz are friendly, intense rivals mentored impartially by Dariyus Venakan."
+        "Her single craft covers forging and enhancing adaptive mystical equipment, weapons, artefacts and armour suited to their bearers. Each must remain effective, useful and reliable through ascent into higher outerverses."
       ],
       "governing_canon": {
-        "edition": "v65",
-        "route": "/canon/clan-competition/",
-        "summary": "Linaele leads Zolfer and is the Outer Goddess of forging and enhancement of suitable adaptive-growth mystical equipment that remains functional across higher Outerverses. She and Ajelmut leader Kronz are friendly, intense rivals mentored impartially by Dariyus Venakan."
+        "edition": "v75",
+        "route": "/canon/linaele-zolfer/",
+        "summary": "Her single craft covers forging and enhancing adaptive mystical equipment, weapons, artefacts and armour suited to their bearers. Each must remain effective, useful and reliable through ascent into higher outerverses."
       }
     },
     {
@@ -1325,9 +1348,9 @@
       "slug": "lyra-unmatara",
       "name": "Lyra Unmatara",
       "classification": "Imperial / Unmatara Descendant / Prodigy",
-      "role": "Youngest named Unmatara prodigy",
+      "role": "Unmatara prodigy in combat cognition",
       "canon_level": "Developed",
-      "summary": "Qintara's youngest named descendant and a rapidly developing combat-cognition prodigy.",
+      "summary": "A prodigy in combat cognition, Lyra appears in the earlier rankings as Qintara’s youngest named descendant.",
       "aliases": [],
       "titles": [],
       "species": "Arthitean",
@@ -1346,7 +1369,7 @@
       ],
       "equipment": [],
       "feats": [
-        "Top-ten smartest placement.",
+        "Earlier rankings · Top-ten smartest placement.",
         "Identified as Qintara's youngest named descendant in ranking comparison."
       ],
       "history": [],
@@ -1432,23 +1455,24 @@
       "slug": "orotus",
       "name": "Orotus",
       "classification": "Divine Beast / Imperial-associated",
-      "role": "Rank arbiter; Orotion Quest granter; supreme intelligence figure",
+      "role": "Arbiter of Kafai and Mefuli",
       "canon_level": "Extensive",
-      "summary": "A divine beast appearing as a holy black phoenix. Orotus is deeply embedded in Arthitean progression and ranking but is explicitly not an Arthitean.",
+      "summary": "Orotus is a jet-black phoenix, a divine beast who governs the two personal standings. Earlier accounts describe the personalised challenges of the Orotion Quests.",
       "aliases": [],
       "titles": [
-        "Supreme Rank Arbiter",
+        "Arbiter of Kafai and Mefuli",
+        "Historical designation · Supreme Rank Arbiter",
         "Orotion Quest Granter",
-        "Smartest figure in several Arthitean ranking lists"
+        "Historical designation · Smartest figure in several Arthitean ranking lists"
       ],
-      "species": "Divine Beast — holy black phoenix",
+      "species": "Divine beast · jet-black phoenix",
       "sex": "Unspecified in retrieved email canon",
       "clan": "",
       "allegiance": "Arthitean Empire — allied/embedded divine beast",
       "family": [],
       "status": "Active / not contradicted by retrieved canon",
       "appearance": [
-        "Canonical form: badassly holy black phoenix.",
+        "A holy jet-black phoenix.",
         "Standalone Orotus canon model is authoritative."
       ],
       "personality": [
@@ -1459,16 +1483,16 @@
         "Generates effectively unlimited personalized Orotion Quests.",
         "Regulates Kafai/Mefuli ranking structures and top-down rank pressure.",
         "Transmaximumless prudent intelligence in ranking accounts.",
-        "Quest completion can trigger titles/metatitles whose genetic-factor consequences retroactively alter recipients and bloodlines."
+        "The Orotion accounts describe rewards that reach families. Under the title rules, a qualifying accomplishment can precede the standing required to hold office."
       ],
       "equipment": [],
       "feats": [
         "Designed quests for Rhayhara, Qai'lyth, Dyvane, Kartus, Thalyros, Dariyus and Halatayo in the retrieved Orotion chronicle.",
-        "Serves as supreme rank manager while remaining outside Arthitean species classification."
+        "Governs individual standings while remaining outside the Arthitean species."
       ],
       "history": [],
       "relationships": [
-        "Rhayhara: supreme ruler whose empire Orotus helps pressure and rank.",
+        "Rhayhara judges the two clan standings and retains imperial sovereignty.",
         "Qai'lyth: complementary authority around Grand Reincarnation and relational validation.",
         "Top clans: recipients of Orotion Quest pressure."
       ],
@@ -1497,34 +1521,45 @@
       "model_note": "Do not use the Orotus depiction on the Asmouth/Kartus/baseline model sheet; that depiction is explicitly invalid.",
       "privacy_note": "",
       "canon_notes": [
+        "Orotus determines Kafai placement. Mefuli contests settle the order within each Kafai rank. Rhayhara judges Clan Rank and Branch Clan Rank.",
         "Explicit later correction: Orotus is a Divine Beast/black phoenix, not an Arthitean; older lists calling Orotus 'Smartest Arthitean' are taxonomically superseded."
-      ]
+      ],
+      "governing_canon": {
+        "edition": "v75",
+        "route": "/canon/orotus/",
+        "summary": "Orotus determines Kafai placement. Mefuli contests settle the order within each Kafai rank. Rhayhara judges Clan Rank and Branch Clan Rank."
+      }
     },
     {
       "slug": "qailyth",
       "name": "Qai’lyth",
       "classification": "Royal / Systems Authority",
-      "role": "Grand Reincarnation architect and relational authority",
+      "role": "Royal creator of Rank Eaters and architect of Grand Reincarnation",
       "canon_level": "Extensive",
-      "summary": "A high-ranking royal authority who governs the Grand Reincarnation system through exact bond, love, trust, compatibility and akesi-synergy evaluation.",
+      "summary": "Rhayhara’s daughter Qai’lyth is the mother of Halatayo. She earned the office of Outer Goddess of Power. The Grand Reincarnation accounts describe her judgements of love, trust, compatibility and akesi synergy.",
       "aliases": [
         "Qailyth (email spelling variant)"
       ],
       "titles": [
         "Architect of the Grand Reincarnation",
         "Ultimate Relational Authority",
-        "Outer Goddess of Outclimbing Climbers"
+        "Outer Goddess of Outclimbing Climbers",
+        "Outer Goddess of Power",
+        "Outer Goddess of Making Evolvingly Formidable and Metaformidable Arthitean Rank Eaters"
       ],
       "species": "Arthitean",
       "sex": "Female",
       "clan": "Royal Family",
       "allegiance": "Arthitean Empire",
       "family": [
-        "Descendants are said to inherit extreme relational/compatibility aptitude; names are not fully enumerated."
+        "Rhayhara Nayhatora is her mother.",
+        "Halatayo is her son.",
+        "Earlier accounts credit her descendants with exceptional aptitude for relationships and compatibility."
       ],
       "status": "Active / not contradicted by retrieved canon",
       "appearance": [
-        "Canonical core model exists."
+        "Canonical core model exists.",
+        "Reddish-brown skin, dark red hair, purple eyes and seven pairs of retractable black phoenix wings."
       ],
       "personality": [
         "Rigorous, emotionally perceptive and uncompromising about genuine relationships.",
@@ -1534,13 +1569,13 @@
         "Relational and organizational hyperdasmar.",
         "Akesy/akesi-synergy analysis and zirhyperanoran bond calculation.",
         "Authority over Grand Reincarnation validation and administration.",
-        "High divine power and Kafai standing."
+        "Earlier accounts place her high in divine power and Kafai."
       ],
       "equipment": [],
       "feats": [
         "Solved Orotus's Grand Reincarnation compatibility paradox in an Orotion Quest.",
         "Holds the 'Ultimate Relational Authority' record in the June ranking chronicle.",
-        "Top-ten divine power and Kafai ranking."
+        "Earlier rankings · Top-ten divine power and Kafai ranking."
       ],
       "history": [],
       "relationships": [
@@ -1551,14 +1586,14 @@
       "records": [],
       "arcs": [],
       "gaps": [
-        "Parents and exact place within Royal genealogy.",
-        "Personal partner/children names.",
-        "Individualized combat feats separate from system authority."
+        "Complete genealogy and other family relationships.",
+        "Full record of her personal combat feats."
       ],
       "related": [
         "orotus",
         "rhayhara",
-        "valthor"
+        "valthor",
+        "halatayo"
       ],
       "source_threads": [
         "Grand Reincarnation sessions",
@@ -1569,12 +1604,12 @@
       "model_note": "",
       "privacy_note": "",
       "canon_notes": [
-        "Governing v65: Qai’lyth is Rhayhara’s daughter and Halatayo’s mother. She is the current Outer Goddess of Outclimbing Climbers."
+        "Qai’lyth creates rivals whose methods of posing a threat and staying dangerous can evolve as their opponents learn. She also holds the female office in Outclimbing Climbers."
       ],
       "governing_canon": {
-        "edition": "v65",
-        "route": "/canon/raids-and-frontiers/#outclimbing-climbers",
-        "summary": "Qai’lyth is Rhayhara’s daughter and Halatayo’s mother. She is the current Outer Goddess of Outclimbing Climbers."
+        "edition": "v75",
+        "route": "/canon/qai-lyth/",
+        "summary": "Qai’lyth creates rivals whose methods of posing a threat and staying dangerous can evolve as their opponents learn. She also holds the female office in Outclimbing Climbers."
       }
     },
     {
@@ -1583,28 +1618,37 @@
       "classification": "Imperial / Clan Head / Military",
       "role": "Head of Clan Unmatara; Supreme Female General",
       "canon_level": "Extensive",
-      "summary": "The empire's supreme female general and Clan Unmatara head, repeatedly characterized by transmaximumless battle cognition, counterlogical tactical planning and benchmark-level strategy. Holds the three current Outer Goddess titles for Amero, Amero Velocity and Amero Acceleration.",
+      "summary": "Qintara leads Unmatara. She reached Archarthiteanhood as a child in Tactical Battle Skill and other combat fields. Alongside her counterlogical planning, she specialises in making an opponent’s techniques useless and adapting when a rival tries the same thing.",
       "aliases": [],
       "titles": [
         "Supreme Female General",
         "Head of Clan Unmatara",
-        "Best Strategist in the Omniverse",
+        "Historical designation · Best Strategist in the Omniverse",
         "Outer Goddess of Amero",
         "Outer Goddess of Amero Velocity",
-        "Outer Goddess of Amero Acceleration"
+        "Outer Goddess of Amero Acceleration",
+        "Outer Goddess of War",
+        "Outer Goddess of Benzshin-Rank Hypercompetitiveness",
+        "Outer Goddess of Training More Intensely to Improve Oneself",
+        "Outer Goddess of Being a Prodigy at Training More Intensely to Improve Oneself",
+        "Outer Goddess of Apex Fertile Outerverse Conquest",
+        "Outer Goddess of Raw Skill",
+        "Outer Goddess of Precise Skill",
+        "Outer Goddess of Efficient Skill"
       ],
       "species": "Arthitean",
       "sex": "Female",
       "clan": "Unmatara",
       "allegiance": "Arthitean Empire",
       "family": [
+        "Qelyra Unmatara is her daughter and serves directly under Qintara as Chief Officer.",
         "Varek Unmatara — tactical-prodigy descendant/child",
-        "Lyra Unmatara — youngest named descendant"
+        "Lyra Unmatara — youngest named descendant in the earlier rankings"
       ],
       "status": "Active / not contradicted by retrieved canon",
       "appearance": [
-        "Canonical core character model exists.",
-        "General Arthitean phenotype applies unless a later individualized appearance source overrides it."
+        "Reddish-brown skin, dark red hair, purple eyes and seven pairs of retractable black phoenix wings.",
+        "Canonical core character model exists."
       ],
       "personality": [
         "Coldly strategic, pressure-oriented and plan-dense.",
@@ -1614,20 +1658,24 @@
         "Battle melzai / hypermelzai.",
         "Multidimensional tactical calculation and paracondition construction.",
         "Vanzetun use to concentrate divine power into conceptual singularities in ranking lore.",
-        "High-tier Rosha/divine power and Kafai status.",
-        "Military training-system leadership."
+        "Earlier rankings place her high in Rosha, divine power and Kafai.",
+        "Military training-system leadership.",
+        "Earlier accounts describe her battle cognition as transmaximumless."
       ],
       "equipment": [],
       "feats": [
         "Holds 'Best Strategist in the Omniverse' record in the June ranking chronicle.",
-        "Top-ten intelligence, divine-power and Kafai placement.",
-        "Commands one of the empire's highest-ranked clans and military divisions."
+        "Earlier rankings · Top-ten intelligence, divine-power and Kafai placement.",
+        "Earlier chronicles place Unmatara among the highest-ranked clans and describe her military command."
       ],
-      "history": [],
+      "history": [
+        "Qintara and Dyvane competed to complete more of their childhood friend Zayfalon’s Quests."
+      ],
       "relationships": [
         "Dyvane: counterpart supreme male general and rival-clan benchmark.",
         "Rhayhara: supreme empress/commander.",
-        "Varek and Lyra: direct descendants used as tactical benchmark prodigies."
+        "Varek and Lyra: direct descendants used as tactical benchmark prodigies.",
+        "Qelyra Unmatara earned twelve Outer merit titles in records and metarecords across the clans."
       ],
       "records": [],
       "arcs": [],
@@ -1653,40 +1701,45 @@
       "model_note": "",
       "privacy_note": "",
       "canon_notes": [
-        "Governing v65: Qintara leads Unmatara and serves as a Vanguard of Unlimited Dawn. In v65 she is the current Outer Goddess of Amero, Amero Velocity and Amero Acceleration. Her lineal descendants inherit three exact six-branch domain blessings and a genuine Mid-Ranked floor, not her personal scores or offices."
+        "Qintara holds separate Outer Goddess titles in Amero, Amero Velocity and Amero Acceleration. Benzshin measures the tested descendant’s leadership. Both clan standings belong to the clan. The vanguard position in Unlimited Dawn belongs to the historical formation.",
+        "Lineal descendants receive at least Mid-Ranked Deityhood and the complete Archarthitean blessing in each vested field. They earn their own scores, positions and offices."
       ],
       "governing_canon": {
-        "edition": "v65",
-        "route": "/canon/amero/",
-        "summary": "Qintara leads Unmatara and serves as a Vanguard of Unlimited Dawn. In v65 she is the current Outer Goddess of Amero, Amero Velocity and Amero Acceleration. Her lineal descendants inherit three exact six-branch domain blessings and a genuine Mid-Ranked floor, not her personal scores or offices."
+        "edition": "v75",
+        "route": "/canon/qintara/",
+        "summary": "Qintara holds separate Outer Goddess titles in Amero, Amero Velocity and Amero Acceleration. Benzshin measures the tested descendant’s leadership. Both clan standings belong to the clan. The vanguard position in Unlimited Dawn belongs to the historical formation."
       }
     },
     {
       "slug": "rhayhara",
       "name": "Rhayhara",
       "classification": "Core / Imperial / Royal",
-      "role": "Supreme Empress; Goddess of Arthiteans",
+      "role": "Empress of the Arthitean Empire",
       "canon_level": "Extensive",
-      "summary": "The supreme ruler and strongest Arthitean, whose later canon repeatedly places her at the apex of Kafai, divine power and empirewide retroactive development.",
-      "aliases": [],
+      "summary": "Rhayhara rules the Empire and founded the Royal line. Her family creates Rank Eaters to challenge established champions. The Empress judges how far each creation, its clan and its descendants have raised the standard of competition.",
+      "aliases": [
+        "Rhayhara Nayhatora"
+      ],
       "titles": [
         "Supreme Empress",
-        "Goddess of Arthiteans",
-        "Supreme Overworlder to All",
-        "Strongest Arthitean",
-        "Omnicausal Overworlder (metatitle)"
+        "Historical designation · Goddess of Arthiteans",
+        "Historical designation · Supreme Overworlder to All",
+        "Historical designation · Strongest Arthitean",
+        "Historical designation · Omnicausal Overworlder (metatitle)"
       ],
       "species": "Arthitean",
       "sex": "Female",
       "clan": "Royal Family / Rhayhara bloodline",
       "allegiance": "Arthitean Empire",
       "family": [
-        "Direct descendants form the Royal Family; individual full genealogy remains incompletely enumerated."
+        "Qai’lyth is her biological daughter.",
+        "Halatayo is her grandson through Qai’lyth.",
+        "Her direct descendants form the Royal Family."
       ],
       "status": "Active / not contradicted by retrieved canon",
       "appearance": [
         "Canonical core model exists in the character-model directory.",
-        "General Arthitean phenotype canon: reddish-brown skin, dark-red hair, purple eyes, black phoenix-like wings."
+        "Reddish-brown skin, dark red hair, purple eyes and retractable black phoenix wings."
       ],
       "personality": [
         "Protector-ruler in later canon, but with a history of severe, high-pressure rule and war-goddess conduct.",
@@ -1697,12 +1750,13 @@
         "Negative Rewrite and later higher anticausal/causal-rewrite developments.",
         "Divine power, Rosha and higher-order Arthitean scaling.",
         "Royal-factor/bloodline effects that raise descendants and, through imperial systems, influence wider Arthitean baselines.",
-        "Capacity to authorize or rewrite governing laws/permissions in later stories."
+        "Capacity to authorize or rewrite governing laws/permissions in later stories.",
+        "Her Law of Retrolineal Kanto Integration makes the result of a successful rewrite part of the bearer’s hereditary history."
       ],
       "equipment": [],
       "feats": [
-        "Absolute Kafai Rank 1 in retrieved rankings.",
-        "Repeatedly identified as the strongest Arthitean and the empire's unreachable supreme benchmark.",
+        "Earlier rankings place her first in Kafai and describe her as the Empire’s strongest Arthitean.",
+        "She called for the duel that ended Nilioh. With Varvadeil guidance she attained several post-Archdivine levels while retaining full Archdeity Physiology.",
         "Authored/established conditions allowing advanced states such as Venshen and Rosha to coexist without paradox in one Orotion account."
       ],
       "history": [
@@ -1711,21 +1765,21 @@
         "Her later character material distinguishes present protector-rulership from the destructive pressure and warlike legacies of earlier phases."
       ],
       "relationships": [
-        "Orotus functions as rank arbiter and high-intelligence counterpart.",
+        "Orotus oversees Kafai and Mefuli. Rhayhara retains sovereignty and decides the two clan standings.",
         "Asmouth and the Varvadeil scientific apparatus frequently brief or advise her.",
         "Dyvane and Qintara are her supreme military generals.",
         "Qai'lyth administers Grand Reincarnation under the empire's order."
       ],
       "records": [
-        "Strongest Arthitean",
-        "Absolute Kafai Rank 1",
-        "Supreme Overworlder to All"
+        "Earlier chronicle · Strongest Arthitean",
+        "Earlier chronicle · Absolute Kafai Rank 1",
+        "Earlier chronicle · Supreme Overworlder to All"
       ],
       "arcs": [],
       "gaps": [
-        "Complete royal genealogy and number of direct descendants.",
-        "Stable chronological age/date schema.",
-        "A single consolidated list of all current post-rewrite powers and seals; the email canon evolves rapidly."
+        "Complete Royal genealogy.",
+        "Chronological age across revisions.",
+        "A complete inventory of her powers and seals."
       ],
       "related": [
         "orotus",
@@ -1747,13 +1801,13 @@
       "model_note": "",
       "privacy_note": "",
       "canon_notes": [
-        "Governing v65: Supreme Empress and Founder System bearer. Her Law of Retrolineal Kanto Integration applies to successfully actualized rewrites. The Founder System grants her the effects of Bloodline Blessings generated by previous Bloodline Blessing System rewrites. Founder-granted effects are not independently hereditary.",
+        "Rhayhara Nayhatora judges Clan Rank and Branch Clan Rank. Her Founder System grants the effects of prior Bloodline Blessing rewrites, even while the bearer is far from home. This unique system stays with her. Her descendants inherit the blessings of their own line.",
         "Later retroactive-rewrite instructions take precedence over earlier contradictory baseline descriptions."
       ],
       "governing_canon": {
-        "edition": "v65",
-        "route": "/canon/bloodlines/",
-        "summary": "Supreme Empress and Founder System bearer. Her Law of Retrolineal Kanto Integration applies to successfully actualized rewrites. The Founder System grants her the effects of Bloodline Blessings generated by previous Bloodline Blessing System rewrites. Founder-granted effects are not independently hereditary."
+        "edition": "v75",
+        "route": "/canon/rhayhara/",
+        "summary": "Rhayhara Nayhatora judges Clan Rank and Branch Clan Rank. Her Founder System grants the effects of prior Bloodline Blessing rewrites, even while the bearer is far from home. This unique system stays with her. Her descendants inherit the blessings of their own line."
       }
     },
     {
@@ -1818,7 +1872,7 @@
       "classification": "Imperial / Clan Head / Narrative",
       "role": "Head of Clan Veyndarion; conceptual narrative architect",
       "canon_level": "Extensive",
-      "summary": "The Veyndarion clan head and sacred narrative architect who alters conceptual interactions and historical resonance so struggle, sacrifice and achievement strengthen the empire.",
+      "summary": "Thalyros leads Veyndarion and shapes the stories of struggle, sacrifice and achievement that the Empire tells about itself. His friendship with Zayfalon helped make the earliest Quests matter to the people who undertook them.",
       "aliases": [],
       "titles": [
         "Head of Clan Veyndarion",
@@ -1844,9 +1898,11 @@
       "equipment": [],
       "feats": [
         "Orotion Quest: shifted the narrative of a Superchallenge the Top 100 clans were failing, contributing to victory.",
-        "Top-ten intelligence, divine power and Kafai placement."
+        "Earlier rankings · Top-ten intelligence, divine power and Kafai placement."
       ],
-      "history": [],
+      "history": [
+        "Thalyros, Zayfalon, Asmouth, Dyvane and Qintara were childhood friends."
+      ],
       "relationships": [],
       "records": [],
       "arcs": [],
@@ -1872,7 +1928,14 @@
       "model_art": "",
       "model_note": "",
       "privacy_note": "",
-      "canon_notes": []
+      "canon_notes": [
+        "Thalyros helped his best friend Zayfalon give the early Quests stories that mattered to the people taking them."
+      ],
+      "governing_canon": {
+        "edition": "v75",
+        "route": "/canon/zayfalon-arantae/",
+        "summary": "Thalyros helped his best friend Zayfalon give the early Quests stories that mattered to the people taking them."
+      }
     },
     {
       "slug": "vaelath",
@@ -2041,7 +2104,7 @@
       "classification": "Imperial / Varvadeil Descendant / Scientist",
       "role": "Scientific prodigy",
       "canon_level": "Developed",
-      "summary": "A gifted Varvadeil descendant whose improvisational scientific melzai places him among the empire's highest-ranked intellects.",
+      "summary": "A gifted Varvadeil descendant whose improvisational scientific melzai won him a place among the leading intellects in the earlier rankings.",
       "aliases": [],
       "titles": [],
       "species": "Arthitean",
@@ -2163,7 +2226,7 @@
       ],
       "equipment": [],
       "feats": [
-        "Top-ten divine-power placement.",
+        "Earlier rankings · Top-ten divine-power placement.",
         "Used as a benchmark for elite inherited tactical aptitude."
       ],
       "history": [],
@@ -2452,9 +2515,9 @@
       "slug": "zaxor-redalious",
       "name": "Zaxor Redalious",
       "classification": "Imperial / Redalious Descendant / Prodigy",
-      "role": "Dyvane's youngest named descendant",
+      "role": "Redalious physical prodigy",
       "canon_level": "Stub",
-      "summary": "Dyvane's youngest named descendant, characterized as a physical prodigy who effortlessly breaks severe physical limitations.",
+      "summary": "The earlier accounts describe Zaxor as Dyvane’s youngest named descendant and a prodigy who breaks physical limits with ease.",
       "aliases": [],
       "titles": [],
       "species": "Arthitean",
@@ -2555,7 +2618,7 @@
       "slug": "zyra-xanthera",
       "name": "Zyra Xanthera",
       "classification": "Imperial / Media / Xanthera Clan",
-      "role": "Leader of the supreme tabloid clan",
+      "role": "Leader of the Xanthera tabloid clan",
       "canon_level": "Extensive",
       "summary": "The leader of the Xanthera Clan, the empire’s highest-ranked tabloid clan in the media chronicle. She weaponizes counterlogical intelligence and hypermelzai to turn drama, emotion, romance and combat spectacle into a cultural-power engine.",
       "aliases": [],
@@ -2584,7 +2647,7 @@
       ],
       "equipment": [],
       "feats": [
-        "Leads the highest-ranked tabloid clan, listed at clan rank 9.",
+        "The media chronicle places Xanthera first among tabloid clans and ninth in Clan Rank.",
         "Her metatitle/title architecture is described as creating transmaximumless inherited paraaptitude in her children."
       ],
       "history": [],

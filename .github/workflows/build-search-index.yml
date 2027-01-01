@@ -112,12 +112,12 @@ jobs:
 
       - name: Commit generated search data and static page when changed
         run: |
-          if git diff --quiet -- data/search-index.json data/search-index-meta.json data/search-index-*.json search/index.html search/index.txt search/opensearch.xml; then
+          if git diff --quiet -- data/quick-search.json data/search-index.json data/search-index-meta.json data/search-index-*.json search/index.html search/index.txt search/opensearch.xml; then
             echo 'Search corpus and static search surface already current.'
             exit 0
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/search-index.json data/search-index-meta.json data/search-index-*.json search/index.html search/index.txt search/opensearch.xml
+          git add data/quick-search.json data/search-index.json data/search-index-meta.json data/search-index-*.json search/index.html search/index.txt search/opensearch.xml
           git commit -m 'SEARCH-003: index Myths and Crossscaling with canon status'
           git push
