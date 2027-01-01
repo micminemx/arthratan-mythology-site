@@ -14,6 +14,7 @@ on:
       - 'data/zubaida-nonsource.json'
       - 'data/zubaida-attachments.json'
       - 'sources/zubaida/**'
+      - '.github/workflows/zub-qa-001-source-render.yml'
       - '.github/workflows/verify-live-archive.yml'
 
 permissions:
